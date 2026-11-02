@@ -238,6 +238,17 @@ Auto-published connections keep an "AI-reviewed" label distinct from "Human-revi
 
 ---
 
+## D-020 — Add Institution nodes; use Person nodes as hubs
+**Status:** Proposed · **Date:** 2026-11-02
+
+**Decision:** Add `Institution` to the node types (e.g. the Federal Reserve, later the IMF or Parliament). Use `Person` nodes for figures whose works and actions span several parts of the graph (e.g. Keynes), connected to their works with `authored`. Otherwise, works stand in for their authors.
+
+**Why:** Building the paper graph showed the Federal Reserve fits no existing node type, and Keynes's role at Bretton Woods can't be expressed through his books alone. Adding Person nodes for every author would double the node count without adding insight.
+
+**Tradeoff:** Two ways to refer to a thinker (their works, or their Person node). The rule is to add a Person node only when the person did something no single work captures.
+
+---
+
 ## Template
 
 ```markdown
