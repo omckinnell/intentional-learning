@@ -3,7 +3,7 @@
 **Last updated:** 2026-11-02
 **Current phase:** 0 — Decisions
 
-Estimates assume ~15–20 hours/week from the founder, with Claude doing much of the building. Each phase has an exit test; don't start the next phase until it passes.
+Claude builds in small branches; the founder reviews before merge (D-019). Estimates assume founder review time keeps pace. Each phase has an exit test; don't start the next phase until it passes.
 
 | Phase | Est. weeks | Status |
 |---|---|---|
@@ -24,27 +24,31 @@ Roughly 5–6 months to a polished private beta.
 ## Phase 0 — Decisions
 - [x] Phase 1 strategy (product interpretation, improvements, MVP, structure, architecture)
 - [x] Project folder and living docs
-- [ ] Founder answers priority questions Q1–Q5 ([OPEN_QUESTIONS.md](OPEN_QUESTIONS.md))
-- [ ] Move `Proposed` decisions to `Accepted` or revise them
+- [x] Founder answers priority questions Q1–Q5 ([OPEN_QUESTIONS.md](OPEN_QUESTIONS.md))
+- [x] Founder confirms the five starting points (Q13)
+- [x] Founder decides GitHub remote (Q14) and integrity stance (Q15)
+- [ ] Move remaining `Proposed` decisions to `Accepted` or revise them
 
 **Exit test:** founder agrees with MVP scope and content region.
 
 ## Phase 1 — Design + paper graph
 - [ ] Sitemap and user journeys
-- [ ] Wireframes: Today, Explore, Understand, Reflect, Reader, Connection view, Map, Commonplace, Session overlay, Onboarding
+- [ ] Phone-first wireframes: Today, Explore, Understand, Reflect, Reader, Connection view, Map, Commonplace, Session overlay, Onboarding (with starting-point picker)
 - [ ] Visual identity: type, colour tokens (light + dark), spacing, reading widths
 - [ ] Clickable prototype of Today → Reader → Connection
-- [ ] **Paper graph:** hand-build ~30 concepts and ~60 typed connections in a spreadsheet
-- [ ] Show the paper graph to ~5 people from the target audience
+- [ ] **Paper graph:** hand-build ~40 concepts and ~80 typed connections in a spreadsheet, spread across all five starting points, with at least one bridge between each pair
+- [ ] Show the paper graph to ~5 college students
 
 **Exit test:** people find the hand-made connections insightful _before_ any engineering. If they don't, rethink before building.
 
 ## Phase 2 — Foundation
+- [ ] Private GitHub repository and pull-request review flow (Q14, D-019)
 - [ ] Monorepo structure (`apps/web`, `apps/api`, `packages/`)
 - [ ] Database schema and migrations: works, passages, nodes, edges, users, overlay tables
 - [ ] Auth (Supabase)
 - [ ] Ingestion for the first 10 works, with stable passage IDs and source metadata
 - [ ] Basic reader rendering
+- [ ] AI usage and cost logging per user and feature (D-018)
 
 **Exit test:** reading Long's _Meditations_ comfortably on phone and desktop.
 
@@ -61,7 +65,8 @@ Roughly 5–6 months to a polished private beta.
 ## Phase 4 — Connection engine v1
 - [ ] Candidate generation (text references, Wikidata, OpenAlex, similarity, LLM extraction)
 - [ ] AI judge with rubric
-- [ ] **Internal review tool**
+- [ ] **Internal review tool:** Include / Reject / Skip with optional reject reasons (D-016)
+- [ ] Judge-vs-founder agreement tracking, the basis for automation
 - [ ] Connection cards
 - [ ] Connect two ideas (graph-grounded, honest "not connected")
 - [ ] Local graph view with explored / frontier styling
@@ -70,7 +75,7 @@ Roughly 5–6 months to a polished private beta.
 **Exit test:** false-friend rejection rate and reviewer approval rate meet thresholds.
 
 ## Phase 5 — Core loop
-- [ ] Onboarding (interests, level, avoid-list)
+- [ ] Onboarding (starting points, level, avoid-list)
 - [ ] Today with three doors + continue
 - [ ] Explore suggestions with "why this"
 - [ ] Threads and bridges
@@ -87,7 +92,8 @@ Roughly 5–6 months to a polished private beta.
 **Exit test:** every Understand claim is labelled and cited.
 
 ## Phase 7 — Private beta
-- [ ] Recruit 10–20 users from the target audience
+- [ ] Recruit 10–20 college students
+- [ ] Decide the payment model using per-user cost data (Q17, D-018)
 - [ ] Instrument the success metrics (PRD §14) — no time-on-app tracking as a goal
 - [ ] Feedback loop and weekly fixes
 

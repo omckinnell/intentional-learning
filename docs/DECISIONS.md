@@ -20,7 +20,7 @@ One entry per significant product or architecture decision. Each records what wa
 ---
 
 ## D-002 — MVP covers one connected content region
-**Status:** Proposed · **Date:** 2026-11-02 · **Depends on:** Q3
+**Status:** Superseded by D-015 · **Date:** 2026-11-02 · **Depends on:** Q3
 
 **Decision:** Launch with one tightly connected region — proposed as "The Making of the Modern World" (Stoics → Enlightenment → classical economics → Industrial Revolution → Marx → Great Depression → Keynes/Hayek → modern monetary policy) — at roughly 40–60 works, 150–250 concepts, 400–600 reviewed connections.
 
@@ -31,7 +31,7 @@ One entry per significant product or architecture decision. Each records what wa
 ---
 
 ## D-003 — Reviewed shared graph with a personal overlay
-**Status:** Proposed · **Date:** 2026-11-02 · **Depends on:** Q2
+**Status:** Accepted (2026-11-02, Q2) · **Date:** 2026-11-02 · **Depends on:** Q2
 
 **Decision:** Maintain one curated, human-reviewed knowledge graph shared by all users. Each user's "personal knowledge graph" is an overlay recording what they've explored, saved, can explain, hidden, and connected themselves.
 
@@ -130,7 +130,7 @@ One entry per significant product or architecture decision. Each records what wa
 ---
 
 ## D-012 — Python + FastAPI backend
-**Status:** Proposed · **Date:** 2026-11-02 · **Depends on:** Q5
+**Status:** Accepted (2026-11-02, Q5) · **Date:** 2026-11-02 · **Depends on:** Q5
 
 **Decision:** Backend in Python with FastAPI, exposing a REST API with an auto-generated OpenAPI spec.
 
@@ -159,6 +159,82 @@ One entry per significant product or architecture decision. Each records what wa
 **Why:** Keeps model and provider choices replaceable, per the brief's modularity requirement.
 
 **Tradeoff:** The only meaningful running cost during development.
+
+---
+
+## D-015 — One region, five starting points
+**Status:** Accepted (2026-11-02, Q13) · **Date:** 2026-11-02 · **Supersedes:** D-002 · **Depends on:** Q13
+
+**Decision:** Keep "The Making of the Modern World" as the single MVP region, but present it through five starting points the user picks from at onboarding (one or more):
+
+| Starting point | Anchor material (public domain unless noted) |
+|---|---|
+| **Philosophy & the Good Life** | Plato (Jowett), Epictetus, Marcus Aurelius (Long), Aristotle's _Ethics_, Mill's _Utilitarianism_ |
+| **Politics & Power** | Machiavelli's _The Prince_, Hobbes's _Leviathan_, Locke's _Second Treatise_, _The Federalist Papers_, Tocqueville |
+| **War & Conflict** | Thucydides (Jowett), Clausewitz's _On War_ (Graham), Lincoln's speeches, WWI and WWII through US government documents |
+| **Money & Markets** | Smith, Ricardo, Marx, Keynes's _Economic Consequences of the Peace_ (1919), Federal Reserve publications |
+| **Revolutions & Industry** | Declaration of Independence, French Revolution documents, Burke's _Reflections_, Engels's _Condition of the Working Class_ |
+
+The starting points are entry doors into **one shared graph**, not separate libraries. Connections between them are the bridges, and they're dense: Thucydides' Melian dialogue links war to power politics; the Thirty Years' War and English Civil War sit behind Hobbes; Keynes's 1919 book links the Treaty of Versailles to economics.
+
+**Why:** The founder wants several entry points that match how a student thinks about subjects ("I like war history"). Keeping them inside one region preserves the density that makes connections surprising, and every starting point naturally bridges to the others.
+
+**Tradeoff:** Content grows to roughly 50–70 works, 200–300 concepts and 500–700 connections. Twentieth-century topics rely on government documents and link-outs, because most later books are still under copyright (in the US, works published in 1930 and earlier are public domain as of 2026).
+
+---
+
+## D-016 — Yes/no connection review now, automation later
+**Status:** Proposed · **Date:** 2026-11-02 · **Depends on:** Q2 (resolved)
+
+**Decision:** The internal review tool shows one AI-proposed connection at a time (the two nodes, type, explanation, evidence) with three actions: **Include**, **Reject**, **Skip**. Rejecting offers an optional one-tap reason: _keyword-only · wrong type · factually wrong · too obvious · other_.
+
+Every decision is stored as labelled data. The path to automation:
+1. Measure how often the AI judge agrees with the founder on a held-out sample.
+2. When agreement is consistently high (target: ≥95%), auto-publish high-confidence connections and send the rest to review.
+3. Keep a small random sample under human review permanently, to catch drift.
+
+Auto-published connections keep an "AI-reviewed" label distinct from "Human-reviewed."
+
+**Why:** The founder wants a fast yes/no process now and full automation later. Plain yes/no would lose the information needed to improve the AI judge; the optional reason fixes that at almost no cost. Rough workload: 1,000–1,500 candidates at 10–15 seconds each is about 3–6 hours for the initial graph.
+
+**Tradeoff:** No inline editing in v1. A connection with a good idea but a weak explanation gets rejected and regenerated rather than fixed by hand.
+
+---
+
+## D-017 — Designed for college students
+**Status:** Accepted (2026-11-02, Q15) · **Date:** 2026-11-02 · **Depends on:** Q1 (resolved), Q15
+
+**Decision:** The first user is a ~20-year-old college student. This means:
+- **Phone-first layouts.** Still a responsive web app (D-009), but designed for the phone screen first, and installable to the home screen as a progressive web app.
+- **Tone:** direct and intelligent, never academic-stuffy or childish. Assume curiosity, not prior knowledge.
+- **Short sessions by default:** 5 and 15 minutes are the defaults; 30 is available.
+- **Academic integrity:** the companion explains, cites, compares and quizzes, but does not draft graded work (essays, problem-set answers). It's a reading companion, not a ghostwriter.
+
+**Why:** Students are phone-heavy, time-poor and under pressure to use AI as a shortcut. Positioning against ghostwriting protects the product's purpose (understanding, not output) and makes it something professors could recommend rather than ban.
+
+**Tradeoff:** Some students will want essay help and go elsewhere. A desktop-heavy reading experience gets slightly less design attention.
+
+---
+
+## D-018 — No ads; payment model after the beta
+**Status:** Proposed · **Date:** 2026-11-02 · **Depends on:** Q4 (resolved), Q17
+
+**Decision:** The product will never be ad-supported. A payment model will be chosen after the private beta. From day one, log AI usage (tokens and cost) per user and per feature.
+
+**Why:** Ads pull toward engagement mechanics this product rejects. Per-user cost data is cheap to collect now and essential for pricing later, especially for a price-sensitive student audience.
+
+**Tradeoff:** No revenue during development.
+
+---
+
+## D-019 — Claude builds; founder reviews
+**Status:** Accepted (2026-11-02, Q14) · **Date:** 2026-11-02 · **Depends on:** Q5 (resolved), Q14
+
+**Decision:** Claude writes the application in small, focused branches, each covering one roadmap item, with tests and a short description of what changed and why. The founder reviews before anything merges to `main`. Explanations focus on architecture and product reasoning rather than Python basics.
+
+**Why:** The founder knows code well (especially Python) but lacks time to write the whole application. Small reviewable changes keep the founder in control of the codebase without needing to write it.
+
+**Tradeoff:** Review becomes the pace-setter; large features must be split into several branches.
 
 ---
 

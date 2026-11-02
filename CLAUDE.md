@@ -14,7 +14,8 @@ These docs are the project's memory across sessions. Update them as part of the 
 - **Scope change** → `docs/PRD.md`, with the "Last updated" date.
 
 ## Working rules
-- The founder is learning software development and AI architecture. Explain technical decisions in plain language.
+- The founder knows code well, especially Python, and reviews every build but doesn't have time to write it (D-019). Work in small, focused branches with tests and a short what-and-why description. Explain architecture and product reasoning, not language basics.
+- The first user is a ~20-year-old college student (D-017): phone-first, short sessions, and a companion that explains and cites but never drafts graded work.
 - Don't add dependencies, paid services or infrastructure without saying so and recording a decision.
 - Never blur source text and AI interpretation. Never trade source accuracy for a better-sounding explanation.
 - No engagement mechanics: infinite scroll, streaks, artificial urgency, engagement-ranked feeds.

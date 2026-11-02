@@ -1,6 +1,6 @@
 # Product Requirements Document
 
-**Status:** Draft v0.1 — Phase 1 (Product Discovery)
+**Status:** Draft v0.2 — Phase 0 (founder answers Q1–Q5 incorporated)
 **Last updated:** 2026-11-02
 **Working name:** _Undecided_ (see [OPEN_QUESTIONS.md](OPEN_QUESTIONS.md))
 
@@ -45,9 +45,15 @@ People don't lack access to information; they lack **orientation**:
 
 ## 4. Target user
 
-_To be confirmed — see Open Question Q1._
+**A ~20-year-old college student** (D-017).
 
-Working assumption: a curious adult generalist who wants to understand economics, philosophy, history and current events more deeply, consumes some long-form media (podcasts, essays), and feels scattered rather than informed.
+They're curious about how the world works — philosophy, war, politics, money — but meet these subjects as separate courses and scattered feeds. They're on their phone constantly, short on time, and surrounded by AI tools that offer to do the thinking for them.
+
+What this means for the product:
+- **Phone-first** responsive web, installable to the home screen.
+- **Short sessions by default** (5 and 15 minutes).
+- **Tone:** direct and intelligent; assumes curiosity, not prior knowledge.
+- **A reading companion, not a ghostwriter:** explains, cites, compares and quizzes, but doesn't draft graded work (Q15).
 
 ## 5. Product principles
 
@@ -108,15 +114,25 @@ Every screen in every door can lead into the reader, a connection, a thread, or 
 
 **Hypothesis:** a curated, connected library with an AI reading companion will lead people to follow connections into subjects they didn't choose, and to return on purpose.
 
-**Content territory:** one connected region (D-002), proposed as **"The Making of the Modern World"** — Stoic roots → Enlightenment political philosophy (Locke, Hume, Mill) → classical economics (Smith, Ricardo) → Industrial Revolution → Marx → Great Depression → Keynes and Hayek → modern monetary policy.
+**Content territory:** one connected region, **"The Making of the Modern World,"** entered through **five starting points** (D-015):
 
-Target size: ~40–60 works, 150–250 concepts, 400–600 reviewed connections, 10–15 threads. Public domain or open access first.
+| Starting point | Examples |
+|---|---|
+| Philosophy & the Good Life | Plato, Epictetus, Marcus Aurelius, Aristotle, Mill |
+| Politics & Power | Machiavelli, Hobbes, Locke, _The Federalist Papers_, Tocqueville |
+| War & Conflict | Thucydides, Clausewitz, Lincoln, WWI and WWII through government documents |
+| Money & Markets | Smith, Ricardo, Marx, Keynes, the Federal Reserve |
+| Revolutions & Industry | American and French Revolutions, Burke, the Industrial Revolution, Engels |
+
+The starting points are doors into one shared graph, not separate libraries; connections between them are the bridges.
+
+Target size: ~50–70 works, 200–300 concepts, 500–700 reviewed connections, 12–18 threads (including at least one bridge between every pair of starting points). Public domain or open access first.
 
 ### In scope
 
 | # | Feature | Notes |
 |---|---|---|
-| 1 | Onboarding | 3 screens: interests, level per domain, avoid-list |
+| 1 | Onboarding | 3 screens: pick one or more starting points, level per starting point, avoid-list |
 | 2 | Today | Three doors + one "continue" card. Nothing else |
 | 3 | Library | Browse by subject, author, era, difficulty |
 | 4 | Reader | Source-first; companion in the margin (Summary / Ask / Connections) |
@@ -130,7 +146,8 @@ Target size: ~40–60 works, 150–250 concepts, 400–600 reviewed connections,
 | 12 | Understand | 3–5 standing questions |
 | 13 | Reflect | Passage + question from the user's reading |
 | 14 | Privacy | Plain-language data page; export and delete |
-| 15 | **Connection review tool** (internal) | Queue of AI-proposed connections for human approval |
+| 15 | **Connection review tool** (internal) | One connection at a time: Include / Reject / Skip, optional one-tap reject reason; decisions train the path to automation (D-016) |
+| 17 | AI cost logging (internal) | Tokens and cost per user and per feature, for later pricing (D-018) |
 | 16 | **AI evaluation harness** (internal) | Gold sets and regression tests for answers and connections |
 
 ### Out of scope for MVP
@@ -171,7 +188,7 @@ Target size: ~40–60 works, 150–250 concepts, 400–600 reviewed connections,
 ### Discovery pipeline (offline)
 1. **Candidates** from: explicit references in texts; Wikidata "influenced by" (CC0); OpenAlex co-citation (CC0); semantic similarity; LLM extraction of relational claims.
 2. **AI judge** against a rubric: specific claim? citable? keyword-only? mainstream or contested?
-3. **Human review.** Nothing enters the shared graph unreviewed.
+3. **Human review.** Nothing enters the shared graph unreviewed. In v1 the founder makes fast Include / Reject / Skip calls; as the AI judge's agreement with those calls reaches ≥95%, high-confidence connections are auto-published with an "AI-reviewed" label, and a random sample stays under human review (D-016).
 
 ### Validation
 - **Gold set** of well-established connections that must be found.
@@ -221,7 +238,9 @@ The brief's six agents map to these responsibilities: Content Discovery and Docu
 | OpenAlex, Wikidata | Metadata, relationships | CC0 |
 | NBER | Research | Link out + abstracts; no full-text reproduction |
 
-**Translations matter:** Jowett's Plato and George Long's _Meditations_ are public domain; most modern translations are not.
+**Translations matter:** Jowett's Plato and Thucydides, George Long's _Meditations_, and Graham's Clausewitz are public domain; most modern translations are not.
+
+**Twentieth-century material:** in the US, works published in 1930 and earlier are public domain as of 2026. Later wars and economics rely on US government documents (National Archives, State Department records, Federal Reserve) and link-outs.
 
 Every item records source, author, publication date, citation, and **source category** (primary / secondary / research / journalism / commentary / AI-generated).
 
@@ -255,5 +274,7 @@ Not time-on-app.
 | Hallucinated citations | Verbatim quote check, claim-support check, visible labelling |
 | Copyright / licensing | Public domain and open access first; link out otherwise |
 | Perceived political bias in Understand | Standing questions with labelled claims and paired perspectives |
-| Curation workload | AI proposes, humans approve; tooling to make review fast (see Q2) |
-| AI cost | Cache canonical summaries; smaller models for batch work |
+| Curation workload | Fast yes/no review tool; measured path to automation (D-016) |
+| AI cost | Cache canonical summaries; smaller models for batch work; per-user cost logging (D-018) |
+| Students use it as an essay shortcut | Companion explains and cites but doesn't draft graded work (D-017) |
+| Five starting points dilute density | One shared graph; required bridges between every pair of starting points (D-015) |
