@@ -1,0 +1,102 @@
+# Roadmap
+
+**Last updated:** 2026-11-02
+**Current phase:** 0 — Decisions
+
+Estimates assume ~15–20 hours/week from the founder, with Claude doing much of the building. Each phase has an exit test; don't start the next phase until it passes.
+
+| Phase | Est. weeks | Status |
+|---|---|---|
+| 0. Decisions | 1 | **In progress** |
+| 1. Design + paper graph | 2–3 | Not started |
+| 2. Foundation | 2–3 | Not started |
+| 3. Reader companion | 3 | Not started |
+| 4. Connection engine v1 | 3–4 | Not started |
+| 5. Core loop | 3 | Not started |
+| 6. Understand + Reflect | 2 | Not started |
+| 7. Private beta | 3–4 | Not started |
+| 8. Mobile decision | — | Not started |
+
+Roughly 5–6 months to a polished private beta.
+
+---
+
+## Phase 0 — Decisions
+- [x] Phase 1 strategy (product interpretation, improvements, MVP, structure, architecture)
+- [x] Project folder and living docs
+- [ ] Founder answers priority questions Q1–Q5 ([OPEN_QUESTIONS.md](OPEN_QUESTIONS.md))
+- [ ] Move `Proposed` decisions to `Accepted` or revise them
+
+**Exit test:** founder agrees with MVP scope and content region.
+
+## Phase 1 — Design + paper graph
+- [ ] Sitemap and user journeys
+- [ ] Wireframes: Today, Explore, Understand, Reflect, Reader, Connection view, Map, Commonplace, Session overlay, Onboarding
+- [ ] Visual identity: type, colour tokens (light + dark), spacing, reading widths
+- [ ] Clickable prototype of Today → Reader → Connection
+- [ ] **Paper graph:** hand-build ~30 concepts and ~60 typed connections in a spreadsheet
+- [ ] Show the paper graph to ~5 people from the target audience
+
+**Exit test:** people find the hand-made connections insightful _before_ any engineering. If they don't, rethink before building.
+
+## Phase 2 — Foundation
+- [ ] Monorepo structure (`apps/web`, `apps/api`, `packages/`)
+- [ ] Database schema and migrations: works, passages, nodes, edges, users, overlay tables
+- [ ] Auth (Supabase)
+- [ ] Ingestion for the first 10 works, with stable passage IDs and source metadata
+- [ ] Basic reader rendering
+
+**Exit test:** reading Long's _Meditations_ comfortably on phone and desktop.
+
+## Phase 3 — Reader companion
+- [ ] Hybrid retrieval (keyword + vector)
+- [ ] Levelled summaries (cached for canonical works)
+- [ ] Highlight-to-explain
+- [ ] Cited Q&A with verbatim-quote and claim-support checks
+- [ ] Visual separation of source vs. "Guide's interpretation"
+- [ ] **Evaluation harness** with gold questions per work
+
+**Exit test:** citation accuracy and answer quality meet thresholds set at the start of the phase.
+
+## Phase 4 — Connection engine v1
+- [ ] Candidate generation (text references, Wikidata, OpenAlex, similarity, LLM extraction)
+- [ ] AI judge with rubric
+- [ ] **Internal review tool**
+- [ ] Connection cards
+- [ ] Connect two ideas (graph-grounded, honest "not connected")
+- [ ] Local graph view with explored / frontier styling
+- [ ] Gold set and false-friends set in the eval harness
+
+**Exit test:** false-friend rejection rate and reviewer approval rate meet thresholds.
+
+## Phase 5 — Core loop
+- [ ] Onboarding (interests, level, avoid-list)
+- [ ] Today with three doors + continue
+- [ ] Explore suggestions with "why this"
+- [ ] Threads and bridges
+- [ ] Commonplace book
+- [ ] Sessions: timer, focus mode, "one idea to carry", one suggested next step
+
+**Exit test:** the example journey in PRD §7 works end to end.
+
+## Phase 6 — Understand + Reflect
+- [ ] 3–5 standing questions with the 7-part structure and claim labels
+- [ ] Reflect drawing from the user's reading and commonplace book
+- [ ] Privacy page, export and delete
+
+**Exit test:** every Understand claim is labelled and cited.
+
+## Phase 7 — Private beta
+- [ ] Recruit 10–20 users from the target audience
+- [ ] Instrument the success metrics (PRD §14) — no time-on-app tracking as a goal
+- [ ] Feedback loop and weekly fixes
+
+**Exit test:** evidence for or against the MVP hypothesis (PRD §8).
+
+## Phase 8 — Mobile decision
+Decide between an Expo app and an improved PWA based on beta behaviour.
+
+---
+
+## Later (Phase 6+ of the original brief)
+Mobile app · expanded content regions and partnerships · audio · personalized curricula · whole-graph map · research agents · offline reading · additional languages · optional community features · spaced repetition · full Socratic mode.
