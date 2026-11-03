@@ -364,10 +364,22 @@ def load_candidates(session: Session, directory: Path) -> dict[str, int]:
                     "judge_rationale": verdict.get("rationale"),
                     "judge_contested": bool(verdict.get("contested")),
                     "judge_model": result.judge_model,
+                    "evidence_work_id": result.work_id,
+                    "evidence_ref": c.ref,
                 }
             )
         if rows:
-            session.execute(insert(Edge).values(rows).on_conflict_do_nothing())
+            statement = insert(Edge).values(rows)
+            # Re-loading never touches a verdict; it only fills in where the evidence lives.
+            session.execute(
+                statement.on_conflict_do_update(
+                    index_elements=[Edge.id],
+                    set_={
+                        "evidence_work_id": statement.excluded.evidence_work_id,
+                        "evidence_ref": statement.excluded.evidence_ref,
+                    },
+                )
+            )
         loaded[result.work_id] = len(rows)
     return loaded
 
