@@ -1,0 +1,74 @@
+{
+  "work_id": "keynes_ecp",
+  "model": "claude-haiku-5-5",
+  "judge_model": "claude-haiku-5-5",
+  "generated_on": "2026-11-03",
+  "windows": 13,
+  "candidates": [
+    {
+      "source_id": "keynes_ecp",
+      "type": "responds_to",
+      "target_id": "wwi",
+      "explanation": "The passage is written in the aftermath of the war, describing its economic and social wreckage across Europe as the book's starting point.",
+      "ref": "1.5",
+      "quote": "they have rocked together in a war",
+      "judge": {
+        "verdict": "reject",
+        "reason": "wrong type",
+        "contested": false,
+        "confidence": "high",
+        "rationale": "Keynes's book answers the Paris Peace Conference and the Treaty of Versailles, not the war itself; the war is background to its argument. The evidence quote only describes the war's effects, so the responds_to type and the event target do not match what the book explicitly addresses."
+      }
+    },
+    {
+      "source_id": "keynes_ecp",
+      "type": "critiques",
+      "target_id": "political_realism",
+      "explanation": "Keynes describes Clemenceau's view that power politics is inevitable and that nations are real things in competition, then argues this view ignores the new economic and moral order and is not practically right.",
+      "ref": "3.7",
+      "quote": "The politics of power are inevitable, and there is nothing very new to learn about this war",
+      "judge": {
+        "verdict": "include",
+        "reason": null,
+        "contested": true,
+        "confidence": "medium",
+        "rationale": "Keynes explicitly attacks the power-politics settlement of Clemenceau and argues it was economically and morally wrong, which is a documented critique of a realist approach to international politics. Whether he opposes realism as a general theory or only its practice at Versailles is debated, so the link is contested."
+      }
+    },
+    {
+      "source_id": "keynes_ecp",
+      "type": "applies_to",
+      "target_id": "plato_republic",
+      "explanation": "Keynes uses Plato's figure of the philosopher-king as a test for Wilson, asking what he was if he was not that ideal ruler.",
+      "ref": "3.21",
+      "quote": "if the President was not the philosopher-king",
+      "judge": {
+        "verdict": "reject",
+        "reason": "wrong type",
+        "contested": false,
+        "confidence": "medium",
+        "rationale": "Keynes does invoke the philosopher-king image to judge Wilson, so the allusion is plausibly real, but the link is backwards for 'applies_to', which needs Keynes's idea to illuminate Plato's Republic. The Republic is the origin of the idea Keynes borrows, so the relationship is better framed as Keynes drawing on Plato, not as Keynes shedding light on the Republic."
+      }
+    },
+    {
+      "source_id": "keynes_ecp",
+      "type": "applies_to",
+      "target_id": "industrial_revolution",
+      "explanation": "The passage describes Germany's shift from an agricultural to an industrial state and the dependence of dense industrial populations on coal, transport and imported raw materials, which illuminates the consequences of industrialization.",
+      "ref": "6.5",
+      "quote": "Germany has become transformed from an agricultural State to an industrial State",
+      "judge": {
+        "verdict": "reject",
+        "reason": "other",
+        "contested": false,
+        "confidence": "medium",
+        "rationale": "The source is Keynes's 1919 argument against the Versailles settlement, which concerns Germany's post-war economy and reparations. The passage about Germany's agricultural-to-industrial shift is a description of that economy, not an idea that illuminates the Industrial Revolution as an era, so the claimed applies_to link is not a documented intellectual relationship."
+      }
+    }
+  ],
+  "dropped": {
+    "duplicate": 5,
+    "pair already in the graph": 17,
+    "another type for the same pair": 1
+  }
+}

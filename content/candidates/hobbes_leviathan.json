@@ -1,0 +1,149 @@
+{
+  "work_id": "hobbes_leviathan",
+  "model": "claude-haiku-5-5",
+  "judge_model": "claude-haiku-5-5",
+  "generated_on": "2026-11-03",
+  "windows": 57,
+  "candidates": [
+    {
+      "source_id": "hobbes_leviathan",
+      "type": "shares_premise_with",
+      "target_id": "political_realism",
+      "explanation": "In this passage Hobbes says honour depends only on the opinion of power, not on whether the action is just, which resembles the realist view that power, not morality, drives political and social standing. The passage does not claim influence from realism.",
+      "ref": "10.46",
+      "quote": "for Honour consisteth onely in the opinion of Power",
+      "judge": {
+        "verdict": "include",
+        "reason": null,
+        "contested": true,
+        "confidence": "medium",
+        "rationale": "Hobbes is widely cited as a precursor of realism, since Leviathan holds that without a sovereign there is no justice and that power secures order, which is the premise realism shares. The cited passage concerns individual honour rather than interstate politics, so the evidence is weak and a reviewer should check chapters 13 and 15 instead."
+      }
+    },
+    {
+      "source_id": "hobbes_leviathan",
+      "type": "contrasts_with",
+      "target_id": "might_makes_right",
+      "explanation": "Hobbes holds that justice depends on the existence of a common power, and that where there is no law there is no injustice, while force and fraud are the cardinal virtues of war. This ties justice to power as Thrasymachus does, but Hobbes locates it in a sovereign's law rather than in the advantage of whoever is stronger.",
+      "ref": "13.13",
+      "quote": "Where there is no common Power, there is no Law: where no Law, no Injustice.",
+      "judge": {
+        "verdict": "include",
+        "reason": null,
+        "contested": false,
+        "confidence": "high",
+        "rationale": "Hobbes's Leviathan ch. 13 does tie justice to a common power, as the quoted line shows, and the comparison with Thrasymachus's view that justice is the advantage of the stronger is a standard, instructive contrast. The shared idea is substantive, not a shared word, and the evidence is citable."
+      }
+    },
+    {
+      "source_id": "hobbes_leviathan",
+      "type": "critiques",
+      "target_id": "aristotle_ethics",
+      "explanation": "Hobbes criticizes moral philosophers who place the virtues in a mediocrity of passions, which is the doctrine of the mean that Aristotle's Ethics develops. He argues that the cause of a virtue, not the degree of a passion, is what matters.",
+      "ref": "15.41",
+      "quote": "place them in a mediocrity of passions",
+      "judge": {
+        "verdict": "include",
+        "reason": null,
+        "contested": false,
+        "confidence": "medium",
+        "rationale": "Leviathan ch. 15 criticizes the view that virtue is a mediocrity of passions, the doctrine of the mean developed in Aristotle's Ethics, and argues that the cause or rule behind a virtue matters more than the degree of passion. The source is later than the target and argues against the same idea, so the critiques type and direction fit. Hobbes's target in that passage is the broader moral-philosophical tradition, so the Aristotle attribution is somewhat loose."
+      }
+    },
+    {
+      "source_id": "hobbes_leviathan",
+      "type": "critiques",
+      "target_id": "separation_of_powers",
+      "explanation": "Hobbes argues that sovereign rights cannot be divided among branches, since dividing them leads to civil war, which opposes the separation of powers.",
+      "ref": "18.28",
+      "quote": "these are incommunicable, and inseparable",
+      "judge": {
+        "verdict": "include",
+        "reason": null,
+        "contested": false,
+        "confidence": "medium",
+        "rationale": "Hobbes argues in Leviathan that sovereignty cannot be divided without risking civil war, which directly opposes the modern idea of separating governmental powers; the cited passage is from chapter 18 and the fuller argument is in chapter 29, so the evidence is partial but points to a checkable source."
+      }
+    },
+    {
+      "source_id": "hobbes_leviathan",
+      "type": "shares_premise_with",
+      "target_id": "mercantilism",
+      "explanation": "Hobbes treats gold, silver and money as the measure and sinew of a commonwealth's wealth and power abroad, a premise close to the mercantilist view that national wealth is held in precious metal.",
+      "ref": "24.11",
+      "quote": "Gold, and Silver, and Mony",
+      "judge": {
+        "verdict": "include",
+        "reason": null,
+        "contested": true,
+        "confidence": "medium",
+        "rationale": "Leviathan chapter 24 treats gold, silver and money as the nutriment and sinews of a commonwealth's wealth and power, which is a documented premise close to mercantilism, and the passage is citable. Scholars disagree on how far Hobbes is a mercantilist, so I mark it contested, and the shared idea is a minor passage rather than his core argument."
+      }
+    },
+    {
+      "source_id": "hobbes_leviathan",
+      "type": "shares_premise_with",
+      "target_id": "division_of_labour",
+      "explanation": "Hobbes argues that because every useful art is needed by others, men must give up what they can spare and exchange it, which rests on the same specialization-and-exchange logic as the division of labour.",
+      "ref": "24.10",
+      "quote": "distribute that which they can spare",
+      "judge": {
+        "verdict": "reject",
+        "reason": "other",
+        "contested": false,
+        "confidence": "medium",
+        "rationale": "The cited passage concerns distributing surplus goods, not specialization of labour, and the source's stated argument (the war of all against all) does not rest on a division-of-labour premise. The shared-premise link is therefore too weak and tangential to the source's main argument to be a documented connection."
+      }
+    },
+    {
+      "source_id": "hobbes_leviathan",
+      "type": "responds_to",
+      "target_id": "plato_republic",
+      "explanation": "Hobbes says his aim is to show what law is, 'as Plato, Aristotle, Cicero, and divers others have done', naming Plato as a predecessor who asked the same question about law.",
+      "ref": "26.2",
+      "quote": "as Plato, Aristotle, Cicero, and divers others have done",
+      "judge": {
+        "verdict": "reject",
+        "reason": "wrong type",
+        "contested": false,
+        "confidence": "medium",
+        "rationale": "Hobbes only names Plato in passing as a predecessor who also asked about law; the Republic is not the explicit subject Leviathan answers, so responds_to is the wrong type. The real relationship is a mention, not a documented response."
+      }
+    },
+    {
+      "source_id": "hobbes_leviathan",
+      "type": "critiques",
+      "target_id": "stoicism",
+      "explanation": "Hobbes argues against the Stoic view that all crimes are of the same kind and degree, saying that while all crimes are injustices, they are not equally unjust.",
+      "ref": "27.21",
+      "quote": "all Crimes are not (as the Stoicks of old time maintained) of the same allay",
+      "judge": {
+        "verdict": "include",
+        "reason": null,
+        "contested": false,
+        "confidence": "high",
+        "rationale": "Leviathan chapter 27 explicitly rejects the Stoic doctrine that all crimes are equal, which is a specific, citable philosophical disagreement rather than a shared keyword. The critiques type and direction (Hobbes, later, argues against the Stoics) fit the definition."
+      }
+    },
+    {
+      "source_id": "hobbes_leviathan",
+      "type": "critiques",
+      "target_id": "invisible_hand",
+      "explanation": "Hobbes here is not discussing Smith's invisible hand; this passage concerns daemonology and does not engage that concept.",
+      "ref": "45.1",
+      "quote": "Imagination, and Memory, and (in sleep, and sometimes in great distemper of the organs by Sicknesse, or Violence) a Dream",
+      "judge": {
+        "verdict": "reject",
+        "reason": "factually wrong",
+        "contested": false,
+        "confidence": "high",
+        "rationale": "The claim that Hobbes's Leviathan critiques Smith's invisible hand is false: Hobbes died in 1679, before Smith wrote The Theory of Moral Sentiments (1759) and The Wealth of Nations (1776). The explanation and the cited passage on dreams also confirm there is no engagement with the concept."
+      }
+    }
+  ],
+  "dropped": {
+    "duplicate": 35,
+    "pair already in the graph": 13,
+    "another type for the same pair": 6
+  }
+}
