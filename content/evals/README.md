@@ -35,3 +35,43 @@ cd apps/api
 ## Growing the set
 
 Add a question whenever the companion gets something wrong, and for every new work. Check each expected citation against `content/texts` before committing; the tests will fail if a citation or required point isn't in the text.
+
+## Results log
+
+Saved answers live in `results/`, so any run can be re-scored for free with `--answers`.
+
+| Date | Model, effort | Run | Citation validity | Expected passage | Coverage | Out-of-scope declined | Wrongly declined | Cost |
+|---|---|---|---|---|---|---|---|---|
+| 2026-11-03 | Opus 5.5, medium | [run 1](results/2026-11-03-opus-5-5-run1.json) | 100% | 96% | 96% | **33%** (fail) | 4% | $1.36 (5.0¢/question) |
+| 2026-11-03 | Opus 5.5, medium, strict declines | [run 2](results/2026-11-03-opus-5-5-run2.json) | 100% | 96% | 96% | 100% | 4% | $1.34 (5.0¢/question) |
+| 2026-11-03 | Sonnet 5.5, medium, strict declines | [run 1](results/2026-11-03-sonnet-5-5-run1.json) | 100% | 96% | 93% | 100% | 4% | $0.64 (2.4¢/question) |
+| 2026-11-03 | Haiku 5.5, medium, strict declines | [run 1](results/2026-11-03-haiku-5-5-run1.json) | 100% | 96% | 92% | 100% | 4% | $0.03 (0.12¢/question) |
+
+**Run 1 notes:**
+- No quote needed removing; original spellings were kept.
+- False premises were corrected with the right passage (e.g. `lev-04`).
+- The wrongly declined question was `thuc-01`, the known retrieval miss (D-032). The companion honestly said the passages it had didn't include the speech.
+- Two of three out-of-scope questions (`med-05`, `gett-02`) said the text doesn't address the question, then offered "closest" passages with verified quotes. The founder chose strict declines (D-031), so the prompt was tightened.
+- About 80% of the cost is input (passages), so caching and model choice are the cost levers.
+
+**Run 2 notes:** **all five thresholds pass.**
+- The three out-of-scope questions are declined in one sentence with no quotes.
+- False-premise questions (`lev-04`, `locke-03`) are still answered and corrected with the passage.
+- The only wrongly declined question is still `thuc-01` (the retrieval miss).
+
+**Sonnet 5.5 vs Opus 5.5 (same prompt and effort):**
+- Both pass every threshold, and Sonnet costs half as much.
+- Sonnet wrote **no "readers disagree" notes**, against 8 from Opus. Opus's notes were checked and all describe real, well-known debates (e.g. Nozick on Locke's "mixing", the satirical reading of *The Prince*, Paine and Wollstonecraft on Burke).
+- Sonnet produced one non-verbatim quote (`thuc-02`), which verification removed before it could be shown.
+- Sonnet's interpretations are about 20% shorter (113 vs 143 words on average).
+
+**The automatic metrics miss the disagreement difference entirely.** A metric for it is a candidate addition to the gold set.
+
+**Haiku 5.5 (same prompt and effort):** **all five thresholds pass**, at 3¢ for the whole run.
+- Answers are thinner: 1.1 quotes per answer (against 2.0) and 93 words of interpretation. They're accurate when read against the texts.
+- No disagreement notes, like Sonnet.
+- One non-verbatim quote (`rep-01`), removed by verification.
+
+**Quoted phrases inside explanations aren't verified by the pipeline**, only quote blocks are. A one-off check of all three runs found every such phrase verbatim in the text, apart from a genre name ("mirror for princes") and an illustrative judgment ("this is terrible"). Checking them automatically is a candidate follow-up.
+
+Sonnet 5.5 became the default (D-034), then Haiku 5.5 (D-035): the founder prefers the cost and is happy with briefer answers.

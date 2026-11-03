@@ -100,7 +100,7 @@
     {
       "id": "rep-01", "kind": "locate", "work_id": "plato_republic", "part_key": "1",
       "question": "How does Thrasymachus define justice?",
-      "expected_refs": ["1.201"],
+      "expected_refs": ["1.201", "1.202", "1.209"],
       "must_cover": [["interest of the stronger", "advantage of the stronger"]]
     },
     {

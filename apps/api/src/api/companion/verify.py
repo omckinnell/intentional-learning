@@ -22,8 +22,13 @@ def quote_is_verbatim(quote: str, passage: str) -> bool:
     if not pieces:
         return False
     for piece in pieces:
-        found = haystack.find(piece.strip(), position)
+        piece = piece.strip()
+        found = haystack.find(piece, position)
+        if found < 0:
+            # Lifting a phrase out of a sentence may change the case of its first letter
+            # ("And the life of man" quoted as "and the life of man"); nothing else may differ.
+            found = haystack.find(piece[0].swapcase() + piece[1:], position)
         if found < 0:
             return False
-        position = found + len(piece.strip())
+        position = found + len(piece)
     return True

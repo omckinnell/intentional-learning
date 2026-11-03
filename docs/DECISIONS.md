@@ -432,6 +432,8 @@ Auto-published connections keep an "AI-reviewed" label distinct from "Human-revi
 
 **Tradeoff:** 27 questions is a small set: enough to catch regressions and gross failures, not to certify quality. It should grow with every bug found and every new work. Whether interpretations are actually supported by their passages needs a model-graded check (3c), which costs money per run.
 
+**Update 2026-11-03 (founder decision after run 1):** out-of-scope questions are declined strictly: one sentence saying the text doesn't address it, with no quotes and no "closest passages". Run 1 showed the companion offering verified nearest passages instead. That's honest, but the founder chose a plain decline over showing related material. The rule was chosen after seeing results, so it's recorded here; the threshold itself didn't change.
+
 ---
 
 ## D-032 — Keyword retrieval first; vectors only if the eval needs them
@@ -442,6 +444,71 @@ Auto-published connections keep an "AI-reviewed" label distinct from "Human-revi
 **Why:** It avoids a second paid service and its account until there's evidence it's needed. The reader's current chapter is usually the right context, and the eval will show where it isn't.
 
 **Tradeoff:** Questions phrased very differently from the text ("what makes people distrust each other?" where Hobbes says "diffidence") may retrieve poorly across a whole work. That's exactly what the eval's explain questions are there to expose.
+
+**Evidence so far (2026-11-03, no AI calls needed):** retrieval finds an expected passage for 23 of 24 answerable gold questions. The miss is `thuc-01`: the Melian passage says "right" where the question says "justice", the gap vector search would close. One miss is within the 85% threshold, so vectors stay deferred.
+
+---
+
+## D-033 — How the companion answers
+**Status:** Proposed · **Date:** 2026-11-03 · **Related:** D-017, D-030, D-031, D-032
+
+**Decision:**
+- **Model: Claude Opus 5.5 at `medium` effort** (superseded by D-034: Sonnet 5.5, then D-035: Haiku 5.5), set in `API_COMPANION_MODEL` and `API_COMPANION_EFFORT` so they can be tuned against the eval without code changes.
+- **Structured output** in a fixed JSON schema (answerable + quote, interpretation and disagreement blocks), so the reader always gets source and interpretation separately.
+- **Passages are sent as data**, inside `<passage ref=…>` tags, with an explicit instruction that nothing in them is an instruction. This defends against prompt injection from texts.
+- **Checked before shown:**
+  - Quotes that aren't verbatim in a passage we sent, including modernized spellings, are removed.
+  - Citations to passages we didn't send are dropped.
+  - A declined answer never quotes.
+  - Removals are reported in the response's `checks`.
+- **Server-side refusal fallbacks are on** (`fallbacks: "default"`): if a safety classifier declines, the API retries on Anthropic's recommended model. Opus 4.8 is priced in the usage log for that case.
+- **Asking needs an account**, because each question costs money. Reading stays open. Every call is logged with its cost (D-030), even when the answer fails.
+- **The system prompt carries the product's rules:**
+  - answer only from the passages
+  - copy original spelling
+  - say "the text doesn't address this" rather than reach for general knowledge
+  - correct false premises
+  - explain rather than write graded work (D-017)
+
+**Why:** Each choice serves source fidelity (PRD principle 6) or keeps cost visible. The verbatim check is cheap and catches the most damaging error, a misquote, before any reader sees it.
+
+**Tradeoff:** Roughly 3–6 cents per question at current prices (about 7,000 input tokens of passages, plus reasoning and output); a full eval run is about $1–1.50. Prompt caching and a cheaper model are levers to measure against the eval later, not to assume.
+
+## D-034 — The companion runs on Sonnet 5.5
+**Status:** Superseded by D-035 (model choice); the fallback rule stands · **Date:** 2026-11-03 · **Supersedes:** the model choice in D-033 · **Related:** D-031
+
+**Decision:**
+- The default companion model is **Claude Sonnet 5.5 at `medium` effort**; `API_COMPANION_MODEL` still overrides it.
+- Requests to models with no server-side refusal fallback (Haiku 5.5) are sent without `fallbacks`; a list of fallbacks there is a 400.
+
+**Why:** The same prompt, scored on the 27 gold questions:
+
+| Model | All five thresholds | Coverage | Interpretation words | Quotes / answer | "Readers disagree" notes | Cost / question |
+|---|---|---|---|---|---|---|
+| Opus 5.5 | pass | 96% | 143 | 2.0 | 8 | 5.0¢ |
+| Sonnet 5.5 | pass | 93% | 113 | 2.0 | 0 | 2.4¢ |
+| Haiku 5.5 | pass | 92% | 93 | 1.1 | 0 | 0.12¢ |
+
+Sonnet keeps Opus's quoting and accuracy at half the cost. Haiku is about 20 times cheaper again and its answers checked out as accurate, but they're thinner: about one quote per answer and shorter explanations.
+
+**Tradeoff:**
+- No model but Opus wrote disagreement notes. Those notes serve the "exploration, not prescribed paths" goal, and the automatic metrics don't measure them.
+- Haiku is a strong candidate for lighter features (highlight-to-explain, levelled summaries), to measure when those are built.
+
+## D-035 — The companion runs on Haiku 5.5
+**Status:** Accepted (founder, 2026-11-03) · **Date:** 2026-11-03 · **Supersedes:** the model choice in D-034 · **Related:** D-031, D-033
+
+**Decision:** The default companion model is **Claude Haiku 5.5 at `medium` effort**. `API_COMPANION_MODEL` still overrides it.
+
+**Why:**
+- It passes all five eval thresholds (D-034 has the comparison), at 0.12¢ a question: about 20 times cheaper than Sonnet 5.5 and 40 times cheaper than Opus 5.5.
+- The founder is happy with briefer answers.
+
+**Tradeoff:**
+- About one quote per answer instead of two, shorter explanations, and no "readers disagree" notes.
+- There's no server-side refusal fallback for Haiku. If a safety classifier declines a question, the reader gets the companion's error (502) rather than a retried answer. None of the 27 gold questions triggered one.
+- The cheaper price holds only while the prompt is under 100,000 tokens. Above that the whole request costs 5 times more. Retrieval caps passages at 40,000 characters (roughly 10,000–13,000 tokens), well under the limit.
+- Re-run the eval whenever the prompt or retrieval changes. Opus and Sonnet stay one setting away.
 
 ---
 

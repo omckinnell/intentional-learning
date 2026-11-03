@@ -1,0 +1,831 @@
+{
+  "med-01": {
+    "answerable": true,
+    "blocks": [
+      {
+        "kind": "quote",
+        "ref": "4.41",
+        "text": "Thou art a little soul bearing about a corpse, as Epictetus used to say"
+      },
+      {
+        "kind": "interpretation",
+        "text": "Marcus borrows Epictetus' blunt image: what you really are is a small soul (the reasoning, ruling part), and the body is something you carry around, already as good as dead. The point isn't contempt for life so much as a reordering of what counts as \"you.\" Your body will fail like anyone's, but your mind and its choices are your own.",
+        "refs": [
+          "4.41"
+        ]
+      },
+      {
+        "kind": "interpretation",
+        "text": "This fits a theme Marcus has already sounded. In Book III he contrasts the mind, which is \"intelligence and deity,\" with the body, which is \"earth and corruption,\" and calls a person \"a slave to the vessel.\" The Epictetus line compresses that contrast into one memorable sentence, the kind of saying Marcus keeps on hand to remind himself of it.",
+        "refs": [
+          "3.3",
+          "4.41"
+        ]
+      }
+    ]
+  },
+  "med-02": {
+    "answerable": true,
+    "blocks": [
+      {
+        "kind": "quote",
+        "ref": "1.7",
+        "text": "I am indebted to him for being acquainted with the discourses of Epictetus, which he communicated to me out of his own collection."
+      },
+      {
+        "kind": "interpretation",
+        "text": "According to Marcus himself, it was his teacher Rusticus who introduced him to Epictetus. Rusticus lent or shared the \"discourses\" from his own personal collection, so Marcus's first contact came through a mentor's private library, not through formal schooling. That fits the rest of what Marcus credits Rusticus with in 1.7: the sense that his character \"required improvement and discipline,\" a turning away from rhetoric and showy writing, and the habit of reading a book carefully rather than settling for \"a superficial understanding.\" Rusticus appears again in the list of people Marcus thanks the gods for having known (1.17).",
+        "refs": [
+          "1.7",
+          "1.17"
+        ]
+      },
+      {
+        "kind": "interpretation",
+        "text": "The influence lasted. Much later in the Meditations, Marcus copies out sayings of Epictetus directly, such as the advice to whisper, while kissing one's child, that the child may die tomorrow. That shows how seriously he took the gift Rusticus gave him.",
+        "refs": [
+          "11.34"
+        ]
+      }
+    ]
+  },
+  "med-03": {
+    "answerable": true,
+    "blocks": [
+      {
+        "kind": "quote",
+        "ref": "4.43",
+        "text": "Time is like a river made up of the events which happen, and a violent stream; for as soon as a thing has been seen, it is carried away, and another comes in its place, and this will be carried away too."
+      },
+      {
+        "kind": "interpretation",
+        "text": "Marcus isn't picturing time as an empty container that events sit in. Time *is* the events themselves, flowing past. And it is a \"violent stream\": nothing stays long enough to be held. The moment something appears, it is already being swept off and replaced. The point is that every thing, person and situation is passing, not just a few unlucky ones.",
+        "refs": [
+          "4.43"
+        ]
+      },
+      {
+        "kind": "quote",
+        "ref": "4.3",
+        "text": "The universe is transformation: life is opinion."
+      },
+      {
+        "kind": "interpretation",
+        "text": "This image belongs to a theme Book IV keeps coming back to: constant change. In 4.3 he tells himself to keep at hand the thought that \"all these things which thou seest, change immediately and will no longer be.\" In 4.32 he pictures whole eras, such as the times of Vespasian and Trajan, as simply gone. The purpose is practical, not just descriptive. If everything is carried away, then worrying about fame, holding grudges, or clinging to things makes little sense. The fitting response is to live \"conformably to nature\" and accept your own passing, \"just as an olive falls off when it is ripe\" (4.48).",
+        "refs": [
+          "4.3",
+          "4.32",
+          "4.48"
+        ]
+      }
+    ]
+  },
+  "med-04": {
+    "answerable": true,
+    "blocks": [
+      {
+        "kind": "quote",
+        "ref": "2.1",
+        "text": "Begin the morning by saying to thyself, I shall meet with the busybody, the ungrateful, arrogant, deceitful, envious, unsocial."
+      },
+      {
+        "kind": "interpretation",
+        "text": "Marcus starts by expecting difficult people. He names in advance the types he will meet, so they can't catch him off guard. Then he reminds himself why they act as they do: their faults come from \"ignorance of what is good and evil,\" not from some special malice. That makes them people to understand rather than enemies to resent.",
+        "refs": [
+          "2.1"
+        ]
+      },
+      {
+        "kind": "quote",
+        "ref": "2.1",
+        "text": "I can neither be injured by any of them, for no one can fix on me what is ugly, nor can I be angry with my kinsman, nor hate him."
+      },
+      {
+        "kind": "interpretation",
+        "text": "Two further thoughts finish the preparation. First, others can't truly harm him, because no one can make him do wrong. Only his own choices can do that. Second, the wrongdoer is his kin, sharing the same reason and \"portion of the divinity.\" Humans are made to work together \"like feet, like hands,\" so even being irritated or turning away from someone goes against nature. Book IV repeats the same idea: \"rational animals exist for one another\" and \"men do wrong involuntarily.\" Book V has a related morning exercise, though it deals with his own reluctance to get up rather than with other people.",
+        "refs": [
+          "2.1",
+          "4.3",
+          "5.1"
+        ]
+      }
+    ]
+  },
+  "med-05": {
+    "answerable": true,
+    "blocks": [
+      {
+        "kind": "interpretation",
+        "text": "Marcus says nothing about social media, which did not exist in the second century. What he does discuss, often, is how much attention to give to what other people say, do and think, and how much to value praise and fame. Those passages are as close as the text comes, and applying them to your own screen time is your interpretation, not his.",
+        "refs": []
+      },
+      {
+        "kind": "quote",
+        "ref": "4.18",
+        "text": "How much trouble he avoids who does not look to see what his neighbor says or does or thinks, but only to what he does himself, that it may be just and pure"
+      },
+      {
+        "kind": "quote",
+        "ref": "3.4",
+        "text": "Do not waste the remainder of thy life in thoughts about others, when thou dost not refer thy thoughts to some object of common utility."
+      },
+      {
+        "kind": "quote",
+        "ref": "4.33",
+        "text": "what is even an eternal remembrance? A mere nothing."
+      },
+      {
+        "kind": "interpretation",
+        "text": "His worry is distraction. Curiosity about others pulls you away from watching your own 'ruling power', your reason (3.4). His test is whether a thought is useful to the common good. He is not telling you to ignore people, since caring for all men is natural to us (3.4). He also dismisses reputation: even the most famous names fade into 'a mere tale' (4.33). He asks instead for just thoughts, social acts and honest words (4.33). He gives a practical rule too: keep asking 'Is this one of the unnecessary things?', and cut unnecessary thoughts as well as unnecessary acts (4.24).",
+        "refs": [
+          "3.4",
+          "4.33",
+          "4.24"
+        ]
+      }
+    ]
+  },
+  "ench-01": {
+    "answerable": true,
+    "blocks": [
+      {
+        "kind": "quote",
+        "ref": "1",
+        "text": "Of things some are in our power, and others are not."
+      },
+      {
+        "kind": "interpretation",
+        "text": "The handbook opens by sorting everything into two groups: what is \"in our power\" (up to us) and what is not. On the first list Epictetus puts our own inner acts: opinion, impulse toward something, desire and aversion. On the second he puts the body, property, reputation and public office. The test is simple. Is it our own act or not?",
+        "refs": [
+          "1"
+        ]
+      },
+      {
+        "kind": "quote",
+        "ref": "1",
+        "text": "the things in our power are by nature free, not subject to restraint or hindrance; but the things not in our power are weak, slavish, subject to restraint, in the power of others."
+      },
+      {
+        "kind": "interpretation",
+        "text": "This distinction matters because Epictetus claims that confusing the two categories is what makes us frustrated, grieving, and resentful toward \"gods and men.\" Treat only what is truly yours as yours, and no one can compel or harm you. He turns this into a practical habit straight away. Faced with a \"harsh appearance,\" first ask whether it concerns something in your power. If it doesn't, say \"it does not concern you.\" Much of the rest of the handbook applies this opening distinction to grief, insults, duty and piety (see, e.g., Sections 16, 30, 31).",
+        "refs": [
+          "1",
+          "16",
+          "30",
+          "31"
+        ]
+      }
+    ]
+  },
+  "ench-02": {
+    "answerable": true,
+    "blocks": [
+      {
+        "kind": "quote",
+        "ref": "5",
+        "text": "Men are disturbed not by the things which happen, but by the opinions about the things"
+      },
+      {
+        "kind": "quote",
+        "ref": "5",
+        "text": "the opinion about death that it is terrible, is the terrible thing."
+      },
+      {
+        "kind": "interpretation",
+        "text": "Epictetus's answer is that our judgments disturb us, not events themselves. Death is his test case: if death were terrible in itself, Socrates would have found it so. Since he didn't, the terror must come from the opinion we add to it. That is why he says to blame not others but \"ourselves\u2014that is, our opinions.\" This ties back to Section I, where opinion is the first item he lists as \"in our power.\" Events are outside our control, but how we judge them is up to us, so the source of disturbance is something we can actually change.",
+        "refs": [
+          "5",
+          "1"
+        ]
+      },
+      {
+        "kind": "quote",
+        "ref": "30",
+        "text": "another will not damage you, unless you choose: but you will be damaged then when you shall think that you are damaged."
+      },
+      {
+        "kind": "interpretation",
+        "text": "Later sections apply the same idea to insults. If someone reviles you and you are upset, you have handed your understanding over to him (Section XXVIII). Section V also sketches stages of progress: the untrained person blames others, the beginner blames himself, and the fully instructed person blames no one.",
+        "refs": [
+          "30",
+          "28",
+          "5"
+        ]
+      }
+    ]
+  },
+  "ench-03": {
+    "answerable": false,
+    "blocks": [
+      {
+        "kind": "interpretation",
+        "text": "None of the passages you have here mention Christianity, Christ or Christians, so I can't say anything about Epictetus' view of it from this text. The Enchiridion sections provided deal with Stoic themes: the split between what is in our power and what isn't (Section I), desire and aversion (Section II), and how to treat loss, honor and social life. If you're curious, you could ask how these Stoic ideas work on their own terms.",
+        "refs": []
+      }
+    ]
+  },
+  "lev-01": {
+    "answerable": true,
+    "blocks": [
+      {
+        "kind": "quote",
+        "ref": "13.6",
+        "text": "So that in the nature of man, we find three principall causes of quarrel. First, Competition; Secondly, Diffidence; Thirdly, Glory."
+      },
+      {
+        "kind": "quote",
+        "ref": "13.7",
+        "text": "The first, maketh men invade for Gain; the second, for Safety; and the third, for Reputation."
+      },
+      {
+        "kind": "interpretation",
+        "text": "Hobbes names three motives that, without a common power to keep people in awe, push them into conflict. Competition: because people are roughly equal, they have equal hopes, so when two want the same thing they become enemies and attack for gain (13.3). Diffidence, meaning distrust rather than shyness: since you can't know who will attack you, the most reasonable way to stay safe is to strike first, \"Anticipation,\" mastering others before they master you (13.4). Glory: everyone wants others to value them as highly as they value themselves, so even \"trifles, as a word, a smile, a different opinion\" can provoke violence to defend one's reputation (13.5, 13.7). Notice that only the first two are about material interest or survival. The third is about pride. Together they explain why Hobbes concludes, in the next paragraph, that life without a common power is a \"warre... of every man, against every man\" (13.8).",
+        "refs": [
+          "13.3",
+          "13.4",
+          "13.5",
+          "13.7",
+          "13.8"
+        ]
+      }
+    ]
+  },
+  "lev-02": {
+    "answerable": true,
+    "blocks": [
+      {
+        "kind": "interpretation",
+        "text": "Hobbes builds the case in steps. First, people are roughly equal: even the weakest can kill the strongest by trickery or by teaming up. Equal ability breeds equal hope, so when two people want the same thing they become enemies. That mutual distrust (\"diffidence\") makes striking first the most reasonable way to stay safe. Add competition, fear and touchiness about honour, and you get his three causes of quarrel.",
+        "refs": [
+          "13.1",
+          "13.3",
+          "13.4",
+          "13.6"
+        ]
+      },
+      {
+        "kind": "quote",
+        "ref": "13.8",
+        "text": "during the time men live without a common Power to keep them all in awe, they are in that condition which is called Warre; and such a warre, as is of every man, against every man."
+      },
+      {
+        "kind": "interpretation",
+        "text": "Note that \"war\" here doesn't mean constant fighting. It means a standing readiness to fight with no assurance of peace, like a stretch of foul weather. Because nobody can count on keeping what they produce, no one bothers to farm, build, trade or learn. Nor is there any justice to appeal to: without a common power there is no law, so nothing is unjust and nothing is securely \"mine.\"",
+        "refs": [
+          "13.8",
+          "13.9",
+          "13.13"
+        ]
+      },
+      {
+        "kind": "quote",
+        "ref": "13.9",
+        "text": "continuall feare, and danger of violent death; And the life of man, solitary, poore, nasty, brutish, and short."
+      }
+    ]
+  },
+  "lev-03": {
+    "answerable": true,
+    "blocks": [
+      {
+        "kind": "quote",
+        "ref": "13.11",
+        "text": "It may peradventure be thought, there was never such a time, nor condition of warre as this; and I believe it was never generally so, over all the world: but there are many places, where they live so now."
+      },
+      {
+        "kind": "interpretation",
+        "text": "No. Hobbes says plainly that he does not think the war of all against all was ever the condition of the whole world at once. He still insists it is real in places: he points to peoples in America living (as he believed) without government beyond the family, and to how people who once lived under peaceful government \"degenerate\" in a civil war. In other words, he treats the state of nature as something that shows up wherever a common power is missing, not as a single global stage of history.",
+        "refs": [
+          "13.11"
+        ]
+      },
+      {
+        "kind": "quote",
+        "ref": "13.12",
+        "text": "Kings, and persons of Soveraigne authority, because of their Independency, are in continuall jealousies, and in the state and posture of Gladiators"
+      },
+      {
+        "kind": "interpretation",
+        "text": "He goes further: even if individuals had never lived this way, sovereign states always stand toward one another in \"a posture of War,\" because no power sits above them. So the argument does not depend on proving a historical worldwide era. It describes what follows logically from the absence of a common power, and such absences are visible in his own time.",
+        "refs": [
+          "13.12",
+          "13.8"
+        ]
+      },
+      {
+        "kind": "disagreement",
+        "text": "Scholars debate whether Hobbes's state of nature is mainly a historical or anthropological claim, or a thought experiment: a logical model of life without government, with his examples serving only as illustrations."
+      }
+    ]
+  },
+  "lev-04": {
+    "answerable": true,
+    "blocks": [
+      {
+        "kind": "interpretation",
+        "text": "Actually, Hobbes says the opposite. He has just described people as quick to invade and destroy one another, but he insists that this is not a charge against human nature, and that desires are not sinful.",
+        "refs": [
+          "13.10"
+        ]
+      },
+      {
+        "kind": "quote",
+        "ref": "13.10",
+        "text": "But neither of us accuse mans nature in it. The Desires, and other Passions of man, are in themselves no Sin."
+      },
+      {
+        "kind": "quote",
+        "ref": "13.10",
+        "text": "No more are the Actions, that proceed from those Passions, till they know a Law that forbids them; which till Lawes be made they cannot know"
+      },
+      {
+        "kind": "interpretation",
+        "text": "His reasoning is that wrongdoing only exists once there is a law to break, and law needs an agreed lawmaker. Before that, desires and the actions they drive are simply natural. He makes the same point a few paragraphs later: without a common power there is no law, and without law there is no injustice. So the violence of the natural condition is not, for Hobbes, a story about wicked desires. It shows why people need a common power to make laws. He also notes that some passions, such as fear of death and the desire for a comfortable life, actually push people toward peace.",
+        "refs": [
+          "13.10",
+          "13.13",
+          "13.14"
+        ]
+      },
+      {
+        "kind": "quote",
+        "ref": "13.13",
+        "text": "Where there is no common Power, there is no Law: where no Law, no Injustice."
+      }
+    ]
+  },
+  "lev-05": {
+    "answerable": true,
+    "blocks": [
+      {
+        "kind": "interpretation",
+        "text": "Hobbes raises this as an objection himself: Aristotle called bees and ants \"political creatures,\" yet they cooperate with no ruler, so why can't we? He answers with six differences, all about human nature.",
+        "refs": [
+          "17.7"
+        ]
+      },
+      {
+        "kind": "quote",
+        "ref": "17.8",
+        "text": "men are continually in competition for Honour and Dignity, which these creatures are not"
+      },
+      {
+        "kind": "quote",
+        "ref": "17.9",
+        "text": "man, whose Joy consisteth in comparing himselfe with other men, can relish nothing but what is eminent."
+      },
+      {
+        "kind": "interpretation",
+        "text": "The first points are about rivalry. For a bee, its private good just is the hive's good, but humans want to rank above others. The next points are about reason and speech, which you might expect to help us but which actually cause trouble. Many people think they could govern better and push rival reforms, leading to \"Civill warre\" (17.10). Language lets people make good look evil and evil look good (17.11). People also resent insults, not just harm, and are most meddlesome when comfortable (17.12). Finally, the insects' agreement is natural, while ours exists only by covenant, an artificial promise. Since he has already said covenants without the sword are \"but Words\" (17.3), something more is needed to hold the agreement together:",
+        "refs": [
+          "17.10",
+          "17.11",
+          "17.12",
+          "17.13",
+          "17.3"
+        ]
+      },
+      {
+        "kind": "quote",
+        "ref": "17.13",
+        "text": "a Common Power, to keep them in awe, and to direct their actions to the Common Benefit."
+      }
+    ]
+  },
+  "locke-01": {
+    "answerable": true,
+    "blocks": [
+      {
+        "kind": "quote",
+        "ref": "27",
+        "text": "every man has a property in his own person: this no body has any right to but himself. The labour of his body, and the work of his hands, we may say, are properly his."
+      },
+      {
+        "kind": "quote",
+        "ref": "27",
+        "text": "Whatsoever then he removes out of the state that nature hath provided, and left it in, he hath mixed his labour with, and joined to it something that is his own, and thereby makes it his property."
+      },
+      {
+        "kind": "interpretation",
+        "text": "Locke's argument runs in steps. God gave the earth to everyone in common, yet a thing must become someone's own before it can nourish him. The bridge is self-ownership: you own your body, so you own its labour. When you pick acorns, draw water or till a field, you 'mix' something that is already yours with something common, and that excludes others' claim. No one else's consent is needed; if it were, Locke says, 'man had starved' amid plenty. He also argues that labour creates most of a thing's value (\"nine tenths\" or more), which is why it can outweigh the common claim.",
+        "refs": [
+          "25",
+          "26",
+          "27",
+          "28",
+          "29",
+          "40"
+        ]
+      },
+      {
+        "kind": "quote",
+        "ref": "27",
+        "text": "at least where there is enough, and as good, left in common for others."
+      },
+      {
+        "kind": "interpretation",
+        "text": "Labour's power has limits. You may take only what leaves enough for others and only what you can use before it spoils. The same reasoning covers land: whatever you till and can use is yours. Locke adds that money later allowed larger holdings.",
+        "refs": [
+          "27",
+          "31",
+          "32",
+          "36"
+        ]
+      },
+      {
+        "kind": "disagreement",
+        "text": "Scholars debate how literal 'mixing' labour is. Critics ask why mixing what you own with what you don't means you gain the thing rather than lose your labour. Others read the argument as resting on God's command to improve the earth and on the value labour adds."
+      }
+    ]
+  },
+  "locke-02": {
+    "answerable": true,
+    "blocks": [
+      {
+        "kind": "quote",
+        "ref": "123",
+        "text": "for the mutual preservation of their lives, liberties and estates, which I call by the general name, property."
+      },
+      {
+        "kind": "interpretation",
+        "text": "In Chapter IX Locke uses \"property\" far more broadly than we usually do. It covers three things together: a person's life, their liberty, and their estates (land and goods). So when he says the \"great and chief end\" of government is \"the preservation of their property\" (\u00a7124), he doesn't just mean protecting possessions. He means protecting people's lives, freedom and belongings all at once.",
+        "refs": [
+          "123",
+          "124"
+        ]
+      },
+      {
+        "kind": "quote",
+        "ref": "173",
+        "text": "By property I must be understood here, as in other places, to mean that property which men have in their persons as well as goods."
+      },
+      {
+        "kind": "interpretation",
+        "text": "Locke repeats the point later, in Chapter XV, so the broad meaning is deliberate and runs through the whole book. It also links back to Chapter V. There, owning yourself and your own labour is what lets you turn common things into private possessions: the hunter's deer, the farmer's tilled land (\u00a730, \u00a732). Keep the wide sense in mind as you read on. Some passages, like the ones on taxation and consent (\u00a7138\u2013140), focus mainly on goods and estates. Others clearly mean the whole bundle of life, liberty and estate, such as \u00a7222's warning against \"absolute power over the lives, liberties, and estates of the people.\"",
+        "refs": [
+          "173",
+          "30",
+          "32",
+          "138",
+          "140",
+          "222"
+        ]
+      },
+      {
+        "kind": "disagreement",
+        "text": "Readers disagree about how consistently Locke keeps to this broad definition. Some argue that \"property\" often slides back into the narrow sense of material possessions. On that reading, his theory looks more focused on protecting owners of wealth. Others stress that the wider meaning (life, liberty, estate) is the key to his argument."
+      }
+    ]
+  },
+  "locke-03": {
+    "answerable": true,
+    "blocks": [
+      {
+        "kind": "interpretation",
+        "text": "Locke actually says the opposite. The state of nature is not lawless; it has a law of its own, which reason teaches.",
+        "refs": [
+          "6"
+        ]
+      },
+      {
+        "kind": "quote",
+        "ref": "6",
+        "text": "But though this be a state of liberty, yet it is not a state of licence ... The state of nature has a law of nature to govern it, which obliges every one: and reason, which is that law, teaches all mankind, who will but consult it, that being all equal and independent, no one ought to harm another in his life, health, liberty, or possessions"
+      },
+      {
+        "kind": "quote",
+        "ref": "12",
+        "text": "it is certain there is such a law, and that too, as intelligible and plain to a rational creature ... as the positive laws of commonwealths; nay, possibly plainer"
+      },
+      {
+        "kind": "interpretation",
+        "text": "So people in the state of nature are free, but only \"within the bounds of the law of nature\" (\u00a74). They must not harm others, they should help preserve mankind, and their promises still bind them, because \"keeping of faith belongs to men, as men\" (\u00a714). What the state of nature lacks is not rules but a common judge to enforce them. Every person is therefore the \"executioner of the law of nature\" (\u00a78). That arrangement leaves people judging their own cases, which is why Locke calls civil government \"the proper remedy for the inconveniencies of the state of nature\" (\u00a713). He later states the contrast directly: lacking a common judge is what defines the state of nature, as opposed to lawless force, which is the state of war (\u00a719).",
+        "refs": [
+          "4",
+          "14",
+          "8",
+          "13",
+          "19"
+        ]
+      }
+    ]
+  },
+  "rep-01": {
+    "answerable": true,
+    "blocks": [
+      {
+        "kind": "quote",
+        "ref": "1.209",
+        "text": "everywhere there is one principle of justice, which is the interest of the stronger."
+      },
+      {
+        "kind": "interpretation",
+        "text": "Thrasymachus's first formulation is political. Every government, whether democracy, aristocracy or tyranny, writes laws that serve its own interests, then calls obeying those laws \"just\" and punishes disobedience as \"unjust.\" Since the ruling power is by definition the stronger party, justice everywhere turns out to be whatever benefits the stronger.",
+        "refs": [
+          "1.209"
+        ]
+      },
+      {
+        "kind": "quote",
+        "ref": "1.283",
+        "text": "justice and the just are in reality another\u2019s good; that is to say, the interest of the ruler and stronger, and the loss of the subject and servant"
+      },
+      {
+        "kind": "interpretation",
+        "text": "Later he sharpens the claim. Justice is \"another's good\": being just means serving someone else's advantage at your own expense. He backs this with everyday examples. The just man pays more tax and gets less from partnerships and public office. The tyrant, the most complete example of injustice, is called \"happy and blessed.\" People condemn injustice only because they fear suffering it, not because they dislike doing it. So his conclusion is double-edged: justice is the interest of the stronger, while injustice is \"a man\u2019s own profit and interest.\" Socrates singles out this second claim, that the unjust life is more advantageous, as the \"far more serious\" one (1.314).",
+        "refs": [
+          "1.283",
+          "1.314"
+        ]
+      },
+      {
+        "kind": "disagreement",
+        "text": "Scholars debate whether Thrasymachus's two statements are one consistent view. One is that justice is \"the interest of the stronger,\" meaning obedience to rulers' laws. The other is that justice is \"another's good.\" Some read them as a single cynical theory. Others see two distinct positions, such as legal conventionalism versus a broader claim that justice harms whoever practises it."
+      }
+    ]
+  },
+  "rep-02": {
+    "answerable": true,
+    "blocks": [
+      {
+        "kind": "quote",
+        "ref": "2.17",
+        "text": "wherever any one thinks that he can safely be unjust, there he is unjust."
+      },
+      {
+        "kind": "interpretation",
+        "text": "Glaucon tells the Gyges story as a thought experiment for the second point of his challenge: that people practise justice \"involuntarily\", only because they can't get away with injustice. A ring that makes you invisible removes every risk of being caught. Gyges uses it at once to seduce the queen, kill the king and take the kingdom. Glaucon's claim is that a just person with the same ring would do the same, because both are \"following their interest\" and are held back only \"by the force of law.\" On this view justice is not chosen because it is good. It is a constraint we put up with, which fits the \"compromise\" account of justice's origin he gave just before (2.16).",
+        "refs": [
+          "2.17",
+          "2.16"
+        ]
+      },
+      {
+        "kind": "quote",
+        "ref": "2.13",
+        "text": "if what they say is true, Socrates, since I myself am not of their opinion."
+      },
+      {
+        "kind": "interpretation",
+        "text": "Glaucon isn't endorsing this view. He is stating it as strongly as he can so that Socrates must show justice is good \"in itself,\" even when no one is watching. Socrates comes back to the ring at the very end of the work, claiming he has shown that a person should act justly \"whether he have the ring of Gyges or not.\" The story therefore sets the test the whole Republic tries to pass.",
+        "refs": [
+          "2.13",
+          "2.41",
+          "10.283"
+        ]
+      }
+    ]
+  },
+  "prince-01": {
+    "answerable": true,
+    "blocks": [
+      {
+        "kind": "quote",
+        "ref": "17.6",
+        "text": "one should wish to be both, but, because it is difficult to unite them in one person, it is much safer to be feared than loved, when, of the two, either must be dispensed with."
+      },
+      {
+        "kind": "interpretation",
+        "text": "Machiavelli's answer is conditional: ideally both, but if you must choose, fear is safer. His reason is a bleak view of human nature. People are \"ungrateful, fickle, false\" and will drop a bond of love the moment breaking it pays off. Fear, by contrast, rests on \"a dread of punishment which never fails.\" His conclusion in 17.9 is that love depends on the subjects' will, while fear depends on the prince's, so a wise prince builds on what he controls.",
+        "refs": [
+          "17.6",
+          "17.9"
+        ]
+      },
+      {
+        "kind": "quote",
+        "ref": "17.7",
+        "text": "he can endure very well being feared whilst he is not hated, which will always be as long as he abstains from the property of his citizens and subjects and from their women."
+      },
+      {
+        "kind": "interpretation",
+        "text": "The crucial qualification is that fear must never turn into hatred. A prince avoids hatred by leaving people's property and women alone, and by taking life only with \"proper justification and for manifest cause.\" So this is not a licence for random cruelty. It is calculated, limited severity. He also argues that a few harsh examples can be more merciful than leniency that lets disorder spread, as with Cesare Borgia and the Romagna.",
+        "refs": [
+          "17.7",
+          "17.1"
+        ]
+      },
+      {
+        "kind": "disagreement",
+        "text": "Readers differ on how to take this. Some see it as cold, amoral advice for tyrants. Others read it as hard-headed realism aimed at stability: the insistence on avoiding hatred, and on punishment that \"offend[s] the individual only,\" points to a concern for order rather than cruelty for its own sake."
+      }
+    ]
+  },
+  "prince-02": {
+    "answerable": true,
+    "blocks": [
+      {
+        "kind": "quote",
+        "ref": "15.1",
+        "text": "it appears to me more appropriate to follow up the real truth of the matter than the imagination of it; for many have pictured republics and principalities which in fact have never been known or seen"
+      },
+      {
+        "kind": "quote",
+        "ref": "15.1",
+        "text": "how one lives is so far distant from how one ought to live, that he who neglects what is done for what ought to be done, sooner effects his ruin than his preservation"
+      },
+      {
+        "kind": "interpretation",
+        "text": "Machiavelli's reason is practical. He says he wants to write something \"useful\" to a reader who understands it, and advice based on ideal states that \"have never been known or seen\" isn't useful. The gap between how people actually behave and how they ideally should is so wide that a ruler who acts on the ideal will be destroyed. As he puts it, someone who tries to live entirely up to virtue \"soon meets with what destroys him among so much that is evil\" (15.1). So he sets imagined states aside in favour of \"the real truth of the matter.\"",
+        "refs": [
+          "15.1"
+        ]
+      },
+      {
+        "kind": "interpretation",
+        "text": "This leads straight to his notorious conclusion in the next paragraph: a prince must \"know how to do wrong\" and use it \"according to necessity,\" because some things that look like virtue would ruin him, while some that look like vice bring \"security and prosperity\" (15.2). He knows this departs from \"the methods of other people\" and expects to be called presumptuous for it (15.1).",
+        "refs": [
+          "15.1",
+          "15.2"
+        ]
+      },
+      {
+        "kind": "disagreement",
+        "text": "Readers disagree about how far this is a rejection of moral philosophy as such. Some see a cynical break with ethics. Others see a realist claim that politics requires a different standard from private morality. Still others read the whole book as partly ironic."
+      }
+    ]
+  },
+  "thuc-01": {
+    "answerable": false,
+    "blocks": [
+      {
+        "kind": "interpretation",
+        "text": "The passages I have don't include what the Athenians said to the Melians. They set up the conference (the expedition to Melos and the envoys being sent to the magistrates rather than the people) and then skip ahead to later fighting, but the speeches about justice and power aren't among them. If you look at the conference itself in your text, I'm happy to help you work through it.",
+        "refs": []
+      }
+    ]
+  },
+  "thuc-02": {
+    "answerable": true,
+    "blocks": [
+      {
+        "kind": "quote",
+        "ref": "1.23",
+        "text": "The real cause I consider to be the one which was formally most kept out of sight. The growth of the power of Athens, and the alarm which this inspired in Lacedaemon, made war inevitable."
+      },
+      {
+        "kind": "interpretation",
+        "text": "Thucydides separates two kinds of cause. There are the \"grounds alleged by either side\": the public complaints, like the quarrels over Epidamnus, Corcyra and Potid\u00e6a, which he promises to narrate. And there is the deeper cause that nobody said out loud: Athens was getting stronger, and Sparta (Lacedaemon) was afraid of it. In his view the stated grievances were real enough as triggers, but the underlying shift in power is what made war unavoidable.",
+        "refs": [
+          "1.23",
+          "1.24"
+        ]
+      },
+      {
+        "kind": "quote",
+        "ref": "1.102",
+        "text": "until the growth of the Athenian power could be no longer ignored, and their own confederacy became the object of its encroachments."
+      },
+      {
+        "kind": "interpretation",
+        "text": "He comes back to the same idea later. Over the fifty years after the Persian Wars, Athens strengthened its empire while Sparta, \"slow to go to war,\" mostly stayed inactive. Then Athenian expansion began to threaten Sparta's own allies, and Sparta decided it could \"endure it no longer.\" He even calls the Corcyra and Potid\u00e6a affairs \"a pretext.\" So fear of a rising rival, not any single incident, is his central explanation.",
+        "refs": [
+          "1.102"
+        ]
+      },
+      {
+        "kind": "disagreement",
+        "text": "Scholars debate how far to accept this. Some argue Thucydides downplays the immediate disputes, especially the Megara decree, which contemporaries treated as central. Others question whether the war was truly \"inevitable\" or whether he imposes a pattern after the fact."
+      }
+    ]
+  },
+  "keynes-01": {
+    "answerable": true,
+    "blocks": [
+      {
+        "kind": "quote",
+        "ref": "3.9",
+        "text": "European history is to be a perpetual prize-fight, of which France has won this round, but of which this round is certainly not the last."
+      },
+      {
+        "kind": "interpretation",
+        "text": "Keynes's argument is that Clemenceau's policy was logical once you accept his premise. Clemenceau believed human nature never changes, so wars between great powers would keep recurring, and he was skeptical of the League of Nations. France had won only this time, with English and American help. Meanwhile Germany had pulled far ahead in population, industry and wealth since 1870 (3.8). On that view, a generous peace would only speed up Germany's recovery and the next attack on France.",
+        "refs": [
+          "3.9",
+          "3.8"
+        ]
+      },
+      {
+        "kind": "quote",
+        "ref": "3.9",
+        "text": "each guarantee that was taken, by increasing irritation and thus the probability of a subsequent Revanche by Germany, made necessary yet further provisions to crush."
+      },
+      {
+        "kind": "interpretation",
+        "text": "This is the spiral that makes the harsh peace \"inevitable.\" Every safeguard angers Germany more, which makes revenge more likely and so calls for still harsher terms. In practice, France aimed to \"set the clock back\" by shrinking Germany's population and destroying its economic base of coal, iron and transport (3.10). Keynes's own objection comes a little later: the clock \"cannot be set back.\" Trying to do so would let loose forces that overwhelm the victors too (3.13).",
+        "refs": [
+          "3.9",
+          "3.10",
+          "3.13"
+        ]
+      }
+    ]
+  },
+  "burke-01": {
+    "answerable": true,
+    "blocks": [
+      {
+        "kind": "quote",
+        "ref": "138",
+        "text": "But the age of chivalry is gone. That of sophisters, economists, and calculators has succeeded; and the glory of Europe is extinguished forever."
+      },
+      {
+        "kind": "interpretation",
+        "text": "Burke says the age of chivalry is over, replaced by an age of clever arguers (\"sophisters\") and people who reduce life to economic calculation. The trigger is the treatment of Marie Antoinette, whom he remembers as a radiant young Dauphiness at Versailles. He had assumed a nation \"of men of honor\" would have rushed to defend her from even a threatened insult, and when no one did, he took it as proof that the old code had died.",
+        "refs": [
+          "138"
+        ]
+      },
+      {
+        "kind": "quote",
+        "ref": "138",
+        "text": "that generous loyalty to rank and sex, that proud submission, that dignified obedience, that subordination of the heart, which kept alive, even in servitude itself, the spirit of an exalted freedom!"
+      },
+      {
+        "kind": "interpretation",
+        "text": "For Burke, chivalry is not just knights and manners. It is a set of feelings that made hierarchy bearable and even noble: people obeyed out of willing loyalty rather than fear, and this softened power, \"mitigated ferocity,\" and took the grossness out of vice. Losing it, he suggests, leaves society governed by cold calculation alone. This fits his wider defense of inherited sentiment and \"prejudice\" as what turns duty into habit.",
+        "refs": [
+          "138",
+          "158"
+        ]
+      }
+    ]
+  },
+  "decl-01": {
+    "answerable": true,
+    "blocks": [
+      {
+        "kind": "quote",
+        "ref": "3",
+        "text": "We hold these truths to be self-evident, that all men are created equal, that they are endowed by their Creator with certain unalienable Rights, that among these are Life, Liberty and the pursuit of Happiness."
+      },
+      {
+        "kind": "quote",
+        "ref": "3",
+        "text": "--That to secure these rights, Governments are instituted among Men, deriving their just powers from the consent of the governed, --That whenever any Form of Government becomes destructive of these ends, it is the Right of the People to alter or to abolish it"
+      },
+      {
+        "kind": "interpretation",
+        "text": "The sentence lists its \"truths\" as a chain of clauses that each begin with \"that.\" Read that way, there are five: (1) all people are created equal; (2) they have rights given by their Creator that cannot be taken away or surrendered (\"unalienable\"); (3) those rights include life, liberty and the pursuit of happiness; (4) governments exist to protect those rights, and their legitimate power comes from the consent of the people they govern; and (5) when a government destroys those ends, the people may change or abolish it and set up a new one. Calling these \"self-evident\" means they need no proof. That matters for the argument: the rest of the document (from \"let Facts be submitted\" onward) only has to show that the King's government has become destructive, and the right to revolt follows from premises it treats as already granted.",
+        "refs": [
+          "3"
+        ]
+      },
+      {
+        "kind": "disagreement",
+        "text": "Readers disagree about how far the list of self-evident truths extends. The punctuation (a period after \"Happiness,\" followed by dashes) has led some to limit it to equality and rights. Others, notably Danielle Allen, argue that the repeated \"that\" clauses make government by consent and the right of revolution part of the self-evident truths as well. Transcriptions also differ on whether that mark is really a period."
+      }
+    ]
+  },
+  "gett-01": {
+    "answerable": true,
+    "blocks": [
+      {
+        "kind": "quote",
+        "ref": "1",
+        "text": "a new nation conceived in liberty, and dedicated to the proposition that all men are created equal."
+      },
+      {
+        "kind": "interpretation",
+        "text": "Lincoln says the nation was dedicated to the proposition that all men are created equal. \"Four score and seven years ago\" (87 years before 1863) points back to 1776, so he is echoing the founding language of the Declaration of Independence. Calling equality a \"proposition\" is telling: it is something put forward to be proved, not a settled fact. That is why the next sentence describes the war as \"testing whether that nation or any nation so conceived and so dedicated, can long endure.\" The war, in his framing, is a test of whether a nation built on that idea can survive.",
+        "refs": [
+          "1"
+        ]
+      },
+      {
+        "kind": "quote",
+        "ref": "1",
+        "text": "testing whether that nation or any nation so conceived and so dedicated, can long endure."
+      }
+    ]
+  },
+  "gett-02": {
+    "answerable": true,
+    "blocks": [
+      {
+        "kind": "interpretation",
+        "text": "He doesn't give a number. Nowhere in the address does Lincoln say how many soldiers died, or even name Gettysburg. He refers to the dead only in general terms:",
+        "refs": [
+          "1"
+        ]
+      },
+      {
+        "kind": "quote",
+        "ref": "1",
+        "text": "a final resting place for those who here gave their lives, that that nation might live."
+      },
+      {
+        "kind": "quote",
+        "ref": "1",
+        "text": "The brave men living and dead who struggled here"
+      },
+      {
+        "kind": "interpretation",
+        "text": "Leaving out numbers fits the speech's purpose. Lincoln isn't reporting on the battle. He is turning the deaths into a reason for the living to commit themselves to \"the unfinished work.\" Calling them \"these honored dead\" who \"gave the last full measure of devotion\" stresses what their sacrifice means, not its size. Notice too that he includes \"living and dead\": the survivors who fought there share in consecrating the ground.",
+        "refs": [
+          "1"
+        ]
+      }
+    ]
+  }
+}

@@ -89,8 +89,8 @@ Measure first: the evaluation harness comes before the feature it measures (D-03
 Vector (meaning-based) search is added only if the eval shows keyword retrieval missing passages (D-032).
 
 - [x] 3a Evaluation harness and gold questions (D-031)
-- [ ] 3b Cited Q&A
-- [ ] 3c Eval passes thresholds
+- [x] 3b Cited Q&A: `POST /works/{id}/parts/{key}/ask`, verified quotes, logged cost (D-033). Retrieval finds an expected passage for 23 of 24 gold questions
+- [ ] 3c Eval passes thresholds: **run 2 (Opus 5.5) passes all five** automatic thresholds (5.0¢ a question); **Sonnet 5.5 also passes all five** at 2.4¢ a question and **Haiku 5.5 passes all five** at 0.12¢; Haiku is now the default (D-035). Neither writes "readers disagree" notes. Still to do: the model-graded check that interpretations are supported
 - [ ] 3d Levelled summaries
 - [ ] 3e Highlight-to-explain
 - [ ] 3f Guide sheet in the reader

@@ -3,6 +3,7 @@
 Run locally with ``uvicorn api.main:app --reload`` from ``apps/api``.
 """
 
+import anthropic
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
@@ -10,7 +11,7 @@ from api import __version__
 from api.auth import make_verifier
 from api.config import Settings, get_settings
 from api.db.session import make_engine, make_sessionmaker
-from api.routes import health, me, works
+from api.routes import companion, health, me, works
 
 
 def create_app(settings: Settings | None = None) -> FastAPI:
@@ -20,6 +21,11 @@ def create_app(settings: Settings | None = None) -> FastAPI:
     # Creating the engine doesn't connect; the first query does.
     app.state.sessionmaker = make_sessionmaker(make_engine(settings))
     app.state.token_verifier = make_verifier(settings)  # None until Supabase is configured
+    app.state.anthropic_client = (  # None until a Claude API key is configured
+        anthropic.Anthropic(api_key=settings.anthropic_api_key.get_secret_value())
+        if settings.anthropic_api_key
+        else None
+    )
     app.add_middleware(
         CORSMiddleware,
         allow_origins=settings.cors_origins,
@@ -29,6 +35,7 @@ def create_app(settings: Settings | None = None) -> FastAPI:
     app.include_router(health.router)
     app.include_router(works.router)
     app.include_router(me.router)
+    app.include_router(companion.router)
     return app
 
 
