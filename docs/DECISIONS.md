@@ -286,6 +286,21 @@ Auto-published connections keep an "AI-reviewed" label distinct from "Human-revi
 
 ---
 
+## D-024 — Monorepo layout, Python tooling and CI
+**Status:** Proposed · **Date:** 2026-11-02 · **Related:** D-009, D-012
+
+**Decision:**
+- **Layout:** `apps/api` (FastAPI), `apps/web` (Next.js, PR 2b), `packages/` (generated API client and design tokens, later), plus the existing `content/`, `scripts/` and `docs/`.
+- **Python tooling:** a standard `pyproject.toml` with a plain virtualenv and pip; **ruff** for linting and formatting; **pytest** for tests. No Poetry or uv requirement, though uv can use the same `pyproject.toml` later.
+- **App structure:** an application factory, `create_app(settings)`, so tests inject their own configuration; settings come from `API_*` environment variables, and secrets never go in code.
+- **CI:** GitHub Actions on every pull request and push to `main`. It runs API lint, format and tests; validates the paper graph; and checks that `REVIEW.md` is regenerated whenever the CSVs change.
+
+**Why:** These are the most widely used, best-documented tools, and nothing needs installing beyond Python. CI gives every review an automatic first pass, so the founder can focus on design and logic.
+
+**Tradeoff:** GitHub Actions on a private repo uses free-tier minutes (2,000 a month on a free account at the time of writing); this project's checks take well under a minute each.
+
+---
+
 ## Template
 
 ```markdown

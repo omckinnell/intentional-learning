@@ -1,0 +1,28 @@
+"""Application factory.
+
+Run locally with ``uvicorn api.main:app --reload`` from ``apps/api``.
+"""
+
+from fastapi import FastAPI
+from fastapi.middleware.cors import CORSMiddleware
+
+from api import __version__
+from api.config import Settings, get_settings
+from api.routes import health
+
+
+def create_app(settings: Settings | None = None) -> FastAPI:
+    settings = settings or get_settings()
+    app = FastAPI(title="Intentional Learning API", version=__version__)
+    app.state.settings = settings
+    app.add_middleware(
+        CORSMiddleware,
+        allow_origins=settings.cors_origins,
+        allow_methods=["GET", "POST", "PUT", "PATCH", "DELETE"],
+        allow_headers=["*"],
+    )
+    app.include_router(health.router)
+    return app
+
+
+app = create_app()

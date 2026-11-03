@@ -1,15 +1,15 @@
 # Roadmap
 
 **Last updated:** 2026-11-02
-**Current phase:** 1 — Design + paper graph
+**Current phase:** 2 — Foundation (Phase 1 student test running in parallel, by founder decision on 2026-11-02)
 
 Claude builds in small branches; the founder reviews before merge (D-019). Estimates assume founder review time keeps pace. Each phase has an exit test; don't start the next phase until it passes.
 
 | Phase | Est. weeks | Status |
 |---|---|---|
 | 0. Decisions | 1 | Done |
-| 1. Design + paper graph | 2–3 | **In progress** |
-| 2. Foundation | 2–3 | Not started |
+| 1. Design + paper graph | 2–3 | Student test pending |
+| 2. Foundation | 2–3 | **In progress** |
 | 3. Reader companion | 3 | Not started |
 | 4. Connection engine v1 | 3–4 | Not started |
 | 5. Core loop | 3 | Not started |
@@ -48,13 +48,27 @@ Roughly 5–6 months to a polished private beta.
 
 ## Phase 2 — Foundation
 - [x] Private GitHub repository: github.com/omckinnell/intentional-learning (Q14)
-- [ ] Pull-request review flow in use for all builds (D-019)
-- [ ] Monorepo structure (`apps/web`, `apps/api`, `packages/`)
-- [ ] Database schema and migrations: works, passages, nodes, edges, users, overlay tables
-- [ ] Auth (Supabase)
-- [ ] Ingestion for the first 10 works, with stable passage IDs and source metadata
-- [ ] Basic reader rendering
-- [ ] AI usage and cost logging per user and feature (D-018)
+- [x] Pull-request review flow in use for all builds (D-019)
+
+Built as a sequence of small pull requests, each reviewable on its own:
+
+| PR | Scope | Needs first |
+|---|---|---|
+| **2a** | Monorepo layout, FastAPI skeleton with health check, tests, lint, CI (D-024) | — |
+| **2b** | Next.js web app with Reading Room tokens (D-023), added to CI | Node.js installed locally |
+| **2c** | Database schema and migrations: works, passages, nodes, edges, users, overlay tables; paper graph imported as seed data | Local Postgres with pgvector |
+| **2d** | Ingestion for the first 10 works, with stable passage IDs and source metadata | 2c |
+| **2e** | Reader: API endpoints and a phone-first reading screen | 2b, 2d |
+| **2f** | Sign-in with Supabase Auth | Founder creates a free Supabase project |
+| **2g** | AI usage and cost logging per user and feature (D-018) | 2c |
+
+- [x] 2a Monorepo, API skeleton, CI ([apps/api](../apps/api/README.md))
+- [ ] 2b Web app scaffold
+- [ ] 2c Schema, migrations, paper-graph seed
+- [ ] 2d Ingest the first 10 works
+- [ ] 2e Reader
+- [ ] 2f Sign-in
+- [ ] 2g AI usage logging
 
 **Exit test:** reading Long's _Meditations_ comfortably on phone and desktop.
 
