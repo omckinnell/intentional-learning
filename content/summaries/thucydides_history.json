@@ -1,0 +1,961 @@
+{
+  "work_id": "thucydides_history",
+  "generated": {
+    "model": "claude-haiku-5-5",
+    "effort": "medium",
+    "on": "2026-11-03"
+  },
+  "review": {
+    "sample": [
+      "1/intermediate",
+      "1/advanced",
+      "6/intermediate"
+    ],
+    "verdicts": {
+      "1/intermediate": "yes",
+      "1/advanced": "yes",
+      "6/intermediate": "yes"
+    },
+    "notes": {
+      "3/beginner": "Background corrected by hand (2026-11-03): it said Book III covers the war's middle years; it covers years four to six."
+    }
+  },
+  "orientations": [
+    {
+      "part_key": "1",
+      "part_label": "Book I",
+      "level": "beginner",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Thucydides was an Athenian general and historian who wrote about the war between Athens and Sparta (the Peloponnesians) in the late 400s BCE. The war in this passage is the Peloponnesian War."
+        },
+        {
+          "kind": "quote",
+          "ref": "1.1",
+          "text": "Thucydides, an Athenian, wrote the history of the war between the Peloponnesians and the Athenians"
+        },
+        {
+          "kind": "interpretation",
+          "text": "Book I opens with a preface and then goes back into early Greek history. Thucydides argues that earlier wars were small, because Greeks were poor, on the move, and not yet united. Watch how he uses evidence, such as Homer's poems and old customs, to reason about the past. Notice also his claim that the reader should trust his method over popular stories, and his remark about what a useful history is for.",
+          "refs": [
+            "1.1",
+            "1.2",
+            "1.3",
+            "1.21",
+            "1.22"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "1",
+      "part_label": "Book I",
+      "level": "intermediate",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Crawley's translation is used here. Book I combines an archaeology of early Greece (the so-called Archaeology, chapters 2 to 19) with a preface on method and then a long account of the causes of the war."
+        },
+        {
+          "kind": "interpretation",
+          "text": "Read the opening chapters as a sequence of moves: Thucydides claims the coming war will be the greatest yet, then argues that earlier Greek history was small, mobile and poor. He tests this against Homer and against Athenian habits, and he treats poets and chroniclers as unreliable witnesses. The key term to track is power, which he links to money, navies and the capacity for united action rather than to size of territory.",
+          "refs": [
+            "1.1",
+            "1.2",
+            "1.12",
+            "1.15"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "1.12",
+          "text": "we may safely conclude that the armament in question surpassed all before it"
+        },
+        {
+          "kind": "interpretation",
+          "text": "Here he reasons from the gap between what a site looks like and what its power was. Look at how he treats Homer's catalogue as evidence while reading it against poetic exaggeration. The method of inference from present appearance and from sources matters for the whole book.",
+          "refs": [
+            "1.10",
+            "1.12"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "1",
+      "part_label": "Book I",
+      "level": "advanced",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "The text is Crawley's translation of Thucydides' Book I. The Archaeology is conventionally read as the introduction to the work's historical method and argument about power."
+        },
+        {
+          "kind": "interpretation",
+          "text": "The opening chapters set up a tension between two kinds of evidence: the inference from what survives or appears to the eye, and the testimony of poets and tradition. Thucydides asks his reader to discount appearances, as at 1.10 and 1.12, where he argues that Lacedaemon's smallness of city may mislead, and then uses his own inferences about naval capacity and money. Notice how he treats money as the sinew of power, a claim that returns in the later speeches. The preface's promise of a useful history, one that helps interpret the future because the future resembles the past, tests the archaeology against the present war it is meant to explain. Watch whether the claims about the small scale of early Greece sit comfortably with the claim that the present war is the greatest yet.",
+          "refs": [
+            "1.1",
+            "1.12",
+            "1.15",
+            "1.22",
+            "1.23"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "2",
+      "part_label": "Book II",
+      "level": "beginner",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "The Peloponnesian War was fought between Athens and Sparta and their allies, from 431 to 404 BC."
+        },
+        {
+          "kind": "interpretation",
+          "text": "Book II is where the war becomes open. A Theban force sneaks into Plataea, an Athenian ally, at night, and the Plataeans fight back. Afterwards the two sides tell the story differently about a promise, and Thucydides leaves both versions in view.",
+          "refs": [
+            "2.2",
+            "2.5"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "2.1",
+          "text": "The history follows the chronological order of events by summers and winters."
+        },
+        {
+          "kind": "interpretation",
+          "text": "Two speeches are worth your attention. The Spartan king Archidamus urges his army before invading Attica, and Pericles gives the funeral oration for the first Athenian dead, praising Athens and its way of life. Watch how each speaker uses ideas of courage and honour.",
+          "refs": [
+            "2.11",
+            "2.35",
+            "2.37"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "2",
+      "part_label": "Book II",
+      "level": "intermediate",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Lacedaemon is the name Thucydides uses for Sparta, the leading city of the Peloponnesian side."
+        },
+        {
+          "kind": "interpretation",
+          "text": "Book II opens the war with a failed Theban attack on Plataea, an Athenian ally, narrated in close detail: a night entry, a conciliatory herald, and a counterattack by the Plataeans through party walls. Thucydides then sets the Theban and Plataean accounts of the surrender oath side by side, a habit to note as you read.",
+          "refs": [
+            "2.2",
+            "2.3",
+            "2.5"
+          ]
+        },
+        {
+          "kind": "interpretation",
+          "text": "Archidamus's speech before the invasion stresses discipline and the anger Athenians will feel at seeing their land ravaged. Pericles, meanwhile, moves people inside the walls and relies on the navy and the treasury. Note the cost to rural families who had long lived in scattered townships.",
+          "refs": [
+            "2.11",
+            "2.14",
+            "2.15",
+            "2.17"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "2.42",
+          "text": "In short, I say that as a city we are the school of Hellas"
+        },
+        {
+          "kind": "interpretation",
+          "text": "In the funeral oration Pericles defines Athens by its constitution, which favours the many and is called a democracy, by its openness to outsiders, and by its mix of daring and deliberation. Watch how the speech turns the dead into a model for the living.",
+          "refs": [
+            "2.38",
+            "2.40",
+            "2.41",
+            "2.44"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "2",
+      "part_label": "Book II",
+      "level": "advanced",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "The plague that struck Athens in the early years of the war has never been firmly identified; modern scholars have proposed several diseases, and none is certain."
+        },
+        {
+          "kind": "interpretation",
+          "text": "The funeral oration opens by admitting that praise is hard when envy and doubt intervene, and then insists the dead live on in memory rather than in tombs. Set this against Pericles's address to the angry assembly after the plague, where he asks the Athenians to stop grieving and to value the city itself. Ask how the two speeches appeal to honour differently.",
+          "refs": [
+            "2.36",
+            "2.44",
+            "2.64",
+            "2.65"
+          ]
+        },
+        {
+          "kind": "interpretation",
+          "text": "The plague narrative claims an observer's authority: its author says he had the disease and watched it in others. The medical detail is followed by the social breakdown of lawless spending and disregard for religion. Consider how the detail serves a claim about what happens when ordinary restraints fail.",
+          "refs": [
+            "2.50",
+            "2.51",
+            "2.55"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "2.69",
+          "text": "In short, what was nominally a democracy became in his hands government by the first citizen."
+        },
+        {
+          "kind": "interpretation",
+          "text": "This verdict is a judgment, not a plain report: a democracy that Pericles could lead by reputation, and that his successors could not. Ask whether it sits easily beside the funeral speech's praise of Athenian self-government, and whether Thucydides presents the Sicilian expedition as a consequence of that change.",
+          "refs": [
+            "2.38",
+            "2.65"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "3",
+      "part_label": "Book III",
+      "level": "beginner",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Thucydides wrote this history of the war between Athens and Sparta (and their allies), which began in 431 BCE. Book III covers the war's fourth to sixth years (428 to 426 BCE)."
+        },
+        {
+          "kind": "interpretation",
+          "text": "This part is full of military events: a revolt on the island of Lesbos, a siege, a long debate in Athens, and several smaller campaigns. Read it as a record of decisions made under pressure, not just a list of battles. Watch how each side explains its actions and what it fears.",
+          "refs": [
+            "3.2",
+            "3.3",
+            "3.4"
+          ]
+        },
+        {
+          "kind": "interpretation",
+          "text": "The Athenian assembly debate over Mitylene is one of the best places to slow down. Two speakers argue opposite policies, and both use the idea that cities act out of fear and interest. Notice how each speaker tries to make his listeners distrust the other side's reasons.",
+          "refs": [
+            "3.37",
+            "3.42"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "3",
+      "part_label": "Book III",
+      "level": "intermediate",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "The war is between Athens and a Peloponnesian alliance led by Sparta. Lesbos revolted from Athens in this part of the book, and Mitylene is its main city. Plataea was an Athenian ally under siege by Sparta's Boeotian partner, Thebes."
+        },
+        {
+          "kind": "interpretation",
+          "text": "The part moves through a revolt, a siege, a fleet's failed rescue, and then a set of speeches. The Mitylenian envoys at Sparta argue that revolt is justified by Athenian rule; Cleon and Diodotus then argue in the Athenian assembly about punishment. Pay attention to the key terms: fear, interest, and justice recur across the speeches and the narrative. Watch especially how Diodotus separates justice from expediency.",
+          "refs": [
+            "3.9",
+            "3.10",
+            "3.40",
+            "3.44"
+          ]
+        },
+        {
+          "kind": "interpretation",
+          "text": "The Plataean trial speeches show how Thucydides treats legal argument as a contest of claims. The Plataeans' appeal to old services is answered by the Thebans on the basis of later conduct. Ask yourself which argument the Spartan judges actually use to decide.",
+          "refs": [
+            "3.53",
+            "3.61"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "3",
+      "part_label": "Book III",
+      "level": "advanced",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "The Mitylenian debate follows the Athenian decision to execute the male population of Mitylene, and its reversal the next day. The Plataean trial comes shortly after the surrender of Plataea to Sparta."
+        },
+        {
+          "kind": "interpretation",
+          "text": "The speeches of Cleon and Diodotus are set against each other on the question of whether justice can guide policy. Cleon treats the empire as a despotism maintained by strength, and punishment as a deterrent. Diodotus argues that deterrence fails because human nature acts on hope, and that the Athenians should judge by expediency rather than by desert. The tension is that Diodotus's policy is itself framed in terms of justice toward the innocent, so the line between the two arguments is less firm than it first appears.",
+          "refs": [
+            "3.37",
+            "3.40",
+            "3.45",
+            "3.47",
+            "3.48"
+          ]
+        },
+        {
+          "kind": "interpretation",
+          "text": "The Corcyraean stasis narrative in chapter X then turns from single events to general reflection on how words lose their meanings in civil conflict. This moves the book from the political question of empire toward a diagnosis of faction. Note how the discussion of revolution is set against the Plataean episode, where the Spartans claim to act by law while they in fact follow Theban interests.",
+          "refs": [
+            "3.82",
+            "3.83",
+            "3.84",
+            "3.52",
+            "3.69"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "4",
+      "part_label": "Book IV",
+      "level": "beginner",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 1,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Thucydides wrote this history of the war between Athens and Sparta (and their allies), which broke out in 431 BCE. Book IV covers the middle years of the war."
+        },
+        {
+          "kind": "interpretation",
+          "text": "This part covers a sequence of military events: the Athenians seize and fortify Pylos on the Spartan coast, Spartan soldiers are trapped on the nearby island of Sphacteria, and a long siege follows. Watch how the narrator explains each side's reasoning, and how often the plans of the commanders fail or change. Notice that the Spartans' speeches are carefully reasoned and that the Athenian reply is harsher.",
+          "refs": [
+            "4.8",
+            "4.9",
+            "4.24",
+            "4.28"
+          ]
+        },
+        {
+          "kind": "interpretation",
+          "text": "Slow down on the Athenian decision here. Ask why a victory can make a side less willing to compromise, since the narrator presents this as a recurring pattern.",
+          "refs": [
+            "4.28"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "4",
+      "part_label": "Book IV",
+      "level": "intermediate",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Crawley's translation (1874) is used here; the Greek original is not quoted. The 'Chapter' titles are the translator's, not Thucydides'."
+        },
+        {
+          "kind": "interpretation",
+          "text": "The part moves through several campaigns: the Syracusan and Locrian contest at Messina, the Pylos fortification and Spartan siege on Sphacteria, the failed Spartan peace embassy, and the Athenian campaigns at Corinth, Cythera and Megara. Track how Thucydides mixes narrative of tactics with speeches that justify policy. The Pylos speeches by the Spartan envoys and by Cleon are the core of the argument about power, moderation and what victory should be used for.",
+          "refs": [
+            "4.1",
+            "4.11",
+            "4.24",
+            "4.27",
+            "4.28",
+            "4.68"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "4.28",
+          "text": "Cleon, son of Cleaenetus, a popular leader of the time and very powerful with the multitude"
+        },
+        {
+          "kind": "interpretation",
+          "text": "Consider how Hermocrates' Gela speech in Book IV repeats the logic of the Spartan embassy: a case for peace grounded in the danger of Athenian ambition, which the narrator then links to the 'confusion' of strength and hope.",
+          "refs": [
+            "4.68",
+            "4.70",
+            "4.74"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "4",
+      "part_label": "Book IV",
+      "level": "advanced",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Crawley's translation (1874) is used. The chapter headings are the translator's, and the paragraph numbers are the edition's own."
+        },
+        {
+          "kind": "interpretation",
+          "text": "The part sets two arguments against each other. The Spartan envoys at Athens argue that moderation after success preserves reputation and that a wise victor should accept peace while fortune holds; Cleon's reply turns this into a demand for more. Read the envoys' speech beside Thucydides' own later diagnosis that Athenian confidence made them 'confuse their strength with their hopes.' The tension between the envoys' claim that fortune is precarious and the narrator's account of Athenian miscalculation runs through the whole Pylos episode.",
+          "refs": [
+            "4.24",
+            "4.25",
+            "4.26",
+            "4.28",
+            "4.74"
+          ]
+        },
+        {
+          "kind": "interpretation",
+          "text": "Watch the recurring idea of the incalculable. The Gela speech treats the unknown future as the most useful restraint, and the Spartan envoys speak of chance; the Pylos narrative shows chance (a fire, a squall, a lost ship) repeatedly shaping outcomes. Consider whether the narrator endorses these claims or lets them stand as the speakers' views.",
+          "refs": [
+            "4.3",
+            "4.43",
+            "4.44",
+            "4.71",
+            "4.38"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "4.49",
+          "text": "the atraktos—that is, the arrow—would be worth a great deal if it could tell men of honour from the rest"
+        }
+      ]
+    },
+    {
+      "part_key": "5",
+      "part_label": "Book V",
+      "level": "beginner",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Thucydides was an Athenian general who wrote a history of the long war between Athens and Sparta and their allies, fought from 431 to 404 BCE."
+        },
+        {
+          "kind": "interpretation",
+          "text": "Book V covers the messy years after the first ten years of fighting: a one-year truce, a shaky peace, and then new wars and alliances. Notice how the author checks his own dates by counting seasons rather than the names of officials, which shows how carefully he wants to be read.",
+          "refs": [
+            "5.1",
+            "5.28"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "5.39",
+          "text": "Only a mistaken judgment can object to including the interval of treaty in the war."
+        },
+        {
+          "kind": "interpretation",
+          "text": "Here the author argues that the years of peace should still count as part of the war, because neither side kept the treaty fully. He is making a case, not just reporting events, so read his reasons as well as his facts.",
+          "refs": [
+            "5.39"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "5",
+      "part_label": "Book V",
+      "level": "intermediate",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "quote",
+          "ref": "5.15",
+          "text": "the two principal opponents of peace on either side"
+        },
+        {
+          "kind": "interpretation",
+          "text": "The part moves from the causes of peace to its terms and then to its breakdown. Thucydides explains why both sides turned toward settlement after the deaths of Cleon and Brasidas, pointing to personal motives as well as military losses. He then gives the treaty in numbered articles, followed by a separate Spartan-Athenian alliance, and finally shows the Argive, Mantinean, Elean and Athenian league that undoes much of it. Watch the recurring key terms: truce, oath, alliance, and what each side means by restoring what it conquered.",
+          "refs": [
+            "5.13",
+            "5.14",
+            "5.15",
+            "5.17",
+            "5.31",
+            "5.61",
+            "5.117"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "5.126",
+          "text": "right, as the world goes, is only in question between equals in power, while the strong do what they can and the weak suffer what they must."
+        },
+        {
+          "kind": "interpretation",
+          "text": "The Melian episode is presented as a dialogue of speeches rather than narrative. The Athenian envoys say they will not argue from justice but from what is feasible, and the Melians answer that the chance to appeal to what is fair should be kept. Pay attention to how each side defines right and interest.",
+          "refs": [
+            "5.126",
+            "5.127"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "5",
+      "part_label": "Book V",
+      "level": "advanced",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "quote",
+          "ref": "5.142",
+          "text": "Of the gods we believe, and of men we know, that by a necessary law of their nature they rule wherever they can."
+        },
+        {
+          "kind": "interpretation",
+          "text": "Several tensions run through the book. The author insists in 5.39 that the years of truce belong to the war, and 5.48 supports that verdict by listing unrestored places and unfulfilled terms. Yet the treaty itself stresses fidelity to oaths, with the clause on disputes settled by law and oaths (5.20) and the rule that neither side make peace without the other (5.32-5.33). The alliance with Argos repeats that same rule (5.64), so the new league looks like the old one reworked, not a break from it. The Melian dialogue then tests these commitments against power. The Athenian speaker drops claims of justice (5.126) and offers a theory of rule (5.142), while the Melians, who expect Spartan honour and kinship to protect them (5.143, 5.145), are answered by an Athenian account of Spartan calculation (5.144). The reader must decide whether the Athenian argument describes the world the treaties assume, or exposes the gap between their language and their conduct.",
+          "refs": [
+            "5.20",
+            "5.32",
+            "5.39",
+            "5.48",
+            "5.64",
+            "5.126",
+            "5.142",
+            "5.143",
+            "5.144",
+            "5.145"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "6",
+      "part_label": "Book VI",
+      "level": "beginner",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Thucydides wrote this history of the war between Athens and Sparta (and their allies), which lasted from 431 to 404 BCE. This part covers the Athenian expedition to Sicily."
+        },
+        {
+          "kind": "interpretation",
+          "text": "This part is a long set-up. Thucydides first describes the many peoples who settled Sicily, in order, and then shows the Athenians, who knew little about the island, deciding to send a large fleet there. Watch for how little the Athenians knew, and for the difference between the reasons people gave in public and what the men in charge may have wanted.",
+          "refs": [
+            "6.1",
+            "6.2",
+            "6.6"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "6.1",
+          "text": "most of them being ignorant of its size and of the number of its inhabitants"
+        },
+        {
+          "kind": "interpretation",
+          "text": "Notice the two speakers in the debate over the expedition, Nicias and Alcibiades. Nicias argues against sending the fleet and Alcibiades argues for it. Pay attention to how each speaker talks about the city's power and about his own motives.",
+          "refs": [
+            "6.9",
+            "6.16"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "6",
+      "part_label": "Book VI",
+      "level": "intermediate",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Sicily was a mix of peoples: Greek colonies, and Sicels, Sicanians, Elymi and Phoenicians. Egesta was an Elymian city allied with Athens and at war with Selinus."
+        },
+        {
+          "kind": "interpretation",
+          "text": "The opening chapters use a catalogue, first of settlers and then of colonies, to show how large and complicated the island is. The Athenians' ignorance of this is the main point. The debate that follows sets two arguments against each other: Nicias urges caution about an empire that is already strained, while Alcibiades says that the empire must keep moving, because a city that stops ruling others risks being ruled. Watch the key terms each speaker uses for empire, honour, and safety.",
+          "refs": [
+            "6.1",
+            "6.2",
+            "6.6",
+            "6.9",
+            "6.18"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "6.18",
+          "text": "we have reached a position in which we must not be content with retaining but must scheme to extend it"
+        },
+        {
+          "kind": "interpretation",
+          "text": "Thucydides also says the vote was driven by a report that was attractive but untrue, and by the eagerness of the crowd. Consider how the speeches and the vote relate to each other, and whether the historian is telling you more than the speakers say.",
+          "refs": [
+            "6.8",
+            "6.25"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "6",
+      "part_label": "Book VI",
+      "level": "advanced",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "The chapter is part of Crawley's translation of Thucydides' Book VI, which covers the opening of the Sicilian expedition in 415 BCE. Its chapter headings are Crawley's own."
+        },
+        {
+          "kind": "interpretation",
+          "text": "The catalogue of Sicilian peoples (6.2 to 6.5) looks like antiquarian digression. Read it against the speeches that follow. The Athenians' ignorance of the island's size and population, stated at the start, makes the length of the list a kind of warning. Nicias's first speech (6.9 to 6.14) puts the case for caution in terms of the enemies left behind and the risk to what Athens already holds. Alcibiades's reply (6.16 to 6.19) turns the same concept of empire into a reason to act, in an argument that the empire's safety depends on its expansion. Note how Nicias's second speech (6.21 to 6.24) accepts the decision but makes the required forces larger, a tactic that backfires. Ask how far Thucydides endorses the speakers, and where the vote itself, which the historian describes as enthusiasm, sits between their positions.",
+          "refs": [
+            "6.1",
+            "6.2",
+            "6.9",
+            "6.18",
+            "6.21",
+            "6.25"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "6.19",
+          "text": "the faculty of staying if successful, or of returning, will be secured to us by our navy"
+        },
+        {
+          "kind": "interpretation",
+          "text": "Alcibiades's speech also sets out his private motives, and the narrator's comments on his ambition and conduct (6.15) qualify the speech. Consider how this connects the public debate to the later scandal of the Hermae and the mysteries, which the passage closes with.",
+          "refs": [
+            "6.15",
+            "6.16",
+            "6.28",
+            "6.29"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "7",
+      "part_label": "Book VII",
+      "level": "beginner",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Thucydides wrote this history of the war between Athens and Sparta (and their allies) in the late 400s BCE. Syracuse is a Greek city in Sicily that Athens tried to conquer."
+        },
+        {
+          "kind": "interpretation",
+          "text": "This part is a long, tense stretch of the siege of Syracuse. Gylippus, a Spartan commander, arrives and turns the tide, so the Athenian army under Nicias, who is ill, starts to lose ground. Watch how Thucydides moves between the battles on land and at sea and the reasons each side gives for its choices. Notice when the sections about Athens' fortunes and the sections about Syracuse's fortunes pull against each other.",
+          "refs": [
+            "7.1",
+            "7.2",
+            "7.5"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "7.5",
+          "text": "Gylippus, meanwhile, went on with the wall across Epipolae, using the stones which the Athenians had laid down for their own wall"
+        },
+        {
+          "kind": "interpretation",
+          "text": "Read the letter of Nicias closely (7.12 to 7.17). It is a report that Thucydides presents as a document, and it shows how a commander describes his own position and asks for help. Ask yourself what Nicias wants Athens to understand, and what he leaves out.",
+          "refs": [
+            "7.12",
+            "7.16",
+            "7.17"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "7",
+      "part_label": "Book VII",
+      "level": "intermediate",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "This is Book VII of Thucydides' history of the Peloponnesian War, covering the nineteenth year of the war and the Athenian disaster at Syracuse. Crawley's translation is the source."
+        },
+        {
+          "kind": "interpretation",
+          "text": "The part moves in three main ways. First, it follows Gylippus' arrival and the Syracusan wall that cuts off Athenian siege lines (7.1 to 7.7). Second, it gives Nicias' letter to Athens, which lays out the Athenian weakness in detail (7.12 to 7.17). Third, it widens to the war in Greece as a whole: the fortification of Decelea and the Spartan campaign in Attica (7.20 to 7.22, 7.29 to 7.30). Look at how Thucydides reports reasons: the Spartans' own explanation for going to war again, and the Corinthian and Syracusan motives, are presented as reasons held by people, not as settled facts.",
+          "refs": [
+            "7.1",
+            "7.7",
+            "7.12",
+            "7.20",
+            "7.22",
+            "7.29"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "7.12",
+          "text": "the besieger in name has become, at least from the land side, the besieged in reality"
+        },
+        {
+          "kind": "interpretation",
+          "text": "The phrase in 7.12 turns the siege around, and it is worth reading against the rest of Nicias' letter, which blames the rot of ships and the desertion of crews. Consider how Nicias' account of Athenian failures is shaped by his wish to be rescued, and compare it to the narrator's own voice in 7.29 and 7.30, where the cost of Decelea is described as a settled cause of Athenian ruin.",
+          "refs": [
+            "7.12",
+            "7.14",
+            "7.29",
+            "7.30"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "7",
+      "part_label": "Book VII",
+      "level": "advanced",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Crawley's translation is used here; the chapter titles come from that edition. The text is Thucydides' account of the Sicilian expedition, which ends in the destruction of the Athenian army after the battles in the Great Harbour."
+        },
+        {
+          "kind": "interpretation",
+          "text": "Several tensions run through this part. The first is between Nicias' letter, which asks for a fresh fleet while describing the army's collapse (7.12 to 7.17), and the narrator's account of Syracusan confidence, which grows from one success to the next (7.7, 7.45 to 7.49). The second is between the claimed reasons for Athenian and Spartan decisions and what the events then show: Spartan and Corinthian motives for Decelea (7.20) are set beside the narrator's later account of Decelea as a source of Athenian ruin (7.29, 7.30). Notice also how Thucydides treats omens, the eclipse and Nicias' delay (7.53), as an explanation the army itself accepted. Finally, the long catalogue of allied forces (7.60 to 7.62) turns the war into a question of loyalty and compulsion, which the narrator marks with irony. Consider how these tensions prepare the reader for the final verdict in 7.92.",
+          "refs": [
+            "7.12",
+            "7.17",
+            "7.20",
+            "7.29",
+            "7.30",
+            "7.45",
+            "7.53",
+            "7.60",
+            "7.92"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "7.92",
+          "text": "This was the greatest Hellenic achievement of any in this war, or, in my opinion, in Hellenic history"
+        },
+        {
+          "kind": "interpretation",
+          "text": "Read the closing judgment against the earlier fluctuations. The phrase 'greatest Hellenic achievement' is an evaluation given in the narrator's own voice, and it is hard to square with the praise for both victors and the grief for the conquered that the passage holds in balance. Ask how far Thucydides lets his own valuation dominate the narrative, and how far the earlier speeches of the generals have prepared the reader to receive it.",
+          "refs": [
+            "7.92",
+            "7.70",
+            "7.65"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "8",
+      "part_label": "Book VIII",
+      "level": "beginner",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Thucydides wrote this history of the long war between Athens and Sparta (and their allies), which broke out in 431 BCE. Book VIII is his unfinished last book, and it covers the later years when Athens lost its great fleet in Sicily."
+        },
+        {
+          "kind": "interpretation",
+          "text": "This part follows the war after the disaster in Sicily. Watch how the Athenians respond to bad news in 8.1, moving from disbelief to panic, and how Sparta and its allies, and Persia, see an opening to press harder. Notice that the text often explains who acted for what reason, and that many moves are made in secret or through deals. The reader should keep track of which city or leader is switching sides and why.",
+          "refs": [
+            "8.1",
+            "8.2",
+            "8.5"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "8.1",
+          "text": "In short, as is the way of a democracy, in the panic of the moment they were ready to be as prudent as possible."
+        },
+        {
+          "kind": "interpretation",
+          "text": "Read this line slowly. It is a judgment, and it sits at the end of a long account of fear and anger. Ask yourself how Thucydides' view of Athenian democracy is shaped by what he has just described.",
+          "refs": [
+            "8.1"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "8",
+      "part_label": "Book VIII",
+      "level": "intermediate",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Thucydides' history is organized by summer and winter campaigns. The Crawley edition used here divides the book into chapters, and this part sits in the later chapters that cover the revolt of Ionia and the Persian role in the war."
+        },
+        {
+          "kind": "interpretation",
+          "text": "The part makes several moves. It opens with Athenian shock after the Sicilian disaster (8.1) and then shows the allies of Sparta deciding to press harder (8.2). Next it describes Persian satraps, Tissaphernes and Pharnabazus, competing for Spartan naval help, which turns the war into a contest over who will pay for it (8.5 to 8.7). The rhetoric of profit and pay recurs, and the behaviour of Alcibiades, who advises Sparta and Persia in turn, sets up later intrigues.",
+          "refs": [
+            "8.1",
+            "8.2",
+            "8.5",
+            "8.7"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "8.2",
+          "text": "the Lacedaemonians now resolved to throw themselves without reserve into the war"
+        },
+        {
+          "kind": "interpretation",
+          "text": "Note the key term of the subject peoples, the revolt of allies, and the way Thucydides frames Spartan motives as calculation of advantage. The Persian treaties (8.19 to 8.22, 8.42 to 8.46) are given as documents, so compare their terms with the claims made in the narrative around them.",
+          "refs": [
+            "8.2",
+            "8.19",
+            "8.42"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "8",
+      "part_label": "Book VIII",
+      "level": "advanced",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Book VIII breaks off mid-narrative and was probably not finished by Thucydides. The Crawley edition is a nineteenth-century translation, and the chapter headings here are Crawley's, not the author's."
+        },
+        {
+          "kind": "interpretation",
+          "text": "The part places great weight on documents, especially the successive Spartan-Persian treaties (8.19 to 8.22, 8.42 to 8.46, 8.67 to 8.71). Set these alongside the commentary that surrounds them: the treaties are presented as sequential negotiation, and each new one is a response to the failures of the last. Thucydides' own judgment on Tissaphernes (8.100) turns on a claim about what he 'wished,' which the narrative leaves to inference. Consider how far the text licenses that reading.",
+          "refs": [
+            "8.19",
+            "8.42",
+            "8.67",
+            "8.100"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "8.65",
+          "text": "the Athenians would yield no further, and concluding that there was nothing to be done, but that they had been deceived by Alcibiades"
+        },
+        {
+          "kind": "interpretation",
+          "text": "The Alcibiades material (8.54 to 8.56, 8.65) is the hinge of the book. It presents him as a political operator whose advice to Persia serves his own restoration. Thucydides also gives an alternative explanation of his motives, so the reader must weigh the author's account of intention against the outcomes described. The oligarchic coup at Athens (8.80 to 8.82) is then framed through Antiphon's and Phrynichus' characters, which invites comparison with the earlier account of the Sicilian expedition in Book VI.",
+          "refs": [
+            "8.54",
+            "8.55",
+            "8.65",
+            "8.80",
+            "8.81"
+          ]
+        }
+      ]
+    }
+  ]
+}

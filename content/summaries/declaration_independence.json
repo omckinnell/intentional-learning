@@ -1,0 +1,145 @@
+{
+  "work_id": "declaration_independence",
+  "generated": {
+    "model": "claude-haiku-5-5",
+    "effort": "medium",
+    "on": "2026-11-03"
+  },
+  "review": {
+    "sample": [
+      "all/beginner",
+      "all/intermediate",
+      "all/advanced"
+    ],
+    "verdicts": {
+      "all/beginner": "yes",
+      "all/intermediate": "yes",
+      "all/advanced": "yes"
+    },
+    "notes": {}
+  },
+  "orientations": [
+    {
+      "part_key": "",
+      "part_label": null,
+      "level": "beginner",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "In 1776 the Continental Congress, made up of delegates from the thirteen American colonies, adopted this document, which broke the colonies away from Great Britain."
+        },
+        {
+          "kind": "quote",
+          "ref": "2",
+          "text": "When in the Course of human events, it becomes necessary for one people to dissolve the political bands which have connected them with another"
+        },
+        {
+          "kind": "interpretation",
+          "text": "This part explains why the colonies are leaving Britain. The opening says a people may break political ties when it becomes necessary, and that they owe the world the reasons. The next paragraph gives the principles behind that claim: all people have basic rights, governments exist to protect them and get their power from the people they govern, and people may replace a government that becomes destructive. Watch how the argument moves from general principles to a long list of specific complaints against the king.",
+          "refs": [
+            "2",
+            "3"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "",
+      "part_label": null,
+      "level": "intermediate",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "George III was king of Great Britain when this document was written, and the list of grievances is aimed at him."
+        },
+        {
+          "kind": "quote",
+          "ref": "3",
+          "text": "deriving their just powers from the consent of the governed"
+        },
+        {
+          "kind": "interpretation",
+          "text": "The document moves in three parts. Paragraph 2 announces the separation and promises to state its causes. Paragraph 3 supplies the theory: unalienable rights, governments instituted to secure them, power drawn from consent, and a right to alter or abolish a destructive government. Its key test is a long train of abuses and usurpations that shows a design to impose absolute Despotism. Paragraphs 4 to 31 are the evidence, a list of grievances that mostly begin with He has or For. Paragraph 32 turns to the British people, and paragraph 33 draws the conclusion and pledges mutual support. Track how usurpations and Tyranny work as labels the list is meant to support.",
+          "refs": [
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21",
+            "22",
+            "23",
+            "24",
+            "25",
+            "26",
+            "27",
+            "28",
+            "29",
+            "30",
+            "31",
+            "32",
+            "33"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "",
+      "part_label": null,
+      "level": "advanced",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Parliament was Britain's national legislature in 1776."
+        },
+        {
+          "kind": "quote",
+          "ref": "3",
+          "text": "Prudence, indeed, will dictate that Governments long established should not be changed for light and transient causes"
+        },
+        {
+          "kind": "interpretation",
+          "text": "The sharpest tension lies in paragraph 3 itself. It first counsels that long-established governments should not be changed for light causes, and that people endure evils while they are sufferable, then declares a right and a duty to throw off government once a long train of abuses shows a design. The text resolves this by making a pattern of conduct, not any single injury, the trigger. The grievances in 4 to 31 are built to demonstrate that pattern. Most are grammatically tied to the king, yet paragraph 16 also mentions their Acts of pretended Legislation, and paragraph 32 shifts blame to their legislature and to our Brittish brethren. The list never names the lawmakers directly, so track who is responsible at each step. Paragraph 33 appeals to a Supreme Judge, while paragraph 2 appeals to the Laws of Nature and of Nature's God, a pairing worth weighing against the claim of a right to revolt.",
+          "refs": [
+            "2",
+            "3",
+            "4",
+            "16",
+            "31",
+            "32",
+            "33"
+          ]
+        }
+      ]
+    }
+  ]
+}

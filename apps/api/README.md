@@ -75,6 +75,18 @@ Vocabularies (node types, connection types, starting points…) live in `src/api
 .venv/bin/python -m api.evals.faithfulness --grades grades.json  # re-read saved grades, free
 ```
 
+## Levelled summaries
+
+`GET /works/{work_id}/parts/{part_key}/summary?level=beginner|intermediate|advanced` returns a reviewed orientation to read before the part, in the companion's block shape, or 404 if none is reviewed yet (D-038). Open to everyone, like reading: summaries are generated offline, so serving them costs nothing.
+
+```bash
+.venv/bin/python -m api.summaries generate --work marcus_meditations  # costs money (well under 1¢ a part on Haiku)
+.venv/bin/python -m api.summaries review   # rewrite content/summaries/REVIEW.md
+.venv/bin/python -m api.summaries load     # load reviewed orientations into the database
+```
+
+See [content/summaries](../../content/summaries/README.md) for the review process.
+
 ## AI usage and cost
 
 Every model call must be logged (D-030):
@@ -123,6 +135,7 @@ src/api/
   ai/          # AI usage logging, prices and the cost report
   companion/   # answer shape, retrieval, the Claude call, verbatim checks
   evals/       # scoring AI features against gold sets
+  summaries/   # levelled orientations: generate, review sheet, load
 migrations/    # Alembic migrations
 tests/
 ```

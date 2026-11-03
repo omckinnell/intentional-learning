@@ -1,0 +1,1336 @@
+{
+  "work_id": "marcus_meditations",
+  "generated": {
+    "model": "claude-haiku-5-5",
+    "effort": "medium",
+    "on": "2026-11-03"
+  },
+  "review": {
+    "sample": [
+      "1/intermediate",
+      "2/advanced",
+      "6/advanced",
+      "11/advanced"
+    ],
+    "verdicts": {
+      "1/intermediate": "yes",
+      "2/advanced": "yes",
+      "6/advanced": "yes",
+      "11/advanced": "yes"
+    },
+    "notes": {}
+  },
+  "orientations": [
+    {
+      "part_key": "1",
+      "part_label": "Book I",
+      "level": "beginner",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Marcus Aurelius was a Roman emperor who wrote these notes to himself in Greek during the later part of his reign."
+        },
+        {
+          "kind": "quote",
+          "ref": "1.1",
+          "text": "From my grandfather Verus [I learned] good morals and the government of my temper."
+        },
+        {
+          "kind": "interpretation",
+          "text": "Book I is not an argument but a list of thanks. Marcus names the people and habits he owes his character to, one by one: family members, teachers, friends, and a few mentors. Each entry says what he took from that person, so the lessons are in the particulars. Read for the qualities he admires and the ones he chooses to avoid, such as flattery, fussiness, and show. The last section thanks the gods for many good things and for dangers that never came.",
+          "refs": [
+            "1.1",
+            "1.2",
+            "1.3",
+            "1.4",
+            "1.5",
+            "1.6",
+            "1.7",
+            "1.8",
+            "1.9",
+            "1.10",
+            "1.11",
+            "1.12",
+            "1.13",
+            "1.14",
+            "1.15",
+            "1.16",
+            "1.17"
+          ]
+        },
+        {
+          "kind": "background",
+          "text": "Stoicism is the Greek school of philosophy Marcus follows. It teaches that a good life means acting in line with reason and nature."
+        }
+      ]
+    },
+    {
+      "part_key": "1",
+      "part_label": "Book I",
+      "level": "intermediate",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "interpretation",
+          "text": "Book I is a catalogue of debts. Each section names a person (grandfather, parents, teachers, brother, friends) and the quality Marcus learned from them. Watch how the sections move from family to teachers to philosophers, and how the same virtues recur: self-government, steadiness, freedom from display, and simplicity. Marcus often defines his models by what they refused, as in the rejection of circus partisanship in 1.5 and of showy performance in 1.7. Track the recurring terms 'nature,' 'reason,' and 'philosophy.' The closing section, 1.17, turns the whole list into thanks to the gods, and its phrase about living according to nature names the aim behind the list.",
+          "refs": [
+            "1.5",
+            "1.7",
+            "1.17"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "1.17",
+          "text": "clear and frequent impressions about living according to nature"
+        },
+        {
+          "kind": "background",
+          "text": "The Circus refers to the Roman chariot-racing arena, and the green and blue parties were rival teams whose fans followed them closely."
+        }
+      ]
+    },
+    {
+      "part_key": "1",
+      "part_label": "Book I",
+      "level": "advanced",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "interpretation",
+          "text": "Book I works through a tension between gratitude and self-critique. Sections 1.1 to 1.16 credit others with specific qualities, and the catalogue is built on negation: Marcus learns what to refuse (rhetoric, sophistic display, speculation, flattery), and these refusals amount to a discipline. The question is whether such a discipline becomes its own form of self-presentation, a worry the text itself half-raises in 1.7 and 1.13. Section 1.16 praises a father whose moderation is described in terms that look almost like a portrait of a ruler, which complicates the picture of private virtue. Section 1.17 then reframes the list as divine favor and personal failure at once: he 'still fall[s] short' of living according to nature. Consider whether the debts to others and the admission of falling short are held in balance, or whether the second quietly undercuts the first.",
+          "refs": [
+            "1.7",
+            "1.13",
+            "1.16",
+            "1.17"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "1.7",
+          "text": "to read carefully, and not to be satisfied with a superficial understanding of a book"
+        },
+        {
+          "kind": "background",
+          "text": "Epictetus was an earlier Stoic teacher whose discourses were studied widely in the Roman period."
+        }
+      ]
+    },
+    {
+      "part_key": "2",
+      "part_label": "Book II",
+      "level": "beginner",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Marcus Aurelius was a Roman emperor (161-180 CE) who wrote these notes to himself in Greek, following the Stoic school of philosophy."
+        },
+        {
+          "kind": "interpretation",
+          "text": "Book II is a run of short, self-directed reminders rather than one connected argument. Watch for how often he tells himself to stop worrying, to stop caring what others think, and to act reasonably. Early sections ask him to see others' faults without hating them, because all people share reason. Notice how he keeps returning to the idea that only good character really matters.",
+          "refs": [
+            "2.1",
+            "2.2"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "2.2",
+          "text": "Throw away thy books; no longer distract thyself"
+        },
+        {
+          "kind": "interpretation",
+          "text": "Slow down at 2.11. He argues that death, pain, reputation, and their opposites come equally to good and bad people, so they make no one better or worse. Ask yourself whether you find this convincing, and what it would mean to live by it.",
+          "refs": [
+            "2.11"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "2",
+      "part_label": "Book II",
+      "level": "intermediate",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Stoics held that virtue is the only true good and that the cosmos is ordered by a rational principle often called providence or nature."
+        },
+        {
+          "kind": "interpretation",
+          "text": "The part moves through several connected ideas: the ruling part of the self, the inner guiding spirit called the daemon, and the whole of nature of which each person is a part. At 2.2 the ruling part is treated as the self that must not be pulled like a puppet by impulses. At 2.13 keeping the daemon pure is set against prying into other people's minds. At 2.16 he lists five ways the soul does violence to itself, moving from resentment to acting without purpose. Watch how 2.9 frames a single question: how one's own nature fits within the whole.",
+          "refs": [
+            "2.2",
+            "2.9",
+            "2.13",
+            "2.16"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "2.9",
+          "text": "there is no one who hinders thee from always doing and saying the things which are according to the nature of which thou art a part"
+        },
+        {
+          "kind": "interpretation",
+          "text": "Pay attention to 2.14, where the present is said to be the only thing a person can lose. Note how the argument turns on what is actually possessed, so that the longest and shortest lives come to the same loss.",
+          "refs": [
+            "2.14"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "2",
+      "part_label": "Book II",
+      "level": "advanced",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Theophrastus was a student of Aristotle who led the Peripatetic school; the Cynic Monimus is known only from brief anecdotes preserved in later sources."
+        },
+        {
+          "kind": "interpretation",
+          "text": "Book II moves between two registers. Sections 2.3, 2.9 and 2.11 argue from providence and the good of the whole, so that apparent evils are reclassified as indifferent. Sections 2.12 and 2.17 treat death as an operation of nature, an approach that rests on the claim that nothing natural is evil. 2.10 is a different kind of move, borrowing Theophrastus to rank wrongs done from desire as worse than wrongs done from anger. That ranking sits awkwardly beside the flat indifference of 2.11, and the passage does not resolve the difference. Likewise, 2.13 asks for pity toward others' ignorance, which requires a judgment about their condition that the cosmic framing might seem to dissolve. Consider whether these moves cohere or whether the text is testing several positions at once.",
+          "refs": [
+            "2.3",
+            "2.9",
+            "2.10",
+            "2.11",
+            "2.12",
+            "2.13",
+            "2.17"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "2.16",
+          "text": "The soul of man does violence to itself, first of all, when it becomes an abscess"
+        },
+        {
+          "kind": "interpretation",
+          "text": "Compare the closing 2.17 with its opening: the same dissolution of the elements that 2.12 calls a natural operation is recast as the reason not to fear change. Ask how far this consolation depends on the cosmic framing set out earlier in the book.",
+          "refs": [
+            "2.12",
+            "2.17"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "3",
+      "part_label": "Book III",
+      "level": "beginner",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Marcus Aurelius was a Roman emperor who ruled from 161 to 180 CE and wrote these notes to himself in Greek. They were never meant for publication."
+        },
+        {
+          "kind": "interpretation",
+          "text": "This book is a run of short, separate notes on death, duty and keeping a clear mind. Early on, the writer says we should hurry to live well, because our judgment may fade before our bodies do. He then lists famous doctors and thinkers who died anyway, and asks what all this means. Read each short section as its own prompt.",
+          "refs": [
+            "3.1",
+            "3.3"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "3.3",
+          "text": "Thou hast embarked, thou hast made the voyage, thou art come to shore; get out."
+        },
+        {
+          "kind": "interpretation",
+          "text": "Notice the image of life as a voyage. Death is presented as the natural arrival at the end of a trip, not a disaster.",
+          "refs": [
+            "3.3"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "3",
+      "part_label": "Book III",
+      "level": "intermediate",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "In Stoic usage, the 'ruling part' is the governing faculty of the mind, the part that judges and chooses."
+        },
+        {
+          "kind": "quote",
+          "ref": "3.6",
+          "text": "But if nothing appears to be better than the Deity which is planted in thee"
+        },
+        {
+          "kind": "interpretation",
+          "text": "The part moves in several directions. Section 3.1 returns to mortality and the need to act while the mind still works. Section 3.2 turns to an aesthetic view, where even the flaws of natural things look pleasing to someone who knows nature well. Sections 3.4 and 3.6 set out the key test: the ruling power should attend to what is rational and useful, not to other people's opinions or pleasure. Section 3.9 treats the faculty of opinion as the source of that discipline. Section 3.11 offers a method of definition and description for seeing each object clearly.",
+          "refs": [
+            "3.1",
+            "3.2",
+            "3.4",
+            "3.6",
+            "3.9",
+            "3.11"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "3",
+      "part_label": "Book III",
+      "level": "advanced",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "quote",
+          "ref": "3.11",
+          "text": "Make for thyself a definition or description of the thing which is presented to thee"
+        },
+        {
+          "kind": "interpretation",
+          "text": "The part's tensions are worth tracking. Section 3.2 finds beauty in natural processes that look like imperfections, while 3.3 offers a catalogue of deaths that seems to deflate every achievement. Does the aesthetic acceptance of nature in 3.2 sit comfortably with the detachment urged in 3.4? Section 3.6 asks whether something is useful to us as a rational being or only as an animal, and 3.16 separates body, soul and intelligence, assigning the good person's distinctive work to the third. Section 3.11 widens the frame to a citizen of the highest city, so that the test of an object becomes its value to the whole. Watch how far the book's notion of the good depends on the mind's own judgment, and whether that judgment can secure the calm it promises.",
+          "refs": [
+            "3.2",
+            "3.3",
+            "3.4",
+            "3.6",
+            "3.11",
+            "3.16"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "4",
+      "part_label": "Book IV",
+      "level": "beginner",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Marcus Aurelius was a Roman emperor, and these notes were written in Greek as private reminders to himself."
+        },
+        {
+          "kind": "interpretation",
+          "text": "Book IV is a series of short, separate sections rather than one continuous argument, so read each as a reminder. Many return to the same few ideas: outside things cannot harm us unless we judge them harmful, death is a natural change, and people belong to one shared reason. Notice how often he tells himself to stop chasing fame and simply to act justly.",
+          "refs": [
+            "4.4",
+            "4.5",
+            "4.7",
+            "4.19"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "4.7",
+          "text": "Take away thy opinion, and then there is taken away the complaint, “I have been harmed.”"
+        },
+        {
+          "kind": "interpretation",
+          "text": "Treat this as a short exercise to try, not a claim to prove. Ask yourself whether the harm disappears once the judgment behind it does.",
+          "refs": [
+            "4.7"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "4",
+      "part_label": "Book IV",
+      "level": "intermediate",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Epictetus was a Stoic teacher whose lectures Marcus read and quoted; section 4.41 cites him directly."
+        },
+        {
+          "kind": "interpretation",
+          "text": "Book IV works through a set of recurring moves. Section 4.3 recommends retreating into one's own mind, where tranquillity is described as the good ordering of the mind. Section 4.4 builds an argument from a shared intellectual part to shared reason, shared law, and finally a world that is 'in a manner a state.' Sections 4.5, 4.14 and 4.36 treat death as change within nature, while 4.19, 4.33 and 4.35 dismiss fame. Watch the key terms: the 'ruling' faculty, 'opinion', 'perturbations', and 'nature'.",
+          "refs": [
+            "4.3",
+            "4.4",
+            "4.5",
+            "4.14",
+            "4.19",
+            "4.33",
+            "4.35",
+            "4.36"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "4.4",
+          "text": "if this is so, the world is in a manner a state."
+        },
+        {
+          "kind": "interpretation",
+          "text": "Notice that the argument is built entirely from conditionals, so each step depends on the one before it. Ask what the chain needs in order to hold.",
+          "refs": [
+            "4.4"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "4",
+      "part_label": "Book IV",
+      "level": "advanced",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Long's translation, cited here, is a nineteenth-century English rendering; its bracketed glosses are the translator's additions, not Marcus's words."
+        },
+        {
+          "kind": "interpretation",
+          "text": "Book IV sits between two kinds of claim. Section 4.3 says external things 'remain immovable' and that disturbance comes from opinion, yet 4.39 places evil specifically in the faculty that forms opinions, so the locus of evil is refined rather than simply repeated. The cosmopolitan argument of 4.4 is stated as a chain of conditionals whose final link is the claim that a shared reason makes a world-state, and the question of where reason comes from is left open. Section 4.12 requires that changes of opinion be grounded in justice, not pleasure, which sits uneasily with the constant reminders of universal change in 4.36 and 4.42. The cosmic image in 4.40 of one living being with one soul gives the strongest unity claim, but 4.27 raises the alternative of a mere chaos, so the order of the universe is offered as a live possibility rather than a settled fact. Track how each reminder, of death, fame or change, is brought back to the same ruling reason.",
+          "refs": [
+            "4.3",
+            "4.4",
+            "4.12",
+            "4.27",
+            "4.36",
+            "4.39",
+            "4.40",
+            "4.42"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "4.39",
+          "text": "let it judge that nothing is either bad or good which can happen equally to the bad man and the good."
+        },
+        {
+          "kind": "interpretation",
+          "text": "Test whether this principle, which makes evil a matter of judgment, can be reconciled with the claim that the universe is one living being whose parts all cooperate.",
+          "refs": [
+            "4.39",
+            "4.40"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "5",
+      "part_label": "Book V",
+      "level": "beginner",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Marcus Aurelius was a Roman emperor who lived from 121 to 180 CE. He wrote these notes to himself in Greek, and they reflect Stoicism, a Greek school of philosophy."
+        },
+        {
+          "kind": "quote",
+          "ref": "5.1",
+          "text": "I am rising to the work of a human being."
+        },
+        {
+          "kind": "interpretation",
+          "text": "This part is a set of short notes to himself, many of them written as questions he then answers. Here he asks why he should resist getting out of bed when plants, birds, ants and bees all work at their own part of the world. Read the questions as he asks them, and notice how often he answers his own objections. Section 5.11 offers a question worth carrying through the book: what kind of soul am I using right now?",
+          "refs": [
+            "5.1",
+            "5.11"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "5",
+      "part_label": "Book V",
+      "level": "intermediate",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Stoics held that a single rational nature governs the universe, that human reason is part of it, and that virtue is the only true good."
+        },
+        {
+          "kind": "quote",
+          "ref": "5.16",
+          "text": "for the soul is dyed by the thoughts"
+        },
+        {
+          "kind": "interpretation",
+          "text": "Book V moves between practical reminders and broader claims about the mind. Section 5.16 treats habitual thoughts as a dye that colors the soul, so the reader is urged to choose them deliberately. Section 5.19 sharpens this: things do not touch the soul, which moves itself and makes its own judgments about what appears to it. The ruling part that 5.11 asks him to inspect is where these judgments are made. Section 5.8 applies the same logic to misfortune, comparing a hard event to a physician's prescription so that it is read as fitting the whole. Sections 5.3 and 5.22 bring this discipline into public life, judging acts by nature and by the good of the state rather than by others' blame.",
+          "refs": [
+            "5.16",
+            "5.19",
+            "5.11",
+            "5.8",
+            "5.3",
+            "5.22"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "5",
+      "part_label": "Book V",
+      "level": "advanced",
+      "flags": [
+        "too_long"
+      ],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "The verse quoted in section 5.33 comes from Hesiod, an early Greek poet, and is taken from his Works and Days."
+        },
+        {
+          "kind": "quote",
+          "ref": "5.19",
+          "text": "the soul turns and moves itself alone"
+        },
+        {
+          "kind": "interpretation",
+          "text": "The book holds two claims in some tension. Section 5.19 places control inside the soul, while 5.8 says that what happens is fitted to destiny, and 5.20 says even obstacles are turned into material for action. The reader should ask how far self-direction can coexist with acceptance of what is assigned. Section 5.26 offers a division: bodily sensations arise by sympathy and cannot be resisted, yet the ruling part should not add its own verdict of good or bad. That split is where the book's account of assent is most concentrated.",
+          "refs": [
+            "5.19",
+            "5.8",
+            "5.20",
+            "5.26"
+          ]
+        },
+        {
+          "kind": "interpretation",
+          "text": "A second cluster concerns what counts as good. Section 5.15 argues that anything not required of a human being as human cannot be the end of human life, and 5.12 tests common opinion against a comic writer's remark about wealth. Section 5.36 closes by redefining fortune as a disposition of the soul, which sits awkwardly beside the claim that external things are indifferent. The reader should consider whether that redefinition resolves the tension or only relocates it.",
+          "refs": [
+            "5.15",
+            "5.12",
+            "5.36"
+          ]
+        },
+        {
+          "kind": "interpretation",
+          "text": "The cosmic passages add a third angle. Section 5.13 describes matter and form being recycled through the universe, 5.23 describes all things as a flux, and 5.24 measures a human life against universal time. These sections intensify the question of why any attachment matters, and the book does not say whether the cosmic view is meant to guide action or to console. That ambiguity is worth tracking as one reads.",
+          "refs": [
+            "5.13",
+            "5.23",
+            "5.24"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "6",
+      "part_label": "Book VI",
+      "level": "beginner",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Marcus Aurelius was a Roman emperor who ruled from 161 to 180 CE and wrote these notes in Greek, mainly for himself. They reflect Stoic philosophy."
+        },
+        {
+          "kind": "quote",
+          "ref": "6.22",
+          "text": "I do my duty: other things trouble me not; for they are either things without life, or things without reason, or things that have rambled and know not the way."
+        },
+        {
+          "kind": "interpretation",
+          "text": "Book VI is not one argument but a run of short, separate notes, many written as advice to 'thee.' Read each note on its own and ask what it asks you to change in how you react. Several return to one split: some things depend on us and others do not, so care about the first and let the second go. Notice how often the notes turn to death, to praise and blame, and to other people's wrongdoing. Pick the lines that seem to offer calm, and test whether they hold up in your own day.",
+          "refs": [
+            "6.41",
+            "6.52",
+            "6.28",
+            "6.16",
+            "6.6",
+            "6.20"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "6",
+      "part_label": "Book VI",
+      "level": "intermediate",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "In Stoic philosophy, 'indifferent' names things that are neither good nor bad in themselves, so they do not affect virtue."
+        },
+        {
+          "kind": "quote",
+          "ref": "6.32",
+          "text": "But to the understanding those things only are indifferent which are not the works of its own activity."
+        },
+        {
+          "kind": "interpretation",
+          "text": "Book VI moves through many short reflections, each framed as advice to 'thee.' Watch the recurring key term 'indifferent': the notes sort things into what is in our power and what is not, and 6.32 locates indifference in whatever is not the work of the mind's own activity. Other moves shrink the scale: the earth and its regions become corners of the universe, and a single human life becomes a point in eternity. A third move turns others into fellow workers toward one end, even those who oppose us. The notes also keep returning to reason and the universal nature as the standard for judging what happens. Ask how each move changes the judgment of an event rather than the event itself.",
+          "refs": [
+            "6.32",
+            "6.36",
+            "6.42",
+            "6.58",
+            "6.41"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "6",
+      "part_label": "Book VI",
+      "level": "advanced",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "quote",
+          "ref": "6.10",
+          "text": "The universe is either a confusion, and a mutual involution of things, and a dispersion, or it is unity and order and providence."
+        },
+        {
+          "kind": "interpretation",
+          "text": "Book VI keeps two standards side by side. The notes lean on a cosmic frame: 6.10 offers a dilemma, either a dispersal of elements or a providential order, and the response to each branch is conditional, so the calm depends on which branch holds. 6.44 is built the same way, making its acceptance of events depend on whether the gods attend to individuals, then falling back on a self whose city is the whole world. Compare this with the claim in 6.41 that we misjudge what we label good or bad, and with the reservation in 6.50 that the attempt was made with a reservation. Ask whether the indifference of externals can coexist with the admission that we do discriminate among them, and whether the social obligation in 6.42 and 6.23 survives if the cosmic frame is doubted.",
+          "refs": [
+            "6.10",
+            "6.44",
+            "6.41",
+            "6.50",
+            "6.42",
+            "6.23"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "7",
+      "part_label": "Book VII",
+      "level": "beginner",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Marcus Aurelius was a Roman emperor. These notes were written to himself, not for publication, and they follow the teachings of the Stoic school."
+        },
+        {
+          "kind": "interpretation",
+          "text": "Book VII is a series of short, separate notes rather than one argument. Several keep returning to the same ideas: things come and go quickly, everything is connected, and how we judge events is up to us. Notice how often he tells himself to look at things again, or to stop letting outside events disturb him.",
+          "refs": [
+            "7.1",
+            "7.9",
+            "7.10",
+            "7.14"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "7.16",
+          "text": "The leading principle in itself wants nothing, unless it makes a want for itself"
+        },
+        {
+          "kind": "interpretation",
+          "text": "This line asks what in you can be disturbed. Read it slowly and ask whether he thinks your own judgment, rather than outside events, is what hurts you.",
+          "refs": [
+            "7.16"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "7",
+      "part_label": "Book VII",
+      "level": "intermediate",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Stoics were philosophers who taught that virtue is the only true good and that we should live in line with nature and reason."
+        },
+        {
+          "kind": "quote",
+          "ref": "7.9",
+          "text": "For there is one universe made up of all things, and one god who pervades all things"
+        },
+        {
+          "kind": "interpretation",
+          "text": "Book VII is a sequence of short notes, many written as instructions to himself. Its recurring moves are these. Marcus asks the reader to examine an impression before assenting to it (7.2), and to treat the mind's judgment as the only thing that can be harmed (7.14, 7.16). He sets this against the image of the individual as one member of a system of rational beings (7.13), and against the idea that one universe, one god, and one reason bind everything together (7.9). The social is named as the first principle of human constitution (7.55). Watch how often these are presented as exercises to repeat rather than doctrines to prove.",
+          "refs": [
+            "7.2",
+            "7.14",
+            "7.16",
+            "7.13",
+            "7.9",
+            "7.55"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "7",
+      "part_label": "Book VII",
+      "level": "advanced",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "interpretation",
+          "text": "Book VII offers no single argument, so its tensions are the best place to test it. Several notes say external events cannot harm a mind that judges rightly (7.14, 7.16), yet others ask the reader to love people from the heart and to treat beneficence as good in itself (7.13). That sits uneasily with a self that is unaffected by others. Note also the claim that a wrongdoer has not made the ruling faculty worse (7.22), alongside the call to pardon error because the wrongdoer misjudges good and evil (7.26). The image of constant change (7.18, 7.25) rests on the same cosmos that 7.9 describes as one whole. Ask whether these hold together, and what each says about the agent's own judgment.",
+          "refs": [
+            "7.13",
+            "7.14",
+            "7.16",
+            "7.22",
+            "7.26",
+            "7.18",
+            "7.25",
+            "7.9"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "7.13",
+          "text": "thou dost not yet love men from thy heart;"
+        }
+      ]
+    },
+    {
+      "part_key": "8",
+      "part_label": "Book VIII",
+      "level": "beginner",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "interpretation",
+          "text": "These are short, separate notes Marcus wrote to himself, not one continuous argument, so read them as reminders that return to the same advice. Much of it asks you to keep your attention on what is up to you, to act well, and to accept what you cannot change. Watch the word 'nature': it usually means the larger order of the world that people belong to, and 8.5 ties it to doing your duty as a good person.",
+          "refs": [
+            "8.1",
+            "8.2",
+            "8.5"
+          ]
+        },
+        {
+          "kind": "background",
+          "text": "Marcus Aurelius was a Roman emperor who ruled from 161 to 180 CE, and he wrote these notes in Greek."
+        },
+        {
+          "kind": "quote",
+          "ref": "8.2",
+          "text": "On the occasion of every act ask thyself, How is this with respect to me? Shall I repent of it?"
+        },
+        {
+          "kind": "interpretation",
+          "text": "This is a test you can apply to any action. It asks how you will feel about the act later, not how it looks to others.",
+          "refs": [
+            "8.2"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "8",
+      "part_label": "Book VIII",
+      "level": "intermediate",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Stoicism was a school of Greek philosophy teaching that virtue is the only true good and that the cosmos is ordered by a rational divine power."
+        },
+        {
+          "kind": "interpretation",
+          "text": "Section 8.7 defines a well-functioning rational nature by four marks: it assents only to what is true, it acts for social ends, it limits desire and aversion to what is in its power, and it accepts what is assigned to it. It then argues by analogy, comparing the leaf to the plant and the person to a larger whole. Sections 8.34 and 8.35 develop the image of a severed hand and the idea that a rational being can turn each hindrance into material for its own use.",
+          "refs": [
+            "8.7",
+            "8.34",
+            "8.35"
+          ]
+        },
+        {
+          "kind": "background",
+          "text": "Ruling faculty translates the Greek hegemonikon, the commanding part of the soul in Stoic psychology."
+        },
+        {
+          "kind": "quote",
+          "ref": "8.48",
+          "text": "the ruling faculty is invincible"
+        },
+        {
+          "kind": "interpretation",
+          "text": "Watch the key terms 'ruling faculty', 'judgment' and 'opinion'. Section 8.47 separates external things from your own judgment about them, and 8.48 calls the mind free of passions a citadel to retreat into.",
+          "refs": [
+            "8.47",
+            "8.48"
+          ]
+        },
+        {
+          "kind": "interpretation",
+          "text": "Several sections train attention to the present and to bare appearances. Section 8.49 asks you to report only what has been perceived and to add nothing of your own.",
+          "refs": [
+            "8.36",
+            "8.49"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "8",
+      "part_label": "Book VIII",
+      "level": "advanced",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "interpretation",
+          "text": "The part holds two pulls together. Sections 8.7 and 8.56 treat the self as having its own ruling power, so a neighbor's wickedness is not one's harm, while 8.7 and 8.34 describe the person as a part of a whole. Section 8.56 says we are made especially for one another yet each ruling power has its own office. Ask whether the independence claimed in 8.41 and 8.48 can be squared with the social duty that 8.59 states in a single sentence.",
+          "refs": [
+            "8.7",
+            "8.34",
+            "8.41",
+            "8.48",
+            "8.56"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "8.59",
+          "text": "Men exist for the sake of one another. Teach them then or bear with them."
+        },
+        {
+          "kind": "background",
+          "text": "Hadrian and Augustus were earlier Roman emperors, named in 8.5 and 8.25."
+        },
+        {
+          "kind": "interpretation",
+          "text": "Section 8.35 gives reason the capacity to convert every hindrance into material for its own purposes, while 8.7 asks for contentment with what is assigned. Consider whether these fit together as active reshaping or as acceptance, and how the reminders of mortality in 8.21 and 8.25 bear on that choice.",
+          "refs": [
+            "8.7",
+            "8.21",
+            "8.25",
+            "8.35"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "9",
+      "part_label": "Book IX",
+      "level": "beginner",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Marcus Aurelius was a Roman emperor who wrote these notes to himself as a private guide to Stoic philosophy. They were not written for publication."
+        },
+        {
+          "kind": "interpretation",
+          "text": "This part is a run of short, separate reflections rather than one continuous argument, so read each for its own point. Many return to a few Stoic themes: acting for the common good, accepting death and constant change as natural, and recognizing that outside things do not judge themselves; our own judgment does. Section 9.1 is long and dense, so read it slowly, noticing how it ties wrongdoing to the way we respond to pleasure and pain.",
+          "refs": [
+            "9.1",
+            "9.3",
+            "9.15",
+            "9.19"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "9.4",
+          "text": "He who does wrong does wrong against himself."
+        },
+        {
+          "kind": "interpretation",
+          "text": "Read this slowly: the claim is that a wrong first harms the one who commits it, not the victim.",
+          "refs": [
+            "9.4"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "9",
+      "part_label": "Book IX",
+      "level": "intermediate",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "interpretation",
+          "text": "Book IX moves through several registers. Early on, 9.1 grounds justice and truth in the universal nature and treats wrongdoing as impiety. The focus then turns inward: the ruling faculty is what judges things, and external events are neutral until judged. Marcus repeatedly asks the reader to look into others' ruling faculties and to recall that rational beings share one soul or reason, which supports his call for social action. Other sections take a cosmic view, setting human lives against endless time and change. Watch the transitions, since the same ideas return in new forms.",
+          "refs": [
+            "9.1",
+            "9.8",
+            "9.15",
+            "9.18",
+            "9.23",
+            "9.27",
+            "9.28",
+            "9.30",
+            "9.32",
+            "9.33"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "9.15",
+          "text": "Things stand outside of us, themselves by themselves, neither knowing aught of themselves, nor expressing any judgment."
+        },
+        {
+          "kind": "interpretation",
+          "text": "Note how the passage moves from things to judgment: the mind, not the object, decides what an event means for us.",
+          "refs": [
+            "9.15"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "9",
+      "part_label": "Book IX",
+      "level": "advanced",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Stoicism is the school whose vocabulary of nature, reason, and the ruling faculty runs through these sections."
+        },
+        {
+          "kind": "interpretation",
+          "text": "The part holds several claims in tension. Section 9.1 insists that nature employs pain and pleasure, death and life, equally, so whoever is not equally affected acts impiously; yet 9.11 and 9.40 treat the gods as sources of aid and redirect prayer toward inner states. Sections 9.28 and 9.39 offer a dilemma between a single intelligence and atoms, and Marcus's answer is conditional rather than settled. His social ethic also strains: 9.9 claims rational beings are naturally drawn together while noting that people strive to avoid that union, and 9.29 dismisses political activity as drivel while 9.23 requires every act to serve social life. Check how each claim is qualified, and whether the cosmic and ethical perspectives support or undercut one another.",
+          "refs": [
+            "9.1",
+            "9.9",
+            "9.11",
+            "9.23",
+            "9.28",
+            "9.29",
+            "9.39",
+            "9.40"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "9.23",
+          "text": "As thou thyself art a component part of a social system, so let every act of thine be a component part of social life."
+        }
+      ]
+    },
+    {
+      "part_key": "10",
+      "part_label": "Book X",
+      "level": "beginner",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Marcus Aurelius was a Roman emperor who wrote these notes to himself, in Greek, around the 170s CE. They were private reminders, not a book for readers. He follows Stoicism, a school of philosophy that teaches acceptance of what happens and living by reason."
+        },
+        {
+          "kind": "interpretation",
+          "text": "This part is a set of short, self-addressed instructions. Many sections tell you to accept what happens, because each person is treated as a part of a larger whole ordered by nature. Notice how often he speaks to himself as 'thee' and 'thy'. Read each short section slowly, and ask whether it could apply to a bad day of your own.",
+          "refs": [
+            "10.3",
+            "10.6"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "10.16",
+          "text": "No longer talk at all about the kind of man that a good man ought to be, but be such."
+        },
+        {
+          "kind": "interpretation",
+          "text": "This is one of the shortest sections in the part. It asks for action rather than talk about virtue, so pause on it and consider what it would change in how you spend your day.",
+          "refs": [
+            "10.16"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "10",
+      "part_label": "Book X",
+      "level": "intermediate",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "In Stoic writing, 'nature' usually means the rational order that governs the universe. The Stoics also held that human beings share in that reason."
+        },
+        {
+          "kind": "interpretation",
+          "text": "The part moves through several connected ideas. Section 10.6 argues that a person is a part of a whole governed by nature, so what is assigned to them should be accepted. Section 10.2 adds that the rational animal is also a political, or social, animal. Section 10.8 defines the key terms 'rational', 'equanimity', and 'magnanimity', and the ruling faculty, the mind that judges and acts, recurs in 10.24 and 10.38. Watch how the author returns to images such as leaves and the fig-tree to make these ideas concrete.",
+          "refs": [
+            "10.2",
+            "10.6",
+            "10.8",
+            "10.24",
+            "10.38"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "10.6",
+          "text": "nothing is injurious to the part if it is for the advantage of the whole"
+        },
+        {
+          "kind": "interpretation",
+          "text": "Read this claim as the basis for the acceptance the part keeps asking for. Ask yourself what the author means by 'advantage' and whether he has defined it yet.",
+          "refs": [
+            "10.6"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "10",
+      "part_label": "Book X",
+      "level": "advanced",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Book X is one of the twelve books of the Meditations, a private notebook that was never published by its author. The translation cited is George Long's, which follows the standard numbering."
+        },
+        {
+          "kind": "interpretation",
+          "text": "The part's central move is to fit the individual within a rational whole, as in 10.6 and 10.33. Yet the same section that makes harm to the part impossible also grants that the parts change and perish (10.7). Read 10.33 closely: harm to citizen, state, and law is treated as one chain, so what harms no law harms no one. Compare this with 10.15, where a man who lives by nature is allowed to be killed by others. Also weigh 10.4, which asks for kind instruction, against 10.8, which allows a man who cannot keep his principles to leave life. Ask whether the Stoic ideal of a self secure in its own reason can absorb these tensions, or whether the part leaves them open.",
+          "refs": [
+            "10.4",
+            "10.6",
+            "10.7",
+            "10.8",
+            "10.15",
+            "10.33"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "10.33",
+          "text": "nothing harms him who is really a citizen, which does not harm the state"
+        },
+        {
+          "kind": "interpretation",
+          "text": "Consider how this sentence turns misfortune into a question about civic order, and what it leaves unsaid about harm to a person's body or reputation.",
+          "refs": [
+            "10.33"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "11",
+      "part_label": "Book XI",
+      "level": "beginner",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Marcus Aurelius was a Roman emperor who wrote these notes to himself in Greek. Epictetus was a Stoic teacher and Socrates an Athenian philosopher; both are quoted in this book."
+        },
+        {
+          "kind": "quote",
+          "ref": "11.13",
+          "text": "Let him look to that himself."
+        },
+        {
+          "kind": "interpretation",
+          "text": "This book is a loose collection of short notes, many of them reminders to himself rather than a continuous argument. Several items are sayings borrowed from Socrates or Epictetus and marked as theirs. A recurring concern is how to stay calm and kind when others treat you badly: 11.13 says that what others think or do is their business, while your task is your own conduct. Slow down on 11.18, a long list of ways to think about someone who has wronged you. It is the densest passage here and shows how he wants to handle anger.",
+          "refs": [
+            "11.13",
+            "11.18"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "11",
+      "part_label": "Book XI",
+      "level": "intermediate",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "quote",
+          "ref": "11.8",
+          "text": "a man by his own act separates himself from his neighbor when he hates him and turns away from him"
+        },
+        {
+          "kind": "interpretation",
+          "text": "Book XI is aphoristic. It mixes precepts addressed to himself, quoted lines from poets, and anecdotes about Socrates and Epictetus. Its central terms are the rational soul and right reason (11.1), the ruling faculty (11.19, 11.20), and things indifferent (11.16). The social theme is developed by the image of the branch cut from the tree (11.8), which says that hatred cuts a person off from the whole community. The nine rules in 11.18 are the practical core. They rest on the claim that people err involuntarily, which connects to the advice in 11.9 not to be turned from one's action by those who oppose it. Watch how the book moves between general claims about nature and concrete rules for daily dealings.",
+          "refs": [
+            "11.1",
+            "11.8",
+            "11.9",
+            "11.16",
+            "11.18",
+            "11.19",
+            "11.20"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "11",
+      "part_label": "Book XI",
+      "level": "advanced",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "quote",
+          "ref": "11.10",
+          "text": "hence is the origin of justice, and in justice the other virtues have their foundation"
+        },
+        {
+          "kind": "interpretation",
+          "text": "The part's strongest tension lies between its claim that nature is the best craftsman and that lesser things serve greater ones (11.10, 11.18), and its insistence that externals are indifferent and that judgments are the only source of disturbance (11.16). Anger is treated both as a wrong judgment and as a desertion of one's post, since the ruling faculty is discontented with what happens (11.20). Then 11.18 says people err involuntarily, yet it still asks the reader to correct them with affection rather than indifference. The four aberrations in 11.19 are framed as failures of the ruling faculty to stay with its own thoughts. The exempla of Socrates and Epictetus in 11.25 to 11.36 are set beside claims about death and change, most directly the readiness for separation in 11.3. Consider whether these borrowed sayings support the surrounding claims or only decorate them.",
+          "refs": [
+            "11.3",
+            "11.10",
+            "11.16",
+            "11.18",
+            "11.19",
+            "11.20",
+            "11.25",
+            "11.36"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "12",
+      "part_label": "Book XII",
+      "level": "beginner",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Marcus Aurelius was a Roman emperor who wrote these notes to himself in Greek. They reflect Stoicism, a school that taught living by reason and accepting what you cannot control."
+        },
+        {
+          "kind": "interpretation",
+          "text": "This book is a set of short, separate reminders rather than one continuous argument. Marcus keeps returning to one idea: your judgments and your reasoning are the part of you that is really yours, while the body, reputation, and events are not. Watch how often he tells himself to drop opinion and attend to the present. Notice too the images he uses, such as the mariner and the lamp, to make the point.",
+          "refs": [
+            "12.3",
+            "12.22",
+            "12.25"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "12.22",
+          "text": "Consider that everything is opinion, and opinion is in thy power."
+        },
+        {
+          "kind": "interpretation",
+          "text": "Slow down on this line. It suggests that calm comes from changing how you judge things, not from changing the world around you.",
+          "refs": [
+            "12.22"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "12",
+      "part_label": "Book XII",
+      "level": "intermediate",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Marcus Aurelius was a Roman emperor, and this is his private notebook written in Greek. Its outlook is Stoic, a school that held virtue and reason to be the only true goods."
+        },
+        {
+          "kind": "interpretation",
+          "text": "Book XII reads as a run of short, often undeveloped entries, so look for recurring moves rather than a single line of argument. Two recur most. The first divides the person into body, breath, and intelligence, and counts only the last as properly one's own; the ruling faculty is the term for that part, and the text asks you to withdraw attention from everything attached to it. The second is the claim that everything is opinion, the lever for the calm the book promises. Note how the opening conditional, if thou wilt take no notice of all the past, sets up a practice rather than a doctrine.",
+          "refs": [
+            "12.1",
+            "12.3",
+            "12.22"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "12.3",
+          "text": "The things are three of which thou art composed: a little body, a little breath [life], intelligence."
+        },
+        {
+          "kind": "interpretation",
+          "text": "Watch the Empedocles image, which asks you to make yourself a complete, self-contained sphere. Mark also the phrase about living only what is really thy life, that is, the present.",
+          "refs": [
+            "12.3"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "12",
+      "part_label": "Book XII",
+      "level": "advanced",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "interpretation",
+          "text": "Track how the book reasons about the gods. In 12.5 a chain of conditionals argues from divine justice to what must be so, and the author admits that one is disputing with the Deity. 12.14 instead lists three options, necessity, providence, or purposeless confusion, and answers each with practice rather than choosing among them. Set against the single soul running through divided bodies in 12.30, the self of 12.3 looks more self-contained than the book's cosmic picture allows. Ask where the self ends.",
+          "refs": [
+            "12.3",
+            "12.5",
+            "12.14",
+            "12.30"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "12.14",
+          "text": "Either there is a fatal necessity and invincible order, or a kind providence, or a confusion without a purpose and without a director"
+        },
+        {
+          "kind": "interpretation",
+          "text": "Compare 12.23, where the end of life is no evil because it is seasonable and useful to the universal, with 12.20's demand that acts aim at a social end. Does the universal good carry the weight the book needs?",
+          "refs": [
+            "12.20",
+            "12.23"
+          ]
+        }
+      ]
+    }
+  ]
+}

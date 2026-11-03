@@ -91,7 +91,7 @@ Vector (meaning-based) search is added only if the eval shows keyword retrieval 
 - [x] 3a Evaluation harness and gold questions (D-031)
 - [x] 3b Cited Q&A: `POST /works/{id}/parts/{key}/ask`, verified quotes, logged cost (D-033). Retrieval finds an expected passage for 23 of 24 gold questions
 - [ ] 3c Eval passes thresholds: **run 2 (Opus 5.5) passes all five** automatic thresholds (5.0¢ a question); **Sonnet 5.5 also passes all five** at 2.4¢ a question and **Haiku 5.5 passes all five** at 0.12¢; Haiku is now the default (D-035). Neither writes "readers disagree" notes. The model-graded faithfulness check (D-036) fails so far: Haiku answers were 52% clean, then **83% after tightening the prompt** (threshold 90%; the grader caught every trap). Background from outside the text now has its own labelled block (D-037); run 3 is still 83%. Remaining flags: Haiku sometimes still puts glosses and chapter numbers inside interpretations, and it miscounts Hobbes's six reasons. Still to do: reach 90% on Haiku (D-035: costs first)
-- [ ] 3d Levelled summaries
+- [x] 3d Levelled summaries: orientations at three levels, sample-reviewed (D-038). Pilot for the Meditations and The Prince: 117 orientations for $0.09, all 13 samples approved by the founder (2026-11-03), with the rest of the library below. The other eight works (Burke excepted) followed: 444 more for $0.40, all 52 samples approved. **541 of 561 orientations are shown** (20 held back as too long; quotes are optional). Still to do: Burke, once his single part is split
 - [ ] 3e Highlight-to-explain
 - [ ] 3f Guide sheet in the reader
 

@@ -1,0 +1,2118 @@
+{
+  "work_id": "locke_second_treatise",
+  "generated": {
+    "model": "claude-haiku-5-5",
+    "effort": "medium",
+    "on": "2026-11-03"
+  },
+  "review": {
+    "sample": [
+      "4/intermediate",
+      "6/intermediate",
+      "10/advanced",
+      "14/beginner",
+      "14/intermediate",
+      "15/intermediate"
+    ],
+    "verdicts": {
+      "4/intermediate": "yes",
+      "6/intermediate": "yes",
+      "10/advanced": "yes",
+      "14/beginner": "yes",
+      "14/intermediate": "yes",
+      "15/intermediate": "yes"
+    },
+    "notes": {}
+  },
+  "orientations": [
+    {
+      "part_key": "1",
+      "part_label": "Chapter I",
+      "level": "beginner",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Sir Robert Filmer was a 17th-century English writer who argued that kings inherit absolute authority from Adam, the first father."
+        },
+        {
+          "kind": "quote",
+          "ref": "3",
+          "text": "POLITICAL POWER, then, I take to be a RIGHT of making laws with penalties of death"
+        },
+        {
+          "kind": "interpretation",
+          "text": "This chapter first clears away one idea: that governments get their authority from Adam's power over his children and the world. Locke gives four reasons this fails, mainly that no one can show which of Adam's heirs would have the right. He then says that a new source of government is needed. Passage 2 separates political power from other kinds of rule, such as a father's power over his children. Passage 3 gives his definition, which is tied to protecting property and serving the public good. Watch the word 'only' at the end of that definition.",
+          "refs": [
+            "1",
+            "2",
+            "3"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "1",
+      "part_label": "Chapter I",
+      "level": "intermediate",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "interpretation",
+          "text": "The chapter has two moves. The first is negative: a sequence of premises, numbered in the text, denies that Adam held dominion by fatherhood or divine gift, that his heirs inherited it, that the right heir could be determined, and that the line could be identified at all. Because of this, Locke says, today's rulers cannot draw authority from the supposed fountain of all power, and a new origin must be found. The second move is definitional. Passage 2 sets political power apart from paternal, master, marital and lordly power, and passage 3 defines it as a right to make laws backed by capital punishment, for regulating property and defending the commonwealth. Attend to the key terms 'political power,' 'original' and 'public good.'",
+          "refs": [
+            "1",
+            "2",
+            "3"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "2",
+          "text": "the power of a MAGISTRATE over a subject may be distinguished from that of a FATHER over his children"
+        }
+      ]
+    },
+    {
+      "part_key": "1",
+      "part_label": "Chapter I",
+      "level": "advanced",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "interpretation",
+          "text": "The chapter's first move is a refutation in four stages, each resting on a different ground: the absence of a title by fatherhood or grant, the non-transmissibility of that title to heirs, the lack of any law fixing succession, and the loss of the genealogical knowledge needed to identify the eldest line. Each stage is needed to block a different defence of inherited rule, so the case does not depend on one premise. Passage 1 presents this as having been 'made out' earlier, which marks it as a summary rather than the full argument. The second move, in passages 2 and 3, is a set of distinctions followed by a definition. Political power is defined by its instruments (law with capital penalties, force) and by its end, which the closing qualifier 'only for the public good' restricts. Consider whether the definition covers rule over persons, given that it names property as its object, and how the enumerated relations in passage 2 are cut off mid-sentence in this excerpt.",
+          "refs": [
+            "1",
+            "2",
+            "3"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "1",
+          "text": "all government in the world is the product only of force and violence"
+        }
+      ]
+    },
+    {
+      "part_key": "2",
+      "part_label": "Chapter II",
+      "level": "beginner",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "John Locke (1632–1704) was an English philosopher. This book asks where legitimate political power comes from. This chapter describes life before any government exists."
+        },
+        {
+          "kind": "quote",
+          "ref": "4",
+          "text": "a state of perfect freedom to order their actions"
+        },
+        {
+          "kind": "interpretation",
+          "text": "Locke calls the starting point a 'state of nature': people with no government, yet still bound by a law of nature. Freedom here is not license. Notice the stress on equality, which he supports with an older writer's argument. Look for the claim that everyone belongs to one maker and so may not harm others in life, health, liberty, or property.",
+          "refs": [
+            "4",
+            "5",
+            "6"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "8",
+          "text": "EVERY MAN HATH A RIGHT TO PUNISH THE OFFENDER, AND BE EXECUTIONER OF THE LAW OF NATURE."
+        },
+        {
+          "kind": "interpretation",
+          "text": "This is the surprising claim: without a government, each person may punish wrongdoers, not just a judge. Watch how Locke limits this. Punishment should be proportionate and aim at restraint and repair, not at anger or whim.",
+          "refs": [
+            "7",
+            "8"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "2",
+      "part_label": "Chapter II",
+      "level": "intermediate",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Richard Hooker (1554–1600) was an English churchman. His Laws of Ecclesiastical Polity is the work Locke quotes twice here."
+        },
+        {
+          "kind": "quote",
+          "ref": "13",
+          "text": "every one has the executive power of the law of nature"
+        },
+        {
+          "kind": "interpretation",
+          "text": "This chapter makes several moves. It grounds equality in Hooker (passages 4 and 5). It then argues that the law of nature is enforced by each individual (7 and 8). Locke separates the right to punish a crime from the right to reparation for injury, which belongs only to the injured party (10 and 11). The aim is to show that punishment is not arbitrary. Passage 13 faces the standard objection that people cannot judge their own cases, and answers it by comparing private judgment with absolute monarchy. Passage 14 adds that the state of nature persists between rulers of independent states.",
+          "refs": [
+            "4",
+            "5",
+            "7",
+            "8",
+            "10",
+            "11",
+            "13",
+            "14"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "2",
+      "part_label": "Chapter II",
+      "level": "advanced",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Garcilasso de la Vega (1539–1616) was a writer of mixed Inca and Spanish descent. His history of Peru is the source of an island example Locke uses."
+        },
+        {
+          "kind": "quote",
+          "ref": "11",
+          "text": "cannot remit the satisfaction due to any private man for the damage he has received"
+        },
+        {
+          "kind": "interpretation",
+          "text": "The chapter depends on a split between two rights: a universal right to punish for the sake of restraint, and a private right to reparation. Passage 11 uses this split to explain why a magistrate may pardon crimes but not the injured party's claim. The argument from the alien in passage 9 tests the universal right: if no one may punish a foreigner, the right looks thin. Locke's reply in 13, that absolute monarchs are also judges in their own cases, deflects the partiality objection rather than fully resolving it. Passage 14 separates compacts that create a community from compacts that do not, so the state of nature can coexist with promise-keeping. Passage 15 turns Hooker against the claim that the state of nature never existed. Locke's own position there rests on consent, so the chapter's notion of nature depends on what counts as a settled agreement.",
+          "refs": [
+            "9",
+            "11",
+            "13",
+            "14",
+            "15"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "3",
+      "part_label": "Chapter III",
+      "level": "beginner",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "John Locke was an English philosopher. This chapter comes from his Second Treatise of Government, published in 1689, which asks where political authority comes from."
+        },
+        {
+          "kind": "interpretation",
+          "text": "Locke says a state of war begins when someone openly plans to take another person's life, and also when someone tries to put them under absolute power. He treats that second move as a threat to life, because freedom is what keeps a person safe. Read these passages slowly to see how he builds that link.",
+          "refs": [
+            "16",
+            "17"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "16",
+          "text": "a sedate settled design upon another man’s life"
+        },
+        {
+          "kind": "interpretation",
+          "text": "Locke separates the state of nature from the state of war. Notice what he says is missing in each case, especially a judge on earth to appeal to. The lack of such a judge is what makes force so dangerous.",
+          "refs": [
+            "19",
+            "21"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "3",
+      "part_label": "Chapter III",
+      "level": "intermediate",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "interpretation",
+          "text": "This part works through Locke's definitions of the state of war. Passage 16 defines it as a settled design on another's life, and 17 extends this to attempts to gain absolute power, which Locke treats as a threat to freedom, the basis of preservation. Passage 18 applies this to a thief, and 19 separates the state of nature, marked by no common judge, from the state of war, marked by force without right. Passage 20 says the state of war continues until the aggressor offers peace, or until courts are corrupted. Passage 21 turns to the Jephtha example to ask who shall judge, answering that the individual judges in conscience before God.",
+          "refs": [
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "19",
+          "text": "Want of a common judge with authority, puts all men in a state of nature:"
+        },
+        {
+          "kind": "interpretation",
+          "text": "Watch the key terms here: state of nature, state of war, aggressor, absolute power, and appeal to heaven. Check how Locke ties the right to kill to the lack of an appeal to law, and whether that tie holds across the thief case in 18 and the discussion of corrupt courts in 20.",
+          "refs": [
+            "18",
+            "19",
+            "20"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "3",
+      "part_label": "Chapter III",
+      "level": "advanced",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "interpretation",
+          "text": "Watch how the chapter's definitions of the state of war shift across passages. Passage 18 justifies killing a thief who threatens only property, by treating any force without right as a sign of a design on life, while 19 grounds the difference from the state of nature in the absence of a common judge, not in intent alone. Passage 20 holds that war persists after the force ends wherever no appeal is available, and extends the point to corrupted courts, where justice is perverted. Passage 21 then reframes the question of who shall judge: the Jephtha example shows appeal to heaven, but the chapter ends with the individual judging in conscience. Ask whether that conclusion sits easily with the common judge the earlier passages require, and how much work the thief example does in justifying lethal defence.",
+          "refs": [
+            "18",
+            "19",
+            "20",
+            "21"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "21",
+          "text": "of that I myself can only be judge in my own conscience, as I will answer it"
+        },
+        {
+          "kind": "background",
+          "text": "Jephtha is a judge in the Hebrew Bible's Book of Judges who fought a war against the Ammonites, and Locke cites his appeal to God as an example."
+        }
+      ]
+    },
+    {
+      "part_key": "4",
+      "part_label": "Chapter IV",
+      "level": "beginner",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "John Locke was an English philosopher. He wrote this book in the late 1600s to argue about when a government is legitimate. Exod. xxi refers to chapter 21 of the Book of Exodus in the Hebrew Bible, which contains laws about servants."
+        },
+        {
+          "kind": "interpretation",
+          "text": "This part asks what freedom means under government and whether a person can hand his freedom to someone else. Locke says freedom is living under a known, shared rule, not doing whatever you like and not being at someone's unpredictable mercy. He argues that no one can sell away his own life, so no one can give another person absolute power over it. As you read, notice how he separates selling yourself into hard work from being a slave. Slow down on the line about giving power.",
+          "refs": [
+            "22",
+            "23",
+            "24"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "23",
+          "text": "No body can give more power than he has himself"
+        }
+      ]
+    },
+    {
+      "part_key": "4",
+      "part_label": "Chapter IV",
+      "level": "intermediate",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Robert Filmer was a seventeenth-century English writer who defended the absolute authority of monarchs and fathers over their subjects."
+        },
+        {
+          "kind": "interpretation",
+          "text": "This chapter defines liberty in two ways. Natural liberty is subjection only to the law of nature, and civil liberty is subjection only to a rule made by the legislative power the community has set up. Locke rejects the view, attributed to Filmer, that freedom means doing what one lists. The part then argues that a man cannot forfeit or consent away his life, so he cannot contract into absolute, arbitrary, despotical power. It treats forfeiture after a deserved death and conquest as special cases. Watch how Locke distinguishes drudgery, which a compact can set up, from slavery, which he defines through the state of war with a conqueror.",
+          "refs": [
+            "22",
+            "23",
+            "24"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "24",
+          "text": "the state of war continued, between a lawful conqueror and a captive"
+        }
+      ]
+    },
+    {
+      "part_key": "4",
+      "part_label": "Chapter IV",
+      "level": "advanced",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "interpretation",
+          "text": "This part rests on a tension between two claims. The first is that no one can transfer a power he lacks, because he has no power over his own life, so consent cannot ground absolute power. The second is that a forfeited life lets the master delay death and use the captive, which seems to let a master hold a person whose life is already forfeit. The part also says that a compact between conqueror and captive ends the state of war and slavery, yet it grounds that limited power in an agreement, which sits oddly with the claim that consent cannot transfer power over life. The Exodus example then supplies a second kind of evidence: the servant's rights come from a law rather than from the contract. Watch whether Locke's distinction between drudgery and slavery holds once the law of the master's power is taken as the measure.",
+          "refs": [
+            "22",
+            "23",
+            "24"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "23",
+          "text": "This freedom from absolute, arbitrary power, is so necessary to, and closely joined with a man’s preservation, that he cannot part with it, but by what forfeits his preservation and life together"
+        }
+      ]
+    },
+    {
+      "part_key": "5",
+      "part_label": "Chapter V",
+      "level": "beginner",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Locke published this book in 1689, arguing that legitimate government rests on the consent of the people. The word 'commons' here means things shared by everyone, such as land nobody owns privately."
+        },
+        {
+          "kind": "interpretation",
+          "text": "Locke begins by accepting that God gave the earth to people in common. The puzzle he takes up is how any one person could come to own a part of it. He promises to show how this could happen without everyone agreeing first.",
+          "refs": [
+            "25"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "27",
+          "text": "every man has a property in his own person"
+        },
+        {
+          "kind": "interpretation",
+          "text": "Notice the role of labour: the work of a person's body is what turns shared resources into private property. Locke tests this idea with simple examples, like acorns and apples. Ask yourself when, in his examples, the change from shared to owned actually happens.",
+          "refs": [
+            "27",
+            "28"
+          ]
+        },
+        {
+          "kind": "background",
+          "text": "To enclose land means to fence it off so that only one owner can use it."
+        },
+        {
+          "kind": "interpretation",
+          "text": "Watch for the limit Locke places on this idea. He says the same principle that gives people property also restricts how much they may take. Ask what he thinks that limit is, and why he thinks it matters.",
+          "refs": [
+            "31"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "5",
+      "part_label": "Chapter V",
+      "level": "intermediate",
+      "flags": [
+        "too_long"
+      ],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "interpretation",
+          "text": "This part grants the common ownership of the earth as a starting premise and asks how private property can arise from it. In sections 25 and 26 Locke argues that nature's gifts must be appropriated before they can benefit anyone, so the question becomes one of means.",
+          "refs": [
+            "25",
+            "26"
+          ]
+        },
+        {
+          "kind": "interpretation",
+          "text": "The central move is labour. Locke makes the labour of one's own body the source of title, and treats removing something from the common state nature placed it in as the moment property begins. Sections 28 to 30 test this with acorns, grass, turfs, water and fish, and ask whether the consent of all commoners is required.",
+          "refs": [
+            "27",
+            "28",
+            "29",
+            "30"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "27",
+          "text": "he hath mixed his labour with, and joined to it something that is his own"
+        },
+        {
+          "kind": "interpretation",
+          "text": "Next come the limits: spoilage and sufficiency. Labour gives title only to what one can use before it spoils, and only where enough and as good is left for others. Section 32 extends the same logic from fruits to land, which Locke describes as enclosed by cultivation rather than by fences.",
+          "refs": [
+            "31",
+            "32",
+            "33"
+          ]
+        },
+        {
+          "kind": "interpretation",
+          "text": "In sections 37 and 40 Locke argues that labour creates most of the value of things, a claim that supports the earlier argument about title. Watch how he moves from value to ownership.",
+          "refs": [
+            "37",
+            "40"
+          ]
+        },
+        {
+          "kind": "interpretation",
+          "text": "Money enters as a durable good that lets people keep more than they can use without spoiling. Locke treats this as a change brought about by agreement rather than by nature.",
+          "refs": [
+            "46",
+            "47",
+            "50"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "5",
+      "part_label": "Chapter V",
+      "level": "advanced",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Robert Filmer defended absolute monarchy by appeal to Adam's grant of dominion over the world, and Locke's chapter is largely written against that line of argument."
+        },
+        {
+          "kind": "interpretation",
+          "text": "Section 39 rejects any private dominion in Adam over the world, and says such a claim cannot be proved. The chapter thus ties its account of property to a rejection of patriarchal title, so that the argument from labour is also a political argument.",
+          "refs": [
+            "39"
+          ]
+        },
+        {
+          "kind": "interpretation",
+          "text": "The sufficiency proviso appears in 27 and is said to be satisfied in 33 by the plenty left over. Yet the proviso sits uneasily with the claim in 36 that nature has set the measure of property by labour and use, since 36 implies the limit is natural while 50 treats the expansion beyond it as the product of consent.",
+          "refs": [
+            "27",
+            "33",
+            "36",
+            "50"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "50",
+          "text": "gold and silver, being little useful to the life of man in proportion to food, raiment, and carriage, has its value only from the consent of men"
+        },
+        {
+          "kind": "interpretation",
+          "text": "Sections 46 to 49 explain that money removes the spoilage limit, which was the earlier restriction in 31. Section 37 claims that accumulation through land does not lessen the common stock, while 49 suggests that beyond money the original condition is lost. Ask whether the claim that no one is injured survives the shift from use-limits to money.",
+          "refs": [
+            "31",
+            "37",
+            "46",
+            "48",
+            "49"
+          ]
+        },
+        {
+          "kind": "interpretation",
+          "text": "Sections 40 to 43 measure value almost entirely by labour, with nature supplying only a small share. That measure does real work in the argument, but it also moves from a claim about how value is made to a claim about who may appropriate, and the chapter does not fully separate the two.",
+          "refs": [
+            "40",
+            "42",
+            "43"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "6",
+      "part_label": "Chapter VI",
+      "level": "beginner",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "John Locke published this work in 1689. Much of the chapter argues against Sir Robert Filmer, an English writer who defended absolute monarchy by appealing to Adam's authority as a father."
+        },
+        {
+          "kind": "interpretation",
+          "text": "This chapter asks what a father's authority over his children really is. Locke argues it is not a ruler's power. It is a temporary duty to care for children, and the mother shares it. Children are born free but need guidance until they can reason for themselves. Watch how he keeps returning to that idea.",
+          "refs": [
+            "52",
+            "55",
+            "58"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "55",
+          "text": "age and reason as they grow up, loosen them, till at length they drop quite off, and leave a man at his own free disposal."
+        },
+        {
+          "kind": "interpretation",
+          "text": "Locke compares the bonds of childhood to swaddling clothes, which loosen as the child grows. The image shows that parental authority is meant to end. Slow down here and ask why he thinks it should end on its own.",
+          "refs": [
+            "55"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "6",
+      "part_label": "Chapter VI",
+      "level": "intermediate",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "interpretation",
+          "text": "Locke begins with terminology: he asks whether 'paternal power' should be called 'parental power', since the mother shares the duty. He then separates the father's authority into two parts. The first is tuition, the care that governs a child's minority. The second is honour, a lifelong duty of respect. Track how these two are kept apart, because the rest of the chapter depends on that split.",
+          "refs": [
+            "52",
+            "67"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "67",
+          "text": "for to speak properly of them, the first of these is rather the privilege of children, and duty of parents, than any prerogative of paternal power."
+        },
+        {
+          "kind": "interpretation",
+          "text": "Locke's central claim is that paternal and political power are 'perfectly distinct and separate', built on different foundations. He also argues that a father's hold through inheritance is a conditional arrangement, not a natural tie. A child who takes an estate takes it on the conditions of the country where it lies. Note how often the chapter stresses that parental rule is temporary.",
+          "refs": [
+            "71",
+            "73"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "6",
+      "part_label": "Chapter VI",
+      "level": "advanced",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Richard Hooker (1554 to 1600) was an English theologian whose Laws of Ecclesiastical Polity Locke quotes repeatedly in this chapter, including in the footnote."
+        },
+        {
+          "kind": "interpretation",
+          "text": "The chapter's most delicate move comes near the end. Section 74 concedes that the family's father may historically have become its ruler, but attributes this to the tacit consent of grown children rather than to paternal right. Section 75 explains that consent through habit and the father's care, which sits uneasily with the insistence that nature confers no political title. Section 76 then turns Filmer's logic against him: if fathers hold political authority by natural right, the father should also be a priest, as the first fathers were. Consider whether this is a reductio that Locke intends, or whether he accepts the historical account and only denies that it grounds right. The passage on the priesthood sharpens the question.",
+          "refs": [
+            "74",
+            "75",
+            "76"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "76",
+          "text": "it is as certain, that in the beginning, the father of the family was priest, as that he was ruler in his own houshold."
+        }
+      ]
+    },
+    {
+      "part_key": "7",
+      "part_label": "Chapter VII",
+      "level": "beginner",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "interpretation",
+          "text": "Locke first looks at the groups people already belong to: marriage, parents and children, and masters and servants. He argues that none of them is political society on its own. The test is who holds the final power to judge disputes and punish wrongs. Political society exists only when people give up their private judgment to a shared authority with settled laws. Watch how he applies that test to each relation and to the household as a whole.",
+          "refs": [
+            "77",
+            "84",
+            "85",
+            "86",
+            "87"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "89",
+          "text": "there and there only is a political, or civil society"
+        },
+        {
+          "kind": "background",
+          "text": "Locke wrote in the 1680s and published this book in 1689, partly to answer Robert Filmer, who argued that kings hold absolute power by inheritance from Adam."
+        }
+      ]
+    },
+    {
+      "part_key": "7",
+      "part_label": "Chapter VII",
+      "level": "intermediate",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 1,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "interpretation",
+          "text": "The part moves in three steps. First it traces the natural societies: marriage, parent and child, master and servant, and the household that joins them. Second, it tests the household's claim to be a little monarchy, arguing that the father's power is limited in time and extent, and that in marriage the magistrate only decides disputes. Third, it defines political society by one mark: members have given up their executive power of the law of nature to a common judge. Track the key terms, especially executive power, the state of nature, and judge in his own case, since the later argument depends on them.",
+          "refs": [
+            "77",
+            "82",
+            "83",
+            "86",
+            "87",
+            "89"
+          ]
+        },
+        {
+          "kind": "background",
+          "text": "The footnotes quote Richard Hooker's Laws of Ecclesiastical Polity, a late sixteenth-century defence of English church and state."
+        }
+      ]
+    },
+    {
+      "part_key": "7",
+      "part_label": "Chapter VII",
+      "level": "advanced",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "interpretation",
+          "text": "The central move is a definition: political society exists only where members have resigned their executive power of the law of nature to a common judge. Tensions appear at the edges. Section 82 gives the husband the final say in marital disputes because he is 'the abler and the stronger', yet 83 denies that marriage's ends require any absolute power in him, so the basis for that rule is left unclear. Section 91 treats an absolute prince as still in the state of nature, which makes the absence of an appeal the decisive mark. Section 94 then narrates a historical shift from a trusted good man to collective legislatures, which sits uneasily beside the definitional argument rather than following from it. The Hooker footnotes carry much of the authority here, so check how far they support the claims they follow.",
+          "refs": [
+            "82",
+            "83",
+            "87",
+            "89",
+            "91",
+            "94"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "94",
+          "text": "No man in civil society can be exempted from the laws of it"
+        }
+      ]
+    },
+    {
+      "part_key": "8",
+      "part_label": "Chapter VIII",
+      "level": "beginner",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Locke wrote in English in the late 1600s. Much of this part answers writers who said government comes from a father's authority over his children."
+        },
+        {
+          "kind": "interpretation",
+          "text": "The part argues that political society begins when free and equal people agree to unite. Once they do, the majority can decide for the whole group, and Locke works out why. Watch how he moves from one agreement to majority rule, and notice that he is answering objections as he goes.",
+          "refs": [
+            "95",
+            "96",
+            "99",
+            "100"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "95",
+          "text": "they are left as they were in the liberty of the state of nature."
+        },
+        {
+          "kind": "interpretation",
+          "text": "Locke's first answer to the objections is that history is short on early times, because people lived without records before they formed governments. Read his claim about what the records do show with care.",
+          "refs": [
+            "101",
+            "102"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "8",
+      "part_label": "Chapter VIII",
+      "level": "intermediate",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Locke's main target here is Robert Filmer, who defended monarchy as inherited from Adam's fatherly authority over his children."
+        },
+        {
+          "kind": "interpretation",
+          "text": "The part builds political society from consent. Free, equal people who agree to unite form one body, and because that body can act only one way, the majority's will must govern. Locke calls the original agreement a compact and argues that without majority rule the compact would mean nothing. Notice how the image of a body that must move one way carries this step.",
+          "refs": [
+            "95",
+            "96",
+            "97"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "99",
+          "text": "barely agreeing to unite into one political society"
+        },
+        {
+          "kind": "interpretation",
+          "text": "He rejects unanimity as a requirement. Absences and conflicting interests would make it impossible, so a society that needed everyone's agreement would dissolve as soon as it formed. The Leviathan image there points at the same worry, that a great state could not outlast its birth.",
+          "refs": [
+            "98"
+          ]
+        },
+        {
+          "kind": "interpretation",
+          "text": "The part then takes two objections in turn: first, that history records no such founding, and second, that people born under government cannot begin a new one. Locke answers the first by arguing that early times were largely unrecorded and that the records we have show free beginnings. Watch how he uses other writers' evidence against them.",
+          "refs": [
+            "100",
+            "101",
+            "102"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "8",
+      "part_label": "Chapter VIII",
+      "level": "advanced",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "interpretation",
+          "text": "The part concedes that history usually shows government in one man's hands, and it explains this by the father's authority and the habit of obedience. Locke separates where power was first placed from the reason it stayed with one person, and this lets him keep consent as the origin while denying that paternal power carries a natural right to rule.",
+          "refs": [
+            "105",
+            "106",
+            "112"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "112",
+          "text": "all peaceful beginnings of government have been laid in the consent of the people"
+        },
+        {
+          "kind": "interpretation",
+          "text": "The qualifier peaceful sets aside conquest, which Locke says he will treat elsewhere, so the claim about consent is limited in scope and not a general theory of origins.",
+          "refs": [
+            "112"
+          ]
+        },
+        {
+          "kind": "interpretation",
+          "text": "Consent comes in two forms. Tacit consent, given by holding land or simply living within a government's territory, binds only while that enjoyment lasts. Express consent binds perpetually. Children complicate this: they inherit land on the same terms yet are treated as free at adulthood, so the tie to a father's government is loosened in one place and tightened in another.",
+          "refs": [
+            "119",
+            "120",
+            "121",
+            "116",
+            "118"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "9",
+      "part_label": "Chapter IX",
+      "level": "beginner",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "quote",
+          "ref": "124",
+          "text": "The great and chief end, therefore, of men’s uniting into commonwealths, and putting themselves under government, is the preservation of their property."
+        },
+        {
+          "kind": "interpretation",
+          "text": "This chapter answers a simple question: why would free people give up some of their freedom to a government? Locke's answer is safety. Without shared law, impartial judges, and enforcement, people's property is insecure. He lists three things missing from the state of nature, and the rest of the chapter depends on that list. Watch his word property, which he uses for lives, liberties and estates together.",
+          "refs": [
+            "123",
+            "124",
+            "125",
+            "126"
+          ]
+        },
+        {
+          "kind": "background",
+          "text": "John Locke (1632–1704) was an English philosopher. This Second Treatise was published in 1689. The state of nature is a hypothetical condition in which people live without any common government."
+        }
+      ]
+    },
+    {
+      "part_key": "9",
+      "part_label": "Chapter IX",
+      "level": "intermediate",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "quote",
+          "ref": "131",
+          "text": "the power of the society, or legislative constituted by them, can never be supposed to extend farther, than the common good"
+        },
+        {
+          "kind": "interpretation",
+          "text": "The part moves in steps. It asks why men leave the state of nature (123), names three defects of that state: no established law, no known judge, and no power to execute judgments (124–126), and then shows society and government arising to remedy them (127). Key terms are property in Locke's broad sense, and the legislative and executive powers, which 127 traces to the surrender of each person's power to punish. Sections 128–130 separate two natural powers: acting to preserve oneself within the law of nature, and punishing offences against it. The first is only partly surrendered, the second wholly. Section 131 turns these surrenders into limits on government.",
+          "refs": [
+            "123",
+            "124",
+            "125",
+            "126",
+            "127",
+            "128",
+            "129",
+            "130",
+            "131"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "9",
+      "part_label": "Chapter IX",
+      "level": "advanced",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "quote",
+          "ref": "128",
+          "text": "the power to punish the crimes committed against that law"
+        },
+        {
+          "kind": "interpretation",
+          "text": "The main tension to track is between the partial and total surrenders. Section 129 gives up the first power only \"so far forth as\" preservation requires, while 130 says the power of punishing is \"wholly\" given up. That asymmetry prepares the limits in 131. The inference there rests on rational self-interest: no rational creature would change his condition to be worse, so the legislative's authority can never extend beyond the common good. The text asserts this rather than arguing for it, which is worth noticing. A second question is how the sociable natural community of 128, described as one society distinct from other creatures, fits with the uneasy state of nature in 123–126. Section 128 blames corruption for the need for smaller societies, while 127 presents government as a remedy for inconveniences. Ask whether these accounts agree, and whether the three defects in 124–126 can be fixed without the surrenders described in 129–130.",
+          "refs": [
+            "123",
+            "124",
+            "125",
+            "126",
+            "127",
+            "128",
+            "129",
+            "130",
+            "131"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "10",
+      "part_label": "Chapter X",
+      "level": "beginner",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "interpretation",
+          "text": "This chapter sorts governments by one question: who holds the power to make laws? Locke goes through the options, from a democracy, where the whole community rules, to an oligarchy, a monarchy, and mixed forms. He also shows how the same choice can be passed on to heirs or limited to a set time. Watch for the idea that the type of government follows from where this law-making power sits.",
+          "refs": [
+            "132"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "132",
+          "text": "the form of government depending upon the placing the supreme power"
+        },
+        {
+          "kind": "background",
+          "text": "James I was King of England from 1603 to 1625."
+        },
+        {
+          "kind": "interpretation",
+          "text": "In the second passage Locke clarifies a word. He uses \"commonwealth\" to mean any independent community, not one particular type of government. He admits the English words \"city\" and \"community\" don't fit, so he borrows the term from King James I.",
+          "refs": [
+            "133"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "10",
+      "part_label": "Chapter X",
+      "level": "intermediate",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "interpretation",
+          "text": "The chapter works in two moves. First, Locke classifies governments by the placement of the supreme legislative power: a democracy when the community itself makes laws through officers it appoints, an oligarchy when a few men hold the power, and a monarchy when one man does, with hereditary and elective variants. He notes that communities can also mix these forms. Second, he takes up the reversion clause. If the power returns to the community after a limited term, the community can reassign it and so create a new form. The form of the commonwealth, he argues, follows from where the legislative power is placed.",
+          "refs": [
+            "132"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "132",
+          "text": "the form of government depending upon the placing the supreme power"
+        },
+        {
+          "kind": "interpretation",
+          "text": "The second passage turns to terminology. Locke says that by \"commonwealth\" he means any independent community, as the Latin civitas did, and not a democracy or any single form of government. He also separates the term from \"city\" and from subordinate communities within a government. Watch how the chapter keeps \"community\" and \"commonwealth\" distinct from \"form of government.\"",
+          "refs": [
+            "133"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "10",
+      "part_label": "Chapter X",
+      "level": "advanced",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "interpretation",
+          "text": "The chapter joins a typology of forms to a definition of its key term. In section 132, form is fixed by the locus of the supreme legislative power, and the reversion clause lets the community redistribute that power and thereby generate new forms. The inference that an inferior power cannot prescribe to a superior carries the argument: the legislature sits at the top, and the community holding it is the real ground of every form. Section 133 then makes \"commonwealth\" generic. It names any independent community and excludes the particular forms, so the word covers democracies and monarchies alike. This creates a tension with the ordinary English sense of the word as a republic, which Locke accepts by deferring to King James I's usage while leaving room for a better term. Consider whether the two sections can be reconciled: a commonwealth in the generic sense must still have a form, yet the chapter treats form as something the community can change.",
+          "refs": [
+            "132",
+            "133"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "133",
+          "text": "any independent community"
+        }
+      ]
+    },
+    {
+      "part_key": "11",
+      "part_label": "Chapter XI",
+      "level": "beginner",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Locke published the Second Treatise of Government in 1689, in England, a few years after the Glorious Revolution that removed King James II."
+        },
+        {
+          "kind": "interpretation",
+          "text": "This chapter asks what the lawmaking power of a government may and may not do, and Locke answers with a list of limits. Read each numbered point (First, Secondly and so on) as a separate rule. The idea running through them is that people give up only some of their power when they form a society, and the government holds that power only in trust for the public good, so it cannot take their lives, goods, or property at will.",
+          "refs": [
+            "135",
+            "136",
+            "137",
+            "138",
+            "142"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "142",
+          "text": "They are to govern by promulgated established laws, not to be varied in particular cases"
+        },
+        {
+          "kind": "interpretation",
+          "text": "Watch the army example in this chapter. A commander may order a soldier to his death, yet cannot take his money, because that power serves only a limited purpose.",
+          "refs": [
+            "139"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "11",
+      "part_label": "Chapter XI",
+      "level": "intermediate",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "The footnotes quote Richard Hooker, an English churchman whose Ecclesiastical Polity was written in the late 1500s and is cited here as an authority."
+        },
+        {
+          "kind": "quote",
+          "ref": "138",
+          "text": "The supreme power cannot take from any man any part of his property without his own consent"
+        },
+        {
+          "kind": "interpretation",
+          "text": "Locke names four limits on the legislative power, which he calls the supreme power of a commonwealth. The first (135) says it cannot be absolutely arbitrary, since it can only hold the rights individuals gave up in nature. The second (136) requires settled, promulgated laws and known judges, rejecting rule by extemporary decrees (137). The third, shown in the quoted line, protects property, so taxes need consent (140). The fourth (141) forbids passing legislative power to others, because it is only delegated by the people.",
+          "refs": [
+            "135",
+            "136",
+            "137",
+            "138",
+            "140",
+            "141"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "11",
+      "part_label": "Chapter XI",
+      "level": "advanced",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "The footnotes quote Richard Hooker, an English churchman whose Ecclesiastical Polity was published in the 1590s."
+        },
+        {
+          "kind": "quote",
+          "ref": "141",
+          "text": "the legislative can have no power to transfer their authority of making laws, and place it in other hands"
+        },
+        {
+          "kind": "interpretation",
+          "text": "The chapter holds two claims in tension: the legislature is the supreme power, yet every limit is drawn from trust and the law of nature. The army passage (139) is a useful test, since absolute command is defended by its end, so the limit comes from within the power rather than from outside it. The taxation argument (140) rests on the same logic, since property is secure only if no one else may take it at pleasure. Locke also notes (138) that variable assemblies are less dangerous than lasting ones, which qualifies how far the consent requirement applies across forms of government. The fourth limit follows from the delegated character of legislative power, granted by the people through a positive act. Locke's claim (142) that these bounds hold in all forms of government sits uneasily with that qualification about which governments the taxation limit mainly concerns.",
+          "refs": [
+            "138",
+            "139",
+            "140",
+            "141",
+            "142"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "12",
+      "part_label": "Chapter XII",
+      "level": "beginner",
+      "flags": [
+        "too_long"
+      ],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "interpretation",
+          "text": "Locke argues that a commonwealth's power should be split. Lawmaking need not go on all the time, because laws are made in short bursts, but enforcing them does. He worries that people who both make and enforce laws could exempt themselves and bend laws to their own advantage. So lawmakers should be separated from those who enforce laws, and should be bound by the laws they pass. Watch for why he thinks this matters.",
+          "refs": [
+            "143",
+            "144"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "147",
+          "text": "they are always almost united"
+        },
+        {
+          "kind": "interpretation",
+          "text": "The third power, which Locke calls federative, handles relations with outsiders: war, peace, alliances, and dealings with other communities. He describes the whole community as one body when facing the outside world. Locke says this power depends on changing circumstances, so fixed laws cannot govern it tightly; it must be left to the judgment of those who hold it. Notice that he admits he does not care what the name is.",
+          "refs": [
+            "145",
+            "146",
+            "147"
+          ]
+        },
+        {
+          "kind": "background",
+          "text": "Locke published the Second Treatise in 1689, after England's Glorious Revolution had removed King James II from the throne. Federative comes from the Latin foedus, meaning treaty or league."
+        }
+      ]
+    },
+    {
+      "part_key": "12",
+      "part_label": "Chapter XII",
+      "level": "intermediate",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "interpretation",
+          "text": "The chapter divides governmental power into legislative, executive, and a third power Locke calls federative. He separates lawmaking from execution because of the temptation of self-interest, and because laws need constant enforcement while lawmaking happens in bursts, so the executive must stay in being.",
+          "refs": [
+            "143",
+            "144"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "145",
+          "text": "in reference to the rest of mankind, they make one body"
+        },
+        {
+          "kind": "interpretation",
+          "text": "The federative power covers war, peace, leagues and dealings with outsiders. It rests on the community acting as one body in the state of nature toward other states. Locke separates it from the executive by its object, the outside world, though the two are almost always held together.",
+          "refs": [
+            "145",
+            "146",
+            "147"
+          ]
+        },
+        {
+          "kind": "interpretation",
+          "text": "Because federative dealings depend on foreigners' actions and shifting interests, they resist fixed positive laws and rely on prudence. Locke also says the executive and federative powers, though distinct, both need the society's force, so placing them in separate, unsubordinated hands would risk disorder.",
+          "refs": [
+            "147",
+            "148"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "12",
+      "part_label": "Chapter XII",
+      "level": "advanced",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "interpretation",
+          "text": "The chapter's central tension is between distinction and union. Locke insists the executive and federative powers are really distinct, yet he argues they are hardly separable, since both draw on the commonwealth's force. This sits uneasily beside his separation argument for lawmaking. The logic that justifies separating legislative from executive, guarding against self-interest, is strained when applied to the two executive-side powers.",
+          "refs": [
+            "143",
+            "144",
+            "147",
+            "148"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "148",
+          "text": "it is almost impracticable to place the force of the commonwealth in distinct, and not subordinate hands"
+        },
+        {
+          "kind": "interpretation",
+          "text": "The federative power rests on the community's character toward outsiders: internally its members are governed by law, but outwardly the whole remains in the state of nature. Locke's indifference to the name in 146 signals that the function, not the label, is what matters.",
+          "refs": [
+            "145",
+            "146"
+          ]
+        },
+        {
+          "kind": "interpretation",
+          "text": "His case for leaving this power to prudence depends on a contrast. Laws governing subjects' dealings with one another can precede those dealings, while dealings with foreigners depend on their actions and shifting designs. Note how this reasoning keeps discretion with whoever holds the power.",
+          "refs": [
+            "147"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "13",
+      "part_label": "Chapter XIII",
+      "level": "beginner",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "interpretation",
+          "text": "This chapter asks where final authority sits in a government. While a government is working, the body that makes laws is the highest power, and every other office gets its power from it and answers to it. The chapter also says the people keep a last power to remove lawmakers who betray the trust given them, though that power cannot act while the government still stands. Watch how these two claims fit together.",
+          "refs": [
+            "150",
+            "149"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "150",
+          "text": "what can give laws to another, must needs be superior to him"
+        },
+        {
+          "kind": "background",
+          "text": "Salus populi suprema lex is Latin for \"the welfare of the people is the supreme law.\""
+        }
+      ]
+    },
+    {
+      "part_key": "13",
+      "part_label": "Chapter XIII",
+      "level": "intermediate",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "interpretation",
+          "text": "The chapter ranks the powers of a commonwealth. The legislative is supreme because it makes the laws and all other powers derive from it. A single executive who also shares in lawmaking is supreme only in a looser sense, since he has no separate legislative above him unless he chooses to join one. Note the key term fiduciary: a power held in trust for an end, so that the trust can be forfeited if the end is neglected.",
+          "refs": [
+            "150",
+            "151",
+            "152",
+            "149"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "152",
+          "text": "so that he is no more subordinate than he himself shall think fit"
+        },
+        {
+          "kind": "interpretation",
+          "text": "Locke then turns to the executive's power to convene and dissolve the legislature. Read how he argues that this power does not make the executive superior, because it is a trust placed in him for the public good. Fixed meeting dates could not anticipate every event, so the power was given to someone present to judge when the legislature was needed.",
+          "refs": [
+            "153",
+            "156"
+          ]
+        },
+        {
+          "kind": "background",
+          "text": "Prerogative was the discretionary power of a monarch to act for the public good beyond fixed law."
+        }
+      ]
+    },
+    {
+      "part_key": "13",
+      "part_label": "Chapter XIII",
+      "level": "advanced",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "interpretation",
+          "text": "Watch how the chapter balances two claims. The executive may convene and dissolve the legislature, yet the author insists this is a trust, not superiority, and that using force to block the legislature is a state of war which the people may answer. The people's own supreme power, however, is said to take effect only once government is dissolved, so the strongest remedy lies outside ordinary government.",
+          "refs": [
+            "149",
+            "155",
+            "156"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "156",
+          "text": "not as an arbitrary power depending on his good pleasure"
+        },
+        {
+          "kind": "interpretation",
+          "text": "The chapter's two remedies for unequal representation sit uneasily together. Altering the constitution of the legislature is said to lie beyond any inferior power, yet the executive is licensed to correct representation by true reason under prerogative, justified by the rule of the people's welfare. Ask whether the public-good standard really limits prerogative, or whether it leaves the ruler to decide what that standard requires.",
+          "refs": [
+            "157",
+            "158"
+          ]
+        },
+        {
+          "kind": "background",
+          "text": "Salus populi suprema lex is Latin for \"the welfare of the people is the supreme law.\""
+        }
+      ]
+    },
+    {
+      "part_key": "14",
+      "part_label": "Chapter XIV",
+      "level": "beginner",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Prerogative is the term for powers a ruler holds by their own judgment, not spelled out in written law. Locke's chapter asks whether such powers can be squared with a free government."
+        },
+        {
+          "kind": "quote",
+          "ref": "160",
+          "text": "This power to act according to discretion, for the public good, without the prescription of the law, and sometimes even against it, is that which is called prerogative"
+        },
+        {
+          "kind": "interpretation",
+          "text": "Locke argues that a ruler needs room to act where laws cannot foresee every case, and that this room is acceptable when it serves the community. He gives the people a simple test: if a use of prerogative helps the public, people rarely object, but if it harms them, that settles the question. Watch how often he returns to the phrase 'the public good.'",
+          "refs": [
+            "159",
+            "160",
+            "161"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "166",
+          "text": "prerogative is nothing but the power of doing public good without a rule."
+        },
+        {
+          "kind": "interpretation",
+          "text": "This line defines prerogative by its purpose rather than by freedom from all limits. Slow down here, because the rest of the chapter depends on what counts as 'public good.'",
+          "refs": [
+            "166"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "14",
+      "part_label": "Chapter XIV",
+      "level": "intermediate",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Locke wrote the Second Treatise in the 1680s, and it was published in 1689, after the Glorious Revolution that removed James II from the English throne."
+        },
+        {
+          "kind": "interpretation",
+          "text": "The chapter makes three main moves. First, it defends discretionary executive power, since legislatures cannot foresee every case and cannot always meet quickly (159, 160). Second, it argues that prerogative should be judged by its end: a power used for the people's good is 'undoubted prerogative,' while one aimed at harming them is not (161, 163, 164). Third, it offers a history: in early governments the ruler's discretion was nearly the whole of government, and later written laws only declared limits the people had always intended (162, 163). Locke's key terms are 'trust,' 'public good,' and 'executive power.' The chapter then turns to a hard question, who judges when prerogative is abused, and answers that no earthly judge exists, so the people may 'appeal to heaven' (168). Note how the example of calling parliaments is presented as a prerogative held in trust (167).",
+          "refs": [
+            "159",
+            "160",
+            "161",
+            "162",
+            "163",
+            "164",
+            "167",
+            "168"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "163",
+          "text": "the end of government being the good of the community"
+        },
+        {
+          "kind": "interpretation",
+          "text": "This phrase is the principle behind Locke's claim that limits written into law are not encroachments on the prince. Locke relies on it throughout, so track how each example is tested against it.",
+          "refs": [
+            "163"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "14",
+      "part_label": "Chapter XIV",
+      "level": "advanced",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "interpretation",
+          "text": "The chapter holds two commitments in tension. It grants the executive wide discretion, even 'against' the law (160), and calls prerogative a legitimate power of the executive. Yet it also insists that prerogative is defined entirely by the public good, so that any use aimed at harm is no prerogative at all (163, 166). The historical argument in 162 and 165 supports this: limits written into law are described as declarations of what was always intended, not as losses to the crown. Locke's account of good princes, whose power the people 'contested not' (165), adds a further qualification: prerogative is tolerated because it is exercised without a rule, which makes the people's trust rather than law the actual basis of the power. The appeal-to-heaven passage (168) then faces the question of who judges. Its answer, that the people retain a judgment 'antecedent and paramount to all positive laws,' sits uneasily with the chapter's earlier claim that the people seldom examine prerogative. The reader should ask whether the public-good test can be applied without the people's own judgment doing the deciding.",
+          "refs": [
+            "160",
+            "162",
+            "163",
+            "165",
+            "166",
+            "168"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "168",
+          "text": "there can be no judge on earth"
+        },
+        {
+          "kind": "interpretation",
+          "text": "This statement marks the point where the chapter's internal logic is tested. Consider how it fits with the trust language of 167 and the anti-encroachment argument of 163.",
+          "refs": [
+            "163",
+            "167",
+            "168"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "15",
+      "part_label": "Chapter XV",
+      "level": "beginner",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "John Locke wrote this in the late 1600s, arguing that government rests on the consent of the governed rather than on a ruler's natural right to command."
+        },
+        {
+          "kind": "interpretation",
+          "text": "This part sorts out three kinds of power that are easy to mix up: a parent's power over a child, a government's power over its citizens, and a master's total power over someone he has defeated. Locke says confusing them has caused mistakes about government. As you read, watch how each power is tied to its source (nature, agreement, or forfeiture) and to the good it is supposed to serve.",
+          "refs": [
+            "169",
+            "170",
+            "171",
+            "172",
+            "173"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "169",
+          "text": "the great mistakes of late about government, having, as I suppose, arisen from confounding these distinct powers one with another"
+        },
+        {
+          "kind": "interpretation",
+          "text": "The last paragraph gives a short summary of all three. Read it slowly, because the contrasts in it are the point of the whole part.",
+          "refs": [
+            "173",
+            "174"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "15",
+      "part_label": "Chapter XV",
+      "level": "intermediate",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "interpretation",
+          "text": "The part defines three powers in turn: paternal power, political power, and despotical power. Each definition names a source and a purpose. Paternal power is for a child's benefit until the child can manage his own affairs. Political power is held by governors in trust, for the preservation of the members' lives, liberties and possessions. Despotical power is absolute and arbitrary, and it arises from forfeiture when an aggressor enters the state of war. The closing summary repeats the triad of source and end, and concludes that absolute dominion is inconsistent with civil society.",
+          "refs": [
+            "170",
+            "171",
+            "172",
+            "173",
+            "174"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "169",
+          "text": "the great mistakes of late about government, having, as I suppose, arisen from confounding these distinct powers one with another"
+        },
+        {
+          "kind": "background",
+          "text": "Municipal law here means the law of a particular country or state, as opposed to the law of nature that applies to everyone."
+        },
+        {
+          "kind": "interpretation",
+          "text": "Watch the key terms: state of nature, compact, forfeiture, and property. Locke uses property broadly, to include a person's life and liberty as well as goods, as the parenthetical in the summary signals.",
+          "refs": [
+            "171",
+            "173"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "15",
+      "part_label": "Chapter XV",
+      "level": "advanced",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "interpretation",
+          "text": "The part's three-way division rests on source and end. Paternal power is grounded in nature and aimed at the child's minority, political power in agreement and aimed at the preservation of property, and despotical power in forfeiture and aimed at the master's own benefit. Notice a tension in the handling of property. The paternal passage says the father's power does not reach the child's property, which is in his own disposal, yet the summary defines property so widely that it includes a person's own body and liberty. The despotical passage also says the power neither nature nor compact can give, yet it lists forfeiture as its source, and then holds that any compact with a captive ends slavery. Those qualifications bound the forfeiture argument from within.",
+          "refs": [
+            "170",
+            "172",
+            "173",
+            "174"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "172",
+          "text": "it is the effect only of forfeiture, which the aggressor makes of his own life"
+        },
+        {
+          "kind": "background",
+          "text": "Locke's target in this period was the patriarchal defence of absolute monarchy, especially Robert Filmer's Patriarcha, which grounded political rule in fatherhood."
+        },
+        {
+          "kind": "interpretation",
+          "text": "Consider how the paternal distinction works against that target: by separating parental authority from political authority, the part denies that the family model can justify government.",
+          "refs": [
+            "169",
+            "174"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "16",
+      "part_label": "Chapter XVI",
+      "level": "beginner",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "interpretation",
+          "text": "Locke asks whether conquest can create a government. His answer is no. A conquest can destroy an old government, but only the consent of the people can set up a new one. Watch how he keeps force and consent apart throughout.",
+          "refs": [
+            "175"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "175",
+          "text": "conquest is as far from setting up any government, as demolishing an house is from building a new one in the place"
+        },
+        {
+          "kind": "background",
+          "text": "The Norman conquest of England began in 1066, when William of Normandy defeated the English king Harold at the Battle of Hastings."
+        },
+        {
+          "kind": "interpretation",
+          "text": "Here Locke compares an unjust conqueror to a robber who forces a victim to sign over an estate at knifepoint. Such a signature, he argues, gives the robber no legal title, and the same reasoning applies to a conqueror's demands.",
+          "refs": [
+            "176"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "16",
+      "part_label": "Chapter XVI",
+      "level": "intermediate",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "interpretation",
+          "text": "This chapter tests whether a conqueror gains a right to rule through force. Locke divides the conquered into groups: the conqueror's own allies, the uninvolved, and those who actually took part in an unjust war. His key term is the state of war, which he ties to the unjust use of force rather than to battle itself. Watch how he moves from forfeiture of life to the question of property, and how the family becomes central to the argument about estates.",
+          "refs": [
+            "181",
+            "182",
+            "183"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "190",
+          "text": "Every man is born with a double right: first, a right of freedom to his person, which no other man has a power over, but the free disposal of it lies in himself."
+        },
+        {
+          "kind": "interpretation",
+          "text": "The 'double right' names two claims a person holds from birth: freedom of the person and a share in the family's goods. Locke uses it to show that a father's offences cannot strip his children of either, which is why the children's inheritance survives the conquest.",
+          "refs": [
+            "190",
+            "189"
+          ]
+        },
+        {
+          "kind": "background",
+          "text": "Judges 11 in the Hebrew Bible tells how Jephtha, a judge of Israel, appealed to God in a dispute, which is the example Locke uses of appealing to heaven."
+        }
+      ]
+    },
+    {
+      "part_key": "16",
+      "part_label": "Chapter XVI",
+      "level": "advanced",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "interpretation",
+          "text": "Locke separates what a conqueror may take from what he may not. Forfeited lives give a despotical power over the person (180, 182), but the estates of innocent wives and children, and the inheritance of the subdued's posterity, lie beyond his reach (183, 184). The claim that land won by war is worth little beside a perpetual inheritance rests on a comparison of values (184). Two tensions deserve testing. Promises extorted by force bind no one (186), yet the closing Hezekiah example turns on a king who had paid tribute and done homage (196), so the reader must ask whether prior submission counts as consent. The refusal to let grants be revoked (194) appeals to property as a binding contract, while the chapter elsewhere insists that consent must be free.",
+          "refs": [
+            "180",
+            "182",
+            "183",
+            "184",
+            "186",
+            "194",
+            "196"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "187",
+          "text": "the government of a conqueror, imposed by force on the subdued, against whom he had no right of war, or who joined not in the war against him, where he had right, has no obligation upon them."
+        },
+        {
+          "kind": "background",
+          "text": "Hezekiah was a king of Judah, and Assyria was the empire whose kings ruled him by force, as described in 2 Kings 18 of the Hebrew Bible."
+        },
+        {
+          "kind": "interpretation",
+          "text": "The chapter's two examples of slave revolt and Biblical rebellion are used to show that shaking off a power set by force is not an offence before God (196). Compare this with the double right of freedom and inheritance (190 to 192), which makes the descendants of the subdued hold a claim that outlasts the conquest itself.",
+          "refs": [
+            "190",
+            "191",
+            "192",
+            "196"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "17",
+      "part_label": "Chapter XVII",
+      "level": "beginner",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "quote",
+          "ref": "197",
+          "text": "usurpation is a kind of domestic conquest"
+        },
+        {
+          "kind": "interpretation",
+          "text": "This part is about rulers who take power they have no right to hold. Locke compares usurpation to conquest from outside, but it happens inside the community. Watch the distinction he draws: a usurper may change who rules while keeping the old form of government, and then only the persons have changed. If the usurper goes beyond what lawful rulers could do, Locke calls that tyranny. The second section says the rules for choosing rulers matter as much as the form of government, and that a usurper gains no right to obedience by simply holding power.",
+          "refs": [
+            "197",
+            "198"
+          ]
+        },
+        {
+          "kind": "background",
+          "text": "Locke wrote this work after the 1688 Glorious Revolution in England, which removed King James II from the throne."
+        }
+      ]
+    },
+    {
+      "part_key": "17",
+      "part_label": "Chapter XVII",
+      "level": "intermediate",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "quote",
+          "ref": "198",
+          "text": "Whoever gets into the exercise of any part of the power, by other ways than what the laws of the community have prescribed, hath no right to be obeyed"
+        },
+        {
+          "kind": "interpretation",
+          "text": "The part makes two moves. The first sets usurpation against conquest: a usurper takes what another has a right to, so usurpation alters only the persons in power, not the forms and rules, unless the usurper exceeds his lawful powers, which Locke calls tyranny added to usurpation. The second move treats the designation of rulers as part of the government's original establishment from the people, using the image of anarchy: a monarchy with no method of choosing the monarch is hardly better than no government. Watch the key terms of designation, consent, and the laws of the community. The part ends by saying a usurper's title cannot arise until the people are free to consent and actually do consent.",
+          "refs": [
+            "197",
+            "198"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "17",
+      "part_label": "Chapter XVII",
+      "level": "advanced",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "quote",
+          "ref": "198",
+          "text": "Nor can such an usurper, or any deriving from him, ever have a title"
+        },
+        {
+          "kind": "interpretation",
+          "text": "The passage sets up a tension. The first section says usurpation changes only persons, leaving forms and rules intact, which suggests continuity of form matters. The second section then denies a usurper obedience even where the form is still preserved, because legitimacy depends on the persons the laws designate and the people have consented to. The form alone is therefore not enough. The qualifier so far as it is usurpation in the first section limits the claim, and the second section's stress on the laws of the community narrows it further. The anarchy sentence appears twice in the second section, nearly verbatim, with to know or design added in the second instance; the repetition may be worth comparing against the first. The final sentence extends the defect to anyone deriving from the usurper, and makes any title depend on a later, actual consent by free people rather than on continued possession.",
+          "refs": [
+            "197",
+            "198"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "18",
+      "part_label": "Chapter XVIII",
+      "level": "beginner",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "John Locke was an English philosopher (1632–1704). The Second Treatise of Government was published in 1689, and this chapter is its discussion of tyranny."
+        },
+        {
+          "kind": "quote",
+          "ref": "199",
+          "text": "the exercise of power beyond right, which no body can have a right to"
+        },
+        {
+          "kind": "interpretation",
+          "text": "Locke defines tyranny by its purpose: a ruler uses power for his own gain rather than the people's good, and his will replaces the law. He adds that this is not only a problem for kings. Watch for the test he keeps returning to: whether the ruler stays within the law.",
+          "refs": [
+            "199",
+            "200",
+            "201"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "204",
+          "text": "force is to be opposed to nothing, but to unjust and unlawful force"
+        },
+        {
+          "kind": "interpretation",
+          "text": "Locke then asks whether such rulers may be resisted, and he answers that force may be opposed only by unjust force. Notice that he treats an official who goes past the law as an ordinary private person.",
+          "refs": [
+            "202",
+            "204"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "18",
+      "part_label": "Chapter XVIII",
+      "level": "intermediate",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "King James I ruled England and Scotland from 1603 to 1625. The two speeches Locke quotes were given to Parliament."
+        },
+        {
+          "kind": "quote",
+          "ref": "200",
+          "text": "a point wherein a lawful king doth directly differ from a tyrant"
+        },
+        {
+          "kind": "interpretation",
+          "text": "The chapter moves in stages: it defines tyranny by purpose, rejects the claim that resistance always means anarchy, and then sorts resistance into cases. Two key terms carry the argument, right and authority. Locke's central move is that a magistrate who exceeds the power the law gives him has no authority, so his act is that of a private man (202). He uses James's own speeches (200) as evidence that rulers accept the same limits. Then sections 205 to 210 take up resistance in turn: the sacred person of the prince, the king's writ, the availability of appeal to law, and the response of the wider people.",
+          "refs": [
+            "199",
+            "200",
+            "202",
+            "205",
+            "206",
+            "207",
+            "208",
+            "209",
+            "210"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "202",
+          "text": "Where-ever law ends, tyranny begins"
+        },
+        {
+          "kind": "interpretation",
+          "text": "Locke's phrase links the end of law to the start of tyranny. Track how he uses it: in each case the question is whether the act breaks the law to another's harm, not who performed it.",
+          "refs": [
+            "202"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "18",
+      "part_label": "Chapter XVIII",
+      "level": "advanced",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "quote",
+          "ref": "207",
+          "text": "it is such force alone, that puts him that uses it into a state of war, and makes it lawful to resist him"
+        },
+        {
+          "kind": "interpretation",
+          "text": "The chapter has a tension to watch. In 205 and 206 the prince's person is shielded, and the king's commission still cannot authorize unlawful acts, because authority comes from law and not from the commission. Yet 207 makes the decisive test whether a legal appeal remains open, which means resistance is licensed wherever the law's remedy fails, not wherever a ruler has merely erred. Sections 208 and 209 shift from individuals to the body of the people, asking when resistance becomes a collective matter. Section 210 then turns to persuasion, where the question is what the public can reasonably infer from a pattern. The ship's captain analogy there judges a course rather than a single act. A reader should ask whether authority can be separated from right when the ruler also makes the laws, and whether the appeal-to-law test can hold once the law itself is what is being bent.",
+          "refs": [
+            "205",
+            "206",
+            "207",
+            "208",
+            "209",
+            "210"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "19",
+      "part_label": "Chapter XIX",
+      "level": "beginner",
+      "flags": [
+        "too_long"
+      ],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "interpretation",
+          "text": "Locke starts by separating two things that are easy to mix up: the society, which is the union of people into one body, and the government, which is the way that body is run. He says a society can be broken by outside conquest, and then its government cannot survive. Watch for how he then turns to problems that begin inside the commonwealth.",
+          "refs": [
+            "211"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "212",
+          "text": "when the legislative is broken, or dissolved, dissolution and death follows"
+        },
+        {
+          "kind": "interpretation",
+          "text": "Here Locke calls the legislative the 'soul' that gives a commonwealth its unity. Once it is changed, the rest of the body loses its shape. Notice how he then sets up a thought experiment with three parts of a legislature and asks where the blame should fall. Read his list of ways a government can be dissolved from within as a set of cases to compare, not as a list of facts about any one country.",
+          "refs": [
+            "212",
+            "213"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "19",
+      "part_label": "Chapter XIX",
+      "level": "intermediate",
+      "flags": [
+        "too_long"
+      ],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "interpretation",
+          "text": "The chapter makes three moves. It first separates the dissolution of the society from the dissolution of the government (211). It then lists ways a government dissolves from within by altering its legislative, through usurped law-making, obstruction, rigged elections, or handing the people to a foreign power (212-218). Finally it treats a government that acts against its trust, a term that organizes the rest of the chapter (221-222). Watch how the author ties the trust to the people's right to set up a new legislative.",
+          "refs": [
+            "211",
+            "212",
+            "214",
+            "215",
+            "216",
+            "217",
+            "218",
+            "221",
+            "222"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "222",
+          "text": "they put themselves into a state of war with the people"
+        },
+        {
+          "kind": "interpretation",
+          "text": "This line joins breach of trust to the idea of a state of war, which the chapter then applies to rebellion. The later sections use the same concept to argue that those who use force against the law are rebels (226-227). Notice how the argument about resistance is built on this concept rather than on any direct appeal to rights.",
+          "refs": [
+            "222",
+            "226",
+            "227"
+          ]
+        },
+        {
+          "kind": "background",
+          "text": "Barclay was a 17th-century royalist writer who defended the authority of kings against those who argued that subjects could resist them."
+        },
+        {
+          "kind": "interpretation",
+          "text": "From 232 on, Locke quotes Barclay at length and reads his own concessions against him. Pay attention to the two cases the passage uses to show when a king loses his authority (237-238), and to the question of who judges whether a trustee has failed (240-242).",
+          "refs": [
+            "232",
+            "237",
+            "238",
+            "240",
+            "241",
+            "242"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "19",
+      "part_label": "Chapter XIX",
+      "level": "advanced",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "interpretation",
+          "text": "The chapter has an unresolved tension between two principles. Locke insists the legislative is the 'soul' of the commonwealth and that its constitution is the act of society, which seems to make it durable (212, 243). Yet he also gives the people a right to erect a new legislative whenever trust is broken (222, 243). Watch whether the forfeiture of trust is a fact about the government or a judgment made by the people, and how the chapter moves between those two readings.",
+          "refs": [
+            "212",
+            "222",
+            "243"
+          ]
+        },
+        {
+          "kind": "interpretation",
+          "text": "The Barclay section (232-239) works partly as a dialectical trap. Locke grants Barclay's concession that resistance is sometimes lawful, then argues that the two cases of forfeiture Barclay allows (his 'ipso facto' loss of kingship) apply more widely to any loss of the public good (237-239). Notice the change from the king's 'authority' to the king's 'trust', which lets the argument cover any ruler who abandons the end of government.",
+          "refs": [
+            "232",
+            "237",
+            "238",
+            "239"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "241",
+          "text": "But every man is judge for himself, as in all other cases"
+        },
+        {
+          "kind": "interpretation",
+          "text": "The reply to the question 'who shall be judge?' is carefully hedged. Locke first says the people are judge (240), then says God is the only final judge (241), and then recommends the body of the people as umpire in cases where the law is silent (242). Consider whether the appeal to heaven limits the people's judgment or simply names the only remaining recourse once a state of war exists.",
+          "refs": [
+            "240",
+            "241",
+            "242"
+          ]
+        },
+        {
+          "kind": "background",
+          "text": "The Glorious Revolution of 1688 removed James II from the English throne and brought William and Mary to power. Locke's chapter is often read in relation to that event, though the passages do not name it."
+        }
+      ]
+    }
+  ]
+}

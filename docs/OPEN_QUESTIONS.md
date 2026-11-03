@@ -16,7 +16,7 @@ Unresolved questions that affect the design. When one is answered, record the an
 - **Q8 — Reviewers beyond the founder.** Needed only if automation (D-016) stalls or volume grows.
 - **Q9 — Understand topics.** Which 3–5 standing questions? Ideally at least one per starting point.
 - **Q10 — Weekly email.** Include an optional weekly digest at all, or no outbound messages in v1?
-- **Q11 — Level model.** One level per domain, or per work?
+- **Q11 — Level model.** One level per domain, or per work? Summaries exist at all three levels (D-038), so this only decides which one a reader sees by default.
 - **Q12 — Socratic pilot.** Which one or two threads should pilot Socratic mode?
 - **Q16 — Course-aware onboarding.** Ask "What are you studying this semester?" to seed interests? Useful for students, but risks pulling the product toward a study aid (see D-017).
 - **Q17 — Payment model shape.** Subscription, freemium, student pricing — decide after the beta, using per-user AI cost data (D-018). Note that native app stores take a 15–30% cut of in-app payments.

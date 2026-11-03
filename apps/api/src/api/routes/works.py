@@ -1,18 +1,21 @@
-"""Reading endpoints: the library of works, a work's parts, and one part's passages.
+"""Reading endpoints: the library of works, a work's parts, one part's passages, and a
+reviewed orientation to read before a part (D-038).
 
 A reader moves through a work one part (book or chapter) at a time, with explicit previous and
 next links rather than an endless scroll. Long parts are paged with offset/limit.
 """
 
-from typing import Annotated
+from datetime import date
+from typing import Annotated, Literal
 
 from fastapi import APIRouter, Depends, HTTPException, Query
 from pydantic import BaseModel
 from sqlalchemy import func, select
 from sqlalchemy.orm import Session
 
+from api.companion.answer import Block
 from api.config import Settings
-from api.db.models import Node, Passage, Work
+from api.db.models import LevelledSummary, Node, Passage, Work
 from api.deps import app_settings, db_session
 from api.texts.spelling import spelling_list
 
@@ -83,6 +86,21 @@ class PartPage(BaseModel):
     previous_part: PartLink | None
     next_part: PartLink | None
     modern_spelling_available: bool
+
+
+Level = Literal["beginner", "intermediate", "advanced"]
+
+
+class PartSummaryOut(BaseModel):
+    """An orientation to read before the part: quotes, interpretation and labelled background."""
+
+    work_id: str
+    part: PartLink
+    level: Level
+    blocks: list[Block]
+    levels_available: list[Level]
+    model: str
+    generated_on: date
 
 
 SessionDep = Annotated[Session, Depends(db_session)]
@@ -214,4 +232,35 @@ def part_page(
         previous_part=link(index - 1),
         next_part=link(index + 1),
         modern_spelling_available=spelling is not None,
+    )
+
+
+@router.get("/{work_id}/parts/{part_key}/summary", response_model=PartSummaryOut)
+def part_summary(
+    work_id: str, part_key: str, session: SessionDep, level: Level = "beginner"
+) -> PartSummaryOut:
+    get_work(session, work_id)
+    part = next((p for p in parts_of(session, work_id) if p.key == part_key), None)
+    if part is None:
+        raise HTTPException(status_code=404, detail=f"No part {part_key!r} in {work_id!r}")
+    rows = {
+        row.level: row
+        for row in session.scalars(
+            select(LevelledSummary).where(
+                LevelledSummary.work_id == work_id, LevelledSummary.part_key == db_key(part_key)
+            )
+        )
+    }
+    if level not in rows:
+        # Not generated yet, still in review, or held back by its checks.
+        raise HTTPException(status_code=404, detail="No reviewed summary for this part yet")
+    row = rows[level]
+    return PartSummaryOut(
+        work_id=work_id,
+        part=PartLink(key=part.key, label=part.label),
+        level=level,
+        blocks=row.blocks,
+        levels_available=[lvl for lvl in ("beginner", "intermediate", "advanced") if lvl in rows],
+        model=row.model,
+        generated_on=row.generated_on,
     )
