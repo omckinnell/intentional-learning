@@ -40,6 +40,14 @@ RIGHTS = ("public_domain", "open_access", "link_only")
 SOURCE_CATEGORIES = ("primary", "secondary", "research", "journalism", "commentary")
 LEVELS = ("beginner", "intermediate", "advanced")
 COMMONPLACE_KINDS = ("passage", "idea", "question", "note")
+# What an AI request was for, so cost can be read per feature (D-018, D-030).
+AI_FEATURES = (
+    "companion",  # reader: summaries, explanations, questions about a passage
+    "connections",  # connect two ideas, bridges
+    "guide",  # the guide panel: suggestions, session plans
+    "connection_judge",  # offline: reviewing proposed connections
+    "ingest",  # offline: tagging and extraction during ingestion
+)
 
 
 def sql_in(column: str, values: tuple[str, ...]) -> str:

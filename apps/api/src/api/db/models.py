@@ -8,6 +8,7 @@ Two layers (D-003):
 
 import uuid
 from datetime import datetime
+from decimal import Decimal
 
 from sqlalchemy import (
     BigInteger,
@@ -19,6 +20,7 @@ from sqlalchemy import (
     Identity,
     Index,
     Integer,
+    Numeric,
     Text,
     UniqueConstraint,
     func,
@@ -29,6 +31,7 @@ from sqlalchemy.orm import Mapped, mapped_column, relationship
 
 from api.db.base import Base
 from api.db.vocab import (
+    AI_FEATURES,
     COMMONPLACE_KINDS,
     CONFIDENCE,
     EDGE_STATUSES,
@@ -295,4 +298,42 @@ class CommonplaceEntry(Base):
             "OR edge_id IS NOT NULL",
             name="has_content",
         ),
+    )
+
+
+# --- Operations -------------------------------------------------------------------------
+
+
+class AiUsage(Base):
+    """One AI request: tokens and cost, by feature and reader (D-018, D-030).
+
+    Logged so pricing can be decided from real numbers. Deleting a reader keeps the row (for
+    totals) but drops the link to them.
+    """
+
+    __tablename__ = "ai_usage"
+
+    id: Mapped[int] = mapped_column(BigInteger, Identity(), primary_key=True)
+    created_at: Mapped[datetime] = created_at_column()
+    user_id: Mapped[uuid.UUID | None] = mapped_column(ForeignKey("users.id", ondelete="SET NULL"))
+    feature: Mapped[str] = mapped_column(Text)
+    model: Mapped[str] = mapped_column(Text)
+    input_tokens: Mapped[int] = mapped_column(Integer, server_default="0")  # uncached input
+    output_tokens: Mapped[int] = mapped_column(Integer, server_default="0")
+    cache_write_5m_tokens: Mapped[int] = mapped_column(Integer, server_default="0")
+    cache_write_1h_tokens: Mapped[int] = mapped_column(Integer, server_default="0")
+    cache_read_tokens: Mapped[int] = mapped_column(Integer, server_default="0")
+    cost_usd: Mapped[Decimal] = mapped_column(Numeric(12, 6))
+    latency_ms: Mapped[int | None] = mapped_column(Integer)
+    request_id: Mapped[str | None] = mapped_column(Text)  # the API's request id, for support
+
+    __table_args__ = (
+        CheckConstraint(sql_in("feature", AI_FEATURES), name="feature"),
+        CheckConstraint(
+            "input_tokens >= 0 AND output_tokens >= 0 AND cache_write_5m_tokens >= 0 "
+            "AND cache_write_1h_tokens >= 0 AND cache_read_tokens >= 0 AND cost_usd >= 0",
+            name="non_negative",
+        ),
+        Index("ix_ai_usage_user_created", "user_id", "created_at"),
+        Index("ix_ai_usage_feature_created", "feature", "created_at"),
     )
