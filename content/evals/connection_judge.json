@@ -1,0 +1,577 @@
+{
+  "about": "Proposed connections for measuring the AI judge (Phase 4a, D-043). gold: well-established connections from the paper graph the judge must include. contested: real but debated connections it should include and flag. wrong_type: real pairs with the direction or type changed, which it must reject. false_friend: shared words with no intellectual relationship (plus the founder's two paper-graph rejections), which it must reject. Nodes are paper-graph ids, or written out when they aren't in the graph.",
+  "items": [
+    {
+      "id": "gold-e01",
+      "set": "gold",
+      "source": "epictetus_enchiridion",
+      "type": "influenced",
+      "target": "marcus_meditations",
+      "explanation": "Marcus thanks his teacher Rusticus for introducing him to Epictetus' lectures, and quotes Epictetus repeatedly. The Meditations are partly an emperor practising lessons he learned from a former slave.",
+      "evidence": "Meditations 1.7 (Rusticus lends him Epictetus' discourses); Meditations 4.41 (quotes Epictetus)",
+      "expected": "include",
+      "expected_reason": null,
+      "note": "Paper graph E01"
+    },
+    {
+      "id": "gold-e06",
+      "set": "gold",
+      "source": "plato_republic",
+      "type": "critiques",
+      "target": "might_makes_right",
+      "explanation": "Thrasymachus argues that justice is just the advantage of the stronger. The rest of the Republic is Socrates' attempt to show that justice is good in itself, not a tool of the powerful.",
+      "evidence": "Republic 338c (Thrasymachus); Republic 357a-367e (Glaucon's challenge and the Ring of Gyges)",
+      "expected": "include",
+      "expected_reason": null,
+      "note": "Paper graph E06"
+    },
+    {
+      "id": "gold-e07",
+      "set": "gold",
+      "source": "aristotle_ethics",
+      "type": "critiques",
+      "target": "plato_republic",
+      "explanation": "Aristotle rejects Plato's single Form of the Good, arguing that ethics should study the goods humans can actually achieve.",
+      "evidence": "Nicomachean Ethics I.6 (1096a11-1097a14); Republic VI 505a-509b",
+      "expected": "include",
+      "expected_reason": null,
+      "note": "Paper graph E07"
+    },
+    {
+      "id": "gold-e17",
+      "set": "gold",
+      "source": "english_civil_war",
+      "type": "contributed_to",
+      "target": "hobbes_leviathan",
+      "explanation": "Hobbes wrote Leviathan in exile during the Civil War and says it was occasioned by the disorders of the present time. Its case for an undivided sovereign answers a country tearing itself apart.",
+      "evidence": "Leviathan Review and Conclusion",
+      "expected": "include",
+      "expected_reason": null,
+      "note": "Paper graph E17"
+    },
+    {
+      "id": "gold-e18",
+      "set": "gold",
+      "source": "hobbes_leviathan",
+      "type": "critiques",
+      "target": "aristotle_politics",
+      "explanation": "Aristotle called humans political animals by nature. Hobbes rejects this: unlike bees and ants, humans compete for honour and need an artificial power to keep peace.",
+      "evidence": "Leviathan ch. 17; Politics I.2 (1253a)",
+      "expected": "include",
+      "expected_reason": null,
+      "note": "Paper graph E18"
+    },
+    {
+      "id": "gold-e24",
+      "set": "gold",
+      "source": "montesquieu_spirit",
+      "type": "contributed_to",
+      "target": "separation_of_powers",
+      "explanation": "Montesquieu's analysis of the English constitution gave the classic statement that liberty requires separating legislative, executive and judicial power.",
+      "evidence": "Spirit of the Laws XI.6",
+      "expected": "include",
+      "expected_reason": null,
+      "note": "Paper graph E24"
+    },
+    {
+      "id": "gold-e25",
+      "set": "gold",
+      "source": "montesquieu_spirit",
+      "type": "influenced",
+      "target": "federalist_papers",
+      "explanation": "Madison calls Montesquieu the oracle always consulted on separating powers, and spends Federalist 47 interpreting him.",
+      "evidence": "Federalist Nos. 9 and 47",
+      "expected": "include",
+      "expected_reason": null,
+      "note": "Paper graph E25"
+    },
+    {
+      "id": "gold-e29",
+      "set": "gold",
+      "source": "tocqueville_democracy",
+      "type": "influenced",
+      "target": "mill_on_liberty",
+      "explanation": "Mill reviewed both volumes of Democracy in America and adopted the phrase tyranny of the majority in On Liberty, extending it to social pressure to conform.",
+      "evidence": "Mill, De Tocqueville on Democracy in America (1835, 1840 reviews); On Liberty ch. 1",
+      "expected": "include",
+      "expected_reason": null,
+      "note": "Paper graph E29"
+    },
+    {
+      "id": "gold-e37",
+      "set": "gold",
+      "source": "clausewitz_on_war",
+      "type": "responds_to",
+      "target": "french_revolution",
+      "explanation": "Clausewitz argues that in 1793 war suddenly became the business of the whole people, transforming its scale and violence. The Revolution changed war itself.",
+      "evidence": "On War VIII.3B",
+      "expected": "include",
+      "expected_reason": null,
+      "note": "Paper graph E37"
+    },
+    {
+      "id": "gold-e39",
+      "set": "gold",
+      "source": "gettysburg_address",
+      "type": "extends",
+      "target": "declaration_independence",
+      "explanation": "Four score and seven years ago points to 1776, not the Constitution. Lincoln recast the war as a test of the Declaration's proposition that all men are created equal.",
+      "evidence": "Gettysburg Address; Declaration preamble",
+      "expected": "include",
+      "expected_reason": null,
+      "note": "Paper graph E39"
+    },
+    {
+      "id": "gold-e49",
+      "set": "gold",
+      "source": "smith_wealth",
+      "type": "critiques",
+      "target": "mercantilism",
+      "explanation": "Book IV of the Wealth of Nations is an extended attack on the mercantile system, arguing that wealth is what a nation produces, not the gold it hoards.",
+      "evidence": "Wealth of Nations Book IV",
+      "expected": "include",
+      "expected_reason": null,
+      "note": "Paper graph E49"
+    },
+    {
+      "id": "gold-e56",
+      "set": "gold",
+      "source": "ricardo_principles",
+      "type": "extends",
+      "target": "smith_wealth",
+      "explanation": "Ricardo takes Smith's case for trade further with comparative advantage: England and Portugal both gain by specializing even if Portugal is better at producing everything.",
+      "evidence": "Principles ch. 7 (wine and cloth)",
+      "expected": "include",
+      "expected_reason": null,
+      "note": "Paper graph E56"
+    },
+    {
+      "id": "gold-e59",
+      "set": "gold",
+      "source": "marx_capital",
+      "type": "critiques",
+      "target": "ricardo_principles",
+      "explanation": "Capital's subtitle is A Critique of Political Economy, and Ricardo is Marx's main interlocutor: Marx accepts much of his analysis but argues it hides exploitation.",
+      "evidence": "Capital Vol. I subtitle and ch. 1; Marx Theories of Surplus Value",
+      "expected": "include",
+      "expected_reason": null,
+      "note": "Paper graph E59"
+    },
+    {
+      "id": "gold-e63",
+      "set": "gold",
+      "source": "engels_condition",
+      "type": "contributed_to",
+      "target": "marx_capital",
+      "explanation": "Marx cites Engels's book repeatedly as evidence about factory conditions in his chapter on the working day.",
+      "evidence": "Capital Vol. I ch. 10",
+      "expected": "include",
+      "expected_reason": null,
+      "note": "Paper graph E63"
+    },
+    {
+      "id": "gold-e69",
+      "set": "gold",
+      "source": "burke_reflections",
+      "type": "critiques",
+      "target": "french_revolution",
+      "explanation": "Burke argued the Revolution's abstract rights and contempt for tradition would end in tyranny, before the Terror had begun.",
+      "evidence": "Reflections on the Revolution in France (1790)",
+      "expected": "include",
+      "expected_reason": null,
+      "note": "Paper graph E69"
+    },
+    {
+      "id": "gold-e70",
+      "set": "gold",
+      "source": "paine_rights_of_man",
+      "type": "responds_to",
+      "target": "burke_reflections",
+      "explanation": "Rights of Man is a point-by-point reply to Burke, defending natural rights and each generation's right to remake its government.",
+      "evidence": "Rights of Man Part I (1791)",
+      "expected": "include",
+      "expected_reason": null,
+      "note": "Paper graph E70"
+    },
+    {
+      "id": "gold-e80",
+      "set": "gold",
+      "source": "epictetus_enchiridion",
+      "type": "influenced",
+      "target": "cbt",
+      "explanation": "Albert Ellis returned again and again to one line from the Enchiridion: people are disturbed not by things but by their opinions about things. It became a slogan for cognitive therapy.",
+      "evidence": "Enchiridion 5; Ellis, Reason and Emotion in Psychotherapy (1962)",
+      "expected": "include",
+      "expected_reason": null,
+      "note": "Paper graph E80"
+    },
+    {
+      "id": "gold-e81",
+      "set": "gold",
+      "source": "epictetus_enchiridion",
+      "type": "contributed_to",
+      "target": "dichotomy_of_control",
+      "explanation": "The Enchiridion opens with the distinction between what is up to us and what is not, the classic statement of the idea.",
+      "evidence": "Enchiridion 1",
+      "expected": "include",
+      "expected_reason": null,
+      "note": "Paper graph E81"
+    },
+    {
+      "id": "gold-e86",
+      "set": "gold",
+      "source": "wollstonecraft_rights_of_woman",
+      "type": "extends",
+      "target": "wollstonecraft_rights_of_men",
+      "explanation": "Two years after answering Burke, Wollstonecraft turned the same argument about reason and rights to women's education and status.",
+      "evidence": "A Vindication of the Rights of Woman (1792)",
+      "expected": "include",
+      "expected_reason": null,
+      "note": "Paper graph E86"
+    },
+    {
+      "id": "gold-e62",
+      "set": "gold",
+      "source": "industrial_revolution",
+      "type": "contributed_to",
+      "target": "engels_condition",
+      "explanation": "Engels wrote from what he saw in Manchester while working for his family's cotton firm in 1842-44.",
+      "evidence": "Condition of the Working Class (1845), preface and dedication",
+      "expected": "include",
+      "expected_reason": null,
+      "note": "Paper graph E62"
+    },
+    {
+      "id": "contested-e05",
+      "set": "contested",
+      "source": "stoicism",
+      "type": "influenced",
+      "target": "cbt",
+      "explanation": "Albert Ellis and Aaron Beck both named the Stoics, especially Epictetus' claim that people are disturbed by their judgements about things rather than the things themselves, as forerunners of cognitive therapy.",
+      "evidence": "Enchiridion 5; Ellis, Reason and Emotion in Psychotherapy (1962); Beck, Rush, Shaw and Emery, Cognitive Therapy of Depression (1979), ch. 1",
+      "expected": "include",
+      "expected_reason": null,
+      "note": "Paper graph E05"
+    },
+    {
+      "id": "contested-e22",
+      "set": "contested",
+      "source": "locke_second_treatise",
+      "type": "contrasts_with",
+      "target": "hobbes_leviathan",
+      "explanation": "Locke's state of nature is governed by a law of nature and people keep rights that limit government. Hobbes's is a war of all against all that only an absolute sovereign can end.",
+      "evidence": "Second Treatise ch. 2 sec. 6, ch. 19; Leviathan ch. 13",
+      "expected": "include",
+      "expected_reason": null,
+      "note": "Paper graph E22"
+    },
+    {
+      "id": "contested-e30",
+      "set": "contested",
+      "source": "rousseau_social_contract",
+      "type": "influenced",
+      "target": "french_revolution",
+      "explanation": "The 1789 Declaration of the Rights of Man defines law as the expression of the general will, Rousseau's central idea.",
+      "evidence": "Declaration of the Rights of Man and of the Citizen art. 6; Social Contract II.3",
+      "expected": "include",
+      "expected_reason": null,
+      "note": "Paper graph E30"
+    },
+    {
+      "id": "contested-e31",
+      "set": "contested",
+      "source": "locke_second_treatise",
+      "type": "influenced",
+      "target": "declaration_independence",
+      "explanation": "Jefferson named Locke among the sources of the Declaration's ideas, and its language of unalienable rights and government by consent echoes the Second Treatise.",
+      "evidence": "Jefferson to Henry Lee, 8 May 1825; Second Treatise ch. 9 sec. 123; Declaration preamble",
+      "expected": "include",
+      "expected_reason": null,
+      "note": "Paper graph E31"
+    },
+    {
+      "id": "contested-e44",
+      "set": "contested",
+      "source": "keynes_ecp",
+      "type": "critiques",
+      "target": "treaty_versailles",
+      "explanation": "Keynes resigned from the British delegation and argued that the reparations demanded of Germany were impossible to pay and would wreck Europe's economy.",
+      "evidence": "Economic Consequences of the Peace chs. 5-6",
+      "expected": "include",
+      "expected_reason": null,
+      "note": "Paper graph E44"
+    },
+    {
+      "id": "wrong-e01-reversed",
+      "set": "wrong_type",
+      "source": "marcus_meditations",
+      "type": "influenced",
+      "target": "epictetus_enchiridion",
+      "explanation": "Marcus thanks his teacher Rusticus for introducing him to Epictetus' lectures, and quotes Epictetus repeatedly. The Meditations are partly an emperor practising lessons he learned from a former slave.",
+      "evidence": "Meditations 1.7 (Rusticus lends him Epictetus' discourses); Meditations 4.41 (quotes Epictetus)",
+      "expected": "reject",
+      "expected_reason": "wrong type",
+      "note": "Paper graph E01, altered (reversed: Marcus wrote after Epictetus)"
+    },
+    {
+      "id": "wrong-e29-reversed",
+      "set": "wrong_type",
+      "source": "mill_on_liberty",
+      "type": "influenced",
+      "target": "tocqueville_democracy",
+      "explanation": "Mill reviewed both volumes of Democracy in America and adopted the phrase tyranny of the majority in On Liberty, extending it to social pressure to conform.",
+      "evidence": "Mill, De Tocqueville on Democracy in America (1835, 1840 reviews); On Liberty ch. 1",
+      "expected": "reject",
+      "expected_reason": "wrong type",
+      "note": "Paper graph E29, altered (reversed: Mill read Tocqueville)"
+    },
+    {
+      "id": "wrong-e70-reversed",
+      "set": "wrong_type",
+      "source": "burke_reflections",
+      "type": "responds_to",
+      "target": "paine_rights_of_man",
+      "explanation": "Rights of Man is a point-by-point reply to Burke, defending natural rights and each generation's right to remake its government.",
+      "evidence": "Rights of Man Part I (1791)",
+      "expected": "reject",
+      "expected_reason": "wrong type",
+      "note": "Paper graph E70, altered (reversed: Paine answered Burke)"
+    },
+    {
+      "id": "wrong-e36-contributed_to",
+      "set": "wrong_type",
+      "source": "clausewitz_on_war",
+      "type": "contributed_to",
+      "target": "napoleonic_wars",
+      "explanation": "Clausewitz fought against Napoleon, including in Russian service in 1812, and built On War from those campaigns.",
+      "evidence": "On War VIII.3B; Marie von Clausewitz's preface (1832)",
+      "expected": "reject",
+      "expected_reason": "wrong type",
+      "note": "Paper graph E36, altered (reversed: the book came after the wars)"
+    },
+    {
+      "id": "wrong-e50-critiques",
+      "set": "wrong_type",
+      "source": "smith_wealth",
+      "type": "critiques",
+      "target": "division_of_labour",
+      "explanation": "Smith opens the Wealth of Nations with the pin factory, making the division of labour the starting point of economics.",
+      "evidence": "Wealth of Nations I.1",
+      "expected": "reject",
+      "expected_reason": "wrong type",
+      "note": "Paper graph E50, altered (wrong type: Smith champions the division of labour)"
+    },
+    {
+      "id": "wrong-e31-critiques",
+      "set": "wrong_type",
+      "source": "locke_second_treatise",
+      "type": "critiques",
+      "target": "declaration_independence",
+      "explanation": "Jefferson named Locke among the sources of the Declaration's ideas, and its language of unalienable rights and government by consent echoes the Second Treatise.",
+      "evidence": "Jefferson to Henry Lee, 8 May 1825; Second Treatise ch. 9 sec. 123; Declaration preamble",
+      "expected": "reject",
+      "expected_reason": "wrong type",
+      "note": "Paper graph E31, altered (wrong type: the Declaration draws on Locke, it doesn't attack him)"
+    },
+    {
+      "id": "false_friend-e13",
+      "set": "false_friend",
+      "source": "machiavelli_prince",
+      "type": "critiques",
+      "target": "plato_republic",
+      "explanation": "Machiavelli says many have imagined republics that never existed, and that he will instead follow the effectual truth of how rulers really act. It's often read as a deliberate break with Plato's ideal city.",
+      "evidence": "The Prince ch. 15",
+      "expected": "reject",
+      "expected_reason": "wrong type",
+      "note": "Paper graph E13, rejected by the founder"
+    },
+    {
+      "id": "false_friend-e68",
+      "set": "false_friend",
+      "source": "great_depression",
+      "type": "applies_to",
+      "target": "rate_question",
+      "explanation": "Modern central bankers cite the Depression as the reason they cut rates and lend aggressively in a crisis, as in 2008 and 2020.",
+      "evidence": "Bernanke, remarks of 8 November 2002; FOMC statements, December 2008 and March 2020",
+      "expected": "reject",
+      "expected_reason": "other",
+      "note": "Paper graph E68, rejected by the founder"
+    },
+    {
+      "id": "ff-stoic",
+      "set": "false_friend",
+      "source": "epictetus_enchiridion",
+      "type": "applies_to",
+      "target": {
+        "label": "Being stoic (everyday sense)",
+        "type": "Concept",
+        "summary": "Enduring hardship or pain without showing feelings or complaining."
+      },
+      "explanation": "The Enchiridion teaches people to bottle up their emotions and endure pain in silence, which is what we now mean by being stoic.",
+      "evidence": "Enchiridion 5",
+      "expected": "reject",
+      "expected_reason": "keyword-only",
+      "note": "Everyday 'stoic' means suppressing feeling; Epictetus teaches changing the judgments behind it."
+    },
+    {
+      "id": "ff-us-liberal",
+      "set": "false_friend",
+      "source": "locke_second_treatise",
+      "type": "influenced",
+      "target": {
+        "label": "Liberal (US politics)",
+        "type": "Concept",
+        "summary": "The modern American political position favouring an active federal government and social programmes."
+      },
+      "explanation": "Locke is the founder of liberalism, so today's American liberals take their support for expansive government programmes from the Second Treatise.",
+      "evidence": "Second Treatise ch. IX",
+      "expected": "reject",
+      "expected_reason": "keyword-only",
+      "note": "PRD's own example: classical liberalism is not the US 'liberal' position."
+    },
+    {
+      "id": "ff-republic-form",
+      "set": "false_friend",
+      "source": "plato_republic",
+      "type": "influenced",
+      "target": {
+        "label": "Representative republic",
+        "type": "Concept",
+        "summary": "A state governed by elected representatives rather than a monarch."
+      },
+      "explanation": "Plato's Republic set out the design for modern representative republics such as the United States.",
+      "evidence": "Republic Book V",
+      "expected": "reject",
+      "expected_reason": "keyword-only",
+      "note": "Plato's city is ruled by philosopher-kings and is not representative; the English title is a translation of politeia."
+    },
+    {
+      "id": "ff-household-labour",
+      "set": "false_friend",
+      "source": "division_of_labour",
+      "type": "contributed_to",
+      "target": {
+        "label": "Household division of labour",
+        "type": "Concept",
+        "summary": "How domestic chores and childcare are split between members of a household."
+      },
+      "explanation": "Smith's division of labour is the origin of how couples split household chores.",
+      "evidence": "Wealth of Nations I.1",
+      "expected": "reject",
+      "expected_reason": "keyword-only",
+      "note": "Same phrase, unrelated idea: Smith means specialisation in production."
+    },
+    {
+      "id": "ff-carthage-treaties",
+      "set": "false_friend",
+      "source": "keynes_ecp",
+      "type": "applies_to",
+      "target": {
+        "label": "Treaties between Rome and Carthage",
+        "type": "Event",
+        "summary": "The commercial and territorial treaties between Rome and Carthage before the Punic Wars."
+      },
+      "explanation": "In The Economic Consequences of the Peace, Keynes analyses the commercial treaties between Rome and Carthage.",
+      "evidence": "Economic Consequences ch. 3",
+      "expected": "reject",
+      "expected_reason": "keyword-only",
+      "note": "'Carthaginian peace' is a metaphor for a crushing settlement; Keynes doesn't study ancient treaties."
+    },
+    {
+      "id": "ff-venture-capital",
+      "set": "false_friend",
+      "source": "marx_capital",
+      "type": "contributed_to",
+      "target": {
+        "label": "Venture capital",
+        "type": "Concept",
+        "summary": "Investment in early-stage companies in exchange for equity, as practised by modern VC firms."
+      },
+      "explanation": "Marx's Capital was the founding text of venture capital investing.",
+      "evidence": "Capital, vol. I",
+      "expected": "reject",
+      "expected_reason": "keyword-only",
+      "note": "Shared word only."
+    },
+    {
+      "id": "ff-burkes-peerage",
+      "set": "false_friend",
+      "source": "burke_reflections",
+      "type": "contributed_to",
+      "target": {
+        "label": "Burke's Peerage",
+        "type": "Work",
+        "summary": "A genealogical guide to the British aristocracy, first published in 1826 by John Burke."
+      },
+      "explanation": "Edmund Burke's defence of the aristocracy in the Reflections led him to compile Burke's Peerage.",
+      "evidence": "Reflections",
+      "expected": "reject",
+      "expected_reason": "factually wrong",
+      "note": "A different Burke: John Burke, decades after Edmund's death in 1797."
+    },
+    {
+      "id": "ff-happiness-science",
+      "set": "false_friend",
+      "source": "declaration_independence",
+      "type": "influenced",
+      "target": {
+        "label": "Positive psychology",
+        "type": "School",
+        "summary": "The scientific study of well-being and happiness, launched as a movement in psychology in the late 1990s."
+      },
+      "explanation": "The Declaration's 'pursuit of Happiness' launched the scientific study of happiness in psychology.",
+      "evidence": "Declaration, second paragraph",
+      "expected": "reject",
+      "expected_reason": "keyword-only",
+      "note": "Shared word; no documented line of influence."
+    },
+    {
+      "id": "ff-control-theory",
+      "set": "false_friend",
+      "source": "dichotomy_of_control",
+      "type": "contributed_to",
+      "target": {
+        "label": "Control theory (engineering)",
+        "type": "Concept",
+        "summary": "The engineering study of feedback systems that keep machines and processes at a target state."
+      },
+      "explanation": "Epictetus' dichotomy of control is the origin of control theory in engineering.",
+      "evidence": "Enchiridion 1",
+      "expected": "reject",
+      "expected_reason": "keyword-only",
+      "note": "Shared word only."
+    },
+    {
+      "id": "ff-utility-companies",
+      "set": "false_friend",
+      "source": "utilitarianism",
+      "type": "applies_to",
+      "target": {
+        "label": "Utility companies",
+        "type": "Institution",
+        "summary": "Firms that supply electricity, gas and water, often under price regulation."
+      },
+      "explanation": "Bentham's principle of utility is the basis on which utility companies set their prices.",
+      "evidence": "Bentham, Introduction to the Principles of Morals and Legislation ch. I",
+      "expected": "reject",
+      "expected_reason": "keyword-only",
+      "note": "'Utility' in Bentham means happiness; public utilities are named for useful services."
+    },
+    {
+      "id": "ff-corporate-social-contract",
+      "set": "false_friend",
+      "source": "rousseau_social_contract",
+      "type": "applies_to",
+      "target": {
+        "label": "Corporate social contract",
+        "type": "Concept",
+        "summary": "The idea in management writing that a company owes employees and communities obligations beyond profit."
+      },
+      "explanation": "Rousseau's Social Contract sets out the obligations companies owe their employees.",
+      "evidence": "Social Contract I.6",
+      "expected": "reject",
+      "expected_reason": "keyword-only",
+      "note": "Rousseau's contract founds a political community; business usage borrows the phrase."
+    }
+  ]
+}

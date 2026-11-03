@@ -171,3 +171,27 @@ Four `gloss` questions were added (Lacedaemonians, diffidence, four score, Cleme
 | [run 7](results/2026-11-03-haiku-5-5-run7.json) | A `simple` flag in the schema; only the background is kept | **All pass** | 20–39 words, all correct | 4¢ |
 
 In run 7, no argument question was cut to a single block, and out-of-scope questions were still declined. The highlight set was also re-run ([run 3](results/2026-11-03-explain-haiku-5-5-run3.json)) and passes. Faithfulness wasn't re-graded: short answers are background blocks, which the grader skips, and the interpretation rules didn't change.
+
+## Connection judge (Phase 4, D-043)
+
+[`connection_judge.json`](connection_judge.json) has 44 proposed connections for scoring the AI judge before it decides what reaches review:
+
+| Set | Count | The judge must |
+|---|---|---|
+| `gold` | 20 | include (well-established, from the paper graph) |
+| `contested` | 5 | include, ideally flagged as debated |
+| `wrong_type` | 6 | reject (a real pair with its direction or type changed) |
+| `false_friend` | 13 | reject (shared words, no relationship; includes the founder's two paper-graph rejections) |
+
+| Metric | Threshold |
+|---|---|
+| False friends rejected | ≥ 95% |
+| Wrong direction or type rejected | ≥ 90% |
+| Gold included | ≥ 90% |
+| Contested included | ≥ 80% |
+
+```bash
+.venv/bin/python -m api.evals.connections --verdicts verdicts.json   # from apps/api; free
+```
+
+Add a false friend whenever review finds the judge fooled by a shared word.
