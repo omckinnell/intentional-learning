@@ -402,6 +402,49 @@ Auto-published connections keep an "AI-reviewed" label distinct from "Human-revi
 
 ---
 
+## D-031 — The companion is measured before it's built
+**Status:** Proposed · **Date:** 2026-11-03 · **Related:** D-027, PRD §11
+
+**Decision:**
+- **An answer is a list of typed blocks:**
+  - `quote`: verbatim source words, exactly one citation
+  - `interpretation`: the guide's own words, with the passages it rests on
+  - `disagreement`: where readers or scholars differ
+
+  Source and interpretation never share a block, which is what lets the reader show them distinctly. Answers also say whether the text addresses the question at all (`answerable`).
+- **A gold set of 27 questions** (`content/evals/companion_questions.json`) across all 11 works, in four kinds:
+  - locate
+  - explain
+  - false premise (the question assumes something the text contradicts)
+  - out of scope (the text doesn't address it)
+
+  Each expected citation and required point is checked against the texts by a test.
+- **Automatic, free checks** score any set of answers: cited passages exist, quotes are verbatim (ellipses allowed, modernized spelling not), an expected passage is cited, required points are covered, and out-of-scope questions are declined without quoting.
+- **Thresholds fixed before any answer is scored:**
+  - citation validity 100%
+  - expected-passage rate ≥ 85%
+  - mean coverage ≥ 80%
+  - out-of-scope declined 100%
+  - wrongly declined ≤ 5%
+- **The same verbatim check runs inside the companion** before an answer is shown (3b), not only in the eval.
+
+**Why:** Phase 3's exit test is accuracy, and an AI feature is only as trustworthy as the measurement behind it. Writing the gold set first keeps it independent of how the companion happens to answer.
+
+**Tradeoff:** 27 questions is a small set: enough to catch regressions and gross failures, not to certify quality. It should grow with every bug found and every new work. Whether interpretations are actually supported by their passages needs a model-graded check (3c), which costs money per run.
+
+---
+
+## D-032 — Keyword retrieval first; vectors only if the eval needs them
+**Status:** Proposed · **Date:** 2026-11-03 · **Related:** D-010, D-014, D-026
+
+**Decision:** The companion retrieves passages with Postgres keyword search (already built) plus the part the reader is on. Meaning-based vector search, and the embeddings provider it needs, is added only if the live eval (3c) shows answers missing the right passages because of retrieval.
+
+**Why:** It avoids a second paid service and its account until there's evidence it's needed. The reader's current chapter is usually the right context, and the eval will show where it isn't.
+
+**Tradeoff:** Questions phrased very differently from the text ("what makes people distrust each other?" where Hobbes says "diffidence") may retrieve poorly across a whole work. That's exactly what the eval's explain questions are there to expose.
+
+---
+
 ## Template
 
 ```markdown
