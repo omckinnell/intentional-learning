@@ -9,7 +9,7 @@ A calm, intentional learning platform: read real sources with an AI companion, d
 | Folder | What it is |
 |---|---|
 | [apps/api](apps/api/README.md) | FastAPI backend (Python 3.12+) |
-| `apps/web` | Next.js web app _(coming in PR 2b)_ |
+| [apps/web](apps/web/README.md) | Next.js web app (TypeScript, Tailwind) |
 | [content/paper-graph](content/paper-graph/README.md) | Hand-built knowledge graph seed data |
 | `scripts/` | Content tooling (paper-graph validator) |
 
@@ -28,7 +28,7 @@ psql -d intentional_learning_test -c "create extension if not exists vector"
 
 Homebrew's Postgres binaries aren't on the `PATH` by default; add `/opt/homebrew/opt/postgresql@17/bin` to your shell profile to use `psql` directly. To stop the background database: `brew services stop postgresql@17`.
 
-Then follow [apps/api/README.md](apps/api/README.md) for the API.
+Then follow [apps/api/README.md](apps/api/README.md) for the API and [apps/web/README.md](apps/web/README.md) for the web app.
 
 The hand-built paper graph lives in [content/paper-graph](content/paper-graph/README.md); start with its [review sheet](content/paper-graph/REVIEW.md).
 
