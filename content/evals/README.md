@@ -63,6 +63,7 @@ Saved answers live in `results/`, so any run can be re-scored for free with `--a
 | 2026-11-03 | Opus 5.5, medium, strict declines | [run 2](results/2026-11-03-opus-5-5-run2.json) | 100% | 96% | 96% | 100% | 4% | $1.34 (5.0¢/question) |
 | 2026-11-03 | Sonnet 5.5, medium, strict declines | [run 1](results/2026-11-03-sonnet-5-5-run1.json) | 100% | 96% | 93% | 100% | 4% | $0.64 (2.4¢/question) |
 | 2026-11-03 | Haiku 5.5, medium, strict declines | [run 1](results/2026-11-03-haiku-5-5-run1.json) | 100% | 96% | 92% | 100% | 4% | $0.03 (0.12¢/question) |
+| 2026-11-03 | Haiku 5.5, medium, interpretations kept within their passages | [run 2](results/2026-11-03-haiku-5-5-run2.json) | 100% | 96% | 96% | 100% | 4% | $0.03 |
 
 **Run 1 notes:**
 - No quote needed removing; original spellings were kept.
@@ -98,6 +99,7 @@ Sonnet 5.5 became the default (D-034), then Haiku 5.5 (D-035): the founder prefe
 | Date | Answers graded | Grader | Grades | No unsupported claim | Traps caught | Cost |
 |---|---|---|---|---|---|---|
 | 2026-11-03 | Haiku 5.5 run 1 | Opus 5.5, medium | [grades](results/2026-11-03-haiku-5-5-run1-faithfulness.json) | **52%** (fail; threshold 90%) | 4 of 4 | $0.32 |
+| 2026-11-03 | Haiku 5.5 run 2 | Opus 5.5, medium | [grades](results/2026-11-03-haiku-5-5-run2-faithfulness.json) | **83%** (fail) | 4 of 4 | $0.27 |
 
 **Run 1 notes:** the grader caught all four traps, so its verdicts count. It flagged 14 claims in 11 of 23 answers. Each was read against the texts, and every flag is fair under the rule as written. They fall into three groups:
 - **Reading more into the passage than it says (6):**
@@ -115,3 +117,9 @@ Sonnet 5.5 became the default (D-034), then Haiku 5.5 (D-035): the founder prefe
   - the French Revolution as Burke's subject
 
 Even allowing the background group, 65% of answers are clean, still under the threshold. The fix belongs in the companion, not the bar.
+
+**Run 2 notes:** the companion prompt now says to cite every passage an interpretation draws on, and to stay within what the passages say or plainly imply: no added purposes, advice or links, no stronger claims, and no outside background. The automatic metrics still all pass, and coverage rose to 96%.
+- 4 claims flagged in 4 of 23 answers, down from 14 in 11.
+- **One real misreading:** `lev-05` says Hobbes gives "four reasons, and a fifth shorter one". He gives six (17.8–17.13).
+- **Three are glosses or speaker names:** "diffidence (distrust of one another)", "Lacedaemon (Sparta)", and Glaucon as the teller of the Gyges story. All are true and helpful to a new reader, but none is in the cited passages.
+- The prompt was tuned on these same questions, so the improvement may be partly fitted to them. New gold questions would test it fairly.
