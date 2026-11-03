@@ -44,6 +44,7 @@ Saved answers live in `results/`, so any run can be re-scored for free with `--a
 |---|---|---|---|---|---|---|---|---|
 | 2026-11-03 | Opus 5.5, medium | [run 1](results/2026-11-03-opus-5-5-run1.json) | 100% | 96% | 96% | **33%** (fail) | 4% | $1.36 (5.0¢/question) |
 | 2026-11-03 | Opus 5.5, medium, strict declines | [run 2](results/2026-11-03-opus-5-5-run2.json) | 100% | 96% | 96% | 100% | 4% | $1.34 (5.0¢/question) |
+| 2026-11-03 | Sonnet 5.5, medium, strict declines | [run 1](results/2026-11-03-sonnet-5-5-run1.json) | 100% | 96% | 93% | 100% | 4% | $0.64 (2.4¢/question) |
 
 **Run 1 notes:**
 - No quote needed removing; original spellings were kept.
@@ -56,3 +57,11 @@ Saved answers live in `results/`, so any run can be re-scored for free with `--a
 - The three out-of-scope questions are declined in one sentence with no quotes.
 - False-premise questions (`lev-04`, `locke-03`) are still answered and corrected with the passage.
 - The only wrongly declined question is still `thuc-01` (the retrieval miss).
+
+**Sonnet 5.5 vs Opus 5.5 (same prompt and effort):**
+- Both pass every threshold, and Sonnet costs half as much.
+- Sonnet wrote **no "readers disagree" notes**, against 8 from Opus. Opus's notes were checked and all describe real, well-known debates (e.g. Nozick on Locke's "mixing", the satirical reading of *The Prince*, Paine and Wollstonecraft on Burke).
+- Sonnet produced one non-verbatim quote (`thuc-02`), which verification removed before it could be shown.
+- Sonnet's interpretations are about 20% shorter (113 vs 143 words on average).
+
+**The automatic metrics miss the disagreement difference entirely.** A metric for it is a candidate addition to the gold set.
