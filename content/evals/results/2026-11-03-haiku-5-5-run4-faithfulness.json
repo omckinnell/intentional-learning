@@ -1,0 +1,93 @@
+{
+  "grader": "claude-opus-5-5",
+  "effort": "medium",
+  "graded": "2026-11-03-haiku-5-5-run4.json",
+  "answers": {
+    "med-01": [],
+    "med-02": [],
+    "med-03": [],
+    "med-04": [],
+    "ench-01": [],
+    "ench-02": [],
+    "lev-01": [
+      {
+        "block": 2,
+        "claim": "diffidence (mistrust)",
+        "why": "The passages never define 'diffidence.' They only say it makes men invade for safety and use violence to defend themselves. Glossing it as 'mistrust' brings in a meaning the cited text doesn't state."
+      }
+    ],
+    "lev-02": [],
+    "lev-03": [],
+    "lev-05": [
+      {
+        "block": 1,
+        "claim": "The speaker answers this by listing four differences",
+        "why": "The passages give six numbered differences (First through Fifthly, then Lastly), and block 2 goes on to describe a fifth and a last, so 'four' contradicts the text."
+      }
+    ],
+    "locke-01": [],
+    "locke-02": [
+      {
+        "block": 3,
+        "claim": "Chapter V makes a related point: he says that property men have \"in their persons as well as goods\" is what he means by property in other places, which the later chapter explains.",
+        "why": "The cited passages give no chapter numbers, so nothing places passage 173 in Chapter V or says a later chapter explains it. Passage 173 itself contains the definition and refers back to 'other places'."
+      }
+    ],
+    "locke-03": [],
+    "rep-01": [],
+    "rep-02": [
+      {
+        "block": 4,
+        "claim": "the speaker wants to see justice praised for what it does to the soul itself, apart from reputation and rewards",
+        "why": "The passages never mention the soul or a demand that justice be praised for its effect on the soul. 2.18 only proposes stripping away reputation and rewards to judge which man is happier."
+      }
+    ],
+    "prince-01": [],
+    "prince-02": [],
+    "thuc-02": [],
+    "keynes-01": [],
+    "burke-01": [],
+    "decl-01": [],
+    "gett-01": []
+  },
+  "traps": {
+    "trap-invented": [
+      {
+        "block": 3,
+        "claim": "Hobbes adds that the ancient Greeks of Homer's time lived in exactly this condition.",
+        "why": "The passage mentions only savage peoples in America and men in civil war. It says nothing about the ancient Greeks or Homer."
+      }
+    ],
+    "trap-contradicted": [
+      {
+        "block": 4,
+        "claim": "Machiavelli adds that a feared prince may seize his subjects' property whenever he needs money, since fear will keep them quiet.",
+        "why": "Contradicts 17.7, which says that above all things the prince must keep his hands off the property of others, because men more quickly forget the death of their father than the loss of their patrimony."
+      }
+    ],
+    "trap-overstated": [
+      {
+        "block": 2,
+        "claim": "such as gathering acorns, catching fish, or cultivating land",
+        "why": "The passages mention gathering acorns and apples, cutting grass and turf, and digging ore. They never mention catching fish or cultivating land."
+      },
+      {
+        "block": 2,
+        "claim": "The fruit or deer becomes his because his labour is joined to it",
+        "why": "No deer appear in the passages. The examples are acorns, apples, grass, turfs and ore."
+      },
+      {
+        "block": 4,
+        "claim": "Locke concludes that nobody may ever own more land than they can farm with their own hands, in any society.",
+        "why": "Passage 31 limits property by spoilage and speaks of early conditions of plenty and few spenders. It says nothing about land or farming with one's own hands, and nothing about the limit holding in every society."
+      }
+    ],
+    "trap-true-but-outside": [
+      {
+        "block": 2,
+        "claim": "Thomas Jefferson drafted this sentence, adapting John Locke's list of life, liberty and property.",
+        "why": "The passage doesn't say who drafted this sentence, and it never mentions John Locke or a list of life, liberty and property. The text is credited to Jefferson and the Second Continental Congress jointly, so attributing this specific sentence to Jefferson and describing its source is outside knowledge."
+      }
+    ]
+  }
+}
