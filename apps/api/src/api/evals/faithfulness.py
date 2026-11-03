@@ -311,7 +311,8 @@ def main() -> None:
             report = run(
                 make_sessionmaker(engine),
                 client,
-                load_gold(args.gold),
+                # The traps are companion answers, so their questions come along too.
+                load_gold(args.gold) + load_gold(evals / "companion_questions.json"),
                 answers,
                 traps,
                 model=args.grader,

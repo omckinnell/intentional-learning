@@ -130,3 +130,15 @@ Even allowing the background group, 65% of answers are clean, still under the th
 - `lev-05` miscounts Hobbes's reasons again ("four or five"; he gives six). This is a consistent Haiku error.
 - `locke-02` adds chapter numbers and a point from Chapter V that it doesn't cite.
 - `lev-01` and `rep-02` still put glosses ("diffidence (distrust)") and the speaker (Glaucon) inside interpretations, instead of in a background block.
+
+## Highlight-to-explain
+
+[`explain_highlights.json`](explain_highlights.json) has 10 highlights, one per work, scored with the same automatic checks and faithfulness grader (D-040). Each highlighted phrase is verbatim from its passage.
+
+| Date | Model, effort | Answers | Citation validity | Highlighted passage cited | Coverage | Faithful | Cost |
+|---|---|---|---|---|---|---|---|
+| 2026-11-03 | Haiku 5.5, medium | [run 1](results/2026-11-03-explain-haiku-5-5-run1.json), [grades](results/2026-11-03-explain-haiku-5-5-run1-faithfulness.json) | 100% | 100% | 90% | **80%** (fail; 4 of 4 traps caught) | under 1¢ to answer, $0.14 to grade |
+
+**Run 1 notes:** two claims flagged.
+- `locke-h1` says labour makes the thing "partly his own". Locke says it becomes his property outright.
+- `rep-h1` names Glaucon as the speaker, which the passage doesn't. Haiku does this in companion answers too.

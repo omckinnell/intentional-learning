@@ -35,7 +35,7 @@ THRESHOLDS = {
 @dataclass(frozen=True)
 class GoldQuestion:
     id: str
-    kind: str  # locate, explain, premise, out_of_scope
+    kind: str  # locate, explain, premise, out_of_scope; or highlight (explain_highlights.json)
     work_id: str
     part_key: str
     question: str
@@ -174,7 +174,10 @@ def live_answers(questions: list[GoldQuestion], save_to: Path) -> dict[str, Comp
     import anthropic  # only needed for live runs
 
     from api.companion.ask import CompanionError, ask
+    from api.companion.explain import explain
     from api.db.session import make_engine, make_sessionmaker
+    from api.routes.works import spelling_dir
+    from api.texts.spelling import spelling_list
 
     settings = Settings()
     if settings.anthropic_api_key is None:
@@ -185,16 +188,29 @@ def live_answers(questions: list[GoldQuestion], save_to: Path) -> dict[str, Comp
     try:
         for question in questions:
             with make_sessionmaker(engine)() as session:
+                part_key = "" if question.part_key == "all" else question.part_key
+                common = dict(model=settings.companion_model, effort=settings.companion_effort)
                 try:
-                    result = ask(
-                        session,
-                        client,
-                        work_id=question.work_id,
-                        part_key="" if question.part_key == "all" else question.part_key,
-                        question=question.question,
-                        model=settings.companion_model,
-                        effort=settings.companion_effort,
-                    )
+                    if question.kind == "highlight":  # explain_highlights.json (D-040)
+                        result = explain(
+                            session,
+                            client,
+                            work_id=question.work_id,
+                            part_key=part_key,
+                            ref=question.expected_refs[0],
+                            highlight=question.question,
+                            spelling=spelling_list(spelling_dir(settings), question.work_id),
+                            **common,
+                        )
+                    else:
+                        result = ask(
+                            session,
+                            client,
+                            work_id=question.work_id,
+                            part_key=part_key,
+                            question=question.question,
+                            **common,
+                        )
                     answers[question.id] = result.answer
                     note = (
                         f"removed {len(result.removed_quotes)} quote(s)"

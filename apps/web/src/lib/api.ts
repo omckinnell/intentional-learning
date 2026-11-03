@@ -131,24 +131,43 @@ export type AskResponse = {
   checks: { quotes_removed: number; citations_removed: number; passages_used: number };
 };
 
-/** Ask the companion about a part (D-033). Never cached: each question is its own paid call. */
-export async function askCompanion(
+type CompanionResult = { ok: true; data: AskResponse } | { ok: false; status: number };
+
+/** A paid companion call for the signed-in reader. Never cached: each one is its own request. */
+async function postCompanion(
   accessToken: string,
   workId: string,
   partKey: string,
-  question: string,
-): Promise<{ ok: true; data: AskResponse } | { ok: false; status: number }> {
+  action: "ask" | "explain",
+  body: object,
+): Promise<CompanionResult> {
   const response = await fetch(
-    `${API_URL}/works/${encodeURIComponent(workId)}/parts/${encodeURIComponent(partKey)}/ask`,
+    `${API_URL}/works/${encodeURIComponent(workId)}/parts/${encodeURIComponent(partKey)}/${action}`,
     {
       method: "POST",
       headers: { Authorization: `Bearer ${accessToken}`, "Content-Type": "application/json" },
-      body: JSON.stringify({ question }),
+      body: JSON.stringify(body),
       cache: "no-store",
     },
   );
   if (!response.ok) return { ok: false, status: response.status };
   return { ok: true, data: (await response.json()) as AskResponse };
+}
+
+/** Ask the companion about a part (D-033). */
+export function askCompanion(accessToken: string, workId: string, partKey: string, question: string) {
+  return postCompanion(accessToken, workId, partKey, "ask", { question });
+}
+
+/** Explain words the reader highlighted in one passage (D-040). */
+export function explainHighlight(
+  accessToken: string,
+  workId: string,
+  partKey: string,
+  ref: string,
+  text: string,
+) {
+  return postCompanion(accessToken, workId, partKey, "explain", { ref, text });
 }
 
 export type Me = { id: string; display_name: string | null; created_at: string };

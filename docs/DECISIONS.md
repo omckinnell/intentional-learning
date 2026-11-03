@@ -604,6 +604,27 @@ Sonnet keeps Opus's quoting and accuracy at half the cost. Haiku is about 20 tim
 - Answers vanish when the reader leaves the page. Saving one belongs to the commonplace book (Phase 5).
 - Citations to passages outside the current page are shown but not linked, because the API doesn't yet say which part a ref belongs to.
 
+## D-040 — Highlight-to-explain
+**Status:** Proposed · **Date:** 2026-11-03 · **Related:** D-031, D-033, D-035, D-036, D-037, D-039
+
+**Decision:**
+- **How it works:** selecting words within one passage shows an **Explain this** button above the Guide button. Tapping it opens the guide's Ask tab with the explanation, which sits in the same history as questions.
+- **Sign-in:** it needs sign-in, because each explanation is paid for. Signed-out readers see the sign-in prompt, and no request is made.
+- **Endpoint:** `POST /works/{id}/parts/{key}/explain` takes `{ref, text}`.
+  - The highlight must really be in that passage, in the original or the modern-spelling view, or the request is refused (422). That keeps the endpoint from being a free-form prompt.
+  - Highlights are capped at 600 characters.
+- **Context:** the highlighted passage and two neighbours on each side, from the same part. There's no search, so it's cheap: a few hundred tokens of context.
+- **Same rules and checks as asking:** the same block shape and verification, and the same prompt rules. Answers stay within the passages, outside facts go in background blocks, and no graded work is written. The rules are now shared text in `ask.py`, so the two can't drift apart; the companion's own prompt is byte-for-byte unchanged.
+- **Measured before shipping:** `content/evals/explain_highlights.json` holds 10 gold highlights, one per work. They're scored by the same harness and the faithfulness grader.
+- **Save, Note and Connect** from the wireframe's highlight menu come with the commonplace book (Phase 5) and connections (Phase 4).
+
+**Why:** A student stuck on a phrase ("Diffidence", "four score") gets help on exactly those words without leaving the text.
+
+**Tradeoff:**
+- The first run passes every automatic threshold, but faithfulness is 80% against the 90% bar.
+- One explanation misreads Locke ("partly his own").
+- One names Glaucon as the speaker, a habit Haiku also shows when answering questions (D-036).
+
 ---
 
 ## Template

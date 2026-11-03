@@ -1,11 +1,11 @@
 "use client";
 
 import Link from "next/link";
-import { useActionState, useRef, useState } from "react";
+import { startTransition, useActionState, useEffect, useRef, useState } from "react";
 
 import { GuideBlocks } from "@/components/guide-blocks";
 import { LEVELS, type Level, type Summaries } from "@/lib/guide";
-import { askGuide, type AskOutcome } from "@/lib/guide-actions";
+import { askGuide, explainGuide, type AskOutcome, type Problem } from "@/lib/guide-actions";
 
 type GuideSheetProps = {
   workId: string;
@@ -25,9 +25,10 @@ const LEVEL_NAMES: Record<Level, string> = {
   advanced: "Advanced",
 };
 
-const PROBLEMS: Record<Exclude<AskOutcome, { ok: true }>["problem"], string> = {
-  "sign-in": "Your sign-in has expired. Sign in again to ask.",
-  length: "Ask a question between 3 and 500 characters.",
+const PROBLEMS: Record<Problem, string> = {
+  "sign-in": "Sign in to ask the guide or have it explain a passage.",
+  length: "Ask a question between 3 and 500 characters, or highlight less text.",
+  "not-in-passage": "Highlight words within a single passage to have them explained.",
   unavailable: "The guide isn't available right now.",
   failed: "The guide couldn't answer that just now. Try again, or ask it another way.",
 };
@@ -58,19 +59,47 @@ export function GuideSheet({ workId, partKey, partLabel, summaries, refsOnPage, 
     } catch {}
   };
 
+  type Request = FormData | { ref: string; text: string };
   const [history, ask, asking] = useActionState(
-    async (previous: AskOutcome[], form: FormData) => [
+    async (previous: AskOutcome[], request: Request) => [
       ...previous,
-      await askGuide(workId, partKey, String(form.get("question") ?? "")),
+      request instanceof FormData
+        ? await askGuide(workId, partKey, String(request.get("question") ?? ""))
+        : await explainGuide(workId, partKey, request.ref, request.text),
     ],
     [],
   );
+
+  // Highlight-to-explain (D-040): words selected within one passage offer an Explain button.
+  const [highlight, setHighlight] = useState<{ ref: string; text: string } | null>(null);
+  useEffect(() => {
+    const onSelection = () => setHighlight(highlightIn(window.getSelection()));
+    document.addEventListener("selectionchange", onSelection);
+    return () => document.removeEventListener("selectionchange", onSelection);
+  }, []);
+  const explain = () => {
+    if (!highlight) return;
+    setTab("ask");
+    dialog.current?.showModal();
+    window.getSelection()?.removeAllRanges();
+    // Signed-out readers see the Ask tab's sign-in prompt instead of a request that can't succeed.
+    if (signedIn) startTransition(() => ask(highlight));
+  };
 
   const available = LEVELS.filter((l) => summaries[l]);
   const blocks = summaries[level];
 
   return (
     <>
+      {highlight && (
+        <button
+          type="button"
+          onClick={explain}
+          className="fixed bottom-20 left-1/2 z-10 min-h-12 -translate-x-1/2 rounded-full bg-accent px-6 text-[15px] font-medium text-surface shadow-[0_2px_10px_rgba(30,34,38,0.18)]"
+        >
+          Explain this
+        </button>
+      )}
       <button
         type="button"
         onClick={open}
@@ -151,7 +180,15 @@ export function GuideSheet({ workId, partKey, partLabel, summaries, refsOnPage, 
             <section role="tabpanel" aria-label="Ask" className="flex flex-col gap-5">
               {history.map((outcome, i) => (
                 <article key={i} className="flex flex-col gap-3 border-b border-rule pb-5">
-                  <p className="font-medium">{outcome.question}</p>
+                  {outcome.highlightRef ? (
+                    <p className="text-[14px] text-ink-muted">
+                      Explain{" "}
+                      <span className="font-serif text-[15px] text-ink">&ldquo;{outcome.question}&rdquo;</span>{" "}
+                      ({outcome.highlightRef})
+                    </p>
+                  ) : (
+                    <p className="font-medium">{outcome.question}</p>
+                  )}
                   {outcome.ok ? (
                     <>
                       <GuideBlocks blocks={outcome.data.answer.blocks} refsOnPage={refs} onCite={close} />
@@ -205,8 +242,8 @@ export function GuideSheet({ workId, partKey, partLabel, summaries, refsOnPage, 
                 </form>
               ) : signedIn === false ? (
                 <p className="text-[15px] text-ink-muted">
-                  <Link href="/sign-in">Sign in</Link> to ask the guide about this text. Reading and
-                  summaries stay open to everyone.
+                  <Link href="/sign-in">Sign in</Link> to ask the guide about this text or have it
+                  explain words you highlight. Reading and summaries stay open to everyone.
                 </p>
               ) : (
                 <p className="text-[15px] text-ink-muted">Asking needs sign-in, which isn&apos;t set up here.</p>
@@ -217,4 +254,22 @@ export function GuideSheet({ workId, partKey, partLabel, summaries, refsOnPage, 
       </dialog>
     </>
   );
+}
+
+const MAX_HIGHLIGHT = 600;
+
+/** The passage and words a selection covers, if it lies within one passage of the text. */
+function highlightIn(selection: Selection | null): { ref: string; text: string } | null {
+  if (!selection || selection.isCollapsed || !selection.anchorNode || !selection.focusNode) return null;
+  const passageOf = (node: Node) =>
+    (node instanceof Element ? node : node.parentElement)?.closest<HTMLElement>('section[id^="p-"]');
+  const passage = passageOf(selection.anchorNode);
+  if (!passage || passage !== passageOf(selection.focusNode)) return null;
+  const ref = passage.id.slice(2);
+  // Drop the passage's own citation number if the selection began on it.
+  let text = selection.toString().replace(/\s+/g, " ").trim();
+  if (text.startsWith(`${ref} `)) text = text.slice(ref.length + 1);
+  if (text.length < 1) return null;
+  if (text.length > MAX_HIGHLIGHT) text = text.slice(0, text.lastIndexOf(" ", MAX_HIGHLIGHT));
+  return { ref, text };
 }

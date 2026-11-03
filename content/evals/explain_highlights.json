@@ -1,0 +1,192 @@
+{
+  "about": "Highlights a reader might ask the guide to explain (3e, D-040). The highlighted words are `question`, taken verbatim from the first expected passage; `must_cover` lists points from the passages a good explanation mentions. Scored like companion_questions.json.",
+  "questions": [
+    {
+      "id": "lev-h1",
+      "kind": "highlight",
+      "work_id": "hobbes_leviathan",
+      "part_key": "13",
+      "question": "Diffidence",
+      "expected_refs": [
+        "13.6",
+        "13.7"
+      ],
+      "must_cover": [
+        [
+          "Safety",
+          "safety"
+        ],
+        [
+          "quarrel",
+          "quarrell"
+        ]
+      ]
+    },
+    {
+      "id": "locke-h1",
+      "kind": "highlight",
+      "work_id": "locke_second_treatise",
+      "part_key": "5",
+      "question": "he hath mixed his labour with, and joined to it something that is his own",
+      "expected_refs": [
+        "27"
+      ],
+      "must_cover": [
+        [
+          "property"
+        ],
+        [
+          "common"
+        ]
+      ]
+    },
+    {
+      "id": "prince-h1",
+      "kind": "highlight",
+      "work_id": "machiavelli_prince",
+      "part_key": "17",
+      "question": "it is much safer to be feared than loved",
+      "expected_refs": [
+        "17.6"
+      ],
+      "must_cover": [
+        [
+          "both"
+        ],
+        [
+          "ungrateful",
+          "fickle"
+        ]
+      ]
+    },
+    {
+      "id": "med-h1",
+      "kind": "highlight",
+      "work_id": "marcus_meditations",
+      "part_key": "4",
+      "question": "Men seek retreats for themselves",
+      "expected_refs": [
+        "4.3"
+      ],
+      "must_cover": [
+        [
+          "retire",
+          "retreat"
+        ],
+        [
+          "power"
+        ]
+      ]
+    },
+    {
+      "id": "ench-h1",
+      "kind": "highlight",
+      "work_id": "epictetus_enchiridion",
+      "part_key": "1",
+      "question": "Of things some are in our power, and others are not.",
+      "expected_refs": [
+        "1"
+      ],
+      "must_cover": [
+        [
+          "opinion"
+        ],
+        [
+          "body",
+          "property"
+        ]
+      ]
+    },
+    {
+      "id": "rep-h1",
+      "kind": "highlight",
+      "work_id": "plato_republic",
+      "part_key": "2",
+      "question": "such a power as is said to have been possessed by Gyges",
+      "expected_refs": [
+        "2.17"
+      ],
+      "must_cover": [
+        [
+          "shepherd"
+        ],
+        [
+          "law"
+        ]
+      ]
+    },
+    {
+      "id": "thuc-h1",
+      "kind": "highlight",
+      "work_id": "thucydides_history",
+      "part_key": "5",
+      "question": "the strong do what they can and the weak suffer what they must",
+      "expected_refs": [
+        "5.126"
+      ],
+      "must_cover": [
+        [
+          "equals"
+        ],
+        [
+          "power"
+        ]
+      ]
+    },
+    {
+      "id": "keynes-h1",
+      "kind": "highlight",
+      "work_id": "keynes_ecp",
+      "part_key": "3",
+      "question": "a demand for a Carthaginian Peace is inevitable",
+      "expected_refs": [
+        "3.9"
+      ],
+      "must_cover": [
+        [
+          "crush"
+        ],
+        [
+          "Clemenceau"
+        ]
+      ]
+    },
+    {
+      "id": "decl-h1",
+      "kind": "highlight",
+      "work_id": "declaration_independence",
+      "part_key": "all",
+      "question": "We hold these truths to be self-evident",
+      "expected_refs": [
+        "3"
+      ],
+      "must_cover": [
+        [
+          "equal"
+        ],
+        [
+          "rights",
+          "Rights"
+        ]
+      ]
+    },
+    {
+      "id": "gett-h1",
+      "kind": "highlight",
+      "work_id": "gettysburg_address",
+      "part_key": "all",
+      "question": "Four score and seven years ago",
+      "expected_refs": [
+        "1"
+      ],
+      "must_cover": [
+        [
+          "fathers"
+        ],
+        [
+          "nation"
+        ]
+      ]
+    }
+  ]
+}
