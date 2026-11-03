@@ -94,9 +94,7 @@
       "part_key": "1",
       "part_label": "Book I",
       "level": "advanced",
-      "flags": [
-        "no_quote"
-      ],
+      "flags": [],
       "checks": {
         "quotes_removed": 0,
         "citations_removed": 0
@@ -259,9 +257,7 @@
       "part_key": "3",
       "part_label": "Book III",
       "level": "beginner",
-      "flags": [
-        "no_quote"
-      ],
+      "flags": [],
       "checks": {
         "quotes_removed": 0,
         "citations_removed": 0
@@ -294,9 +290,7 @@
       "part_key": "3",
       "part_label": "Book III",
       "level": "intermediate",
-      "flags": [
-        "no_quote"
-      ],
+      "flags": [],
       "checks": {
         "quotes_removed": 0,
         "citations_removed": 0
@@ -330,9 +324,7 @@
       "part_key": "3",
       "part_label": "Book III",
       "level": "advanced",
-      "flags": [
-        "no_quote"
-      ],
+      "flags": [],
       "checks": {
         "quotes_removed": 0,
         "citations_removed": 0
@@ -370,9 +362,7 @@
       "part_key": "4",
       "part_label": "Book IV",
       "level": "beginner",
-      "flags": [
-        "no_quote"
-      ],
+      "flags": [],
       "checks": {
         "quotes_removed": 1,
         "citations_removed": 0

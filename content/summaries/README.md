@@ -11,7 +11,7 @@ About 10% of each work's orientations (at least three) are sampled for a yes or 
 
 - A work's orientations reach readers only when every sampled one is a yes.
 - Any no holds back the whole work until it's regenerated.
-- Orientations the automatic checks flag (no quote, no interpretation, or too long for their level) are never shown, whatever the review says.
+- Orientations the automatic checks flag (no interpretation, or too long for their level) are never shown, whatever the review says.
 
 Then `python -m api.summaries load` puts what readers may see into the database.
 
@@ -20,14 +20,14 @@ Then `python -m api.summaries load` puts what readers may see into the database.
 | Work | Parts | Orientations | Flagged | Review |
 |---|---|---|---|---|
 | marcus_meditations | 12 | 36 | 1 | **approved** (4 of 4 yes, founder, 2026-11-03); 35 shown |
-| machiavelli_prince | 27 | 81 | 7 | **approved** (9 of 9 yes, founder, 2026-11-03); 74 shown |
+| machiavelli_prince | 27 | 81 | 6 | **approved** (9 of 9 yes, founder, 2026-11-03); 75 shown |
 | hobbes_leviathan | 49 | 147 | 8 | **approved** (15 of 15 yes, founder, 2026-11-03); 139 shown |
-| epictetus_enchiridion | 52 | 156 | 3 | **approved** (16 of 16 yes, founder, 2026-11-03); 153 shown |
-| locke_second_treatise | 19 | 57 | 5 | **approved** (6 of 6 yes, founder, 2026-11-03); 52 shown |
-| plato_republic | 10 | 30 | 3 | **approved** (3 of 3 yes, founder, 2026-11-03); 27 shown |
-| keynes_ecp | 8 | 24 | 2 | **approved** (3 of 3 yes, founder, 2026-11-03); 22 shown |
-| thucydides_history | 8 | 24 | 5 | **approved** (3 of 3 yes, founder, 2026-11-03); 19 shown |
+| epictetus_enchiridion | 52 | 156 | 0 | **approved** (16 of 16 yes, founder, 2026-11-03); 156 shown |
+| locke_second_treatise | 19 | 57 | 4 | **approved** (6 of 6 yes, founder, 2026-11-03); 53 shown |
+| plato_republic | 10 | 30 | 1 | **approved** (3 of 3 yes, founder, 2026-11-03); 29 shown |
+| keynes_ecp | 8 | 24 | 0 | **approved** (3 of 3 yes, founder, 2026-11-03); 24 shown |
+| thucydides_history | 8 | 24 | 0 | **approved** (3 of 3 yes, founder, 2026-11-03); 24 shown |
 | declaration_independence | 1 | 3 | 0 | **approved** (3 of 3 yes, founder, 2026-11-03); 3 shown |
-| gettysburg_address | 1 | 3 | 1 | **approved** (3 of 3 yes, founder, 2026-11-03); 2 shown |
+| gettysburg_address | 1 | 3 | 0 | **approved** (3 of 3 yes, founder, 2026-11-03); 3 shown |
 
 The pilot cost $0.09 on Haiku 5.5, and the other eight works $0.40 (561 orientations in all, $0.49). Burke's *Reflections* (one 430-paragraph part) waits until it's split into sections.

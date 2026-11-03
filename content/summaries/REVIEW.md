@@ -7,15 +7,15 @@ Readers see a work's orientations only once every sampled one below is a **yes**
 | Work | Orientations | Flagged by checks | Sample | Status |
 |---|---|---|---|---|
 | declaration_independence | 3 | 0 | 3 of 3 reviewed | **approved** |
-| epictetus_enchiridion | 156 | 3 | 16 of 16 reviewed | **approved** |
-| gettysburg_address | 3 | 1 | 3 of 3 reviewed | **approved** |
+| epictetus_enchiridion | 156 | 0 | 16 of 16 reviewed | **approved** |
+| gettysburg_address | 3 | 0 | 3 of 3 reviewed | **approved** |
 | hobbes_leviathan | 147 | 8 | 15 of 15 reviewed | **approved** |
-| keynes_ecp | 24 | 2 | 3 of 3 reviewed | **approved** |
-| locke_second_treatise | 57 | 5 | 6 of 6 reviewed | **approved** |
-| machiavelli_prince | 81 | 7 | 9 of 9 reviewed | **approved** |
+| keynes_ecp | 24 | 0 | 3 of 3 reviewed | **approved** |
+| locke_second_treatise | 57 | 4 | 6 of 6 reviewed | **approved** |
+| machiavelli_prince | 81 | 6 | 9 of 9 reviewed | **approved** |
 | marcus_meditations | 36 | 1 | 4 of 4 reviewed | **approved** |
-| plato_republic | 30 | 3 | 3 of 3 reviewed | **approved** |
-| thucydides_history | 24 | 5 | 3 of 3 reviewed | **approved** |
+| plato_republic | 30 | 1 | 3 of 3 reviewed | **approved** |
+| thucydides_history | 24 | 0 | 3 of 3 reviewed | **approved** |
 
 ## declaration_independence
 
@@ -390,8 +390,6 @@ The address makes three moves. It opens with a founding frame, a nation "conceiv
 **Background (not from the text):** The speech was delivered in November 1863 at the dedication of the Gettysburg National Cemetery, during the American Civil War. "Four score" means eighty, and the founding is dated to 1776.
 
 The part is a single, tightly built passage that works by redefining its occasion. It presents a dedication ceremony and then argues that the dead have already performed the sanctifying act, so the living are left with obligation rather than ceremony. The word "dedicate" is used in two senses, a formal rite and an ongoing commitment, and the shift between them carries the argument. A tension sits at the center: the speaker claims the world will "little note" what is said, yet the speech is itself a crafted statement meant to be remembered. The founding proposition of equality and the present test of endurance are joined by the phrase "new birth of freedom," which implies refounding rather than mere preservation. Watch how "unfinished work" and "the last full measure of devotion" relate sacrifice to a continuing duty, and ask whether the closing triad, government "of the people by the people for the people," names a result or a demand. _(1)_
-
-Flagged: no_quote
 
 <details><summary>Cited passages</summary>
 
@@ -778,8 +776,6 @@ Generated 2026-11-03 by claude-haiku-5-5 (medium effort).
 The preface makes a claim it will need to earn. It rests the objection on 'facts known to the whole world', which implies that the disagreement is about how known facts are weighed, not about hidden information. The author also shifts the object of criticism from 'the Treaty' to 'the whole policy of the Conference towards the economic problems of Europe'. That broader target lets him argue about aims and method, not just clauses. His resignation, given as the point when modification seemed hopeless, presents the critique as the result of a failed insider effort. _(preface.1)_
 
 The contents list reads as a diagnosis followed by a cure: a survey of prewar Europe and the Conference is followed by treaty terms, reparation, and postwar Europe, ending in remedies. The preface promises reasons 'in the following chapters' but gives none yet. A reader should test whether the book's account of economic fact supports its moral and political judgment, and whether its remedies follow from the earlier diagnosis. _(preface.1, preface.4)_
-
-Flagged: no_quote
 
 <details><summary>Cited passages</summary>
 
@@ -1456,8 +1452,6 @@ Here he reasons from the gap between what a site looks like and what its power w
 **Background (not from the text):** The text is Crawley's translation of Thucydides' Book I. The Archaeology is conventionally read as the introduction to the work's historical method and argument about power.
 
 The opening chapters set up a tension between two kinds of evidence: the inference from what survives or appears to the eye, and the testimony of poets and tradition. Thucydides asks his reader to discount appearances, as at 1.10 and 1.12, where he argues that Lacedaemon's smallness of city may mislead, and then uses his own inferences about naval capacity and money. Notice how he treats money as the sinew of power, a claim that returns in the later speeches. The preface's promise of a useful history, one that helps interpret the future because the future resembles the past, tests the archaeology against the present war it is meant to explain. Watch whether the claims about the small scale of early Greece sit comfortably with the claim that the present war is the greatest yet. _(1.1, 1.12, 1.15, 1.22, 1.23)_
-
-Flagged: no_quote
 
 <details><summary>Cited passages</summary>
 

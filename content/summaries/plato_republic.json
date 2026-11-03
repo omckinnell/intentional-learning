@@ -641,9 +641,7 @@
       "part_key": "5",
       "part_label": "Book V",
       "level": "advanced",
-      "flags": [
-        "no_quote"
-      ],
+      "flags": [],
       "checks": {
         "quotes_removed": 0,
         "citations_removed": 0
@@ -773,9 +771,7 @@
       "part_key": "6",
       "part_label": "Book VI",
       "level": "advanced",
-      "flags": [
-        "no_quote"
-      ],
+      "flags": [],
       "checks": {
         "quotes_removed": 0,
         "citations_removed": 0

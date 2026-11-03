@@ -3,7 +3,7 @@
 Generated once, offline. The founder reviews a sample of each work's orientations (about 10%,
 at least three) with a yes or no. A work's orientations are shown to readers only once every
 sampled one is a yes; any no holds back the whole work until it's fixed. Orientations that fail
-their own checks (no quote, too long) are never shown.
+their own checks (no interpretation, too long) are never shown. A quote is optional.
 """
 
 import json

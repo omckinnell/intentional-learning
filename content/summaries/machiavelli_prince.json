@@ -1642,9 +1642,7 @@
       "part_key": "14",
       "part_label": "Chapter XIV: THAT WHICH CONCERNS A PRINCE ON THE SUBJECT OF THE ART OF WAR",
       "level": "advanced",
-      "flags": [
-        "no_quote"
-      ],
+      "flags": [],
       "checks": {
         "quotes_removed": 0,
         "citations_removed": 0

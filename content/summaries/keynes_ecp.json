@@ -91,9 +91,7 @@
       "part_key": "preface",
       "part_label": "Preface",
       "level": "advanced",
-      "flags": [
-        "no_quote"
-      ],
+      "flags": [],
       "checks": {
         "quotes_removed": 0,
         "citations_removed": 0
@@ -285,9 +283,7 @@
       "part_key": "2",
       "part_label": "Chapter II",
       "level": "advanced",
-      "flags": [
-        "no_quote"
-      ],
+      "flags": [],
       "checks": {
         "quotes_removed": 0,
         "citations_removed": 0

@@ -79,9 +79,7 @@
       "part_key": "",
       "part_label": null,
       "level": "advanced",
-      "flags": [
-        "no_quote"
-      ],
+      "flags": [],
       "checks": {
         "quotes_removed": 0,
         "citations_removed": 0

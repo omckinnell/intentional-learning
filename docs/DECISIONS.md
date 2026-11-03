@@ -559,12 +559,13 @@ Sonnet keeps Opus's quoting and accuracy at half the cost. Haiku is about 20 tim
 - **What a summary is:** an orientation, read before a part, written to help the reader into the text rather than past it. It says what the part is doing, what to watch for, and which line or two to slow down on, without retelling the argument or giving away its conclusions.
 - **Levels:** one per reading level (beginner, intermediate, advanced), from a single call per part. The part's whole text is sent; on Haiku 5.5 (D-035) that's well under a cent a part.
 - **Same shape and checks as companion answers:** quote, interpretation and labelled background blocks (D-037). Quotes are verbatim and citations point to the part's own passages; anything that fails is removed.
-- **Some orientations are never shown:** those left with no quote, with no interpretation, or over a word limit for their level.
+- **Some orientations are never shown:** those left with no interpretation, or over a word limit for their level. (A quote was required at first; the founder made it optional on 2026-11-03, because the aim is understanding, not quotation.)
 - **Generated offline and committed** to `content/summaries/<work_id>.json`, then loaded into the database. Nothing is generated while a reader waits.
 - **Reviewed by sample** (D-016's quick yes/no): about 10% of each work's orientations, at least three, picked the same way every time, appear on `content/summaries/REVIEW.md`.
   - A work's orientations reach readers only once every sampled one is a yes.
   - Any no holds back the whole work until it's regenerated.
 - **Pilot first:** the Meditations and The Prince. Other works follow once the pilot is reviewed.
+- **Short form:** under about 100 words for beginners and 180 for advanced readers, so an orientation takes well under a minute to read, in keeping with short sessions (D-017).
 - **Reading endpoint:** `GET /works/{id}/parts/{key}/summary?level=` is open, like reading. Summaries are cached, so serving them costs nothing.
 
 **Why:**

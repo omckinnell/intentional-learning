@@ -116,7 +116,7 @@ def test_orientations_are_checked_like_companion_answers(leviathan: Session):
     levels = build_levels(raw, part_passages(leviathan, "hobbes_leviathan", "13"))
 
     assert levels["advanced"].removed_quotes == ["13.9"]
-    assert levels["advanced"].flags("advanced") == ["no_quote"]
+    assert levels["advanced"].flags("advanced") == []  # a quote is optional
     assert levels["beginner"].removed_refs == ["99.1"]  # not a passage of this part
     assert levels["beginner"].flags("beginner") == []
 
@@ -166,7 +166,7 @@ def summaries_for(session: Session, parts: int = 12):
         first = passages[0]
         raw = {lvl: level(quote=first.body[:40], ref=first.ref) for lvl in LEVELS}
         if key == "2":
-            raw["advanced"] = level(quote="words that are not in the text", ref=first.ref)
+            raw["advanced"] = level(ref=first.ref, words=MAX_WORDS["advanced"] + 1)
         part = SimpleNamespace(
             part_key=key, part_label=passages[0].part_label, levels=build_levels(raw, passages)
         )
@@ -190,7 +190,7 @@ def test_a_work_is_shown_only_when_every_sampled_orientation_is_a_yes(leviathan:
     work.verdicts = {i: "yes" for i in work.sample}
     assert work.review_status == "approved"
     shown = {o.id for o in work.shown()}
-    assert len(shown) == 35 and "2/advanced" not in shown  # its quote failed the check
+    assert len(shown) == 35 and "2/advanced" not in shown  # too long
 
     work.verdicts[work.sample[0]] = "no"
     assert work.review_status == "rejected" and work.shown() == []
@@ -209,7 +209,7 @@ def test_files_round_trip_and_reject_unknown_verdicts(leviathan: Session, tmp_pa
 
 
 def test_review_sheet_shows_status_samples_and_labelled_background(leviathan: Session):
-    work = summaries_for(leviathan, parts=3)  # intro, 1 and 2; 2/advanced fails its check
+    work = summaries_for(leviathan, parts=3)  # intro, 1 and 2; 2/advanced is too long
     work.orientations[work.sample[0]].answer.blocks.append(BackgroundBlock(text="In exile."))
 
     sheet = review.render([work], {"hobbes_leviathan": {}})

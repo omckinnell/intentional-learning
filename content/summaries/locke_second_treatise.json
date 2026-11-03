@@ -713,9 +713,7 @@
       "part_key": "7",
       "part_label": "Chapter VII",
       "level": "intermediate",
-      "flags": [
-        "no_quote"
-      ],
+      "flags": [],
       "checks": {
         "quotes_removed": 1,
         "citations_removed": 0
