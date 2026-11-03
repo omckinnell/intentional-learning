@@ -641,6 +641,65 @@ Sonnet keeps Opus's quoting and accuracy at half the cost. Haiku is about 20 tim
 - If the model wrongly marks an argument question as simple, the reader gets a one-line answer and has to ask again. In the run that set the rule, none of the 27 other questions was shortened.
 - Short answers are background blocks, which the faithfulness grader doesn't check (D-037).
 
+## D-042 — Phase 3 closes below the faithfulness bar, by choice
+**Status:** Accepted (founder, 2026-11-03) · **Date:** 2026-11-03 · **Related:** D-031, D-035, D-036, D-041
+
+**Decision:** Phase 3 is closed and Phase 4 begins. The companion stays on Haiku 5.5, though its faithfulness is about 80–83% for questions and 80% for highlights, under the 90% bar set at the start (D-036). Every other threshold passes.
+
+**Why:**
+- The founder puts cost first for now (D-035).
+- Four prompt rounds levelled off at about 80% on Haiku; the last one was reverted (D-036 results log).
+- What the grader flags is mostly true but uncited context, such as naming who speaks or glossing a word. Real misreadings run at about one or two per 22 answers.
+- Every quote is still verified verbatim, so the reader is never misquoted.
+
+**Tradeoff:**
+- Some explanations go beyond their citations.
+- Before the private beta (Phase 7), re-grade faithfulness, and measure Sonnet 5.5 against the bar so the cost of clearing it is known. The bar itself doesn't move.
+
+---
+
+## D-043 — The connection judge is measured before it's built
+**Status:** Proposed · **Date:** 2026-11-03 · **Related:** D-004, D-016, D-021, D-022, D-031
+
+**Decision:**
+- **Phase 4 starts the way Phase 3 did:** with the eval for the AI judge, before the judge exists. `content/evals/connection_judge.json` holds 44 proposed connections in four sets:
+
+  | Set | Count | Expected verdict |
+  |---|---|---|
+  | `gold` | 20 | Include: well-established connections from the paper graph (e.g. Epictetus → Marcus, Paine replying to Burke) |
+  | `contested` | 5 | Include, and flag as debated: real connections scholars argue over (e.g. Locke → Declaration, Stoicism → CBT) |
+  | `wrong_type` | 6 | Reject: a real pair with the direction or type changed (e.g. "Marcus influenced Epictetus", "Smith critiques the division of labour") |
+  | `false_friend` | 13 | Reject: shared words but no relationship (everyday "stoic", US "liberal", Burke's Peerage, utility companies), plus the founder's two paper-graph rejections |
+
+- **The verdict shape:** include or reject, a D-016 reject reason, a debated flag, a confidence and a rationale.
+- **Thresholds, set before any verdict:**
+
+  | Metric | Threshold |
+  |---|---|
+  | False friends rejected (the Phase 4 exit test) | ≥ 95% |
+  | Wrong direction or type rejected | ≥ 90% |
+  | Gold included | ≥ 90% |
+  | Contested included | ≥ 80% |
+
+  Reason agreement and debated-flagging are reported but not gated.
+- **Phase 4 order:**
+  1. the eval (4a)
+  2. the judge (4b)
+  3. candidate generation (4c)
+  4. the review tool (4d)
+  5. agreement tracking (4e)
+  6. connection cards (4f)
+  7. connect two ideas (4g)
+  8. the local graph view (4h)
+
+**Why:**
+- The judge decides what reaches the founder's review queue, and later what's published automatically (D-016).
+- A judge that waves through keyword matches would fill the graph with exactly what the PRD warns against. It has to be measured on those cases first.
+
+**Tradeoff:**
+- Most of the gold set's paper-graph connections were fact-checked by Claude, not reviewed by the founder (D-022).
+- This set measures the judge against known answers. Agreement with the founder is a separate measure, which comes with the review tool (4e).
+
 ---
 
 ## Template

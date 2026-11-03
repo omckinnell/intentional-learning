@@ -1,7 +1,7 @@
 # Roadmap
 
 **Last updated:** 2026-11-03
-**Current phase:** 3 — Reader companion (Phase 1 student test still to run)
+**Current phase:** 4 — Connection engine v1 (Phase 1 student test still to run)
 
 Claude builds in small branches; the founder reviews before merge (D-019). Estimates assume founder review time keeps pace. Each phase has an exit test; don't start the next phase until it passes.
 
@@ -10,8 +10,8 @@ Claude builds in small branches; the founder reviews before merge (D-019). Estim
 | 0. Decisions | 1 | Done |
 | 1. Design + paper graph | 2–3 | Student test pending |
 | 2. Foundation | 2–3 | Done |
-| 3. Reader companion | 3 | **In progress** |
-| 4. Connection engine v1 | 3–4 | Not started |
+| 3. Reader companion | 3 | Done, faithfulness below the bar by choice (D-042) |
+| 4. Connection engine v1 | 3–4 | **In progress** |
 | 5. Core loop | 3 | Not started |
 | 6. Understand + Reflect | 2 | Not started |
 | 7. Private beta | 3–4 | Not started |
@@ -90,7 +90,7 @@ Vector (meaning-based) search is added only if the eval shows keyword retrieval 
 
 - [x] 3a Evaluation harness and gold questions (D-031)
 - [x] 3b Cited Q&A: `POST /works/{id}/parts/{key}/ask`, verified quotes, logged cost (D-033). Retrieval finds an expected passage for 23 of 24 gold questions
-- [ ] 3c Eval passes thresholds: **run 2 (Opus 5.5) passes all five** automatic thresholds (5.0¢ a question); **Sonnet 5.5 also passes all five** at 2.4¢ a question and **Haiku 5.5 passes all five** at 0.12¢; Haiku is now the default (D-035). Neither writes "readers disagree" notes. The model-graded faithfulness check (D-036) fails so far: Haiku answers were 52% clean, then **83% after tightening the prompt** (threshold 90%; the grader caught every trap). Background from outside the text now has its own labelled block (D-037); run 3 is still 83%. Remaining flags: Haiku sometimes still puts glosses and chapter numbers inside interpretations, and it miscounts Hobbes's six reasons. A fourth prompt round didn't help and was reverted: Haiku has levelled off around 80–83%. Simple questions now get short answers (D-041). Still to do: the founder decides whether Phase 3 exits below the faithfulness bar on Haiku, or whether Sonnet is measured against it
+- [ ] 3c Eval passes thresholds: **run 2 (Opus 5.5) passes all five** automatic thresholds (5.0¢ a question); **Sonnet 5.5 also passes all five** at 2.4¢ a question and **Haiku 5.5 passes all five** at 0.12¢; Haiku is now the default (D-035). Neither writes "readers disagree" notes. The model-graded faithfulness check (D-036) fails so far: Haiku answers were 52% clean, then **83% after tightening the prompt** (threshold 90%; the grader caught every trap). Background from outside the text now has its own labelled block (D-037); run 3 is still 83%. Remaining flags: Haiku sometimes still puts glosses and chapter numbers inside interpretations, and it miscounts Hobbes's six reasons. A fourth prompt round didn't help and was reverted: Haiku has levelled off around 80–83%. Simple questions now get short answers (D-041). **Closed below the bar by the founder's choice (D-042):** re-grade, and measure Sonnet, before the beta
 - [x] 3d Levelled summaries: orientations at three levels, sample-reviewed (D-038). Pilot for the Meditations and The Prince: 117 orientations for $0.09, all 13 samples approved by the founder (2026-11-03), with the rest of the library below. The other eight works (Burke excepted) followed: 444 more for $0.40, all 52 samples approved. **541 of 561 orientations are shown** (20 held back as too long; quotes are optional). Still to do: Burke, once his single part is split
 - [x] 3e Highlight-to-explain: select words in a passage, tap Explain this (D-040). 10 gold highlights: every automatic threshold passes; faithfulness 80% (threshold 90%)
 - [x] 3f Guide sheet in the reader: a Guide button opens Summary (levelled orientations) and Ask (cited Q&A) as a bottom sheet on phones and a side panel on desktop (D-039). Connections joins in Phase 4
@@ -98,14 +98,29 @@ Vector (meaning-based) search is added only if the eval shows keyword retrieval 
 **Exit test:** citation accuracy and answer quality meet thresholds set at the start of the phase.
 
 ## Phase 4 — Connection engine v1
-- [ ] Candidate generation (text references, Wikidata, OpenAlex, similarity, LLM extraction)
-- [ ] AI judge with rubric
-- [ ] **Internal review tool:** Include / Reject / Skip with optional reject reasons (D-016)
-- [ ] Judge-vs-founder agreement tracking, the basis for automation
-- [ ] Connection cards
-- [ ] Connect two ideas (graph-grounded, honest "not connected")
-- [ ] Local graph view with explored / frontier styling
-- [ ] Gold set and false-friends set in the eval harness
+Measure first, as in Phase 3: the judge's eval comes before the judge (D-043).
+
+| PR | Scope | Needs first |
+|---|---|---|
+| **4a** | Gold, contested, wrong-type and false-friends sets (44 connections) and the judge's scoring | — |
+| **4b** | The AI judge: rubric prompt, verdict, live eval run | 4a |
+| **4c** | Candidate generation: explicit references in the texts, LLM extraction of relational claims, Wikidata "influenced by" | 4b |
+| **4d** | Internal review tool: one connection at a time, Include / Reject / Skip, one-tap reasons (D-016) | 4c |
+| **4e** | Judge-vs-founder agreement tracking, the basis for automation | 4d |
+| **4f** | Connection cards, and the Connections tab in the guide sheet | 4d |
+| **4g** | Connect two ideas: graph-grounded, with an honest "not directly connected" | 4f |
+| **4h** | Local graph view with explored / frontier styling (D-005) | 4f |
+
+- [x] 4a Gold set and false-friends set in the eval harness (D-043)
+- [ ] 4b AI judge with rubric
+- [ ] 4c Candidate generation (text references, Wikidata, OpenAlex, similarity, LLM extraction)
+- [ ] 4d **Internal review tool:** Include / Reject / Skip with optional reject reasons (D-016)
+- [ ] 4e Judge-vs-founder agreement tracking, the basis for automation
+- [ ] 4f Connection cards
+- [ ] 4g Connect two ideas (graph-grounded, honest "not connected")
+- [ ] 4h Local graph view with explored / frontier styling
+
+The Phase 1 student test checks that students find the hand-made connections worth following. It's best run before 4d, when the review queue starts asking for the founder's time.
 
 **Exit test:** false-friend rejection rate and reviewer approval rate meet thresholds.
 
