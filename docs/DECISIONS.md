@@ -432,6 +432,8 @@ Auto-published connections keep an "AI-reviewed" label distinct from "Human-revi
 
 **Tradeoff:** 27 questions is a small set: enough to catch regressions and gross failures, not to certify quality. It should grow with every bug found and every new work. Whether interpretations are actually supported by their passages needs a model-graded check (3c), which costs money per run.
 
+**Update 2026-11-03 (founder decision after run 1):** out-of-scope questions are declined strictly: one sentence saying the text doesn't address it, with no quotes and no "closest passages". Run 1 showed the companion offering verified nearest passages instead. That's honest, but the founder chose a plain decline over showing related material. The rule was chosen after seeing results, so it's recorded here; the threshold itself didn't change.
+
 ---
 
 ## D-032 — Keyword retrieval first; vectors only if the eval needs them

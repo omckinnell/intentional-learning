@@ -90,7 +90,7 @@ Vector (meaning-based) search is added only if the eval shows keyword retrieval 
 
 - [x] 3a Evaluation harness and gold questions (D-031)
 - [x] 3b Cited Q&A: `POST /works/{id}/parts/{key}/ask`, verified quotes, logged cost (D-033). Retrieval finds an expected passage for 23 of 24 gold questions
-- [ ] 3c Eval passes thresholds
+- [ ] 3c Eval passes thresholds: run 1 (Opus 5.5) passed 4 of 5; out-of-scope declines tightened, re-run pending
 - [ ] 3d Levelled summaries
 - [ ] 3e Highlight-to-explain
 - [ ] 3f Guide sheet in the reader

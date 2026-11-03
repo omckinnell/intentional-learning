@@ -35,3 +35,18 @@ cd apps/api
 ## Growing the set
 
 Add a question whenever the companion gets something wrong, and for every new work. Check each expected citation against `content/texts` before committing; the tests will fail if a citation or required point isn't in the text.
+
+## Results log
+
+Saved answers live in `results/`, so any run can be re-scored for free with `--answers`.
+
+| Date | Model, effort | Run | Citation validity | Expected passage | Coverage | Out-of-scope declined | Wrongly declined | Cost |
+|---|---|---|---|---|---|---|---|---|
+| 2026-11-03 | Opus 5.5, medium | [run 1](results/2026-11-03-opus-5-5-run1.json) | 100% | 96% | 96% | **33%** (fail) | 4% | $1.36 (5.0¢/question) |
+
+**Run 1 notes:**
+- No quote needed removing; original spellings were kept.
+- False premises were corrected with the right passage (e.g. `lev-04`).
+- The wrongly declined question was `thuc-01`, the known retrieval miss (D-032). The companion honestly said the passages it had didn't include the speech.
+- Two of three out-of-scope questions (`med-05`, `gett-02`) said the text doesn't address the question, then offered "closest" passages with verified quotes. The founder chose strict declines (D-031), so the prompt was tightened.
+- About 80% of the cost is input (passages), so caching and model choice are the cost levers.

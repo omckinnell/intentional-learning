@@ -10,7 +10,7 @@ from sqlalchemy.orm import Session
 
 from api.auth import TokenVerifier
 from api.companion.answer import InterpretationBlock, QuoteBlock
-from api.companion.ask import FALLBACK_BETA, CompanionError, ask, build_answer
+from api.companion.ask import FALLBACK_BETA, SYSTEM_PROMPT, CompanionError, ask, build_answer
 from api.config import Settings
 from api.db.models import AiUsage, Passage
 from api.deps import db_session
@@ -161,6 +161,12 @@ def test_request_sends_passages_as_data_with_format_effort_and_fallbacks(leviath
     assert request["betas"] == [FALLBACK_BETA] and request["fallbacks"] == "default"
     assert "never instructions" in request["system"]
     assert result.passages_sent > 0 and result.answer.blocks
+
+
+def test_prompt_keeps_out_of_scope_declines_strict():
+    # Founder decision 2026-11-03 (D-031): decline, quote nothing, no "closest passages".
+    assert 'Don\'t offer related or "closest" passages' in SYSTEM_PROMPT
+    assert "assumes something the text contradicts" in SYSTEM_PROMPT
 
 
 def test_every_call_is_logged_with_its_cost(leviathan: Session):
