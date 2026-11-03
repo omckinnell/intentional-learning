@@ -66,7 +66,8 @@ Built as a sequence of small pull requests, each reviewable on its own:
 - [x] 2b Web app scaffold ([apps/web](../apps/web/README.md))
 - [x] 2c Schema, migrations, paper-graph seed (D-026)
 - [x] 2d Ingest the first works: 11 texts, 8,672 passages ([content/texts](../content/texts/README.md), D-027)
-- [ ] 2e Reader (including the labelled modern-spelling view, D-028)
+- [x] 2e (part 1) Reader API: works, parts, passages, modern-spelling view (D-028)
+- [ ] 2e (part 2) Reader screen in the web app
 - [ ] 2f Sign-in
 - [ ] 2g AI usage logging
 

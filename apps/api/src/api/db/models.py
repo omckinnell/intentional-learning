@@ -114,7 +114,10 @@ class Passage(Base):
     work_id: Mapped[str] = mapped_column(ForeignKey("works.node_id", ondelete="CASCADE"))
     ref: Mapped[str] = mapped_column(Text)  # the citation readers see, e.g. "4.3" or "13.9"
     seq: Mapped[int] = mapped_column(Integer)  # reading order within the work
-    section: Mapped[str | None] = mapped_column(Text)  # e.g. "Book IV", "Chapter XIII"
+    section: Mapped[str | None] = mapped_column(Text)  # full heading, incl. any subheading
+    # The top-level division a reader pages through: a book or chapter ("" if the work has none).
+    part_key: Mapped[str] = mapped_column(Text, server_default="")
+    part_label: Mapped[str | None] = mapped_column(Text)  # e.g. "Book IV", "Chapter XIII: ..."
     body: Mapped[str] = mapped_column(Text)
     # Keyword search; meaning-based (vector) search is added with embeddings in Phase 3.
     search: Mapped[str] = mapped_column(
@@ -127,6 +130,7 @@ class Passage(Base):
         UniqueConstraint("work_id", "ref"),
         UniqueConstraint("work_id", "seq"),
         Index("ix_passages_search", "search", postgresql_using="gin"),
+        Index("ix_passages_work_part", "work_id", "part_key"),
     )
 
 

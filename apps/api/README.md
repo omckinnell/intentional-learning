@@ -31,6 +31,20 @@ Needs the local Postgres from the [repository README](../../README.md#local-setu
 
 Text sources, editions and citation rules are documented in [content/texts](../../content/texts/README.md).
 
+## Reading endpoints
+
+| Endpoint | Returns |
+|---|---|
+| `GET /works` | Works that have text, with passage counts and whether a modern-spelling view exists |
+| `GET /works/{work_id}` | Source metadata (edition, rights, citation scheme, notes) and the work's parts in reading order |
+| `GET /works/{work_id}/parts/{part_key}?offset=&limit=` | One book or chapter's passages, plus previous and next parts |
+
+A reader moves one part at a time with explicit previous and next links, not an endless scroll. A long part (Burke's *Reflections* is one 429-paragraph part) is paged with `offset`/`limit`. Single-part works use the key `all`.
+
+Where a work has a modern-spelling list (`content/texts/modern-spelling/`, D-028), each passage also carries `modern_body`: the same text with listed words respelled. It's for display only; quotes and citations always use `body`.
+
+Interactive docs: http://localhost:8000/docs while the API is running.
+
 After changing a model in `src/api/db/models.py`:
 
 ```bash
@@ -69,6 +83,7 @@ src/api/
   db/          # models, vocabularies, engine and sessions
   seed/        # loaders for content (the paper graph)
   ingest/      # fetch, parse and load primary texts
+  texts/       # reading-time helpers (modern-spelling view)
 migrations/    # Alembic migrations
 tests/
 ```

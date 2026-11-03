@@ -1,0 +1,11 @@
+{
+  "_about": "Spelling-only modernizations for the Second Treatise (D-028). Keys are the original spelling in lower case; capitalization is carried over. British spellings such as 'labour' and 'honour' are kept: they're modern, not archaic.",
+  "words": {
+    "chuse": "choose",
+    "controul": "control",
+    "expresly": "expressly",
+    "shew": "show",
+    "shewed": "showed",
+    "shewn": "shown"
+  }
+}
