@@ -2,7 +2,16 @@
 
 A calm, intentional learning platform: read real sources with an AI companion, discover how ideas connect across disciplines, and keep what matters in a personal commonplace book.
 
-**Status:** Phase 1 — design and paper graph. No application code yet.
+**Status:** Phase 2 — technical foundation. See [docs/ROADMAP.md](docs/ROADMAP.md).
+
+## Code
+
+| Folder | What it is |
+|---|---|
+| [apps/api](apps/api/README.md) | FastAPI backend (Python 3.12+) |
+| `apps/web` | Next.js web app _(coming in PR 2b)_ |
+| [content/paper-graph](content/paper-graph/README.md) | Hand-built knowledge graph seed data |
+| `scripts/` | Content tooling (paper-graph validator) |
 
 The hand-built paper graph lives in [content/paper-graph](content/paper-graph/README.md); start with its [review sheet](content/paper-graph/REVIEW.md).
 
