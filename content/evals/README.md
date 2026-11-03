@@ -74,4 +74,4 @@ Saved answers live in `results/`, so any run can be re-scored for free with `--a
 
 **Quoted phrases inside explanations aren't verified by the pipeline**, only quote blocks are. A one-off check of all three runs found every such phrase verbatim in the text, apart from a genre name ("mirror for princes") and an illustrative judgment ("this is terrible"). Checking them automatically is a candidate follow-up.
 
-Sonnet 5.5 became the default (D-034).
+Sonnet 5.5 became the default (D-034), then Haiku 5.5 (D-035): the founder prefers the cost and is happy with briefer answers.

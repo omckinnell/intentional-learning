@@ -69,7 +69,7 @@ Vocabularies (node types, connection types, starting points…) live in `src/api
 `POST /works/{work_id}/parts/{part_key}/ask` with `{"question": "..."}` (needs sign-in) returns a cited answer: `quote`, `interpretation` and `disagreement` blocks, plus `checks` saying what verification removed (D-031, D-033). It needs `ANTHROPIC_API_KEY` in `.env`; without it the endpoint returns 503.
 
 ```bash
-.venv/bin/python -m api.evals.companion --live answers.json   # ask all 27 gold questions (~$1–1.50)
+.venv/bin/python -m api.evals.companion --live answers.json   # ask all 27 gold questions (~3¢ on Haiku 5.5)
 .venv/bin/python -m api.evals.companion --answers answers.json  # re-score saved answers, free
 ```
 
