@@ -19,5 +19,10 @@ export async function sendSignInLink(formData: FormData) {
     email,
     options: { emailRedirectTo: `${origin}/auth/callback` },
   });
-  redirect(error ? "/sign-in?error=send" : "/sign-in?sent=1");
+  if (!error) redirect("/sign-in?sent=1");
+
+  // Logged for us (never shown to the reader); the email address is deliberately left out.
+  console.error("sign-in link not sent:", error.status, error.code, error.message);
+  const rateLimited = error.status === 429 || error.code === "over_email_send_rate_limit";
+  redirect(rateLimited ? "/sign-in?error=limit" : "/sign-in?error=send");
 }

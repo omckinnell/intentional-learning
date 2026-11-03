@@ -9,7 +9,9 @@ export const metadata = { title: "Sign in · Intentional Learning" };
 
 const ERRORS: Record<string, string> = {
   email: "That doesn't look like an email address.",
-  send: "We couldn't send the link just now. Please try again in a minute.",
+  send: "We couldn't send the link just now. Please try again in a few minutes.",
+  limit:
+    "Too many sign-in emails have been sent recently. Please wait up to an hour, then try again.",
   link: "That sign-in link has expired or was already used. Request a new one.",
 };
 
