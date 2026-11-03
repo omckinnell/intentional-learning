@@ -14,3 +14,4 @@ The hand-built paper graph lives in [content/paper-graph](content/paper-graph/RE
 | [docs/DECISIONS.md](docs/DECISIONS.md) | Decision log — what was decided, why, and the tradeoff |
 | [docs/ROADMAP.md](docs/ROADMAP.md) | Phases, exit tests and progress checklists |
 | [docs/OPEN_QUESTIONS.md](docs/OPEN_QUESTIONS.md) | Unresolved questions, starting with founder decisions |
+| [docs/DESIGN.md](docs/DESIGN.md) | Visual identity, navigation, screen-by-screen design decisions, link to the wireframes |

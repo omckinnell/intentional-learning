@@ -275,6 +275,17 @@ Auto-published connections keep an "AI-reviewed" label distinct from "Human-revi
 
 ---
 
+## D-023 — "Reading Room" visual identity
+**Status:** Accepted (2026-11-02, founder review of wireframes) · **Date:** 2026-11-02
+
+**Decision:** Warm paper ground, one ink-blue accent, ochre reserved for disagreement, Literata for sources and headings, IBM Plex Sans for the interface and the guide. Full tokens and rules are in [DESIGN.md](DESIGN.md).
+
+**Why:** The brief asks for calm, credible and timeless, like a library or journal. Using a separate typeface for AI-written text makes the source/interpretation line visible without extra labels on every sentence. Ochre rather than red keeps disagreement from reading as an error. Both fonts are free Google Fonts with open licences.
+
+**Tradeoff:** Two web fonts add some loading cost; serif reading text is a deliberate choice some users may want to switch off (a later text-settings option).
+
+---
+
 ## Template
 
 ```markdown
