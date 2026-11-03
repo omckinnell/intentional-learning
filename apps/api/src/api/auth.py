@@ -6,21 +6,30 @@ Readers sign in with Supabase Auth in the web app, which sends their access toke
 Supabase keeps the email; our database keeps the id.
 """
 
+import logging
+import ssl
 from collections.abc import Callable
 from dataclasses import dataclass
 from typing import Annotated, Any
 
+import certifi
 import jwt
 from fastapi import Depends, Header, HTTPException, Request, status
 
 from api.config import Settings
+
+log = logging.getLogger(__name__)
 
 ALGORITHMS = ["ES256", "RS256"]  # Supabase's asymmetric signing keys
 AUDIENCE = "authenticated"
 
 
 class InvalidToken(Exception):
-    pass
+    """The token itself is bad: forged, expired, or meant for someone else."""
+
+
+class KeysUnavailable(Exception):
+    """We couldn't fetch the project's public keys, so no token can be checked right now."""
 
 
 @dataclass(frozen=True)
@@ -40,6 +49,8 @@ class TokenVerifier:
                 issuer=self.issuer,
                 options={"require": ["exp", "sub"]},
             )
+        except jwt.PyJWKClientConnectionError as error:
+            raise KeysUnavailable(str(error)) from error
         except jwt.PyJWTError as error:
             raise InvalidToken(str(error)) from error
         return claims["sub"]
@@ -47,7 +58,13 @@ class TokenVerifier:
 
 def supabase_verifier(supabase_url: str) -> TokenVerifier:
     base = supabase_url.rstrip("/")
-    jwks = jwt.PyJWKClient(f"{base}/auth/v1/.well-known/jwks.json", cache_keys=True)
+    jwks = jwt.PyJWKClient(
+        f"{base}/auth/v1/.well-known/jwks.json",
+        cache_keys=True,
+        # certifi's bundle, so the HTTPS fetch works even where Python has no system
+        # certificates (e.g. a python.org install on macOS).
+        ssl_context=ssl.create_default_context(cafile=certifi.where()),
+    )
     return TokenVerifier(
         issuer=f"{base}/auth/v1",
         signing_key=lambda token: jwks.get_signing_key_from_jwt(token).key,
@@ -68,7 +85,14 @@ def current_user_id(request: Request, authorization: Annotated[str | None, Heade
         raise HTTPException(status.HTTP_401_UNAUTHORIZED, "Sign in to do this")
     try:
         return verifier.subject(token)
-    except InvalidToken:
+    except KeysUnavailable as error:
+        # Our problem, not the reader's: don't tell them their session expired.
+        log.error("can't fetch sign-in keys: %s", error)
+        raise HTTPException(
+            status.HTTP_503_SERVICE_UNAVAILABLE, "Can't check sign-in right now"
+        ) from None
+    except InvalidToken as error:
+        log.info("rejected access token: %s", error)  # the reason only, never the token
         raise HTTPException(status.HTTP_401_UNAUTHORIZED, "Your session has expired") from None
 
 

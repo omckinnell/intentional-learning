@@ -87,6 +87,18 @@ def test_bad_or_missing_tokens_are_rejected(client: TestClient, headers: dict):
     assert client.get("/me", headers=headers).status_code == 401
 
 
+def test_unreachable_keys_are_503_not_an_expired_session(session: Session):
+    def unreachable(_token: str):
+        raise jwt.PyJWKClientConnectionError("certificate verify failed")
+
+    client = make_client(session, TokenVerifier(issuer=ISSUER, signing_key=unreachable))
+
+    response = client.get("/me", headers=bearer(token()))
+
+    assert response.status_code == 503
+    assert "expired" not in response.json()["detail"]
+
+
 def test_sign_in_not_configured_is_503(session: Session):
     client = make_client(session, verifier=None)
     assert client.get("/me", headers=bearer(token())).status_code == 503
