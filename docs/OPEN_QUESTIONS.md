@@ -4,7 +4,10 @@ Unresolved questions that affect the design. When one is answered, record the an
 
 ## Open — needs founder input
 
-_None right now._
+### Q20 — How much do standard citation numbers matter?
+*Meditations*, the *Enchiridion* and Locke use the numbering scholars use. The *Republic* (no Stephanus numbers, e.g. 338c) and Thucydides (no 5.89-style numbers) use our own paragraph numbers, which a professor or a secondary source won't recognize. Worth finding editions with standard numbering, or adding a mapping, before the beta?
+**Affects:** citations in the reader, the paper graph's evidence links, student trust.
+**Answer:** _pending_
 
 ## Secondary — can wait
 
@@ -52,3 +55,7 @@ _None right now._
 ### Q15 — Academic integrity stance · Resolved 2026-11-02
 **Answer:** Keep it as proposed for now: the companion explains, cites, compares and quizzes, but doesn't draft graded work.
 **Outcome:** D-017 accepted. Can be revisited after the beta.
+
+### Q19 — Original or modernized spelling? · Resolved 2026-11-02
+**Answer:** Show the original, with an optional modern view that is clearly labelled.
+**Outcome:** D-028. The modern view changes spelling only, from a reviewed word list rather than AI rewriting, so no wording can drift from the source.

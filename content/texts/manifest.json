@@ -1,0 +1,296 @@
+{
+  "works": [
+    {
+      "work_id": "marcus_meditations",
+      "source": {
+        "kind": "gutenberg",
+        "ebook": 6920,
+        "url": "https://www.gutenberg.org/ebooks/6920",
+        "retrieved": "2026-11-02"
+      },
+      "author": "Marcus Aurelius",
+      "translator": "George Long",
+      "citation_scheme": "Book.section (e.g. 4.41), using the section numbers in Long's translation, which follow the standard numbering.",
+      "notes": "Edwin Ginn's school edition of Long's translation. The biographical sketch, Long's essay on Marcus's philosophy and the editor's footnotes are omitted. Place notes such as 'Among the Quadi at the Granua' stay with the section they follow.",
+      "cut_start": "^BOOK I\\.$",
+      "cut_end": "^THE PHILOSOPHY OF MARCUS AURELIUS ANTONINUS\\.$",
+      "sections": [
+        {
+          "pattern": "^BOOK ([IVXL]+)\\.$",
+          "key": "{roman:1}",
+          "label": "Book {1}"
+        }
+      ],
+      "unit": "numbered",
+      "number_pattern": "^(\\d+)\\.(?:\\s+|$)",
+      "ref": "{section}.{n}"
+    },
+    {
+      "work_id": "epictetus_enchiridion",
+      "source": {
+        "kind": "gutenberg",
+        "ebook": 10661,
+        "url": "https://www.gutenberg.org/ebooks/10661",
+        "retrieved": "2026-11-02"
+      },
+      "author": "Epictetus (compiled by Arrian)",
+      "translator": "George Long",
+      "citation_scheme": "Section number (e.g. 5), as in Long's translation. Long has 52 sections; some modern editions split the last into 53.",
+      "notes": "Only the Encheiridion is taken from this selection, which also contains Discourses. Long's transliterated Greek glosses, e.g. [Greek: hormae], are kept as printed.",
+      "cut_start": "^THE ENCHEIRIDION, OR MANUAL\\.$",
+      "skip": [
+        "^THE ENCHEIRIDION, OR MANUAL\\.$"
+      ],
+      "sections": [
+        {
+          "pattern": "^([IVXL]+)\\.$",
+          "key": "{roman:1}",
+          "label": "Section {1}"
+        }
+      ],
+      "unit": "section",
+      "ref": "{section}"
+    },
+    {
+      "work_id": "plato_republic",
+      "source": {
+        "kind": "gutenberg",
+        "ebook": 1497,
+        "url": "https://www.gutenberg.org/ebooks/1497",
+        "retrieved": "2026-11-02"
+      },
+      "author": "Plato",
+      "translator": "Benjamin Jowett",
+      "citation_scheme": "Book.paragraph (e.g. 1.24). Paragraph numbers are ours: this edition has no Stephanus numbers (e.g. 338c), so scholarly citations can't yet be matched exactly.",
+      "notes": "Jowett's introduction and analysis and the list of persons are omitted; the text starts at Book I.",
+      "cut_start": "^\\s*BOOK I\\.\\s*$",
+      "cut_start_occurrence": 2,
+      "sections": [
+        {
+          "pattern": "^BOOK ([IVX]+)\\.$",
+          "key": "{roman:1}",
+          "label": "Book {1}"
+        }
+      ],
+      "unit": "paragraph",
+      "ref": "{section}.{n}"
+    },
+    {
+      "work_id": "machiavelli_prince",
+      "source": {
+        "kind": "gutenberg",
+        "ebook": 1232,
+        "url": "https://www.gutenberg.org/ebooks/1232",
+        "retrieved": "2026-11-02"
+      },
+      "author": "Niccolò Machiavelli",
+      "translator": "W. K. Marriott",
+      "citation_scheme": "Chapter.paragraph (e.g. 15.1); paragraph numbers are ours. The dedication is 'ded'.",
+      "notes": "Marriott's introduction and the appended works (the Duke Valentino description and the Life of Castruccio Castracani) are omitted, as are the translator's footnotes.",
+      "cut_start": "^DEDICATION$",
+      "cut_end": "^DESCRIPTION OF THE METHODS ADOPTED BY THE DUKE VALENTINO",
+      "skip": [
+        "^THE PRINCE$"
+      ],
+      "sections": [
+        {
+          "pattern": "^DEDICATION$",
+          "key": "ded",
+          "label": "Dedication",
+          "title_after": true
+        },
+        {
+          "pattern": "^CHAPTER ([IVXL]+)\\.(?:\\[\\d+\\])? (.+)$",
+          "key": "{roman:1}",
+          "label": "Chapter {1}: {2}"
+        }
+      ],
+      "unit": "paragraph",
+      "ref": "{section}.{n}"
+    },
+    {
+      "work_id": "hobbes_leviathan",
+      "source": {
+        "kind": "gutenberg",
+        "ebook": 3207,
+        "url": "https://www.gutenberg.org/ebooks/3207",
+        "retrieved": "2026-11-02"
+      },
+      "author": "Thomas Hobbes",
+      "translator": null,
+      "citation_scheme": "Chapter.paragraph (e.g. 13.9); paragraph numbers are ours and may differ slightly from modern editions. The Introduction is 'intro' and the Review and Conclusion is 'review'.",
+      "notes": "Hobbes's original 1651 spelling and capitalization are kept (e.g. 'solitary, poore, nasty, brutish, and short'). The front matter and table of contents are omitted. Hobbes's marginal notes (short Title Case lines such as 'From Equality Proceeds Diffidence') become sub-headings, not passages, so paragraph numbers line up with modern editions. In chapter 6 the margin notes are run into the definitions in this edition (e.g. 'Anger-- Sudden Courage, ANGER.') and are left as printed.",
+      "cut_start": "^THE INTRODUCTION$",
+      "sections": [
+        {
+          "pattern": "^THE INTRODUCTION$",
+          "key": "intro",
+          "label": "Introduction"
+        },
+        {
+          "pattern": "^CHAPTER ([IVXL]+)\\.? (.+)$",
+          "key": "{roman:1}",
+          "label": "Chapter {1}: {2}"
+        },
+        {
+          "pattern": "^A REVIEW, AND CONCLUSION$",
+          "key": "review",
+          "label": "A Review, and Conclusion"
+        }
+      ],
+      "subheadings": [
+        {
+          "pattern": "^PART ([IVX]+)\\.? (.+)$",
+          "label": "Part {1}: {2}"
+        },
+        {
+          "pattern": "^(?=.{1,120}$)((?:[A-Z][A-Za-z'’-]*[,;]?|&)(?:\\s+(?:[A-Z][A-Za-z'’-]*[,;]?|&))*)$",
+          "label": "{1}"
+        }
+      ],
+      "unit": "paragraph",
+      "ref": "{section}.{n}"
+    },
+    {
+      "work_id": "locke_second_treatise",
+      "source": {
+        "kind": "gutenberg",
+        "ebook": 7370,
+        "url": "https://www.gutenberg.org/ebooks/7370",
+        "retrieved": "2026-11-02"
+      },
+      "author": "John Locke",
+      "translator": null,
+      "citation_scheme": "Section number (e.g. 27): Locke's own numbering, the standard way to cite the Second Treatise.",
+      "notes": "Locke's spelling is kept as printed in this edition. Two source typos ('Sect, 10.' and 'Sec. 219.') are read as section numbers.",
+      "cut_start": "^CHAPTER\\. I\\.$",
+      "sections": [
+        {
+          "pattern": "^CHAPTER\\. ([IVXL]+)\\.$",
+          "key": "{roman:1}",
+          "label": "Chapter {1}",
+          "title_after": true
+        }
+      ],
+      "unit": "numbered",
+      "number_pattern": "^Sect?[.,]\\s*(\\d+)\\.\\s*",
+      "ref": "{n}"
+    },
+    {
+      "work_id": "thucydides_history",
+      "source": {
+        "kind": "gutenberg",
+        "ebook": 7142,
+        "url": "https://www.gutenberg.org/ebooks/7142",
+        "retrieved": "2026-11-02"
+      },
+      "author": "Thucydides",
+      "translator": "Richard Crawley",
+      "citation_scheme": "Book.paragraph (e.g. 5.12). Paragraph numbers are ours: Crawley's text has no standard chapter.section numbers (e.g. 5.89), so those citations can't yet be matched exactly. Crawley's own chapter titles appear in each passage's section label.",
+      "notes": "Crawley translation (1874). Earlier project notes cited Jowett's translation; Crawley is the public-domain text available here, and the paper graph has been updated to match.",
+      "cut_start": "^BOOK I$",
+      "sections": [
+        {
+          "pattern": "^BOOK ([IVX]+)$",
+          "key": "{roman:1}",
+          "label": "Book {1}"
+        }
+      ],
+      "subheadings": [
+        {
+          "pattern": "^CHAPTER ([IVXL]+)$",
+          "label": "Chapter {1}",
+          "title_after": true
+        }
+      ],
+      "unit": "paragraph",
+      "ref": "{section}.{n}"
+    },
+    {
+      "work_id": "keynes_ecp",
+      "source": {
+        "kind": "gutenberg",
+        "ebook": 15776,
+        "url": "https://www.gutenberg.org/ebooks/15776",
+        "retrieved": "2026-11-02"
+      },
+      "author": "John Maynard Keynes",
+      "translator": null,
+      "citation_scheme": "Chapter.paragraph (e.g. 5.12); paragraph numbers are ours. The preface is 'preface'.",
+      "notes": "Keynes's own footnotes are omitted for now; numerical tables are reflowed into plain paragraphs and read poorly.",
+      "cut_start": "^PREFACE$",
+      "sections": [
+        {
+          "pattern": "^PREFACE$",
+          "key": "preface",
+          "label": "Preface"
+        },
+        {
+          "pattern": "^CHAPTER ([IVX]+)$",
+          "key": "{roman:1}",
+          "label": "Chapter {1}",
+          "title_after": true
+        }
+      ],
+      "unit": "paragraph",
+      "ref": "{section}.{n}"
+    },
+    {
+      "work_id": "burke_reflections",
+      "source": {
+        "kind": "gutenberg",
+        "ebook": 15679,
+        "url": "https://www.gutenberg.org/ebooks/15679",
+        "retrieved": "2026-11-02"
+      },
+      "author": "Edmund Burke",
+      "translator": null,
+      "citation_scheme": "Paragraph number (e.g. 120). The Reflections has no chapters; paragraph numbers are ours.",
+      "notes": "Taken from volume 3 of Burke's Works (John C. Nimmo, 1887). The other pieces in the volume, the prefatory advertisement and Burke's footnotes are omitted.",
+      "cut_start": "^REFLECTIONS$",
+      "cut_start_occurrence": 2,
+      "cut_end": "^FOOTNOTES:$",
+      "skip": [
+        "^ON$",
+        "^THE REVOLUTION IN FRANCE\\.$"
+      ],
+      "sections": [
+        {
+          "pattern": "^REFLECTIONS$",
+          "key": "",
+          "label": "Reflections on the Revolution in France"
+        }
+      ],
+      "unit": "paragraph",
+      "ref": "{n}"
+    },
+    {
+      "work_id": "declaration_independence",
+      "source": {
+        "kind": "manual",
+        "url": "https://www.archives.gov/founding-docs/declaration-transcript",
+        "retrieved": "2026-11-02"
+      },
+      "author": "Thomas Jefferson and the Second Continental Congress",
+      "translator": null,
+      "citation_scheme": "Paragraph number, following the National Archives transcription.",
+      "notes": "National Archives transcription of the engrossed parchment. Saved by hand from the page's text; the signers' names are omitted for now. Project Gutenberg's version (#1) was not used because its transcriber notes altered spellings.",
+      "unit": "paragraph",
+      "ref": "{n}"
+    },
+    {
+      "work_id": "gettysburg_address",
+      "source": {
+        "kind": "manual",
+        "url": "https://home.nps.gov/linc/learn/historyculture/gettysburgaddress.htm",
+        "retrieved": "2026-11-02"
+      },
+      "author": "Abraham Lincoln",
+      "translator": null,
+      "citation_scheme": "The address is a single passage.",
+      "notes": "The Bliss copy (1864), the only version Lincoln signed and the one engraved at the Lincoln Memorial, as transcribed by the National Park Service. The NPS page writes Lincoln's dashes as '~'; they are shown here as em dashes. Project Gutenberg's version (#4) was not used because it matches none of Lincoln's manuscripts.",
+      "unit": "paragraph",
+      "ref": "{n}"
+    }
+  ]
+}

@@ -87,6 +87,9 @@ class Work(Base):
     translator: Mapped[str | None] = mapped_column(Text)
     edition: Mapped[str | None] = mapped_column(Text)  # which translation or edition we hold
     source_url: Mapped[str | None] = mapped_column(Text)
+    # How passage refs work for this text, shown to readers (e.g. "Book.section, as in Long").
+    citation_scheme: Mapped[str | None] = mapped_column(Text)
+    text_notes: Mapped[str | None] = mapped_column(Text)  # what was omitted or adjusted, and why
     rights: Mapped[str] = mapped_column(Text)
     source_category: Mapped[str] = mapped_column(Text, server_default="primary")
     created_at: Mapped[datetime] = created_at_column()

@@ -335,6 +335,39 @@ Auto-published connections keep an "AI-reviewed" label distinct from "Human-revi
 
 ---
 
+## D-027 — Text sources, citations and ingestion
+**Status:** Proposed · **Date:** 2026-11-02 · **Related:** D-002, D-015, D-026
+
+**Decision:**
+- **Texts are saved in the repository** (`content/texts/`), cut to the work itself, with a manifest recording source, edition, translator, retrieval date and what was omitted. Loading never needs the network.
+- **Prefer the authoritative transcription over convenience.** Project Gutenberg for literary texts; the National Archives and National Park Service for the Declaration and the Gettysburg Address, after Gutenberg's versions proved unreliable.
+- **Citations use standard numbering where the edition has it** (*Meditations* 4.41, *Enchiridion* 5, Locke §27). Otherwise passages get our own book or chapter plus paragraph numbers, and each work says which it uses (`citation_scheme`), so readers are never shown a made-up citation as if it were standard.
+- **Keep original spelling;** remove editors' footnotes and formatting markers, and record every such change in the work's `notes`.
+- **Reloads keep passage ids,** so readers' saved passages survive re-ingestion.
+- **Tests pin passage counts and check cited quotations,** making the ingested texts a regression check on the project's own citations.
+
+**Why:** Source fidelity is a core principle (PRD principle 6). Checking the texts already caught a misquotation in the Reflect wireframe and a translator mismatch: the paper graph named Jowett's Thucydides, but the public-domain text available is Crawley's.
+
+**Tradeoff:** About 5 MB of text in the repository. Several works cite by our own paragraph numbers until editions with standard numbering (Stephanus for Plato, chapter.section for Thucydides) are found; see Q20.
+
+---
+
+## D-028 — Original spelling, with an optional labelled modern-spelling view
+**Status:** Accepted (2026-11-02, Q19; the method is Claude's recommendation) · **Date:** 2026-11-02 · **Related:** D-027
+
+**Decision:**
+- The reader **shows the original text by default** (e.g. *Leviathan*'s "solitary, poore, nasty, brutish, and short").
+- An optional **"Modern spelling"** toggle shows the same passage with spelling and capitalization modernized ("poore" → "poor", "Warre" → "war", "shewn" → "shown").
+- **Spelling only, from a reviewed word list per work,** applied word by word. No AI rewriting, and no changes to word choice, word order, punctuation or grammar. A test enforces that the modern view differs from the original only at listed words.
+- The view is **labelled every time it's on**: "Modern spelling · not the original text".
+- **Quotes, saved passages and citations always use the original;** the modern view is display only.
+
+**Why:** The founder chose a labelled modern view (Q19). A word list rather than an AI rewrite means the modern view can't introduce meaning the source doesn't have, which an AI paraphrase could do silently (principle 6). It's also deterministic, cheap, reviewable in a pull request, and testable.
+
+**Tradeoff:** The word lists take curation, starting with *Leviathan* and Locke. Archaic grammar ("hath", "doth") stays as written, since changing it would move from spelling into wording.
+
+---
+
 ## Template
 
 ```markdown
