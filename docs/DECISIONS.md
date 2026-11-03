@@ -238,6 +238,43 @@ Auto-published connections keep an "AI-reviewed" label distinct from "Human-revi
 
 ---
 
+## D-020 — Add Institution nodes; use Person nodes as hubs
+**Status:** Proposed · **Date:** 2026-11-02
+
+**Decision:** Add `Institution` to the node types (e.g. the Federal Reserve, later the IMF or Parliament). Use `Person` nodes for figures whose works and actions span several parts of the graph (e.g. Keynes), connected to their works with `authored`. Otherwise, works stand in for their authors.
+
+**Why:** Building the paper graph showed the Federal Reserve fits no existing node type, and Keynes's role at Bretton Woods can't be expressed through his books alone. Adding Person nodes for every author would double the node count without adding insight.
+
+**Tradeoff:** Two ways to refer to a thinker (their works, or their Person node). The rule is to add a Person node only when the person did something no single work captures.
+
+---
+
+## D-021 — Exploration, not prescribed paths
+**Status:** Accepted (2026-11-02, founder request) · **Date:** 2026-11-02
+
+**Decision:** The graph offers options and leaves interpretation to the user:
+- **Open questions.** Connections that are genuinely interpretive carry an `open_question`, a question with no single right answer, e.g. _"Was the Marshall Plan a lesson learned from Versailles, a Cold War strategy, or both?"_ The guide may lay out positions and evidence, but never settles an open question for the user.
+- **Competing readings side by side.** Where scholars disagree about a relationship, the graph holds each reading as its own connection (e.g. Locke → Declaration and Scottish Enlightenment → Declaration) rather than picking a winner.
+- **No dead ends.** Every idea should have at least two connections, so there is always more than one way onward. The validator warns about ideas with only one.
+- **Threads are suggestions.** A thread is one possible route; every stop shows its other connections and the user can leave the thread at any point.
+
+**Why:** The founder asked that the experience be exploratory rather than a given path, and that interpretation be left open where it honestly is. This also reinforces the principle that the AI is a guide, not an authority.
+
+**Tradeoff:** More connections to curate per idea, and some users will want a firmer answer than the product gives.
+
+---
+
+## D-022 — Record who reviewed each connection
+**Status:** Proposed · **Date:** 2026-11-02 · **Related:** D-016
+
+**Decision:** Every verdict records `reviewed_by` and, where something changed, a `review_note`. Rejected connections stay in the data as a record; corrected versions are added as new connections that reference the old ones.
+
+**Why:** In the first review round the founder delegated fact-checking to Claude. Those verdicts are useful, but they must not count as independent human labels when measuring the AI judge's agreement with human reviewers (D-016), or the automation threshold would be meaningless.
+
+**Tradeoff:** Slightly more bookkeeping per verdict.
+
+---
+
 ## Template
 
 ```markdown

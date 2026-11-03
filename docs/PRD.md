@@ -183,7 +183,13 @@ Target size: ~50–70 works, 200–300 concepts, 500–700 reviewed connections,
 ### Data model
 - **Node types:** Concept, Person, Work, Passage, Event, Era, School, Debate, StandingQuestion.
 - **Edge types:** `influenced`, `responds_to`, `critiques`, `extends`, `shares_premise_with`, `contrasts_with`, `contributed_to`, `applies_to`, `instance_of`, `authored`, `part_of`.
-- **Edge fields:** explanation · evidence (passage IDs + external citations) · status (`proposed` / `reviewed` / `published` / `contested`) · debated flag + note · provenance (`editor` / `ai` / `user`) · confidence.
+- **Edge fields:** explanation · evidence (passage IDs + external citations) · status (`proposed` / `reviewed` / `published` / `contested`) · debated flag + note · open question (optional) · provenance (`editor` / `ai` / `user`) · confidence · reviewed by + review note (D-022).
+
+### Exploration, not paths (D-021)
+- Interpretive connections carry an **open question** the user is invited to answer for themselves; the guide lays out positions and evidence but never settles it.
+- Where scholars disagree, **competing readings** are separate connections shown side by side.
+- **No dead ends:** every idea has at least two connections.
+- **Threads are suggestions:** every stop shows its other connections, and the user can leave at any point.
 
 ### Discovery pipeline (offline)
 1. **Candidates** from: explicit references in texts; Wikidata "influenced by" (CC0); OpenAlex co-citation (CC0); semantic similarity; LLM extraction of relational claims.

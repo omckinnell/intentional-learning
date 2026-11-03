@@ -2,7 +2,9 @@
 
 A calm, intentional learning platform: read real sources with an AI companion, discover how ideas connect across disciplines, and keep what matters in a personal commonplace book.
 
-**Status:** Phase 0 — product decisions. No application code yet.
+**Status:** Phase 1 — design and paper graph. No application code yet.
+
+The hand-built paper graph lives in [content/paper-graph](content/paper-graph/README.md); start with its [review sheet](content/paper-graph/REVIEW.md).
 
 ## Docs
 

@@ -1,14 +1,14 @@
 # Roadmap
 
 **Last updated:** 2026-11-02
-**Current phase:** 0 — Decisions
+**Current phase:** 1 — Design + paper graph
 
 Claude builds in small branches; the founder reviews before merge (D-019). Estimates assume founder review time keeps pace. Each phase has an exit test; don't start the next phase until it passes.
 
 | Phase | Est. weeks | Status |
 |---|---|---|
-| 0. Decisions | 1 | **In progress** |
-| 1. Design + paper graph | 2–3 | Not started |
+| 0. Decisions | 1 | Done |
+| 1. Design + paper graph | 2–3 | **In progress** |
 | 2. Foundation | 2–3 | Not started |
 | 3. Reader companion | 3 | Not started |
 | 4. Connection engine v1 | 3–4 | Not started |
@@ -27,7 +27,7 @@ Roughly 5–6 months to a polished private beta.
 - [x] Founder answers priority questions Q1–Q5 ([OPEN_QUESTIONS.md](OPEN_QUESTIONS.md))
 - [x] Founder confirms the five starting points (Q13)
 - [x] Founder decides GitHub remote (Q14) and integrity stance (Q15)
-- [ ] Move remaining `Proposed` decisions to `Accepted` or revise them
+- [ ] Move remaining `Proposed` decisions to `Accepted` or revise them (carried into Phase 1)
 
 **Exit test:** founder agrees with MVP scope and content region.
 
@@ -36,13 +36,17 @@ Roughly 5–6 months to a polished private beta.
 - [ ] Phone-first wireframes: Today, Explore, Understand, Reflect, Reader, Connection view, Map, Commonplace, Session overlay, Onboarding (with starting-point picker)
 - [ ] Visual identity: type, colour tokens (light + dark), spacing, reading widths
 - [ ] Clickable prototype of Today → Reader → Connection
-- [ ] **Paper graph:** hand-build ~40 concepts and ~80 typed connections in a spreadsheet, spread across all five starting points, with at least one bridge between each pair
+- [x] **Paper graph draft:** 58 nodes and 73 typed, cited connections across all five starting points, every pair bridged ([content/paper-graph](../content/paper-graph/README.md))
+- [x] Fact-check round (delegated by founder): 71 included, 9 corrected, 2 rejected and replaced
+- [x] Exploration pass (D-021): open questions, competing readings, dead ends removed; now 60 nodes and 87 connections
+- [x] Founder verdicts on the 16 connections added in the fact-check and exploration passes (E74–E89): all included
 - [ ] Show the paper graph to ~5 college students
 
 **Exit test:** people find the hand-made connections insightful _before_ any engineering. If they don't, rethink before building.
 
 ## Phase 2 — Foundation
-- [ ] Private GitHub repository and pull-request review flow (Q14, D-019)
+- [x] Private GitHub repository: github.com/omckinnell/intentional-learning (Q14)
+- [ ] Pull-request review flow in use for all builds (D-019)
 - [ ] Monorepo structure (`apps/web`, `apps/api`, `packages/`)
 - [ ] Database schema and migrations: works, passages, nodes, edges, users, overlay tables
 - [ ] Auth (Supabase)
