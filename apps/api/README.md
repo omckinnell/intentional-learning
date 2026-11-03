@@ -89,6 +89,10 @@ Vocabularies (node types, connection types, starting points…) live in `src/api
 
 See [content/summaries](../../content/summaries/README.md) for the review process.
 
+## Review tool
+
+`GET /review/next` and `POST /review/{edge_id}` with `{"verdict": "include" | "reject" | "skip", "reason": ...}` back the web app's `/review` page (D-046). Only accounts in `API_REVIEWERS` (in `.env`, user id → name) can use them. The judge's verdict is returned only after a decision, so review stays blind.
+
 ## AI usage and cost
 
 Every model call must be logged (D-030):

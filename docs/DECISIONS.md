@@ -763,6 +763,31 @@ Sonnet keeps Opus's quoting and accuracy at half the cost. Haiku is about 20 tim
 
 No candidate was dropped for a non-verbatim quote or a missing passage.
 
+## D-046 — The review tool
+**Status:** Proposed · **Date:** 2026-11-03 · **Related:** D-016, D-022, D-044, D-045
+
+**Decision:**
+- **Where it is:** `/review` in the web app, unlinked from the reader's screens. It shows one AI-proposed connection at a time:
+  - the two nodes, with their type and summary
+  - the connection type and what it claims
+  - the explanation
+  - the quoted evidence, with a link to read that passage in context
+- **Actions:** Include, Reject or Skip, with big phone-sized buttons and keys on desktop (I, R, S). Reject offers D-016's one-tap reasons, all optional.
+- **What a verdict does:**
+  - Include publishes the connection.
+  - Reject marks it rejected; it stays in the data as a record (D-022).
+  - Skip sends it to the back of the queue.
+  - Every verdict records the reviewer's name as `reviewed_by`.
+- **Review is blind.** The judge's verdict and rationale are hidden until the reviewer decides, then shown in one line ("You included the last one. The judge rejected it (wrong type): …"). This keeps the founder's labels independent, so judge-founder agreement (4e) measures the judge, not the founder's deference to it.
+- **Who can review:** only accounts listed in `API_REVIEWERS` (user id → name), checked by the API on every request. Anyone else gets "This page is for reviewers". The list lives in `.env`, not the database, so granting access is a deliberate config change.
+- **Passage links:** candidates now record where their evidence lives (`evidence_work_id`, `evidence_ref`, migration 0008).
+
+**Why:** D-016's fast yes/no loop, at its estimated 10–15 seconds a connection. The blind design costs nothing and protects the automation path.
+
+**Tradeoff:**
+- No inline editing (D-016): a good idea with a weak explanation is rejected and regenerated.
+- Decided connections can't be re-opened from the tool yet.
+
 ---
 
 ## Template

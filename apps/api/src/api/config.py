@@ -34,6 +34,9 @@ class Settings(BaseSettings):
     # The connection judge (D-044); offline, so it's tuned against its eval like the companion.
     judge_model: str = "claude-haiku-5-5"
     judge_effort: str = "medium"
+    # Who may use the review tool (D-046): Supabase user id -> the name recorded as reviewed_by
+    # (D-022), e.g. API_REVIEWERS='{"6f96...": "founder"}'. Empty: nobody can review.
+    reviewers: dict[str, str] = {}
 
 
 @lru_cache

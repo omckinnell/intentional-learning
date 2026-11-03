@@ -1,8 +1,7 @@
 "use server";
 
 import { askCompanion, explainHighlight, type AskResponse } from "@/lib/api";
-import { signInConfigured } from "@/lib/supabase/config";
-import { createSupabaseServerClient } from "@/lib/supabase/server";
+import { readerAccessToken as accessToken } from "@/lib/supabase/token";
 
 export type Problem = "sign-in" | "length" | "not-in-passage" | "unavailable" | "failed";
 
@@ -11,15 +10,6 @@ export type AskOutcome = { question: string; highlightRef?: string } & (
   | { ok: true; data: AskResponse }
   | { ok: false; problem: Problem }
 );
-
-/** The reader's verified token, or null. Every action checks this itself. */
-async function accessToken(): Promise<string | null> {
-  if (!signInConfigured) return null;
-  const supabase = await createSupabaseServerClient();
-  const { data } = await supabase.auth.getClaims();
-  const { data: session } = await supabase.auth.getSession();
-  return data?.claims && session.session ? session.session.access_token : null;
-}
 
 function problemFor(status: number): Problem {
   if (status === 401) return "sign-in";

@@ -7,6 +7,7 @@
 import { cacheLife } from "next/cache";
 
 import { LEVELS, type GuideBlock, type Level, type Summaries } from "@/lib/guide";
+import type { Decision, DecisionResult, ReviewQueue } from "@/lib/review";
 
 const API_URL = process.env.API_URL ?? "http://localhost:8000";
 
@@ -168,6 +169,32 @@ export function explainHighlight(
   text: string,
 ) {
   return postCompanion(accessToken, workId, partKey, "explain", { ref, text });
+}
+
+/** The review queue (D-046): null status codes mean signed out (401) or not a reviewer (403). */
+export async function getReviewQueue(
+  accessToken: string,
+): Promise<{ ok: true; data: ReviewQueue } | { ok: false; status: number }> {
+  const response = await fetch(`${API_URL}/review/next`, {
+    headers: { Authorization: `Bearer ${accessToken}` },
+    cache: "no-store",
+  });
+  if (!response.ok) return { ok: false, status: response.status };
+  return { ok: true, data: (await response.json()) as ReviewQueue };
+}
+
+export async function postDecision(
+  accessToken: string,
+  edgeId: string,
+  decision: Decision,
+): Promise<DecisionResult | null> {
+  const response = await fetch(`${API_URL}/review/${encodeURIComponent(edgeId)}`, {
+    method: "POST",
+    headers: { Authorization: `Bearer ${accessToken}`, "Content-Type": "application/json" },
+    body: JSON.stringify(decision),
+    cache: "no-store",
+  });
+  return response.ok ? ((await response.json()) as DecisionResult) : null;
 }
 
 export type Me = { id: string; display_name: string | null; created_at: string };

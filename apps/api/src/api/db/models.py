@@ -187,6 +187,9 @@ class Edge(Base):
     judge_rationale: Mapped[str | None] = mapped_column(Text)
     judge_contested: Mapped[bool] = mapped_column(Boolean, server_default=text("false"))
     judge_model: Mapped[str | None] = mapped_column(Text)
+    # The passage the evidence quotes, when it's in one of our texts, so review can link to it.
+    evidence_work_id: Mapped[str | None] = mapped_column(Text)
+    evidence_ref: Mapped[str | None] = mapped_column(Text)
     created_at: Mapped[datetime] = created_at_column()
     updated_at: Mapped[datetime] = mapped_column(
         DateTime(timezone=True), server_default=func.now(), onupdate=func.now()
