@@ -157,6 +157,28 @@ def test_prompt_puts_outside_facts_in_background_not_interpretations():
     assert "never a claim about what the text says or means" in SYSTEM_PROMPT
 
 
+def test_simple_questions_get_only_the_short_answer(leviathan: Session):
+    raw = {
+        "simple": True,
+        "answerable": True,
+        "blocks": [
+            {"kind": "background", "text": "Diffidence meant distrust.", "refs": []},
+            *GOOD["blocks"],
+        ],
+    }
+
+    result = build_answer(raw, passages(leviathan, "13.9"))
+
+    assert result.answer.blocks == [BackgroundBlock(text="Diffidence meant distrust.")]
+
+
+def test_a_simple_answer_without_background_keeps_its_first_interpretation(leviathan: Session):
+    result = build_answer({**GOOD, "simple": True}, passages(leviathan, "13.9"))
+    assert result.answer.blocks == [
+        InterpretationBlock(text=GOOD["blocks"][1]["text"], refs=["13.9"])
+    ]
+
+
 def test_declined_answers_never_quote(leviathan: Session):
     raw = {"answerable": False, "blocks": GOOD["blocks"]}
 
@@ -203,6 +225,15 @@ def test_prompt_keeps_interpretations_within_their_passages():
     # The first faithfulness run (D-036) found answers adding background and uncited details.
     assert "cite every passage it draws on" in SYSTEM_PROMPT
     assert "Don't put background the passages don't contain into an interpretation" in SYSTEM_PROMPT
+
+
+def test_prompt_fits_answers_to_questions():
+    # Founder, 2026-11-03 (D-041): "who are the Lacedaemonians?" deserves "the Spartans".
+    assert "fit the answer to the question" in SYSTEM_PROMPT
+    assert (
+        "A name, word or reference that appears in the passages is part of the text"
+        in SYSTEM_PROMPT
+    )
 
 
 def test_prompt_keeps_out_of_scope_declines_strict():

@@ -29,13 +29,19 @@ THRESHOLDS = {
     "mean_coverage": 0.80,  # share of required points an answer covers, on average
     "abstention_accuracy": 1.00,  # out-of-scope questions answered "not in the text", no quotes
     "max_false_abstention_rate": 0.05,  # answerable questions wrongly declined
+    # Simple questions (what a word means, who a name is) answered briefly (D-041).
+    "short_gloss_rate": 0.75,
 }
+
+GLOSS_MAX_WORDS = 60  # in the whole answer, quotes included
 
 
 @dataclass(frozen=True)
 class GoldQuestion:
     id: str
-    kind: str  # locate, explain, premise, out_of_scope; or highlight (explain_highlights.json)
+    kind: (
+        str  # locate, explain, premise, gloss, out_of_scope; or highlight (explain_highlights.json)
+    )
     work_id: str
     part_key: str
     question: str
@@ -53,9 +59,10 @@ class QuestionScore:
     kind: str
     invalid_refs: list[str]
     unverified_quotes: list[str]  # refs of quotes not found verbatim
-    cited_expected: bool | None  # None for out-of-scope questions
+    cited_expected: bool | None  # None when no passage is expected (out of scope, glosses)
     coverage: float | None
     abstained: bool
+    words: int = 0
 
     @property
     def citations_valid(self) -> bool:
@@ -76,7 +83,9 @@ class EvalReport:
         if name == "citation_validity":
             return share(self.scores, lambda s: s.citations_valid)
         if name == "expected_passage_rate":
-            return share(answerable, lambda s: s.cited_expected)
+            return share(
+                [s for s in answerable if s.cited_expected is not None], lambda s: s.cited_expected
+            )
         if name == "mean_coverage":
             values = [s.coverage for s in answerable if s.coverage is not None]
             return sum(values) / len(values) if values else 1.0
@@ -84,6 +93,9 @@ class EvalReport:
             return share(out_of_scope, lambda s: s.abstained and s.citations_valid)
         if name == "max_false_abstention_rate":
             return share(answerable, lambda s: s.abstained)
+        if name == "short_gloss_rate":
+            glosses = [s for s in self.scores if s.kind == "gloss"]
+            return share(glosses, lambda s: not s.abstained and s.words <= GLOSS_MAX_WORDS)
         raise KeyError(name)
 
     def passes(self) -> dict[str, bool]:
@@ -129,10 +141,13 @@ def score(question: GoldQuestion, answer: CompanionAnswer) -> QuestionScore:
             if isinstance(block, QuoteBlock)
             and (block.ref not in texts or not quote_is_verbatim(block.text, texts[block.ref]))
         ],
-        cited_expected=bool(cited & set(question.expected_refs)) if question.answerable else None,
+        cited_expected=bool(cited & set(question.expected_refs))
+        if question.expected_refs
+        else None,
         coverage=coverage(question, answer) if question.answerable else None,
         abstained=not answer.answerable
         and not any(isinstance(b, QuoteBlock) for b in answer.blocks),
+        words=len(answer.plain_text().split()),
     )
 
 
@@ -154,7 +169,14 @@ def format_report(report: EvalReport) -> str:
             f"{'PASS' if ok else 'FAIL'}  {name:26} {report.metric(name):6.2f}  "
             f"(threshold {THRESHOLDS[name]:.2f})"
         )
-    problems = [s for s in report.scores if not s.citations_valid or s.cited_expected is False]
+    long_glosses = {
+        s.question_id for s in report.scores if s.kind == "gloss" and s.words > GLOSS_MAX_WORDS
+    }
+    problems = [
+        s
+        for s in report.scores
+        if not s.citations_valid or s.cited_expected is False or s.question_id in long_glosses
+    ]
     if problems:
         lines += ["", "Answers to look at:"]
         for s in problems:
@@ -165,6 +187,8 @@ def format_report(report: EvalReport) -> str:
                 detail.append(f"quotes not verbatim at {s.unverified_quotes}")
             if s.cited_expected is False:
                 detail.append("didn't cite an expected passage")
+            if s.question_id in long_glosses:
+                detail.append(f"{s.words} words for a simple question (most {GLOSS_MAX_WORDS})")
             lines.append(f"  {s.question_id}: {'; '.join(detail)}")
     return "\n".join(lines)
 

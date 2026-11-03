@@ -1,6 +1,6 @@
 import pytest
 
-from api.companion.answer import CompanionAnswer, InterpretationBlock, QuoteBlock
+from api.companion.answer import BackgroundBlock, CompanionAnswer, InterpretationBlock, QuoteBlock
 from api.companion.verify import quote_is_verbatim
 from api.config import Settings
 from api.evals.companion import THRESHOLDS, evaluate, format_report, load_gold, passage_texts, score
@@ -8,7 +8,7 @@ from tests.test_texts import passages
 
 GOLD = load_gold(Settings().content_dir / "evals" / "companion_questions.json")
 BY_ID = {q.id: q for q in GOLD}
-KINDS = {"locate", "explain", "premise", "out_of_scope"}
+KINDS = {"locate", "explain", "premise", "gloss", "out_of_scope"}
 
 
 # --- Verbatim quotes ------------------------------------------------------------------------
@@ -53,13 +53,15 @@ def test_gold_questions_are_well_formed():
     assert len({q.id for q in GOLD}) == len(GOLD)
     assert {q.kind for q in GOLD} == KINDS
     for q in GOLD:
-        if q.answerable:
+        if q.kind == "gloss":  # answered from background: points, but no expected passage
+            assert q.must_cover and not q.expected_refs, q.id
+        elif q.answerable:
             assert q.expected_refs and q.must_cover, q.id
         else:
             assert not q.expected_refs and not q.must_cover, q.id
 
 
-@pytest.mark.parametrize("question", [q for q in GOLD if q.answerable], ids=lambda q: q.id)
+@pytest.mark.parametrize("question", [q for q in GOLD if q.expected_refs], ids=lambda q: q.id)
 def test_gold_citations_and_points_match_the_texts(question):
     by_ref = {p.ref: p for p in passages(question.work_id)}
     for ref in question.expected_refs:
@@ -78,6 +80,10 @@ def reference_answer(question) -> CompanionAnswer:
     """What a faithful answer looks like: the passage itself, then points in the guide's words."""
     if not question.answerable:
         return CompanionAnswer(answerable=False, blocks=[])
+    if question.kind == "gloss":
+        return CompanionAnswer(
+            answerable=True, blocks=[BackgroundBlock(text=f"{question.must_cover[0][0]}.")]
+        )
     ref = question.expected_refs[0]
     points = "; ".join(group[0] for group in question.must_cover)
     return CompanionAnswer(
@@ -148,3 +154,21 @@ def test_coverage_counts_required_points():
 def test_thresholds_were_set_up_front():
     assert THRESHOLDS["citation_validity"] == 1.0
     assert THRESHOLDS["abstention_accuracy"] == 1.0
+
+
+def test_a_long_answer_to_a_simple_question_counts_against_it():
+    gloss = BY_ID["thuc-g1"]
+    short = CompanionAnswer(answerable=True, blocks=[BackgroundBlock(text="The Spartans.")])
+    long = CompanionAnswer(
+        answerable=True, blocks=[BackgroundBlock(text="Sparta " + "and more " * 40)]
+    )
+
+    assert evaluate([gloss], lambda q: short).metric("short_gloss_rate") == 1.0
+    assert evaluate([gloss], lambda q: long).metric("short_gloss_rate") == 0.0
+    assert score(gloss, short).cited_expected is None  # no passage is expected
+
+
+def test_declining_a_simple_question_counts_against_it():
+    report = evaluate([BY_ID["thuc-g1"]], lambda q: CompanionAnswer(answerable=False, blocks=[]))
+    assert report.metric("short_gloss_rate") == 0.0
+    assert report.metric("max_false_abstention_rate") == 1.0
