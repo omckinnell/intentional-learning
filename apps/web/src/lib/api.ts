@@ -93,6 +93,17 @@ export async function getPart(
   );
 }
 
+export type Me = { id: string; display_name: string | null; created_at: string };
+
+/** The signed-in reader's account (created on first call). Never cached: it's per person. */
+export async function getMe(accessToken: string): Promise<Me | null> {
+  const response = await fetch(`${API_URL}/me`, {
+    headers: { Authorization: `Bearer ${accessToken}` },
+    cache: "no-store",
+  });
+  return response.ok ? (response.json() as Promise<Me>) : null;
+}
+
 const RIGHTS_LABELS: Record<WorkDetail["rights"], string> = {
   public_domain: "Public domain",
   open_access: "Open access",

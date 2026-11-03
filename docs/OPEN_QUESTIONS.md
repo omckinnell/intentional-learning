@@ -20,6 +20,7 @@ Unresolved questions that affect the design. When one is answered, record the an
 - **Q12 — Socratic pilot.** Which one or two threads should pilot Socratic mode?
 - **Q16 — Course-aware onboarding.** Ask "What are you studying this semester?" to seed interests? Useful for students, but risks pulling the product toward a study aid (see D-017).
 - **Q17 — Payment model shape.** Subscription, freemium, student pricing — decide after the beta, using per-user AI cost data (D-018). Note that native app stores take a 15–30% cut of in-app payments.
+- **Q21 — Sign-in email for the beta.** Supabase's built-in email sender is rate-limited and meant for development. Before inviting students, pick a sending service for sign-in emails (custom SMTP, e.g. Resend or Postmark, many with free tiers) and a sender address. Affects D-029.
 - **Q18 — Sixth starting point.** Add Mind & Human Nature (Hume, William James) after the MVP?
 
 ## Resolved

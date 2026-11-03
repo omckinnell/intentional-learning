@@ -69,7 +69,7 @@ Built as a sequence of small pull requests, each reviewable on its own:
 - [x] 2e (part 1) Reader API: works, parts, passages, modern-spelling view (D-028)
 - [x] 2e (part 2) Reader screen in the web app: library, work page, reader with modern-spelling toggle
 - [x] Exit test: founder read Long's _Meditations_ on their phone (2026-11-02). After one round of changes (calmer, centred mobile layout), approved
-- [ ] 2f Sign-in
+- [ ] 2f Sign-in: built and tested in the API (D-029); waiting on the founder's Supabase project to test the email flow end to end
 - [ ] 2g AI usage logging
 
 **Exit test:** reading Long's _Meditations_ comfortably on phone and desktop.
