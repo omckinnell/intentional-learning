@@ -21,13 +21,13 @@ Then `python -m api.summaries load` puts what readers may see into the database.
 |---|---|---|---|---|
 | marcus_meditations | 12 | 36 | 1 | **approved** (4 of 4 yes, founder, 2026-11-03); 35 shown |
 | machiavelli_prince | 27 | 81 | 7 | **approved** (9 of 9 yes, founder, 2026-11-03); 74 shown |
-| hobbes_leviathan | 49 | 147 | 8 | waiting on 15 verdicts |
-| epictetus_enchiridion | 52 | 156 | 3 | waiting on 16 verdicts |
-| locke_second_treatise | 19 | 57 | 5 | waiting on 6 verdicts |
-| plato_republic | 10 | 30 | 3 | waiting on 3 verdicts |
-| keynes_ecp | 8 | 24 | 2 | waiting on 3 verdicts |
-| thucydides_history | 8 | 24 | 5 | waiting on 3 verdicts |
-| declaration_independence | 1 | 3 | 0 | waiting on 3 verdicts |
-| gettysburg_address | 1 | 3 | 1 | waiting on 3 verdicts |
+| hobbes_leviathan | 49 | 147 | 8 | **approved** (15 of 15 yes, founder, 2026-11-03); 139 shown |
+| epictetus_enchiridion | 52 | 156 | 3 | **approved** (16 of 16 yes, founder, 2026-11-03); 153 shown |
+| locke_second_treatise | 19 | 57 | 5 | **approved** (6 of 6 yes, founder, 2026-11-03); 52 shown |
+| plato_republic | 10 | 30 | 3 | **approved** (3 of 3 yes, founder, 2026-11-03); 27 shown |
+| keynes_ecp | 8 | 24 | 2 | **approved** (3 of 3 yes, founder, 2026-11-03); 22 shown |
+| thucydides_history | 8 | 24 | 5 | **approved** (3 of 3 yes, founder, 2026-11-03); 19 shown |
+| declaration_independence | 1 | 3 | 0 | **approved** (3 of 3 yes, founder, 2026-11-03); 3 shown |
+| gettysburg_address | 1 | 3 | 1 | **approved** (3 of 3 yes, founder, 2026-11-03); 2 shown |
 
 The pilot cost $0.09 on Haiku 5.5, and the other eight works $0.40 (561 orientations in all, $0.49). Burke's *Reflections* (one 430-paragraph part) waits until it's split into sections.

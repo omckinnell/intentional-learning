@@ -24,7 +24,24 @@
       "50/beginner",
       "51/advanced"
     ],
-    "verdicts": {},
+    "verdicts": {
+      "6/advanced": "yes",
+      "8/advanced": "yes",
+      "9/beginner": "yes",
+      "9/advanced": "yes",
+      "13/intermediate": "yes",
+      "14/advanced": "yes",
+      "16/advanced": "yes",
+      "21/intermediate": "yes",
+      "22/beginner": "yes",
+      "27/beginner": "yes",
+      "35/advanced": "yes",
+      "43/beginner": "yes",
+      "43/intermediate": "yes",
+      "46/intermediate": "yes",
+      "50/beginner": "yes",
+      "51/advanced": "yes"
+    },
     "notes": {}
   },
   "orientations": [

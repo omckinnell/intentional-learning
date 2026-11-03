@@ -23,7 +23,23 @@
       "41/advanced",
       "review/advanced"
     ],
-    "verdicts": {},
+    "verdicts": {
+      "2/beginner": "yes",
+      "11/beginner": "yes",
+      "11/intermediate": "yes",
+      "14/beginner": "yes",
+      "22/advanced": "yes",
+      "24/intermediate": "yes",
+      "28/beginner": "yes",
+      "31/advanced": "yes",
+      "34/advanced": "yes",
+      "36/intermediate": "yes",
+      "39/beginner": "yes",
+      "40/beginner": "yes",
+      "40/advanced": "yes",
+      "41/advanced": "yes",
+      "review/advanced": "yes"
+    },
     "notes": {}
   },
   "orientations": [

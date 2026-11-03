@@ -14,7 +14,14 @@
       "14/intermediate",
       "15/intermediate"
     ],
-    "verdicts": {},
+    "verdicts": {
+      "4/intermediate": "yes",
+      "6/intermediate": "yes",
+      "10/advanced": "yes",
+      "14/beginner": "yes",
+      "14/intermediate": "yes",
+      "15/intermediate": "yes"
+    },
     "notes": {}
   },
   "orientations": [

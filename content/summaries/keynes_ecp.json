@@ -11,7 +11,11 @@
       "1/intermediate",
       "5/intermediate"
     ],
-    "verdicts": {},
+    "verdicts": {
+      "preface/advanced": "yes",
+      "1/intermediate": "yes",
+      "5/intermediate": "yes"
+    },
     "notes": {}
   },
   "orientations": [

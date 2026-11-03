@@ -6,22 +6,22 @@ Readers see a work's orientations only once every sampled one below is a **yes**
 
 | Work | Orientations | Flagged by checks | Sample | Status |
 |---|---|---|---|---|
-| declaration_independence | 3 | 0 | 0 of 3 reviewed | **pending** |
-| epictetus_enchiridion | 156 | 3 | 0 of 16 reviewed | **pending** |
-| gettysburg_address | 3 | 1 | 0 of 3 reviewed | **pending** |
-| hobbes_leviathan | 147 | 8 | 0 of 15 reviewed | **pending** |
-| keynes_ecp | 24 | 2 | 0 of 3 reviewed | **pending** |
-| locke_second_treatise | 57 | 5 | 0 of 6 reviewed | **pending** |
+| declaration_independence | 3 | 0 | 3 of 3 reviewed | **approved** |
+| epictetus_enchiridion | 156 | 3 | 16 of 16 reviewed | **approved** |
+| gettysburg_address | 3 | 1 | 3 of 3 reviewed | **approved** |
+| hobbes_leviathan | 147 | 8 | 15 of 15 reviewed | **approved** |
+| keynes_ecp | 24 | 2 | 3 of 3 reviewed | **approved** |
+| locke_second_treatise | 57 | 5 | 6 of 6 reviewed | **approved** |
 | machiavelli_prince | 81 | 7 | 9 of 9 reviewed | **approved** |
 | marcus_meditations | 36 | 1 | 4 of 4 reviewed | **approved** |
-| plato_republic | 30 | 3 | 0 of 3 reviewed | **pending** |
-| thucydides_history | 24 | 5 | 0 of 3 reviewed | **pending** |
+| plato_republic | 30 | 3 | 3 of 3 reviewed | **approved** |
+| thucydides_history | 24 | 5 | 3 of 3 reviewed | **approved** |
 
 ## declaration_independence
 
 Generated 2026-11-03 by claude-haiku-5-5 (medium effort).
 
-### `all/beginner` · whole work · pending
+### `all/beginner` · whole work · yes
 
 **Background (not from the text):** In 1776 the Continental Congress, made up of delegates from the thirteen American colonies, adopted this document, which broke the colonies away from Great Britain.
 
@@ -37,7 +37,7 @@ This part explains why the colonies are leaving Britain. The opening says a peop
 
 </details>
 
-### `all/intermediate` · whole work · pending
+### `all/intermediate` · whole work · yes
 
 **Background (not from the text):** George III was king of Great Britain when this document was written, and the list of grievances is aimed at him.
 
@@ -113,7 +113,7 @@ The document moves in three parts. Paragraph 2 announces the separation and prom
 
 </details>
 
-### `all/advanced` · whole work · pending
+### `all/advanced` · whole work · yes
 
 **Background (not from the text):** Parliament was Britain's national legislature in 1776.
 
@@ -143,7 +143,7 @@ The sharpest tension lies in paragraph 3 itself. It first counsels that long-est
 
 Generated 2026-11-03 by claude-haiku-5-5 (medium effort).
 
-### `6/advanced` · Section VI · pending
+### `6/advanced` · Section VI · yes
 
 > Be not elated at any advantage (excellence) which belongs to another. — _6_
 
@@ -155,7 +155,7 @@ The section makes a tight argument from ownership. Its first move separates good
 
 </details>
 
-### `8/advanced` · Section VIII · pending
+### `8/advanced` · Section VIII · yes
 
 > Seek not that the things which happen should happen as you wish — _8_
 
@@ -167,7 +167,7 @@ The maxim seems to remove desire for particular outcomes while leaving open whet
 
 </details>
 
-### `9/beginner` · Section IX · pending
+### `9/beginner` · Section IX · yes
 
 **Background (not from the text):** Epictetus was a Stoic philosopher who taught in the first and second centuries CE. Stoics held that some things are up to us and others are not. The Enchiridion is a short handbook of his teaching, put together by his student Arrian.
 
@@ -181,7 +181,7 @@ This short section makes a simple split. Illness and injury can block the body, 
 
 </details>
 
-### `9/advanced` · Section IX · pending
+### `9/advanced` · Section IX · yes
 
 > you will find it an impediment to something else, but not to yourself. — _9_
 
@@ -193,7 +193,7 @@ The section sets up a contrast between what is impeded and what is not, and then
 
 </details>
 
-### `13/intermediate` · Section XIII · pending
+### `13/intermediate` · Section XIII · yes
 
 > it is not easy both to keep your will in a condition conformable to nature and (to secure) external things — _13_
 
@@ -205,7 +205,7 @@ The section opens with an imperative that reverses ordinary social goals: to imp
 
 </details>
 
-### `14/advanced` · Section XIV · pending
+### `14/advanced` · Section XIV · yes
 
 The section moves from particular examples to a general principle, and the principle carries a tension. The opening and the slave example both take the form of impossible wishes, where the objects of desire lie outside one's power. The closing definition of mastery is broader. A master is whoever holds power over what another person wishes or avoids, which shifts the sense of power from one's own faculties to a relation of control over others. That sits uneasily with the rule that freedom requires wanting and avoiding only what depends on oneself, since the master also wants something he cannot fully secure. The text does not say whether holding such power is itself something to be indifferent to. Consider whether the freedom described here is purely internal or also social. Finally, note the conditional at the end, which draws its conclusion as a necessary consequence: failing the rule makes one a slave. Ask whether that inference is meant as a description or a warning. _(14)_
 
@@ -217,7 +217,7 @@ The section moves from particular examples to a general principle, and the princ
 
 </details>
 
-### `16/advanced` · Section XVI · pending
+### `16/advanced` · Section XVI · yes
 
 The section is a compact case study in how the reader should handle an impression produced by another's suffering. It sets up two registers of response. The outward register, words of sympathy and even shared lament, is explicitly permitted, with the hedge "so far as words" marking a line the reader is not to cross. The inward register is governed by a distinction the reader must make "in your own mind" before the impression takes hold. The argument's central claim is that the affliction lies in the opinion, not in the external event, and the passage grounds this in the observation that the event does not afflict another. A tension to test is whether the permission to speak sympathetically can be squared with the demand that no inner grief arise, since the outward expression seems to require an inner movement it forbids. Consider also whether the instruction to make the distinction beforehand is a rule of conduct or a claim about how judgment works. _(16)_
 
@@ -229,7 +229,7 @@ The section is a compact case study in how the reader should handle an impressio
 
 </details>
 
-### `21/intermediate` · Section XXI · pending
+### `21/intermediate` · Section XXI · yes
 
 **Background (not from the text):** Stoics used the term premeditation for the practice of rehearsing hard or bad events in advance, so that they would not overwhelm you when they came.
 
@@ -243,7 +243,7 @@ The section is a single sentence with an imperative and a result clause. The imp
 
 </details>
 
-### `22/beginner` · Section XXII · pending
+### `22/beginner` · Section XXII · yes
 
 **Background (not from the text):** Epictetus was a Stoic teacher who lived roughly from the 50s to the 130s CE. Arrian, his pupil, recorded his lessons and compiled this short handbook.
 
@@ -257,7 +257,7 @@ This short section advises someone who has decided to take up philosophy to expe
 
 </details>
 
-### `27/beginner` · Section XXVII · pending
+### `27/beginner` · Section XXVII · yes
 
 **Background (not from the text):** Epictetus (c. 50 to 135 CE) was a Stoic teacher whose lectures were written down by his student Arrian. The Enchiridion, or 'handbook', is a short collection of his practical advice.
 
@@ -271,7 +271,7 @@ This section is a single comparison. A target is set up to be hit, so missing it
 
 </details>
 
-### `35/advanced` · Section XXXV · pending
+### `35/advanced` · Section XXXV · yes
 
 > why are you afraid of those who shall find fault wrongly? — _35_
 
@@ -283,7 +283,7 @@ The section turns on its opening condition: the agent has already decided that t
 
 </details>
 
-### `43/beginner` · Section XLIII · pending
+### `43/beginner` · Section XLIII · yes
 
 **Background (not from the text):** Epictetus was a Stoic teacher who lived roughly from the first to the second century CE. His student Arrian wrote down his talks, and the Enchiridion is a short handbook drawn from them.
 
@@ -297,7 +297,7 @@ Epictetus compares the things we face to objects with handles, like a jug. Any e
 
 </details>
 
-### `43/intermediate` · Section XLIII · pending
+### `43/intermediate` · Section XLIII · yes
 
 **Background (not from the text):** Stoicism taught that what is up to us is mainly our judgments and responses, not external events, and that a well-ordered mind should not be thrown off by what others do.
 
@@ -313,7 +313,7 @@ Read this phrase closely. It lists two facts about the brother, kinship and shar
 
 </details>
 
-### `46/intermediate` · Section XLVI · pending
+### `46/intermediate` · Section XLVI · yes
 
 The section makes three moves. First, it forbids calling oneself a philosopher and warns against talking about theorems, the rules or precepts of the school, before the uninstructed. Second, it shifts the test of learning to conduct: at a banquet, eat as one ought to eat rather than lecturing on table manners. Third, it reframes the matter with the digestion image, in which theorems must be absorbed before they show up as acts, as wool and milk do for sheep. Note the key terms 'theorems' and 'digested', and the claim that being unvexed when told you know nothing marks the start of the work. _(46)_
 
@@ -325,7 +325,7 @@ The section makes three moves. First, it forbids calling oneself a philosopher a
 
 </details>
 
-### `50/beginner` · Section L · pending
+### `50/beginner` · Section L · yes
 
 > Whatever things (rules) are proposed to you (for the conduct of life) abide by them, as if they were laws... — _50_
 
@@ -339,7 +339,7 @@ The part is a pep talk aimed at stopping delay. It tells you to treat your chose
 
 </details>
 
-### `51/advanced` · Section LI · pending
+### `51/advanced` · Section LI · yes
 
 **Background (not from the text):** Epictetus taught in the early Roman Empire, and Arrian recorded his teaching. The Stoics treated logic as a part of philosophy alongside physics and ethics, and this section gives logic a practical justification.
 
@@ -357,7 +357,7 @@ The section builds a dependency chain: the third tier serves the second, and the
 
 Generated 2026-11-03 by claude-haiku-5-5 (medium effort).
 
-### `all/beginner` · whole work · pending
+### `all/beginner` · whole work · yes
 
 **Background (not from the text):** This speech was given in November 1863 at the dedication of a national cemetery on the battlefield at Gettysburg, Pennsylvania, during the American Civil War. "Four score and seven years" means 87 years, counting back to the nation's founding in 1776.
 
@@ -371,7 +371,7 @@ The speech is short and built like a ceremony. It starts by looking back at the 
 
 </details>
 
-### `all/intermediate` · whole work · pending
+### `all/intermediate` · whole work · yes
 
 **Background (not from the text):** The speech was delivered in November 1863 at the dedication of the Gettysburg National Cemetery, during the American Civil War.
 
@@ -385,7 +385,7 @@ The address makes three moves. It opens with a founding frame, a nation "conceiv
 
 </details>
 
-### `all/advanced` · whole work · pending
+### `all/advanced` · whole work · yes
 
 **Background (not from the text):** The speech was delivered in November 1863 at the dedication of the Gettysburg National Cemetery, during the American Civil War. "Four score" means eighty, and the founding is dated to 1776.
 
@@ -403,7 +403,7 @@ Flagged: no_quote
 
 Generated 2026-11-03 by claude-haiku-5-5 (medium effort).
 
-### `2/beginner` · Chapter II: OF IMAGINATION · pending
+### `2/beginner` · Chapter II: OF IMAGINATION · yes
 
 **Background (not from the text):** Leviathan (1651) is a book by the English philosopher Thomas Hobbes about human nature and government.
 
@@ -425,7 +425,7 @@ This short section explains how the mind keeps traces of what we have sensed. Ho
 
 </details>
 
-### `11/beginner` · Chapter XI: OF THE DIFFERENCE OF MANNERS · pending
+### `11/beginner` · Chapter XI: OF THE DIFFERENCE OF MANNERS · yes
 
 **Background (not from the text):** Hobbes wrote Leviathan in 1651, after the English Civil War had shaken the country. The book argues about how people should be governed and why they fight.
 
@@ -443,7 +443,7 @@ Here Hobbes claims that people never stop wanting more power, and this drives mu
 
 </details>
 
-### `11/intermediate` · Chapter XI: OF THE DIFFERENCE OF MANNERS · pending
+### `11/intermediate` · Chapter XI: OF THE DIFFERENCE OF MANNERS · yes
 
 Hobbes redefines 'manners' at the start of the chapter, setting aside 'Small Morals' like table etiquette in favour of qualities that affect living together in peace. He rejects the classical idea of a final good ('Summum Bonum') and calls felicity a 'continuall progresse of the desire'. The rest of the chapter works through a series of 'from' headings, each naming a passion or a lack of knowledge and tracing what it inclines people to do. Look for the move from competition and fear to ignorance, which leads into a discussion of religion. The key terms are desire, fear, and ignorance of causes, and Hobbes treats each as a source of action that can be explained. _(11.1, 11.2, 11.3, 11.18)_
 
@@ -463,7 +463,7 @@ This sentence shows the pattern: a rivalry over goods is described as a cause of
 
 </details>
 
-### `14/beginner` · Chapter XIV: OF THE FIRST AND SECOND NATURALL LAWES, AND OF CONTRACTS · pending
+### `14/beginner` · Chapter XIV: OF THE FIRST AND SECOND NATURALL LAWES, AND OF CONTRACTS · yes
 
 **Background (not from the text):** Leviathan was published in 1651, and Hobbes writes in seventeenth-century English. In this text, 'Right' means a liberty to act, and 'Law' means a binding rule.
 
@@ -487,7 +487,7 @@ Peace needs trust. Notice that Hobbes says a person should give up a right only 
 
 </details>
 
-### `22/advanced` · Chapter XXII: OF SYSTEMES SUBJECT, POLITICALL, AND PRIVATE · pending
+### `22/advanced` · Chapter XXII: OF SYSTEMES SUBJECT, POLITICALL, AND PRIVATE · yes
 
 The chapter's main tension lies between the sovereign as the only absolute representative and the limits it places on subordinate bodies. Those limits are set by the sovereign, yet Hobbes also says that words are not reliable signs of its will, so grants are read against the aim of peace and defence. The liability rules sort debts and fines by who voted, which protects dissenters without giving them a right to refuse. Protest is permitted in a subordinate assembly but not a sovereign one, because a sovereign's command makes each subject its author. The crowd passage makes number the test, but relative to what officers can suppress, so lawfulness becomes a matter of capacity rather than a fixed rule. Consider whether these moves fit the earlier claim that commonwealths alone are independent. _(22.2, 22.5, 22.9, 22.10, 22.13, 22.14, 22.15, 22.33)_
 
@@ -513,7 +513,7 @@ The chapter's main tension lies between the sovereign as the only absolute repre
 
 </details>
 
-### `24/intermediate` · Chapter XXIV: OF THE NUTRITION, AND PROCREATION OF A COMMON-WEALTH · pending
+### `24/intermediate` · Chapter XXIV: OF THE NUTRITION, AND PROCREATION OF A COMMON-WEALTH · yes
 
 > Seeing therefore the Introduction of Propriety is an effect of Common-wealth; — _24.5_
 
@@ -543,7 +543,7 @@ The chapter defines nutrition in three parts: the supply of materials, their pre
 
 </details>
 
-### `28/beginner` · Chapter XXVIII: OF PUNISHMENTS, AND REWARDS · pending
+### `28/beginner` · Chapter XXVIII: OF PUNISHMENTS, AND REWARDS · yes
 
 > A PUNISHMENT, is an Evill inflicted by publique Authority, on him that hath done, or omitted that which is Judged by the same Authority to be a Transgression of the Law; to the end that the will of men may thereby the better be disposed to obedience. — _28.1_
 
@@ -559,7 +559,7 @@ Hobbes defines a word before using it, and the definition has several parts: the
 
 </details>
 
-### `31/advanced` · Chapter XXXI: OF THE KINGDOME OF GOD BY NATURE · pending
+### `31/advanced` · Chapter XXXI: OF THE KINGDOME OF GOD BY NATURE · yes
 
 **Background (not from the text):** Plato's Republic argues that cities will not be free of disorder until rulers become philosophers, which Hobbes alludes to here.
 
@@ -585,7 +585,7 @@ The argument about worship has a similar pull. 31.37 says attributes of God are 
 
 </details>
 
-### `34/advanced` · Chapter XXXIV: OF THE SIGNIFICATION OF SPIRIT, ANGEL, AND INSPIRATION IN THE BOOKS OF HOLY SCRIPTURE · pending
+### `34/advanced` · Chapter XXXIV: OF THE SIGNIFICATION OF SPIRIT, ANGEL, AND INSPIRATION IN THE BOOKS OF HOLY SCRIPTURE · yes
 
 > For it is not the shape; but their use, that makes them Angels. — _34.22_
 
@@ -609,7 +609,7 @@ The chapter announces that word meaning should be fixed by Scripture rather than
 
 </details>
 
-### `36/intermediate` · Chapter XXXVI: OF THE WORD OF GOD, AND OF PROPHETS · pending
+### `36/intermediate` · Chapter XXXVI: OF THE WORD OF GOD, AND OF PROPHETS · yes
 
 The part works through the senses of 'Word of God' in turn: the speech itself, its subject matter (the doctrine of religion), and its effect, the thing promised or threatened. Hobbes dismisses the reading of the Johannine 'Word' as a grammatical term, since a part of speech cannot be God or Man. Later, 'Spirit' is reduced to a mind or disposition rather than a supernatural substance. _(36.1, 36.2, 36.3, 36.4, 36.15, 36.16)_
 
@@ -647,7 +647,7 @@ The final test is doctrinal: a true prophet confesses Jesus as the Christ. Hobbe
 
 </details>
 
-### `39/beginner` · Chapter XXXIX: OF THE SIGNIFICATION IN SCRIPTURE OF THE WORD CHURCH · pending
+### `39/beginner` · Chapter XXXIX: OF THE SIGNIFICATION IN SCRIPTURE OF THE WORD CHURCH · yes
 
 **Background (not from the text):** The Bible here means the Christian scriptures. Hobbes quotes the New Testament, including Paul's letters and the Gospel of Matthew.
 
@@ -673,7 +673,7 @@ Flagged: too_long
 
 </details>
 
-### `40/beginner` · Chapter XL: OF THE RIGHTS OF THE KINGDOME OF GOD, IN ABRAHAM, MOSES, HIGH PRIESTS, AND THE KINGS OF JUDAH · pending
+### `40/beginner` · Chapter XL: OF THE RIGHTS OF THE KINGDOME OF GOD, IN ABRAHAM, MOSES, HIGH PRIESTS, AND THE KINGS OF JUDAH · yes
 
 **Background (not from the text):** Hobbes published Leviathan in 1651. He was an English philosopher writing about how a state should be ruled, and he often used the Bible as historical evidence.
 
@@ -695,7 +695,7 @@ Hobbes's main claim is that the ruler alone decides what counts as God's word. N
 
 </details>
 
-### `40/advanced` · Chapter XL: OF THE RIGHTS OF THE KINGDOME OF GOD, IN ABRAHAM, MOSES, HIGH PRIESTS, AND THE KINGS OF JUDAH · pending
+### `40/advanced` · Chapter XL: OF THE RIGHTS OF THE KINGDOME OF GOD, IN ABRAHAM, MOSES, HIGH PRIESTS, AND THE KINGS OF JUDAH · yes
 
 **Background (not from the text):** Leviathan's later chapters on the Bible form part of Hobbes's contest with clerical and Presbyterian claims to independent religious authority, which is the setting for his insistence on a single sovereign over both civil and ecclesiastical matters.
 
@@ -719,7 +719,7 @@ Hobbes's treatment of the Mosaic case, in which he argues from the restricted ac
 
 </details>
 
-### `41/advanced` · Chapter XLI: OF THE OFFICE OF OUR BLESSED SAVIOUR · pending
+### `41/advanced` · Chapter XLI: OF THE OFFICE OF OUR BLESSED SAVIOUR · yes
 
 **Background (not from the text):** Leviathan (1651) is Hobbes's major work of political philosophy. This chapter is part of its account of the Kingdom of God, which Hobbes treats as a political kingdom grounded in covenant.
 
@@ -741,7 +741,7 @@ This line grounds Hobbes's account of divine persons in the logic of representat
 
 </details>
 
-### `review/advanced` · A Review, and Conclusion · pending
+### `review/advanced` · A Review, and Conclusion · yes
 
 The review reorganises the book's argument around the reciprocity of protection and obedience. The added law of nature in the fifth paragraph argues that a person who claims a natural right to preserve his body cannot claim a right to destroy the power that preserves him. Hobbes then ties this to conquest, making submission a contract that binds once given, which sits uneasily with his claim that a conquered person has no obligation to a sovereign who no longer protects him. The scriptural cases on private zeal are argued at length to show that executions must be publicly authorised, yet Hobbes admits that a presumption of later ratification is sometimes necessary to a commonwealth's safety. Consider whether this concession weakens the claim that all executions proceed from sovereign command. The earlier objection about incompatible faculties is also answered only by appeal to education and alternation, which leaves the tension between judgment and eloquence partly unresolved. _(review.1, review.4, review.5, review.6, review.11)_
 
@@ -773,7 +773,7 @@ Notice too how the final sections justify the book by appeal to its place in the
 
 Generated 2026-11-03 by claude-haiku-5-5 (medium effort).
 
-### `preface/advanced` · Preface · pending
+### `preface/advanced` · Preface · yes
 
 The preface makes a claim it will need to earn. It rests the objection on 'facts known to the whole world', which implies that the disagreement is about how known facts are weighed, not about hidden information. The author also shifts the object of criticism from 'the Treaty' to 'the whole policy of the Conference towards the economic problems of Europe'. That broader target lets him argue about aims and method, not just clauses. His resignation, given as the point when modification seemed hopeless, presents the critique as the result of a failed insider effort. _(preface.1)_
 
@@ -789,7 +789,7 @@ Flagged: no_quote
 
 </details>
 
-### `1/intermediate` · Chapter I · pending
+### `1/intermediate` · Chapter I · yes
 
 > the word was not flesh, that it was futile — _1.6_
 
@@ -813,7 +813,7 @@ The chapter moves in three steps. It opens with a claim about how people become 
 
 </details>
 
-### `5/intermediate` · Chapter V · pending
+### `5/intermediate` · Chapter V · yes
 
 **Background (not from the text):** The chapter concerns the Treaty of Versailles and its reparation clauses, and the Fourteen Points and November 1918 Note on which the Allies based their claims.
 
@@ -845,7 +845,7 @@ Keynes treats the Belgian and French estimates with explicit scepticism, weighin
 
 Generated 2026-11-03 by claude-haiku-5-5 (medium effort).
 
-### `4/intermediate` · Chapter IV · pending
+### `4/intermediate` · Chapter IV · yes
 
 **Background (not from the text):** Robert Filmer was a seventeenth-century English writer who defended the absolute authority of monarchs and fathers over their subjects.
 
@@ -865,7 +865,7 @@ I confess, we find among the Jews, as well as other nations, that men did sell t
 
 </details>
 
-### `6/intermediate` · Chapter VI · pending
+### `6/intermediate` · Chapter VI · yes
 
 Locke begins with terminology: he asks whether 'paternal power' should be called 'parental power', since the mother shares the duty. He then separates the father's authority into two parts. The first is tuition, the care that governs a child's minority. The second is honour, a lifelong duty of respect. Track how these two are kept apart, because the rest of the chapter depends on that split. _(52, 67)_
 
@@ -885,7 +885,7 @@ Locke's central claim is that paternal and political power are 'perfectly distin
 
 </details>
 
-### `10/advanced` · Chapter X · pending
+### `10/advanced` · Chapter X · yes
 
 The chapter joins a typology of forms to a definition of its key term. In section 132, form is fixed by the locus of the supreme legislative power, and the reversion clause lets the community redistribute that power and thereby generate new forms. The inference that an inferior power cannot prescribe to a superior carries the argument: the legislature sits at the top, and the community holding it is the real ground of every form. Section 133 then makes "commonwealth" generic. It names any independent community and excludes the particular forms, so the word covers democracies and monarchies alike. This creates a tension with the ordinary English sense of the word as a republic, which Locke accepts by deferring to King James I's usage while leaving room for a better term. Consider whether the two sections can be reconciled: a commonwealth in the generic sense must still have a form, yet the chapter treats form as something the community can change. _(132, 133)_
 
@@ -899,7 +899,7 @@ The chapter joins a typology of forms to a definition of its key term. In sectio
 
 </details>
 
-### `14/beginner` · Chapter XIV · pending
+### `14/beginner` · Chapter XIV · yes
 
 **Background (not from the text):** Prerogative is the term for powers a ruler holds by their own judgment, not spelled out in written law. Locke's chapter asks whether such powers can be squared with a free government.
 
@@ -923,7 +923,7 @@ This line defines prerogative by its purpose rather than by freedom from all lim
 
 </details>
 
-### `14/intermediate` · Chapter XIV · pending
+### `14/intermediate` · Chapter XIV · yes
 
 **Background (not from the text):** Locke wrote the Second Treatise in the 1680s, and it was published in 1689, after the Glorious Revolution that removed James II from the English throne.
 
@@ -953,7 +953,7 @@ This phrase is the principle behind Locke's claim that limits written into law a
 
 </details>
 
-### `15/intermediate` · Chapter XV · pending
+### `15/intermediate` · Chapter XV · yes
 
 The part defines three powers in turn: paternal power, political power, and despotical power. Each definition names a source and a purpose. Paternal power is for a child's benefit until the child can manage his own affairs. Political power is held by governors in trust, for the preservation of the members' lives, liberties and possessions. Despotical power is absolute and arbitrary, and it arises from forfeiture when an aggressor enters the state of war. The closing summary repeats the triad of source and end, and concludes that absolute dominion is inconsistent with civil society. _(170, 171, 172, 173, 174)_
 
@@ -1315,7 +1315,7 @@ But if thou wilt, receive also a tenth present from the leader of the [Muses, Ap
 
 Generated 2026-11-03 by claude-haiku-5-5 (medium effort).
 
-### `3/intermediate` · Book III · pending
+### `3/intermediate` · Book III · yes
 
 **Background (not from the text):** Socrates narrates; his interlocutors here are Adeimantus and Glaucon. In Greek, 'simple narration' and 'imitation' are called diegesis and mimesis.
 
@@ -1349,7 +1349,7 @@ Adeimantus's preference is answered by Socrates' concession that the mixed style
 
 </details>
 
-### `5/intermediate` · Book V · pending
+### `5/intermediate` · Book V · yes
 
 Book V opens with Socrates reluctantly pressed to explain the community of wives and children for the guardians, and it works in three 'waves' of objection: whether women should share the guardians' education and duties, whether the family arrangements are good, and whether they are possible at all. Socrates answers the first by arguing from the principle that different natures take different pursuits, and by a distinction between differences that matter for a task and those that do not. _(5.10, 5.54, 5.62, 5.74, 5.78)_
 
@@ -1395,7 +1395,7 @@ Flagged: too_long
 
 </details>
 
-### `7/beginner` · Book VII · pending
+### `7/beginner` · Book VII · yes
 
 **Background (not from the text):** Book VII of the Republic is where Socrates, speaking to Glaucon, describes the education that should train future rulers. It is best known for the Cave image, which opens the book.
 
@@ -1427,7 +1427,7 @@ Watch how the image is explained in its last part. Socrates says the cave stands
 
 Generated 2026-11-03 by claude-haiku-5-5 (medium effort).
 
-### `1/intermediate` · Book I · pending
+### `1/intermediate` · Book I · yes
 
 **Background (not from the text):** Crawley's translation is used here. Book I combines an archaeology of early Greece (the so-called Archaeology, chapters 2 to 19) with a preface on method and then a long account of the causes of the war.
 
@@ -1451,7 +1451,7 @@ Here he reasons from the gap between what a site looks like and what its power w
 
 </details>
 
-### `1/advanced` · Book I · pending
+### `1/advanced` · Book I · yes
 
 **Background (not from the text):** The text is Crawley's translation of Thucydides' Book I. The Archaeology is conventionally read as the introduction to the work's historical method and argument about power.
 
@@ -1473,7 +1473,7 @@ Flagged: no_quote
 
 </details>
 
-### `6/intermediate` · Book VI · pending
+### `6/intermediate` · Book VI · yes
 
 **Background (not from the text):** Sicily was a mix of peoples: Greek colonies, and Sicels, Sicanians, Elymi and Phoenicians. Egesta was an Elymian city allied with Athens and at war with Selinus.
 
