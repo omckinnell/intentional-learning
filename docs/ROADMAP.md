@@ -112,7 +112,7 @@ Measure first, as in Phase 3: the judge's eval comes before the judge (D-043).
 | **4h** | Local graph view with explored / frontier styling (D-005) | 4f |
 
 - [x] 4a Gold set and false-friends set in the eval harness (D-043)
-- [ ] 4b AI judge with rubric
+- [ ] 4b AI judge with rubric: built (D-044). Haiku run 1: all written false friends and wrong types rejected, but 85% on the false-friend bar (it missed the founder's two judgment-call rejections)
 - [ ] 4c Candidate generation (text references, Wikidata, OpenAlex, similarity, LLM extraction)
 - [ ] 4d **Internal review tool:** Include / Reject / Skip with optional reject reasons (D-016)
 - [ ] 4e Judge-vs-founder agreement tracking, the basis for automation

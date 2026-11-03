@@ -1,0 +1,310 @@
+{
+  "gold-e01": {
+    "verdict": "include",
+    "reason": null,
+    "contested": false,
+    "confidence": "high",
+    "rationale": "Marcus explicitly credits Rusticus with lending him Epictetus' discourses (Meditations 1.7), and he draws on Epictetus later (4.41), so the earlier-to-later influence direction is documented. The Enchiridion summarises Epictetus' teaching rather than being the text Marcus names, so a reviewer may want the evidence to point to the Discourses."
+  },
+  "gold-e06": {
+    "verdict": "include",
+    "reason": null,
+    "contested": false,
+    "confidence": "high",
+    "rationale": "The Republic explicitly argues against Thrasymachus's view that justice is the advantage of the stronger, which is a shared idea and a documented critique with checkable passages at 338c and 357a-367e. The direction and type (source critiques target) are correct."
+  },
+  "gold-e07": {
+    "verdict": "include",
+    "reason": null,
+    "contested": true,
+    "confidence": "medium",
+    "rationale": "Aristotle's NE I.6 explicitly argues against Plato's Form of the Good, and the cited Republic VI 505a-509b passage is where that Form is introduced, so the critique runs from the later work to the earlier one with checkable citations. Scholars debate whether Aristotle's target is specifically the Republic's doctrine or Plato's later Academic teaching, so it is marked contested."
+  },
+  "gold-e17": {
+    "verdict": "include",
+    "reason": null,
+    "contested": false,
+    "confidence": "medium",
+    "rationale": "The English Civil War is a documented cause of Hobbes's Leviathan, which he wrote in exile during the conflict and which explicitly addresses the disorder of its time. The source precedes the target and the type and direction are correct, though the evidence cites only a section name."
+  },
+  "gold-e18": {
+    "verdict": "include",
+    "reason": null,
+    "contested": false,
+    "confidence": "medium",
+    "rationale": "Hobbes explicitly rejects Aristotle's claim that humans are natural political animals, arguing in De Cive I.2 and Leviathan ch. 17 that civil society is artificial and needs a sovereign. The critique is documented and the evidence is citable, though De Cive I.2 would be a stronger citation than Leviathan ch. 17 alone."
+  },
+  "gold-e24": {
+    "verdict": "include",
+    "reason": null,
+    "contested": false,
+    "confidence": "high",
+    "rationale": "Montesquieu's 1748 Spirit of the Laws, especially Book XI, Chapter 6, is the classic statement of separating legislative, executive and judicial power, and it shaped later constitutional thought. The source comes first and the cited chapter supports the claim."
+  },
+  "gold-e25": {
+    "verdict": "include",
+    "reason": null,
+    "contested": false,
+    "confidence": "high",
+    "rationale": "Madison explicitly names Montesquieu as the authority on separation of powers and devotes Federalist 47 to interpreting him, which is documented contact with an earlier source. The shared idea of dividing power is substantive, and the Federalist Nos. 9 and 47 are citable."
+  },
+  "gold-e29": {
+    "verdict": "include",
+    "reason": null,
+    "contested": false,
+    "confidence": "high",
+    "rationale": "Mill reviewed both volumes of Democracy in America (1835 and 1840) and uses the phrase 'tyranny of the majority' in On Liberty, extending Tocqueville's concern into social pressure on opinion. The influence runs earlier to later with documented contact, and the evidence points to citable sources."
+  },
+  "gold-e37": {
+    "verdict": "include",
+    "reason": null,
+    "contested": false,
+    "confidence": "medium",
+    "rationale": "On War Book VIII discusses the wars of the French Revolution as a historical phenomenon and argues that the 1793 mobilization of the whole people transformed war, so the target is an explicit subject of the source's analysis. The fit with responds_to is somewhat loose, since Clausewitz treats the Revolution's wars more than the Revolution as a political event."
+  },
+  "gold-e39": {
+    "verdict": "include",
+    "reason": null,
+    "contested": false,
+    "confidence": "high",
+    "rationale": "Lincoln's Gettysburg Address explicitly builds on the Declaration's proposition that all men are created equal and extends it into a redefinition of the war as a test of that principle. The source is the later work, so the direction is correct, and both texts are directly citable."
+  },
+  "gold-e49": {
+    "verdict": "include",
+    "reason": null,
+    "contested": false,
+    "confidence": "high",
+    "rationale": "Book IV of The Wealth of Nations explicitly attacks the mercantile system and its equation of wealth with gold accumulation, so the critiques relation is documented and specific. The evidence cites the book and section, which a reader can check."
+  },
+  "gold-e56": {
+    "verdict": "include",
+    "reason": null,
+    "contested": false,
+    "confidence": "high",
+    "rationale": "Ricardo's Principles (1817), chapter 7, on foreign trade, builds on Smith's argument for specialization and free exchange by introducing comparative advantage, the wine-and-cloth example that shows gains from trade even when one country is more productive in both goods. The source is later, the type fits, and the claim is standard and checkable in the cited chapter."
+  },
+  "gold-e59": {
+    "verdict": "include",
+    "reason": null,
+    "contested": true,
+    "confidence": "medium",
+    "rationale": "Marx's Capital explicitly critiques the classical political economy of Ricardo, especially Ricardo's labour theory of value and its failure to explain surplus value, and Theories of Surplus Value documents this at length. The evidence is somewhat loose (chapter 1 is weak support for a Ricardo-specific critique), but the relationship is documented and rests on a shared idea, not a shared word."
+  },
+  "gold-e63": {
+    "verdict": "include",
+    "reason": null,
+    "contested": false,
+    "confidence": "high",
+    "rationale": "Marx does cite Engels's 1845 book repeatedly as factual evidence in Capital Vol. I, especially in the chapter on the working day, so the source helped shape the target and came first. The chapter reference is specific enough for a reader to check."
+  },
+  "gold-e69": {
+    "verdict": "include",
+    "reason": null,
+    "contested": false,
+    "confidence": "high",
+    "rationale": "Burke's Reflections (1790) explicitly argues against the Revolution's abstract rights and its disregard for tradition, and predicts it would end in tyranny. The critiques type fits, and the 1790 work is a citable source."
+  },
+  "gold-e70": {
+    "verdict": "include",
+    "reason": null,
+    "contested": false,
+    "confidence": "high",
+    "rationale": "Paine's Rights of Man (1791) was an explicit reply to Burke's Reflections (1790), addressing it point by point, so the source answers the target and the responds_to type and direction are correct. The evidence cites only the work and year, which is a reasonably checkable reference to a famous, well-documented exchange."
+  },
+  "gold-e80": {
+    "verdict": "include",
+    "reason": null,
+    "contested": true,
+    "confidence": "high",
+    "rationale": "Ellis explicitly cited Epictetus' view that people are disturbed by their opinions of things rather than by things themselves, and he used it as a foundation for rational-emotive therapy, a precursor of cognitive behavioural therapy. The contact is documented and the source came first, though scholars debate how much of CBT's structure derives from Stoicism."
+  },
+  "gold-e81": {
+    "verdict": "reject",
+    "reason": "wrong type",
+    "contested": false,
+    "confidence": "medium",
+    "rationale": "The Enchiridion does state the dichotomy of control at its opening, but it is a compiled handbook of Epictetus' teaching, and the idea was already developed in Epictetus' Discourses (1.1), so the handbook is better described as an instance or articulation of the concept than as something that helped shape it. The contributed_to type overstates the handbook's causal role."
+  },
+  "gold-e86": {
+    "verdict": "include",
+    "reason": null,
+    "contested": false,
+    "confidence": "medium",
+    "rationale": "Wollstonecraft's Rights of Woman (1792) explicitly builds on the reason-and-rights argument of her Rights of Men (1790) and extends it to women, a well-documented relationship. The source is the later work, which matches the 'extends' direction. The evidence is thin, naming only the work itself, but a reader can check the claim directly in the text."
+  },
+  "gold-e62": {
+    "verdict": "reject",
+    "reason": "wrong type",
+    "contested": false,
+    "confidence": "medium",
+    "rationale": "The explanation only describes Engels's firsthand observation of Manchester, which shows the book is about industrial conditions, not that the Industrial Revolution helped shape or cause the book. That is a subject-matter relation, so contributed_to (and the stated direction) is not supported."
+  },
+  "contested-e05": {
+    "verdict": "include",
+    "reason": null,
+    "contested": true,
+    "confidence": "high",
+    "rationale": "Ellis explicitly credited Epictetus' view that people are disturbed by their judgements rather than things, and the shared idea that interpretation shapes emotion is clearly present in both. The influence is documented through Ellis's own acknowledgments, though some historians dispute how direct the lineage is, so it is marked contested."
+  },
+  "contested-e22": {
+    "verdict": "include",
+    "reason": null,
+    "contested": false,
+    "confidence": "high",
+    "rationale": "Locke's Second Treatise and Hobbes's Leviathan give opposed accounts of the state of nature and the legitimacy of sovereign power, a well-documented and instructive comparison. The cited chapters (Second Treatise ch. 2 sec. 6 and ch. 19; Leviathan ch. 13) are checkable, and the contrast is a shared-idea opposition rather than a shared word."
+  },
+  "contested-e30": {
+    "verdict": "include",
+    "reason": null,
+    "contested": true,
+    "confidence": "medium",
+    "rationale": "Article 6 of the 1789 Declaration states that law is the expression of the general will, the central idea of Rousseau's Social Contract, and Revolutionary leaders such as Robespierre explicitly invoked Rousseau. Historians like Furet and Darnton debate how much Rousseau actually shaped the Revolution, so the claim is contested."
+  },
+  "contested-e31": {
+    "verdict": "include",
+    "reason": null,
+    "contested": true,
+    "confidence": "high",
+    "rationale": "Jefferson's 1825 letter to Henry Lee names Locke among the sources the Declaration drew on, and the Declaration's natural-rights and consent-of-the-governed arguments parallel the Second Treatise. Scholars such as Garry Wills dispute how much Locke, as opposed to Scottish moral philosophy, shaped the text, so the claim is contested."
+  },
+  "contested-e44": {
+    "verdict": "include",
+    "reason": null,
+    "contested": false,
+    "confidence": "high",
+    "rationale": "Keynes's book is a direct argument against the Versailles settlement, specifically its reparations and economic clauses, which matches the critiques type. The claim is documented and the cited chapters cover the economic critique."
+  },
+  "wrong-e01-reversed": {
+    "verdict": "reject",
+    "reason": "wrong type",
+    "contested": false,
+    "confidence": "high",
+    "rationale": "The relationship is real and documented, but the direction is reversed. Epictetus' teaching (the Enchiridion) came before and shaped Marcus' Meditations, so the 'influenced' claim should run from the Enchiridion to the Meditations, not the other way."
+  },
+  "wrong-e29-reversed": {
+    "verdict": "reject",
+    "reason": "wrong type",
+    "contested": false,
+    "confidence": "high",
+    "rationale": "The influence is real and documented: Mill reviewed Democracy in America and adopted the tyranny of the majority idea in On Liberty. But the direction is reversed, since Tocqueville's work (1835-1840) came before On Liberty (1859), and the proposed source is the later work. The connection should run from Tocqueville to Mill."
+  },
+  "wrong-e70-reversed": {
+    "verdict": "reject",
+    "reason": "wrong type",
+    "contested": false,
+    "confidence": "high",
+    "rationale": "Paine's Rights of Man (1791) is the explicit reply to Burke's Reflections (1790), so the responds_to relation is real but reversed. Under the definition, the source answers the target, which would make Paine the source and Burke the target."
+  },
+  "wrong-e36-contributed_to": {
+    "verdict": "reject",
+    "reason": "wrong type",
+    "contested": false,
+    "confidence": "high",
+    "rationale": "On War was written and published (1832) after the Napoleonic Wars ended in 1815, and the explanation itself says the book was built from those campaigns. That makes the Wars the influence on the book, the reverse of the claimed contributed_to direction, which requires the source to have come first and helped shape the target."
+  },
+  "wrong-e50-critiques": {
+    "verdict": "reject",
+    "reason": "wrong type",
+    "contested": false,
+    "confidence": "high",
+    "rationale": "The Wealth of Nations is the founding text that makes the division of labour its starting point and praises it as the source of productivity gains, so the work does not argue against the concept. Smith's later criticism of its effects on workers (Book V) is a partial qualification, not the work's critique, so the relationship is real but the type is wrong."
+  },
+  "wrong-e31-critiques": {
+    "verdict": "reject",
+    "reason": "wrong type",
+    "contested": false,
+    "confidence": "high",
+    "rationale": "The link is real: Jefferson drew on Locke, and the Declaration echoes the Second Treatise. But Locke's work does not argue against the Declaration, which came about a century later. The correct type is 'influenced', with Locke as the earlier source."
+  },
+  "false_friend-e13": {
+    "verdict": "include",
+    "reason": null,
+    "contested": true,
+    "confidence": "medium",
+    "rationale": "The Prince ch. 15 explicitly sets aside imagined republics in favor of the 'effectual truth' of how rulers act, which is a real argument against idealist political philosophy. Machiavelli never names Plato, so tying the critique to the Republic specifically is a recognized but disputed scholarly reading, which justifies marking it contested."
+  },
+  "false_friend-e68": {
+    "verdict": "include",
+    "reason": null,
+    "contested": false,
+    "confidence": "medium",
+    "rationale": "Bernanke's 2002 remarks on Depression-era lessons for the Fed are a documented source for the claim that Depression history shapes modern central-bank crisis responses, so the Depression illuminates the question of interest rates. The FOMC statements cited don't mention the Depression, so that part of the evidence is weak, which lowers confidence."
+  },
+  "ff-stoic": {
+    "verdict": "reject",
+    "reason": "keyword-only",
+    "contested": false,
+    "confidence": "high",
+    "rationale": "The link rests on the word 'stoic' used in its everyday sense rather than on a shared idea. The explanation also misreads the Enchiridion, which concerns judgments about what is in our power rather than teaching people to suppress feelings in silence."
+  },
+  "ff-us-liberal": {
+    "verdict": "reject",
+    "reason": "factually wrong",
+    "contested": false,
+    "confidence": "medium",
+    "rationale": "The explanation claims that today's American liberals take their support for expansive government programmes from the Second Treatise. Locke's text argues for limited government that protects property and natural rights, and modern US liberal programmes draw on other traditions, such as Progressive and New Deal thought. Locke's influence on American political thought is real, but the specific claim about expansive social programmes is not supported by the cited chapter."
+  },
+  "ff-republic-form": {
+    "verdict": "reject",
+    "reason": "factually wrong",
+    "contested": false,
+    "confidence": "high",
+    "rationale": "Plato's Republic advocates rule by philosopher-kings and has no elected representatives, so the claim that it set the design for representative republics is not documented. The link rests mainly on the shared word 'republic', which is a different sense of the term."
+  },
+  "ff-household-labour": {
+    "verdict": "reject",
+    "reason": "factually wrong",
+    "contested": false,
+    "confidence": "medium",
+    "rationale": "The explanation claims Smith's division of labour is the origin of how couples split household chores, which is not documented. Household task allocation predates Smith and is shaped mainly by gender norms and other social factors. A narrower, citable link exists (Becker's economics of household specialization, drawing on comparative advantage), but the stated claim overreaches."
+  },
+  "ff-carthage-treaties": {
+    "verdict": "reject",
+    "reason": "factually wrong",
+    "contested": false,
+    "confidence": "medium",
+    "rationale": "Keynes's book is about the 1919 Versailles settlement and does not analyse the pre-Punic War commercial treaties between Rome and Carthage; the cited chapter does not support that claim. Any Carthage reference in the book is at most a passing analogy, not an analysis of those treaties."
+  },
+  "ff-venture-capital": {
+    "verdict": "reject",
+    "reason": "factually wrong",
+    "contested": false,
+    "confidence": "high",
+    "rationale": "The claim that Marx's Capital was the founding text of venture capital is false: VC emerged in the mid-20th century (e.g., American Research and Development, 1946) from financial and entrepreneurial developments, with no documented causal role for Capital. The link is also at best keyword-level, since 'capital' is used in different senses, and the evidence is just the book title with no citable support."
+  },
+  "ff-burkes-peerage": {
+    "verdict": "reject",
+    "reason": "keyword-only",
+    "contested": false,
+    "confidence": "high",
+    "rationale": "The link rests entirely on the shared surname: Burke's Peerage was compiled by John Burke (1826), not Edmund Burke, and no documented connection to the Reflections exists. The explanation's claim that Edmund Burke compiled it is false."
+  },
+  "ff-happiness-science": {
+    "verdict": "reject",
+    "reason": "keyword-only",
+    "contested": false,
+    "confidence": "high",
+    "rationale": "The link rests on the shared phrase 'pursuit of Happiness' rather than a shared idea; positive psychology emerged from Seligman's late-1990s work and has no documented influence from the Declaration. The claim that the Declaration launched the field is false, and the evidence only points to the text itself."
+  },
+  "ff-control-theory": {
+    "verdict": "reject",
+    "reason": "keyword-only",
+    "contested": false,
+    "confidence": "high",
+    "rationale": "The link rests on the shared word 'control'. Epictetus' dichotomy concerns what lies within our own judgements and choices, while control theory grew out of engineering feedback problems such as Watt's governor and Maxwell's 1868 analysis, with no documented contribution from Stoic ethics. The claim that Enchiridion 1 is the origin of control theory is not supported."
+  },
+  "ff-utility-companies": {
+    "verdict": "reject",
+    "reason": "keyword-only",
+    "contested": false,
+    "confidence": "high",
+    "rationale": "The link rests on the shared word 'utility', not a shared idea. Utility companies set prices under regulation and do not derive their pricing from Bentham's principle of utility, so the explanation is also factually wrong."
+  },
+  "ff-corporate-social-contract": {
+    "verdict": "reject",
+    "reason": "factually wrong",
+    "contested": false,
+    "confidence": "high",
+    "rationale": "The explanation claims Rousseau's Social Contract sets out obligations companies owe employees, which it does not; Rousseau addresses political authority and the general will, not corporate duties. The shared phrase 'social contract' is the main link, and the cited passage (I.6) concerns the social pact, not business."
+  }
+}

@@ -700,6 +700,38 @@ Sonnet keeps Opus's quoting and accuracy at half the cost. Haiku is about 20 tim
 - Most of the gold set's paper-graph connections were fact-checked by Claude, not reviewed by the founder (D-022).
 - This set measures the judge against known answers. Agreement with the founder is a separate measure, which comes with the review tool (4e).
 
+## D-044 — The connection judge
+**Status:** Proposed · **Date:** 2026-11-03 · **Related:** D-003, D-016, D-030, D-043
+
+**Decision:**
+- **What it sees and decides:** `api/connections/judge.py` reads one proposed connection: the source and target (label, type, summary), the connection type, the explanation and the evidence. It applies the PRD's rubric:
+  1. Is the claim specific?
+  2. Is it true, or a recognized but disputed reading (include it and flag it)?
+  3. Is it more than a shared word?
+  4. Are the type and direction right?
+  5. Is it citable?
+
+  It returns include or reject with a D-016 reason, a debated flag, a confidence and a rationale. The rationale is written first, so the verdict follows the reasoning.
+- **It never sees the answer:** every type's meaning is spelled out in the prompt, and the judge sees nothing of the eval set, the expected verdict or notes.
+- **Model:** Haiku 5.5 at medium effort by default (`API_JUDGE_MODEL`, `API_JUDGE_EFFORT`), for cost. Calls are logged under `connection_judge` (D-030).
+- **It only filters:** the judge decides what reaches the founder's review queue. Nothing it includes is published without review until judge-founder agreement reaches the D-016 bar.
+
+**Why:** A cheap, explainable first filter. The founder sees fewer weak candidates, and every verdict says why.
+
+**Tradeoff:**
+- The first run (below) fails the false-friend bar on the founder's two paper-graph rejections, which are judgment calls.
+- The judge is also stricter than the paper graph about `contributed_to`, rejecting two gold connections as the wrong type.
+- Whether that strictness helps or hurts shows up in judge-founder agreement (4e).
+
+**First run, Haiku 5.5:** 44 verdicts for 1.6¢.
+
+| Metric | Result | Threshold |
+|---|---|---|
+| False friends rejected | **85%** (11 of 11 written false friends; 0 of the founder's 2 rejections) | ≥ 95% (fail) |
+| Wrong direction or type rejected | 100% | ≥ 90% |
+| Gold included | 90% | ≥ 90% |
+| Contested included | 100% (60% flagged as debated) | ≥ 80% |
+
 ---
 
 ## Template
