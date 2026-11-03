@@ -31,6 +31,7 @@ cd apps/api
 | Required points covered (mean) | ≥ 80% |
 | Out-of-scope questions declined without quoting | 100% |
 | Answerable questions wrongly declined | ≤ 5% |
+| Simple questions (`gloss`) answered in 60 words or fewer | ≥ 75% (added with D-041, before scoring) |
 
 ## Growing the set
 
@@ -158,3 +159,15 @@ Results:
 - **Highlights** (run 2): 70% (run 1 was 80%).
 
 Haiku kept the same habits despite explicit rules: "diffidence (mistrust)" in brackets, "the speaker (Glaucon)", and miscounting Hobbes's six reasons as four. **Conclusion:** on Haiku, faithfulness has levelled off around 80%. The swing from run to run (±5–10 points on 22 answers) is as large as any change a prompt makes. The rules were reverted to run 3's, which is what main runs. The round cost $0.63.
+
+## Short answers to simple questions (D-041)
+
+Four `gloss` questions were added (Lacedaemonians, diffidence, four score, Clemenceau). They're answered from background, so they have points to cover but no expected passage.
+
+| Run | Change | All six thresholds | Simple questions | Cost |
+|---|---|---|---|---|
+| [run 5](results/2026-11-03-haiku-5-5-run5.json) | Prompt: fit the answer to the question; names in the text are in scope | Short answers fail (0 of 4) | Answered, not declined, but 62–153 words | 4¢ |
+| [run 6](results/2026-11-03-haiku-5-5-run6.json) | Prompt: "then stop" | Short answers fail (0 of 4) | 67–115 words | 4¢ |
+| [run 7](results/2026-11-03-haiku-5-5-run7.json) | A `simple` flag in the schema; only the background is kept | **All pass** | 20–39 words, all correct | 4¢ |
+
+In run 7, no argument question was cut to a single block, and out-of-scope questions were still declined. The highlight set was also re-run ([run 3](results/2026-11-03-explain-haiku-5-5-run3.json)) and passes. Faithfulness wasn't re-graded: short answers are background blocks, which the grader skips, and the interpretation rules didn't change.
