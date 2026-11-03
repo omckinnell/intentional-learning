@@ -63,7 +63,7 @@ Built as a sequence of small pull requests, each reviewable on its own:
 | **2g** | AI usage and cost logging per user and feature (D-018) | 2c |
 
 - [x] 2a Monorepo, API skeleton, CI ([apps/api](../apps/api/README.md))
-- [ ] 2b Web app scaffold
+- [x] 2b Web app scaffold ([apps/web](../apps/web/README.md))
 - [ ] 2c Schema, migrations, paper-graph seed
 - [ ] 2d Ingest the first 10 works
 - [ ] 2e Reader

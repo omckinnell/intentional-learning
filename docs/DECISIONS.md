@@ -301,6 +301,22 @@ Auto-published connections keep an "AI-reviewed" label distinct from "Human-revi
 
 ---
 
+## D-025 — Web app setup: Next.js 16, Tailwind tokens, self-hosted fonts
+**Status:** Proposed · **Date:** 2026-11-02 · **Related:** D-009, D-023, D-024
+
+**Decision:**
+- **Next.js 16 with the App Router and TypeScript**, scaffolded with the official `create-next-app`.
+- **Tailwind CSS v4**, with the Reading Room tokens declared once in `globals.css` (`@theme`) and used as classes (`bg-paper`, `text-ink`, …).
+- **Fonts through `next/font`**, which self-hosts Literata and IBM Plex Sans at build time; readers' browsers make no requests to Google.
+- **`apps/web` is a standalone npm package for now.** npm workspaces are added when the first shared package (generated API client or tokens) appears.
+- CI runs lint, type-check (after `next typegen`) and a production build.
+
+**Why:** These are the defaults the Next.js team supports, which keeps upgrades simple. Self-hosting fonts fits the privacy principles (PRD §13). Holding off on workspaces avoids setup no code needs yet.
+
+**Tradeoff:** Next.js 16 changed APIs from earlier versions, so its bundled docs, not older tutorials, are the reference. The scaffolded ESLint 9 is flagged as deprecated by npm; upgrade with the next Next.js release that supports ESLint 10.
+
+---
+
 ## Template
 
 ```markdown

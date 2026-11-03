@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+/*
+ * Reading Room design tokens (D-023, docs/DESIGN.md).
+ * Each colour is a Tailwind theme colour: bg-paper, text-ink, border-rule, and so on.
+ * Text pairings were checked for WCAG AA contrast; see DESIGN.md before changing a value.
+ */
+@theme {
+  --color-paper: #f6f3ec;
+  --color-surface: #fffdf8;
+  --color-rule: #ddd6c8;
+  --color-rule-strong: #c9c1b1;
+  --color-ink: #1e2226;
+  --color-ink-muted: #585d63;
+  --color-ink-soft: #3f444a;
+  --color-accent: #2c5870;
+  --color-accent-deep: #1f4254;
+  --color-accent-wash: #e3ecf0;
+  --color-debated: #7a5212;
+  --color-debated-wash: #f3e8d3;
+  --color-neutral-wash: #ede9df;
+  --color-dusk: #efebe2;
+
+  --font-serif: var(--font-literata), Georgia, serif;
+  --font-sans: var(--font-plex-sans), system-ui, sans-serif;
+}
+
+body {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}
+
+a {
+  color: var(--color-accent);
+}
+
+a:hover {
+  color: var(--color-accent-deep);
+}
