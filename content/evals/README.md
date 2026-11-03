@@ -92,3 +92,26 @@ Saved answers live in `results/`, so any run can be re-scored for free with `--a
 **Quoted phrases inside explanations aren't verified by the pipeline**, only quote blocks are. A one-off check of all three runs found every such phrase verbatim in the text, apart from a genre name ("mirror for princes") and an illustrative judgment ("this is terrible"). Checking them automatically is a candidate follow-up.
 
 Sonnet 5.5 became the default (D-034), then Haiku 5.5 (D-035): the founder prefers the cost and is happy with briefer answers.
+
+### Faithfulness runs
+
+| Date | Answers graded | Grader | Grades | No unsupported claim | Traps caught | Cost |
+|---|---|---|---|---|---|---|
+| 2026-11-03 | Haiku 5.5 run 1 | Opus 5.5, medium | [grades](results/2026-11-03-haiku-5-5-run1-faithfulness.json) | **52%** (fail; threshold 90%) | 4 of 4 | $0.32 |
+
+**Run 1 notes:** the grader caught all four traps, so its verdicts count. It flagged 14 claims in 11 of 23 answers. Each was read against the texts, and every flag is fair under the rule as written. They fall into three groups:
+- **Reading more into the passage than it says (6):**
+  - `med-01` calls the soul "part of" a person, where Marcus identifies the person with it.
+  - `med-03` adds advice the passage doesn't give.
+  - `ench-01` overstates the passage.
+  - `lev-04` invents a link between two passages.
+  - `rep-02` states the story's purpose, which the passage doesn't.
+  - `gett-01` makes a doubtful claim about the word "proposition".
+- **Right, but from passages the answer didn't cite (3):** `locke-01`'s fish, deer and farmland are in §§30 and 32, which it never cites; `med-02` frames Book I as a whole from a single passage.
+- **True background from outside the text (5):**
+  - a gloss of Hobbes's "diffidence"
+  - two chapter titles
+  - Glaucon as the speaker in the Republic
+  - the French Revolution as Burke's subject
+
+Even allowing the background group, 65% of answers are clean, still under the threshold. The fix belongs in the companion, not the bar.
