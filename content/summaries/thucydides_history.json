@@ -16,7 +16,9 @@
       "1/advanced": "yes",
       "6/intermediate": "yes"
     },
-    "notes": {}
+    "notes": {
+      "3/beginner": "Background corrected by hand (2026-11-03): it said Book III covers the war's middle years; it covers years four to six."
+    }
   },
   "orientations": [
     {
@@ -265,7 +267,7 @@
       "blocks": [
         {
           "kind": "background",
-          "text": "Thucydides wrote this history of the war between Athens and Sparta (and their allies), which began in 431 BCE. Book III covers the middle years of that war."
+          "text": "Thucydides wrote this history of the war between Athens and Sparta (and their allies), which began in 431 BCE. Book III covers the war's fourth to sixth years (428 to 426 BCE)."
         },
         {
           "kind": "interpretation",
