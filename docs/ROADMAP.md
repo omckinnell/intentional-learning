@@ -90,7 +90,7 @@ Vector (meaning-based) search is added only if the eval shows keyword retrieval 
 
 - [x] 3a Evaluation harness and gold questions (D-031)
 - [x] 3b Cited Q&A: `POST /works/{id}/parts/{key}/ask`, verified quotes, logged cost (D-033). Retrieval finds an expected passage for 23 of 24 gold questions
-- [ ] 3c Eval passes thresholds: **run 2 (Opus 5.5) passes all five** automatic thresholds (5.0¢ a question). Still to do: the model-graded check that interpretations are supported, and comparing a cheaper model
+- [ ] 3c Eval passes thresholds: **run 2 (Opus 5.5) passes all five** automatic thresholds (5.0¢ a question); **Sonnet 5.5 also passes all five** at 2.4¢ a question but writes no "readers disagree" notes. Still to do: choose the default model, and the model-graded check that interpretations are supported
 - [ ] 3d Levelled summaries
 - [ ] 3e Highlight-to-explain
 - [ ] 3f Guide sheet in the reader
