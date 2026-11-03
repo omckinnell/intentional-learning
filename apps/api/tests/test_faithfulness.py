@@ -7,7 +7,13 @@ import pytest
 from sqlalchemy import select
 from sqlalchemy.orm import Session
 
-from api.companion.answer import CompanionAnswer, DisagreementBlock, InterpretationBlock, QuoteBlock
+from api.companion.answer import (
+    BackgroundBlock,
+    CompanionAnswer,
+    DisagreementBlock,
+    InterpretationBlock,
+    QuoteBlock,
+)
 from api.config import Settings
 from api.db.models import AiUsage
 from api.evals.companion import load_gold, passage_texts
@@ -70,6 +76,7 @@ ANSWER = CompanionAnswer(
         QuoteBlock(ref="13.9", text="solitary, poore, nasty, brutish, and short"),
         InterpretationBlock(text="Without a common power, life is war.", refs=["13.9"]),
         DisagreementBlock(text="Readers debate whether Hobbes meant this historically."),
+        BackgroundBlock(text="Hobbes wrote during the English Civil War."),
     ],
 )
 
@@ -99,19 +106,19 @@ def test_traps_cover_different_kinds_of_unsupported_claim():
 # --- What the grader sees -------------------------------------------------------------------
 
 
-def test_grader_sees_cited_passages_numbered_blocks_and_no_disagreements():
+def test_grader_sees_cited_passages_numbered_blocks_and_no_unchecked_notes():
     message = grader_message(GOLD["lev-02"], ANSWER, passage_texts("hobbes_leviathan"))
 
     assert '<passage ref="13.9">' in message and '<passage ref="13.8">' not in message
     assert '<block number="1" kind="quote" ref="13.9">' in message
     assert '<block number="2" kind="explanation" refs="13.9">' in message
-    assert "Readers debate" not in message
+    assert "Readers debate" not in message and "Civil War" not in message
     assert "Thomas Hobbes" in message
 
 
 def test_declined_and_quote_only_answers_are_not_graded():
     declined = CompanionAnswer(answerable=False, blocks=[InterpretationBlock(text="Not covered.")])
-    quote_only = CompanionAnswer(answerable=True, blocks=[ANSWER.blocks[0]])
+    quote_only = CompanionAnswer(answerable=True, blocks=[ANSWER.blocks[0], ANSWER.blocks[3]])
 
     assert gradable(ANSWER)
     assert not gradable(declined) and not gradable(quote_only)

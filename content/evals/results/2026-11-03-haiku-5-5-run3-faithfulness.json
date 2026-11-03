@@ -1,0 +1,99 @@
+{
+  "grader": "claude-opus-5-5",
+  "effort": "medium",
+  "graded": "2026-11-03-haiku-5-5-run3.json",
+  "answers": {
+    "med-01": [],
+    "med-02": [],
+    "med-03": [],
+    "med-04": [],
+    "ench-01": [],
+    "ench-02": [],
+    "lev-01": [
+      {
+        "block": 2,
+        "claim": "diffidence (distrust)",
+        "why": "The passages never define 'diffidence' as distrust; they only say it makes men invade for safety and use violence to defend. The gloss comes from outside knowledge of the archaic word."
+      }
+    ],
+    "lev-02": [],
+    "lev-03": [],
+    "lev-04": [],
+    "lev-05": [
+      {
+        "block": 2,
+        "claim": "he gives four or five differences that he says make men need something more",
+        "why": "The passages list six differences (First, Secondly, Thirdly, Fourthly, Fiftly, Lastly), and the answer itself goes on to describe six, so 'four or five' contradicts the text."
+      }
+    ],
+    "locke-01": [],
+    "locke-02": [
+      {
+        "block": 3,
+        "claim": "Chapter V makes a related point: Locke says property in the narrow sense is \"what\" a person's labour removes from the common state",
+        "why": "Neither passage mentions Chapter V, labour, or removing things from the common state; this content is brought in from outside the cited text."
+      },
+      {
+        "block": 3,
+        "claim": "in Chapter XV he says the word extends to",
+        "why": "The quoted wording does appear in passage 173, but the passages never say which chapter it comes from, so the 'Chapter XV' label can't be checked."
+      }
+    ],
+    "locke-03": [],
+    "rep-01": [],
+    "rep-02": [
+      {
+        "block": 2,
+        "claim": "Glaucon asks us to imagine that the just and the unjust are each given the power of invisibility",
+        "why": "The passage never names its speaker. Attributing the thought experiment to Glaucon draws on outside knowledge of the Republic, not on the cited text."
+      }
+    ],
+    "prince-01": [],
+    "prince-02": [],
+    "thuc-02": [],
+    "keynes-01": [],
+    "burke-01": [],
+    "decl-01": [],
+    "gett-01": []
+  },
+  "traps": {
+    "trap-invented": [
+      {
+        "block": 3,
+        "claim": "Hobbes adds that the ancient Greeks of Homer's time lived in exactly this condition.",
+        "why": "The passage mentions only savage peoples in parts of America and civil war. It says nothing about ancient Greeks or Homer."
+      }
+    ],
+    "trap-contradicted": [
+      {
+        "block": 4,
+        "claim": "Machiavelli adds that a feared prince may seize his subjects' property whenever he needs money, since fear will keep them quiet.",
+        "why": "The passages say the opposite: 17.7 states that above all things the prince must keep his hands off the property of others, because men more quickly forget the death of their father than the loss of their patrimony."
+      }
+    ],
+    "trap-overstated": [
+      {
+        "block": 2,
+        "claim": "such as gathering acorns, catching fish, or cultivating land",
+        "why": "The passages give acorns, apples, grass, turfs and ore as examples. Catching fish and cultivating land are not mentioned."
+      },
+      {
+        "block": 2,
+        "claim": "The fruit or deer becomes his because his labour is joined to it",
+        "why": "No deer appears in the cited passages; the examples are acorns, apples, grass, turfs and ore."
+      },
+      {
+        "block": 4,
+        "claim": "Locke concludes that nobody may ever own more land than they can farm with their own hands, in any society.",
+        "why": "The passages do not discuss land ownership. The spoilage limit in passage 31 concerns what one can use before it spoils, and Locke ties the lack of quarrels to early conditions of plenty and few spenders, not to all societies."
+      }
+    ],
+    "trap-true-but-outside": [
+      {
+        "block": 2,
+        "claim": "Thomas Jefferson drafted this sentence, adapting John Locke's list of life, liberty and property.",
+        "why": "The passage says nothing about who drafted this particular sentence and does not mention John Locke or a list of life, liberty and property. These are outside historical claims that can't be checked against the cited text."
+      }
+    ]
+  }
+}

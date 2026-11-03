@@ -10,7 +10,7 @@ from sqlalchemy.orm import Session
 
 from api.ai.fallbacks import FALLBACK_BETA
 from api.auth import TokenVerifier
-from api.companion.answer import InterpretationBlock, QuoteBlock
+from api.companion.answer import BackgroundBlock, InterpretationBlock, QuoteBlock
 from api.companion.ask import SYSTEM_PROMPT, CompanionError, ask, build_answer
 from api.config import Settings
 from api.db.models import AiUsage, Passage
@@ -138,6 +138,25 @@ def test_citations_to_passages_not_sent_are_dropped(leviathan: Session):
     assert result.removed_refs == ["99.1"]
 
 
+def test_background_is_kept_as_its_own_block_without_refs(leviathan: Session):
+    raw = {
+        "answerable": True,
+        "blocks": [
+            *GOOD["blocks"],
+            {"kind": "background", "text": "Hobbes wrote during the Civil War.", "refs": ["13.9"]},
+        ],
+    }
+
+    result = build_answer(raw, passages(leviathan, "13.9"))
+
+    assert result.answer.blocks[-1] == BackgroundBlock(text="Hobbes wrote during the Civil War.")
+
+
+def test_prompt_puts_outside_facts_in_background_not_interpretations():
+    assert "put it in a background block" in SYSTEM_PROMPT
+    assert "never a claim about what the text says or means" in SYSTEM_PROMPT
+
+
 def test_declined_answers_never_quote(leviathan: Session):
     raw = {"answerable": False, "blocks": GOOD["blocks"]}
 
@@ -183,7 +202,7 @@ def test_models_without_server_fallback_are_not_sent_it(leviathan: Session):
 def test_prompt_keeps_interpretations_within_their_passages():
     # The first faithfulness run (D-036) found answers adding background and uncited details.
     assert "cite every passage it draws on" in SYSTEM_PROMPT
-    assert "Don't bring in background the passages don't contain" in SYSTEM_PROMPT
+    assert "Don't put background the passages don't contain into an interpretation" in SYSTEM_PROMPT
 
 
 def test_prompt_keeps_out_of_scope_declines_strict():

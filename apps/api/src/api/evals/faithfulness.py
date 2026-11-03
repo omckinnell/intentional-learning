@@ -27,7 +27,7 @@ from sqlalchemy.orm import Session
 from api.ai.fallbacks import fallback_options
 from api.ai.tokens import TokenUsage
 from api.ai.usage import record_usage
-from api.companion.answer import CompanionAnswer, DisagreementBlock, QuoteBlock
+from api.companion.answer import CompanionAnswer, InterpretationBlock, QuoteBlock
 from api.config import Settings
 from api.evals.companion import GoldQuestion, load_gold, passage_texts
 from api.ingest.manifest import load_manifest
@@ -136,9 +136,7 @@ def load_traps(path: Path) -> list[Trap]:
 def gradable(answer: CompanionAnswer) -> bool:
     """Declined answers are scored by the abstention check; answers with no explanation have
     nothing to grade."""
-    return answer.answerable and any(
-        not isinstance(b, QuoteBlock | DisagreementBlock) for b in answer.blocks
-    )
+    return answer.answerable and any(isinstance(b, InterpretationBlock) for b in answer.blocks)
 
 
 @cache
@@ -156,11 +154,13 @@ def grader_message(question: GoldQuestion, answer: CompanionAnswer, texts: dict[
     for number, block in enumerate(answer.blocks, start=1):
         if isinstance(block, QuoteBlock):
             blocks.append(f'<block number="{number}" kind="quote" ref="{block.ref}">')
-        elif isinstance(block, DisagreementBlock):
-            continue  # about scholarship, not the passages; it carries no citations by design
-        else:
+        elif isinstance(block, InterpretationBlock):
             refs = " ".join(block.refs)
             blocks.append(f'<block number="{number}" kind="explanation" refs="{refs}">')
+        else:
+            # Disagreement and background blocks are labelled as not from the passages, and
+            # carry no citations by design (D-037), so they aren't graded against them.
+            continue
         blocks[-1] += f"\n{block.text}\n</block>"
     return (
         f"Text: {question.work_id} by {author_of(question.work_id)}\n\n"

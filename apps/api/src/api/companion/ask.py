@@ -1,7 +1,7 @@
 """Answering a reader's question about the text they're reading (D-031, D-033).
 
 1. Retrieve the passages the answer may use (retrieve.py).
-2. Ask Claude for a structured answer: quotes, interpretations, disagreements.
+2. Ask Claude for a structured answer: quotes, interpretations, disagreements, background.
 3. Check it before anyone sees it: every quote verbatim in a passage we sent, every citation one
    we sent. Anything that fails is removed, not shown.
 4. Log tokens and cost (D-030).
@@ -18,6 +18,7 @@ from api.ai.fallbacks import fallback_options
 from api.ai.tokens import TokenUsage
 from api.ai.usage import record_usage
 from api.companion.answer import (
+    BackgroundBlock,
     CompanionAnswer,
     DisagreementBlock,
     InterpretationBlock,
@@ -49,6 +50,11 @@ reader checks it against the passages it cites, so cite every passage it draws o
 the one an example comes from.
 - "disagreement": only when readers or scholars genuinely and well-knownly disagree about this \
 passage's meaning; say what the disagreement is, briefly. Leave it out otherwise. No refs.
+- "background": a short, well-established fact from outside the passages that a new reader \
+needs to follow them: who is speaking, what a name refers to ("Lacedaemon is Sparta"), what \
+an old word meant, or the event the text responds to. Only facts that are widely agreed and \
+that you're sure of; never a claim about what the text says or means. Shown to the reader \
+as not from the text. Leave it out unless it helps. No refs.
 
 Answer the way a thoughtful tutor would for a curious student who is new to the text: usually \
 one to three short quotes and one or two interpretation blocks, under about 200 words of \
@@ -57,9 +63,10 @@ interpretation in all.
 Keep every interpretation within what its passages say or plainly imply:
 - Don't add purposes, advice, conclusions or links between passages that the text doesn't \
 state. Don't make a claim stronger than the text does ("the whole lesson rests on...").
-- Don't bring in background the passages don't contain, even when it's true: who is speaking, \
-chapter titles or numbers, historical events the text doesn't name, or what a word meant in \
-the author's day.
+- Don't put background the passages don't contain into an interpretation, even when it's \
+true: who is speaking, chapter titles or numbers, historical events the text doesn't name, \
+or what a word meant in the author's day. If the reader needs it, put it in a background \
+block.
 - Describe the passage as it is. If it identifies two things, don't say one is part of the \
 other.
 
@@ -86,7 +93,10 @@ ANSWER_SCHEMA = {
             "items": {
                 "type": "object",
                 "properties": {
-                    "kind": {"type": "string", "enum": ["quote", "interpretation", "disagreement"]},
+                    "kind": {
+                        "type": "string",
+                        "enum": ["quote", "interpretation", "disagreement", "background"],
+                    },
                     "text": {"type": "string"},
                     "refs": {"type": "array", "items": {"type": "string"}},
                 },
@@ -156,6 +166,8 @@ def build_answer(raw: dict[str, Any], passages: list[Passage]) -> AskResult:
             result.answer.blocks.append(InterpretationBlock(text=text, refs=kept))
         elif block["kind"] == "disagreement":
             result.answer.blocks.append(DisagreementBlock(text=text))
+        elif block["kind"] == "background":
+            result.answer.blocks.append(BackgroundBlock(text=text))
     if not result.answer.answerable:
         # Declining means quoting nothing, whatever the model sent.
         result.answer.blocks = [b for b in result.answer.blocks if not isinstance(b, QuoteBlock)]
