@@ -68,7 +68,7 @@ Built as a sequence of small pull requests, each reviewable on its own:
 - [x] 2d Ingest the first works: 11 texts, 8,672 passages ([content/texts](../content/texts/README.md), D-027)
 - [x] 2e (part 1) Reader API: works, parts, passages, modern-spelling view (D-028)
 - [x] 2e (part 2) Reader screen in the web app: library, work page, reader with modern-spelling toggle
-- [ ] Exit test: founder reads Long's _Meditations_ on phone and desktop and judges it comfortable (Claude checked it renders at about 34 characters a line on a phone and 57 on desktop)
+- [x] Exit test: founder read Long's _Meditations_ on their phone (2026-11-02). After one round of changes (calmer, centred mobile layout), approved
 - [ ] 2f Sign-in
 - [ ] 2g AI usage logging
 
