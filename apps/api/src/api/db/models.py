@@ -180,6 +180,13 @@ class Edge(Base):
     reviewed_by: Mapped[str | None] = mapped_column(Text)  # D-022
     review_note: Mapped[str | None] = mapped_column(Text)
     provenance: Mapped[str] = mapped_column(Text, server_default="editor")
+    # The AI judge's view of a proposed connection (D-044), kept apart from the human verdict
+    # above so agreement between the two can be measured (D-016, 4e).
+    judge_verdict: Mapped[str | None] = mapped_column(Text)
+    judge_reason: Mapped[str | None] = mapped_column(Text)
+    judge_rationale: Mapped[str | None] = mapped_column(Text)
+    judge_contested: Mapped[bool] = mapped_column(Boolean, server_default=text("false"))
+    judge_model: Mapped[str | None] = mapped_column(Text)
     created_at: Mapped[datetime] = created_at_column()
     updated_at: Mapped[datetime] = mapped_column(
         DateTime(timezone=True), server_default=func.now(), onupdate=func.now()
@@ -198,6 +205,13 @@ class Edge(Base):
             name="reject_reason",
         ),
         CheckConstraint(sql_in("provenance", PROVENANCE), name="provenance"),
+        CheckConstraint(
+            "judge_verdict IS NULL OR judge_verdict IN ('include', 'reject')", name="judge_verdict"
+        ),
+        CheckConstraint(
+            f"judge_reason IS NULL OR {sql_in('judge_reason', REJECT_REASONS)}",
+            name="judge_reason",
+        ),
         CheckConstraint("source_id <> target_id", name="not_self"),
         CheckConstraint("NOT debated OR debate_note IS NOT NULL", name="debated_has_note"),
         # The same connection can't be live twice; rejected ones stay as a record.

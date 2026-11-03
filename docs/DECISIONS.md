@@ -732,6 +732,37 @@ Sonnet keeps Opus's quoting and accuracy at half the cost. Haiku is about 20 tim
 | Gold included | 90% | ≥ 90% |
 | Contested included | 100% (60% flagged as debated) | ≥ 80% |
 
+## D-045 — Candidate connections come from the texts, with quoted evidence
+**Status:** Proposed · **Date:** 2026-11-03 · **Related:** D-004, D-016, D-022, D-027, D-044
+
+**Decision:**
+- **First source of candidates: the reader's own texts.** A work is read in windows of up to 40,000 characters, each within one part. For each window, the model is shown the other ideas in the graph and lists the places where the text itself engages one of them: names it, quotes it, answers it, argues against it or builds on it.
+- **Every candidate cites a passage and quotes it verbatim.** A candidate is dropped before anyone sees it if:
+  - the quote isn't verbatim
+  - the passage isn't in the window
+  - the idea isn't in the graph
+- **One candidate per pair:** pairs the graph already connects, by any type and including rejected connections, are skipped. Within a work, one candidate per pair survives: the first the judge included, or else the first. The pilot re-proposed graph pairs under other types, and offered up to three types for one pair.
+- **Then the judge (D-044) gives its verdict,** and candidates are saved to `content/candidates/<work_id>.json`. Loading them adds proposed, AI-provenance edges, with the judge's verdict in its own columns (migration 0007). The human verdict stays separate, so agreement can be measured (4e).
+- **Only links between existing nodes for now.** Structural types (`authored`, `part_of`) come from metadata, not reading. Wikidata, OpenAlex and similarity-based candidates come later, when the graph needs more than the texts give.
+
+**Why:**
+- Candidates anchored in a quoted passage are checkable by the founder in seconds, and by readers later. That makes it the cheapest source of good connections, and the hardest to fake.
+
+**Tradeoff:**
+- Only connections the texts show explicitly are found; influence the author never mentions won't be. That's what external sources are for.
+- The judge can include anachronistic framings. For example, "Hobbes critiques the separation of powers": he argues against divided sovereignty, a century before Montesquieu named the idea. Founder review is the check.
+
+**Pilot (Leviathan and Keynes's *Economic Consequences*), 15¢:**
+
+| | Leviathan | Keynes |
+|---|---|---|
+| Windows | 57 | 13 |
+| Candidates after checks and pruning | 9 (6 included by the judge) | 4 (1 included) |
+| Dropped as duplicates within the run | 35 | 5 |
+| Dropped as a pair already in the graph | 13 | 17 |
+
+No candidate was dropped for a non-verbatim quote or a missing passage.
+
 ---
 
 ## Template
