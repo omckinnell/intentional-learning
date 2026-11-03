@@ -552,6 +552,31 @@ Sonnet keeps Opus's quoting and accuracy at half the cost. Haiku is about 20 tim
 
 **Tradeoff:** background blocks aren't checked against anything. That's the same risk as disagreement notes, kept small by the prompt: widely agreed facts only, never a claim about what the text means. The four in the first run were all accurate (Rusticus, Socrates, Lacedaemon, Carthage).
 
+## D-038 — Levelled summaries are orientations, generated once and sample-reviewed
+**Status:** Accepted (founder, 2026-11-03) · **Date:** 2026-11-03 · **Related:** D-007, D-015, D-016, D-035, D-037
+
+**Decision:**
+- **What a summary is:** an orientation, read before a part, written to help the reader into the text rather than past it. It says what the part is doing, what to watch for, and which line or two to slow down on, without retelling the argument or giving away its conclusions.
+- **Levels:** one per reading level (beginner, intermediate, advanced), from a single call per part. The part's whole text is sent; on Haiku 5.5 (D-035) that's well under a cent a part.
+- **Same shape and checks as companion answers:** quote, interpretation and labelled background blocks (D-037). Quotes are verbatim and citations point to the part's own passages; anything that fails is removed.
+- **Some orientations are never shown:** those left with no quote, with no interpretation, or over a word limit for their level.
+- **Generated offline and committed** to `content/summaries/<work_id>.json`, then loaded into the database. Nothing is generated while a reader waits.
+- **Reviewed by sample** (D-016's quick yes/no): about 10% of each work's orientations, at least three, picked the same way every time, appear on `content/summaries/REVIEW.md`.
+  - A work's orientations reach readers only once every sampled one is a yes.
+  - Any no holds back the whole work until it's regenerated.
+- **Pilot first:** the Meditations and The Prince. Other works follow once the pilot is reviewed.
+- **Reading endpoint:** `GET /works/{id}/parts/{key}/summary?level=` is open, like reading. Summaries are cached, so serving them costs nothing.
+
+**Why:**
+- The PRD warns against summaries that replace reading (the Blinkist problem). An orientation sends the reader into the text.
+- Reusing the companion's shape means the verbatim check, the faithfulness grader (D-036) and the guide sheet (3f) all apply without new machinery.
+- Sampling keeps review to about 60 yes/no decisions for the whole library instead of about 570.
+
+**Tradeoff:**
+- A sample can miss a bad orientation that the automatic checks don't catch. The faithfulness grader can be run over a work's orientations when the cost is worth it.
+- Burke's *Reflections* is one 430-paragraph part, too long to orient as a single piece. It waits until it's split.
+- The model-graded check hasn't been run on orientations yet.
+
 ---
 
 ## Template

@@ -7,7 +7,7 @@ Two layers (D-003):
 """
 
 import uuid
-from datetime import datetime
+from datetime import date, datetime
 from decimal import Decimal
 
 from sqlalchemy import (
@@ -15,6 +15,7 @@ from sqlalchemy import (
     Boolean,
     CheckConstraint,
     Computed,
+    Date,
     DateTime,
     ForeignKey,
     Identity,
@@ -26,7 +27,7 @@ from sqlalchemy import (
     func,
     text,
 )
-from sqlalchemy.dialects.postgresql import ARRAY, TSVECTOR, UUID
+from sqlalchemy.dialects.postgresql import ARRAY, JSONB, TSVECTOR, UUID
 from sqlalchemy.orm import Mapped, mapped_column, relationship
 
 from api.db.base import Base
@@ -135,6 +136,27 @@ class Passage(Base):
         Index("ix_passages_search", "search", postgresql_using="gin"),
         Index("ix_passages_work_part", "work_id", "part_key"),
     )
+
+
+class LevelledSummary(Base):
+    """An orientation to one part of a work, at one reading level (D-038).
+
+    Loaded from content/summaries, where orientations are generated and reviewed; only those
+    readers may see are stored here. ``blocks`` has the companion answer's block shape.
+    """
+
+    __tablename__ = "levelled_summaries"
+
+    work_id: Mapped[str] = mapped_column(
+        ForeignKey("works.node_id", ondelete="CASCADE"), primary_key=True
+    )
+    part_key: Mapped[str] = mapped_column(Text, primary_key=True)
+    level: Mapped[str] = mapped_column(Text, primary_key=True)
+    blocks: Mapped[list[dict]] = mapped_column(JSONB)
+    model: Mapped[str] = mapped_column(Text)
+    generated_on: Mapped[date] = mapped_column(Date)
+
+    __table_args__ = (CheckConstraint(sql_in("level", LEVELS), name="level"),)
 
 
 class Edge(Base):

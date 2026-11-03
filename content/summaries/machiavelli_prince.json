@@ -1,0 +1,2860 @@
+{
+  "work_id": "machiavelli_prince",
+  "generated": {
+    "model": "claude-haiku-5-5",
+    "effort": "medium",
+    "on": "2026-11-03"
+  },
+  "review": {
+    "sample": [
+      "ded/intermediate",
+      "1/advanced",
+      "3/advanced",
+      "11/advanced",
+      "21/beginner",
+      "21/advanced",
+      "25/beginner",
+      "26/beginner",
+      "26/advanced"
+    ],
+    "verdicts": {},
+    "notes": {}
+  },
+  "orientations": [
+    {
+      "part_key": "ded",
+      "part_label": "Dedication",
+      "level": "beginner",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Lorenzo di Piero de' Medici belonged to the Medici family, which ruled the city of Florence. 'Magnificent' was a courtesy title for a person of high rank."
+        },
+        {
+          "kind": "interpretation",
+          "text": "This is a dedication, a short letter placed before the book and offered to a ruler as a gift. Machiavelli starts by noting that people seeking a prince's favour usually bring him valuable things like horses or jewels. He says his own gift is different: what he values most, the knowledge he gained through long experience and study. Watch how he describes his humility and how he asks for favour at the end. Slow down on his claim that a man of low rank can understand princes.",
+          "refs": [
+            "ded.1",
+            "ded.2",
+            "ded.5"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "ded.4",
+          "text": "to understand the nature of the people it needs to be a prince, and to understand that of princes it needs to be of the people."
+        }
+      ]
+    },
+    {
+      "part_key": "ded",
+      "part_label": "Dedication",
+      "level": "intermediate",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "interpretation",
+          "text": "The dedication works as a gift letter. It opens with the convention of courtiers presenting valuable objects to princes (ded.1), then replaces those objects with the author's own offering: knowledge of great men's actions, gained from experience in contemporary affairs and study of antiquity (ded.2). The author stresses plainness, rejecting 'swelling or magnificent words' and asking that the work be judged by 'the truth of the matter' (ded.3). The landscape analogy in ded.4 justifies a man of low condition writing about princes, since each side sees the other best from its own position. The close asks the prince to read and to recall the author's misfortune, a request that ties the gift to a plea for favour (ded.5). Note the key terms 'fortune' and 'greatness', which recur in the closing lines.",
+          "refs": [
+            "ded.1",
+            "ded.2",
+            "ded.3",
+            "ded.4",
+            "ded.5"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "ded.2",
+          "text": "the knowledge of the actions of great men"
+        },
+        {
+          "kind": "background",
+          "text": "Lorenzo was a member of the Medici family, the ruling family of Florence, and 'Magnificent' was a courtesy title used for such a person."
+        }
+      ]
+    },
+    {
+      "part_key": "ded",
+      "part_label": "Dedication",
+      "level": "advanced",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "interpretation",
+          "text": "The dedication sets up several tensions the book will develop. The author disclaims ornament and asks to be judged by 'the truth of the matter and the weightiness of the theme' (ded.3), yet the whole text is addressed to a ruler and framed as a gift. The gift metaphor is also complicated: the author says he offers the 'opportunity of understanding' what he has learnt (ded.3), so the book is a transfer of knowledge rather than an object. The perspectival argument in ded.4 claims that a view from below and a view from above each reveal what the other cannot, which implies that knowledge of princes and of the people is complementary but unequal in direction. The closing appeal (ded.5) pairs the prince's 'fortune' with the author's own 'malignity of fortune', making the question of fortune a theme that the dedication raises before any argument has begun. Consider how these moves prepare the claims about rule that follow.",
+          "refs": [
+            "ded.3",
+            "ded.4",
+            "ded.5"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "ded.3",
+          "text": "the truth of the matter and the weightiness of the theme"
+        },
+        {
+          "kind": "background",
+          "text": "Machiavelli was a Florentine official and writer, and the Medici family had returned to power in Florence when he wrote this dedication."
+        }
+      ]
+    },
+    {
+      "part_key": "1",
+      "part_label": "Chapter I: HOW MANY KINDS OF PRINCIPALITIES THERE ARE, AND BY WHAT MEANS THEY ARE ACQUIRED",
+      "level": "beginner",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "quote",
+          "ref": "1.1",
+          "text": "All states, all powers, that have held and hold rule over men have been and are either republics or principalities."
+        },
+        {
+          "kind": "interpretation",
+          "text": "This opening sorts every government into two kinds: republics and principalities. Machiavelli is clear about the subject he will study, so the chapter works like a map. Its first split is between principalities long ruled by one family and new ones. Watch how he keeps adding categories. Each new distinction narrows the question, and he is laying out the plan for the rest of the book.",
+          "refs": [
+            "1.1",
+            "1.2"
+          ]
+        },
+        {
+          "kind": "background",
+          "text": "A principality is a state ruled by a prince, meaning a single ruler, rather than by an elected or shared government."
+        }
+      ]
+    },
+    {
+      "part_key": "1",
+      "part_label": "Chapter I: HOW MANY KINDS OF PRINCIPALITIES THERE ARE, AND BY WHAT MEANS THEY ARE ACQUIRED",
+      "level": "intermediate",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "quote",
+          "ref": "1.2",
+          "text": "Principalities are either hereditary, in which the family has been long established; or they are new."
+        },
+        {
+          "kind": "interpretation",
+          "text": "The chapter first sets aside republics and turns to principalities, then divides them by origin: hereditary states, whose ruling family is long established, and new ones. The new ones are split again, into entirely new states and states annexed to a prince's existing dominion. In 1.4 the classification shifts to two further questions: whether the subjects are accustomed to a prince or to freedom, and how the state was acquired, by the prince's own arms, by others' arms, or by fortune or ability. Note that the author's key terms, 'new', 'annexed', 'arms', 'fortune' and 'ability', are set up here for the chapters that follow. Read the list as a scheme to test against those chapters.",
+          "refs": [
+            "1.1",
+            "1.2",
+            "1.3",
+            "1.4"
+          ]
+        },
+        {
+          "kind": "background",
+          "text": "Francesco Sforza was a condottiero who became Duke of Milan in 1450, and Naples was later ruled by the Spanish crown."
+        }
+      ]
+    },
+    {
+      "part_key": "1",
+      "part_label": "Chapter I: HOW MANY KINDS OF PRINCIPALITIES THERE ARE, AND BY WHAT MEANS THEY ARE ACQUIRED",
+      "level": "advanced",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "quote",
+          "ref": "1.3",
+          "text": "members annexed to the hereditary state of the prince who has acquired them"
+        },
+        {
+          "kind": "interpretation",
+          "text": "The chapter's taxonomy is exhaustive by design: the 'either republics or principalities' of 1.1 closes off every other form, and the hereditary/new split of 1.2 is presented as the first binary. The tension appears in 1.3, where the 'as it were' qualifier softens the categorical line between entirely new states and annexed members, suggesting that the boundary depends on how the state is seen. Annexation is thereby defined through the prince's prior hereditary state, which makes the new category depend on the old. In 1.4 a second axis enters: subjects' prior habit, whether accustomed to a prince or to freedom, is set beside the means of acquisition. Arms, fortune and ability are paired as possible sources of power, but the text does not yet say how they relate. The reader should hold the two axes apart and ask whether the later chapters keep them distinct or merge them.",
+          "refs": [
+            "1.1",
+            "1.2",
+            "1.3",
+            "1.4"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "2",
+      "part_label": "Chapter II: CONCERNING HEREDITARY PRINCIPALITIES",
+      "level": "beginner",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Niccolò Machiavelli (1469–1527) was a Florentine official and writer. A principality is a state ruled by one prince."
+        },
+        {
+          "kind": "interpretation",
+          "text": "The chapter sets aside republics, which the author has treated elsewhere, and turns to principalities and how they are kept. Watch the split between inherited states and new ones. The author argues that holding an inherited state is easier, and he backs this with Italian examples. Read these paragraphs as a claim to test, not a settled fact.",
+          "refs": [
+            "2.1",
+            "2.2",
+            "2.3"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "2.2",
+          "text": "it is sufficient only not to transgress the customs of his ancestors"
+        },
+        {
+          "kind": "interpretation",
+          "text": "Slow down on this line. It suggests that keeping an inherited state can ask less of a prince than you might expect. Ask yourself what the author thinks could still break such a state, which he names in the same sentence.",
+          "refs": [
+            "2.2"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "2",
+      "part_label": "Chapter II: CONCERNING HEREDITARY PRINCIPALITIES",
+      "level": "intermediate",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "The 'Duke of Ferrara' was ruler of a northern Italian state. The years '84 and '10 are 1484 and 1510, when Venice and Pope Julius II, respectively, threatened Ferrara."
+        },
+        {
+          "kind": "interpretation",
+          "text": "The chapter makes a comparative move. Paragraph 2.2 sets hereditary states against new ones, arguing that a family long accustomed to a ruler makes holding power easier. The bar is modest: a prince of average powers need only avoid transgressing ancestral customs and act prudently as circumstances arise. Paragraph 2.2 also notes that a usurped state can be regained. Paragraph 2.3 supports the claim with the Duke of Ferrara, then gives the causal account: less need to offend, more love, and the loss of the memories that motivate change.",
+          "refs": [
+            "2.1",
+            "2.2",
+            "2.3"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "2.3",
+          "text": "one change always leaves the toothing for another"
+        },
+        {
+          "kind": "background",
+          "text": "In building, 'toothing' means the projecting bonds left at the edge of a wall so that it can be extended later."
+        },
+        {
+          "kind": "interpretation",
+          "text": "This image is the author's key account of why change tends to breed change. Consider what it implies about a state that has already been changed by force or by succession.",
+          "refs": [
+            "2.3"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "2",
+      "part_label": "Chapter II: CONCERNING HEREDITARY PRINCIPALITIES",
+      "level": "advanced",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "interpretation",
+          "text": "The chapter's order is announced in 2.1, which sets republics aside and promises to treat principalities as they are kept. The argument of 2.2 is built on a deliberate minimalism: a prince of average powers can hold an inherited state merely by not breaking custom and by acting prudently. Yet the same sentence asks for prudence about circumstances, which is not wholly passive. Notice the qualifier 'unless he be deprived of it by some extraordinary and excessive force.' This leaves open how much the inherited state depends on the ruler's ability, a question the chapter defers.",
+          "refs": [
+            "2.1",
+            "2.2"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "2.3",
+          "text": "unless extraordinary vices cause him to be hated"
+        },
+        {
+          "kind": "interpretation",
+          "text": "Paragraph 2.3 adds a second qualifier to the claim of popular goodwill. The hereditary prince is loved unless extraordinary vices intervene, so the advantage of inheritance is conditional, and it sits uneasily with the stability offered by ancestral custom in 2.2. The Ferrara example, offered as evidence, also rests on the claim that duration erodes the motives for change. Consider whether that claim is supported by the example or assumed by it, and how the 'toothing' image of 2.3 pushes against the idea of stability.",
+          "refs": [
+            "2.2",
+            "2.3"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "3",
+      "part_label": "Chapter III: CONCERNING MIXED PRINCIPALITIES",
+      "level": "beginner",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Louis the Twelfth was a King of France who ruled the Duchy of Milan in northern Italy for a time."
+        },
+        {
+          "kind": "interpretation",
+          "text": "This chapter covers a prince who takes over a territory that already has its own people and rulers. New rulers often disappoint those who helped them, which makes enemies, and even a strong army needs local goodwill.",
+          "refs": [
+            "3.1",
+            "3.2"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "3.2",
+          "text": "For, although one may be very strong in armed forces, yet in entering a province one has always need of the goodwill of the natives."
+        },
+        {
+          "kind": "interpretation",
+          "text": "Machiavelli sorts such lands into those with the same language and customs, which are easier to hold, and those that differ, which need more effort. Watch his remedy for the second kind: living there yourself, so problems are caught early.",
+          "refs": [
+            "3.5",
+            "3.6"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "3.6",
+          "text": "one of the greatest and most real helps would be that he who has acquired them should go and reside there"
+        }
+      ]
+    },
+    {
+      "part_key": "3",
+      "part_label": "Chapter III: CONCERNING MIXED PRINCIPALITIES",
+      "level": "intermediate",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "interpretation",
+          "text": "The chapter moves from the difficulties of partly new states to a sorting of them. Lands of the same language and customs can be held by ending the old ruling family and leaving laws and taxes unchanged. Lands that differ need good fortune, energy, and the prince's residence there. Notice how the author keeps returning to the goodwill of the natives as his central term.",
+          "refs": [
+            "3.1",
+            "3.5",
+            "3.6"
+          ]
+        },
+        {
+          "kind": "interpretation",
+          "text": "Colonies are presented as cheap and faithful, while garrisons consume the state's income and breed hostility. The contrast between the two is the chapter's practical core.",
+          "refs": [
+            "3.7",
+            "3.8"
+          ]
+        },
+        {
+          "kind": "interpretation",
+          "text": "The rule for handling neighbours is to protect the weaker, weaken the stronger, and keep powerful outsiders from gaining a footing. The Romans serve as the model, set against the errors of Louis.",
+          "refs": [
+            "3.9",
+            "3.10"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "3.10",
+          "text": "they sent colonies and maintained friendly relations with the minor powers, without increasing their strength;"
+        },
+        {
+          "kind": "interpretation",
+          "text": "Louis's failures are counted as a numbered list of errors, which the author uses as a counter-model to the Roman policy.",
+          "refs": [
+            "3.16"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "3",
+      "part_label": "Chapter III: CONCERNING MIXED PRINCIPALITIES",
+      "level": "advanced",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "interpretation",
+          "text": "The chapter sets colonies against garrisons on cost and loyalty, but its logic is harder than simple economy. The advice to injure people so they cannot take revenge sits uneasily beside the earlier insistence on the goodwill of the natives, so the reader should ask how these two claims fit together.",
+          "refs": [
+            "3.2",
+            "3.7",
+            "3.8"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "3.7",
+          "text": "men ought either to be well treated or crushed"
+        },
+        {
+          "kind": "interpretation",
+          "text": "The Roman example is praised for foresight, yet the text also sets prudence against passive trust in time. Its closing line credits valour and prudence over fortune, while admitting that time brings both good and evil. The tension between the author's stress on planning and his sense of fortune's power is worth tracking.",
+          "refs": [
+            "3.10"
+          ]
+        },
+        {
+          "kind": "interpretation",
+          "text": "Louis's failures are counted as five errors, then a sixth, and the verdict is framed by a general rule that whoever causes another's power is ruined. That rule also seems to indict France's role in enabling the Church and Spain. The reader should test whether the rule explains Louis or only restates the verdict.",
+          "refs": [
+            "3.16",
+            "3.18"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "4",
+      "part_label": "Chapter IV: WHY THE KINGDOM OF DARIUS, CONQUERED BY ALEXANDER, DID NOT REBEL AGAINST THE SUCCESSORS OF ALEXANDER AT HIS DEATH",
+      "level": "beginner",
+      "flags": [
+        "too_long"
+      ],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Alexander the Great was a Macedonian king who conquered the Persian Empire, ruled by Darius, in the 330s BC and died in 323 BC."
+        },
+        {
+          "kind": "interpretation",
+          "text": "The text opens with a puzzle. Alexander conquered Asia quickly and died before his hold was secure, so one might expect the conquered lands to revolt. Machiavelli asks why they did not. He answers by looking at how a state is governed, not at luck. Read the opening question carefully, because the rest of the text answers it.",
+          "refs": [
+            "4.1",
+            "4.2"
+          ]
+        },
+        {
+          "kind": "interpretation",
+          "text": "He sorts states into two kinds: those where a prince rules through servants who serve at his pleasure, and those where a prince shares power with hereditary lords who have their own loyal subjects. Watch the examples of the Turk and France, which he uses to show each kind.",
+          "refs": [
+            "4.2",
+            "4.3"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "4.2",
+          "text": "hold them in natural affection"
+        },
+        {
+          "kind": "interpretation",
+          "text": "Pay attention to what is easy and what is hard in each kind of state. Keep the contrast in mind as you read, and notice how the lords' own followers change the picture.",
+          "refs": [
+            "4.3",
+            "4.4"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "4",
+      "part_label": "Chapter IV: WHY THE KINGDOM OF DARIUS, CONQUERED BY ALEXANDER, DID NOT REBEL AGAINST THE SUCCESSORS OF ALEXANDER AT HIS DEATH",
+      "level": "intermediate",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "interpretation",
+          "text": "The chapter poses its puzzle in 4.1 and answers it with a typology: principalities ruled by 'a prince, with a body of servants' versus those ruled by 'a prince and barons' who hold rank by blood. Watch how he uses the Turk, whose provinces (sanjaks) are run by administrators who can be shifted, and France, whose lords are loved by their own subjects, to show two kinds of difficulty: seizing a state versus holding it.",
+          "refs": [
+            "4.1",
+            "4.2",
+            "4.3"
+          ]
+        },
+        {
+          "kind": "interpretation",
+          "text": "He then turns the contrast into a claim about holding power. In the baronial kind, one can win by gaining a discontented lord, but the surviving lords keep reviving revolt. The Roman experience in Spain, France and Greece illustrates this, and the Romans only became secure once the memory of the old princes faded. Track the word 'memory' and the phrase 'tranquillity'.",
+          "refs": [
+            "4.4",
+            "4.5",
+            "4.6"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "4.7",
+          "text": "by the want of uniformity in the subject state"
+        },
+        {
+          "kind": "interpretation",
+          "text": "The closing sentence moves the explanation from the conqueror's ability to the condition of the subject state. Ask yourself how that shift fits the earlier emphasis on the two kinds of government.",
+          "refs": [
+            "4.7"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "4",
+      "part_label": "Chapter IV: WHY THE KINGDOM OF DARIUS, CONQUERED BY ALEXANDER, DID NOT REBEL AGAINST THE SUCCESSORS OF ALEXANDER AT HIS DEATH",
+      "level": "advanced",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "interpretation",
+          "text": "The puzzle of 4.1 seems answered by the successors' rivalry, yet 4.5 makes the outcome conditional on unity. The explanation thus rests on a counterfactual about the successors rather than on the strength of Alexander's rule.",
+          "refs": [
+            "4.1",
+            "4.5"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "4.5",
+          "text": "And if his successors had been united they would have enjoyed it securely and at their ease"
+        },
+        {
+          "kind": "interpretation",
+          "text": "The typology carries a tension. The Turk's state is hard to take but easy to keep because its servants lack independent standing with the people; France is the reverse, and holding it requires that lords be satisfied or exterminated. The logic depends on who commands loyalty among the people, not on the ruler's virtue.",
+          "refs": [
+            "4.2",
+            "4.3",
+            "4.4"
+          ]
+        },
+        {
+          "kind": "interpretation",
+          "text": "The Roman case in 4.6 complicates the picture. Rebellions in Spain, France and Greece faded only as the memory of the old princes lapsed, which makes time, not the conqueror's skill, the decisive variable in baronial states.",
+          "refs": [
+            "4.6"
+          ]
+        },
+        {
+          "kind": "interpretation",
+          "text": "The conclusion in 4.7 names the want of uniformity in the subject state as the cause, which sits uneasily with the earlier claim that trouble arose only from the successors' own ambitions. Ask how far 'uniformity' is a structural feature of the state and how far it is a product of conquest.",
+          "refs": [
+            "4.7",
+            "4.1"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "5",
+      "part_label": "Chapter V: CONCERNING THE WAY TO GOVERN CITIES OR PRINCIPALITIES WHICH LIVED UNDER THEIR OWN LAWS BEFORE THEY WERE ANNEXED",
+      "level": "beginner",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Machiavelli wrote The Prince in the early 1500s as advice for rulers who take control of new territories."
+        },
+        {
+          "kind": "interpretation",
+          "text": "This chapter asks what a ruler should do with a city or region that is used to its own laws and freedom. Machiavelli lists three options and then tests them against examples from ancient history. Watch how he compares the Spartans and Romans, and how he treats cities that were free differently from cities that were used to a prince.",
+          "refs": [
+            "5.1",
+            "5.2",
+            "5.3"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "5.1",
+          "text": "there are three courses for those who wish to hold them"
+        },
+        {
+          "kind": "interpretation",
+          "text": "Read the last paragraph slowly, since it states the rule he draws from the examples. Ask yourself whether a free city really keeps its memory of liberty for a long time.",
+          "refs": [
+            "5.3"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "5",
+      "part_label": "Chapter V: CONCERNING THE WAY TO GOVERN CITIES OR PRINCIPALITIES WHICH LIVED UNDER THEIR OWN LAWS BEFORE THEY WERE ANNEXED",
+      "level": "intermediate",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Sparta and Rome were the two dominant ancient states in Greece and Italy. Capua, Carthage, and Numantia were ancient cities, and Pisa was a Tuscan city ruled by Florence."
+        },
+        {
+          "kind": "interpretation",
+          "text": "The chapter lays out three courses for a conqueror of a free city: ruin it, reside there, or let it keep its laws under a tribute-paying oligarchy. The first two options are set against the third, which Machiavelli justifies by saying a government created by the prince depends on him. Machiavelli then tests this with historical cases, and the key term that carries the argument is liberty, along with the city's privileges and the watchword or name that survive defeat. Pay attention to how the historical cases move from the Spartans' failure to the Romans' success by destruction.",
+          "refs": [
+            "5.1",
+            "5.2"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "5.2",
+          "text": "he who becomes master of a city accustomed to freedom and does not destroy it, may expect to be destroyed by it"
+        },
+        {
+          "kind": "interpretation",
+          "text": "The final paragraph shifts the comparison to cities used to a prince, where the family's extinction leaves people unable to govern themselves. It contrasts this with republics, where vitality, hatred, and desire for vengeance keep the memory of liberty alive. Consider why this contrast leads to the same two options, destruction or residence.",
+          "refs": [
+            "5.3"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "5",
+      "part_label": "Chapter V: CONCERNING THE WAY TO GOVERN CITIES OR PRINCIPALITIES WHICH LIVED UNDER THEIR OWN LAWS BEFORE THEY WERE ANNEXED",
+      "level": "advanced",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Florence held Pisa from 1406 until 1494, which is the roughly hundred years the text refers to."
+        },
+        {
+          "kind": "interpretation",
+          "text": "The chapter's first move offers an oligarchy as a middle course, and its justification depends on the claim that a government created by the prince has a self-interest in his friendship. The second paragraph then undercuts that option by citing the Spartans' loss of Athens and Thebes and the Romans' failure in Greece, leaving destruction as the only reliable means. The tension lies in whether the chapter ever fully returns to the oligarchy option. The final paragraph separates principalities from republics, making the memory of liberty and the desire for vengeance the variables that decide the course. Ask how far this distinction supports the advice to destroy or reside, and whether the cases of Pisa and Greece leave room for the first option.",
+          "refs": [
+            "5.1",
+            "5.2",
+            "5.3"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "5.3",
+          "text": "the safest way is to destroy them or to reside there"
+        },
+        {
+          "kind": "interpretation",
+          "text": "Notice that this sentence restates the options without the oligarchy, so the chapter's conclusion is narrower than its opening. Consider whether the principality contrast is meant to explain the difference in outcomes or to justify the advice.",
+          "refs": [
+            "5.3"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "6",
+      "part_label": "Chapter VI: CONCERNING NEW PRINCIPALITIES WHICH ARE ACQUIRED BY ONE’S OWN ARMS AND ABILITY",
+      "level": "beginner",
+      "flags": [
+        "too_long"
+      ],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Moses, Cyrus, Romulus and Theseus are famous leaders from scripture and ancient legend. Savonarola was a Florentine friar who preached reform in the city and was executed in 1498."
+        },
+        {
+          "kind": "interpretation",
+          "text": "The chapter asks how a man who rises to power by his own strength, rather than by inheritance or luck, keeps what he has won. Its opening says it will use the greatest examples, and that a leader should aim high, as an archer aims above the target to allow for the limits of the bow. Watch how the author keeps separating ability from fortune and returns to that split often.",
+          "refs": [
+            "6.1",
+            "6.2"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "6.6",
+          "text": "Hence it is that all armed prophets have conquered, and the unarmed ones have been destroyed."
+        },
+        {
+          "kind": "interpretation",
+          "text": "Read the argument about reformers slowly. Those who change an old order make enemies of those who profited from it, and get only lukewarm support from those who might benefit. The claim that armed leaders survive while unarmed ones fall is stated bluntly, and Savonarola is offered as the case in point. Ask yourself whether force is praised for its own sake or for what it protects.",
+          "refs": [
+            "6.5",
+            "6.6",
+            "6.7"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "6",
+      "part_label": "Chapter VI: CONCERNING NEW PRINCIPALITIES WHICH ARE ACQUIRED BY ONE’S OWN ARMS AND ABILITY",
+      "level": "intermediate",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "interpretation",
+          "text": "The chapter works in several moves. It opens by justifying its choice of examples, then turns to the figures of Moses, Cyrus, Romulus and Theseus, who are presented as rising through their own ability. The central term is opportunity, which the author treats as the material that ability must shape. Passage 6.4 uses the word necessary repeatedly to show how each founder's circumstances were arranged for him. The later sections turn from acquiring power to keeping it: innovators face enemies and lukewarm allies, and the author argues that armed leaders last while unarmed ones fall. Savonarola provides the negative case. The chapter ends with Hiero, whose own soldiers and allies let him keep power easily.",
+          "refs": [
+            "6.1",
+            "6.3",
+            "6.4",
+            "6.5",
+            "6.6",
+            "6.7",
+            "6.8"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "6.4",
+          "text": "These opportunities, therefore, made those men fortunate"
+        },
+        {
+          "kind": "interpretation",
+          "text": "Notice how the author uses the word fortunate here. The founders are called fortunate because their opportunities came to them, yet the passage credits their high ability with recognizing those opportunities. Keep this in mind when you reach the argument about force and persuasion, where the line between what a leader controls and what he is given becomes harder to draw.",
+          "refs": [
+            "6.4",
+            "6.6"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "6",
+      "part_label": "Chapter VI: CONCERNING NEW PRINCIPALITIES WHICH ARE ACQUIRED BY ONE’S OWN ARMS AND ABILITY",
+      "level": "advanced",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "interpretation",
+          "text": "The chapter's central tension is between ability and fortune, and the author resolves it unevenly. In 6.3 he says the founders owed nothing to fortune beyond opportunity, but 6.4 makes each opportunity an external condition that the founders needed, so the claim that they were self-made is qualified. Moses is excluded from discussion because he was an executor of God's will, which sets a limit on the argument from ability. Notice also how the examples contradict the later advice. In 6.7 the author says these founders would have failed without arms, yet Moses is said to have been admired, not judged by his use of force. Hiero, who gets the final place, fits the chapter's logic best: his own soldiers and alliances let him build on firm ground. Consider whether the claim that armed prophets conquer and the unarmed are destroyed is a general law, or a claim that depends on the examples being carefully chosen.",
+          "refs": [
+            "6.2",
+            "6.3",
+            "6.4",
+            "6.6",
+            "6.7",
+            "6.8"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "6.3",
+          "text": "one cannot see that they owed anything to fortune beyond opportunity"
+        }
+      ]
+    },
+    {
+      "part_key": "7",
+      "part_label": "Chapter VII: CONCERNING NEW PRINCIPALITIES WHICH ARE ACQUIRED EITHER BY THE ARMS OF OTHERS OR BY GOOD FORTUNE",
+      "level": "beginner",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Niccolò Machiavelli (1469–1527) was a Florentine official and writer. This chapter centres on Cesare Borgia, son of Pope Alexander VI, who gained lands in central Italy through his father's power."
+        },
+        {
+          "kind": "interpretation",
+          "text": "This chapter asks how a new ruler comes to power and whether he can keep it. Machiavelli says princes who rise by luck or by someone else's help find the climb easy but holding on hard, because their position rests on other people's goodwill. He sets Francesco Sforza, who rose by his own ability, against Cesare Borgia, whose state fell when his father's power declined. Watch for the contrast between luck and ability.",
+          "refs": [
+            "7.1",
+            "7.3"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "7.1",
+          "text": "they have many when they reach the summit"
+        },
+        {
+          "kind": "interpretation",
+          "text": "Most of the chapter is a close look at Borgia's steps, which Machiavelli treats as a lesson for new rulers. Even so, he also blames bad luck, such as his father's death, for the failure. Slow down on the last line, where he praises Borgia's example and then admits that events beyond his control ended his plans.",
+          "refs": [
+            "7.11",
+            "7.10"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "7",
+      "part_label": "Chapter VII: CONCERNING NEW PRINCIPALITIES WHICH ARE ACQUIRED EITHER BY THE ARMS OF OTHERS OR BY GOOD FORTUNE",
+      "level": "intermediate",
+      "flags": [
+        "too_long"
+      ],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "interpretation",
+          "text": "The chapter opens with a general claim: princes who owe their state to fortune or to others' arms rise easily but hold power insecurely, since their position depends on someone else's goodwill. Machiavelli then sets Francesco Sforza, who rose by ability, against Cesare Borgia, who lost his state when his father's support ended. The rest of the chapter is a close study of Borgia's actions, which Machiavelli examines as a model of how a new ruler lays foundations: winning followers, removing rivals, and building an armed force of his own. Track the vocabulary of 'foundations,' 'ability,' and 'fortune,' and notice how the case is used to test the general claim.",
+          "refs": [
+            "7.1",
+            "7.2",
+            "7.3",
+            "7.4"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "7.4",
+          "text": "I do not know what better precepts to give a new prince than the example of his actions"
+        },
+        {
+          "kind": "interpretation",
+          "text": "Machiavelli justifies the case study on the grounds that a concrete example teaches better than general precepts. He then follows Borgia's steps against the Orsini, the Colonna, and the cities of Romagna, and the chapter ends with a list of the qualities a new ruler must have. Read those steps for how the duke uses force and deception, and ask why Machiavelli says the failure came from fortune rather than from his choices.",
+          "refs": [
+            "7.5",
+            "7.6",
+            "7.7",
+            "7.11"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "7",
+      "part_label": "Chapter VII: CONCERNING NEW PRINCIPALITIES WHICH ARE ACQUIRED EITHER BY THE ARMS OF OTHERS OR BY GOOD FORTUNE",
+      "level": "advanced",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "interpretation",
+          "text": "The chapter sets up a contrast between rising by fortune and rising by ability, then tests it on Borgia, whose foundations Machiavelli treats as sound but whose ruin he attributes to fortune. That attribution sits uneasily with the account of the Ramiro d'Orco episode, where the duke uses a deliberately staged execution to win the people's favour, so that his planning and his luck are hard to separate. The chapter also shifts from the language of fortune to a praise of Borgia that lists his qualities as a model for imitation. Watch how the final verdict in paragraph 12 qualifies that praise by blaming a single error, the choice of Julius II, which Machiavelli treats as decisive.",
+          "refs": [
+            "7.1",
+            "7.2",
+            "7.4",
+            "7.7",
+            "7.11",
+            "7.12"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "7.12",
+          "text": "He who believes that new benefits will cause great personages to forget old injuries is deceived."
+        },
+        {
+          "kind": "interpretation",
+          "text": "The sentence generalises from the duke's error to a rule about enemies: men injure from fear or hatred, and benefits do not cancel injuries. It sharpens the chapter's tension between the claim that the duke's foundations were good and the claim that one mistake ruined him. Consider whether the chapter's examples support the general rule, and how the phrase 'fortune' is being used when the same passage also assigns responsibility to the duke.",
+          "refs": [
+            "7.9",
+            "7.10",
+            "7.12"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "8",
+      "part_label": "Chapter VIII: CONCERNING THOSE WHO HAVE OBTAINED A PRINCIPALITY BY WICKEDNESS",
+      "level": "beginner",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Agathocles was a ruler of Syracuse, a Greek city on the island of Sicily, in the late 4th and early 3rd centuries BCE. Machiavelli's 'our times' refers to the papacy of Alexander VI, who reigned from 1492 to 1503, and Cesare Borgia was Alexander's son."
+        },
+        {
+          "kind": "interpretation",
+          "text": "This chapter asks how a person can rise to power through crime rather than luck or merit. Machiavelli gives two cases, Agathocles and Oliverotto. Watch how he judges them. He grants that they were skilled and brave, yet he refuses to call their methods talent. Notice too his idea that harm done once and finished is different from harm that keeps repeating.",
+          "refs": [
+            "8.1",
+            "8.2",
+            "8.3",
+            "8.6",
+            "8.7"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "8.3",
+          "text": "Yet it cannot be called talent to slay fellow-citizens, to deceive friends, to be without faith, without mercy, without religion; such methods may gain empire, but not glory."
+        }
+      ]
+    },
+    {
+      "part_key": "8",
+      "part_label": "Chapter VIII: CONCERNING THOSE WHO HAVE OBTAINED A PRINCIPALITY BY WICKEDNESS",
+      "level": "intermediate",
+      "flags": [
+        "too_long"
+      ],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "interpretation",
+          "text": "The chapter opens by splitting the rise to power into two routes, and this part takes the first, a rise by wicked or nefarious means. Machiavelli sets the case in terms of fortune and genius, saying a ruler's success cannot be credited fully to either. He then offers two examples, one ancient and one modern, and the reader should track how each case is built. Agathocles climbs through the army and then seizes Syracuse in a single morning. Oliverotto wins Fermo through a banquet and a staged reception arranged by his own uncle. Both cases are told with close attention to sequence and method.",
+          "refs": [
+            "8.1",
+            "8.2",
+            "8.4",
+            "8.5"
+          ]
+        },
+        {
+          "kind": "interpretation",
+          "text": "The later sections turn from the cases to a general principle about cruelty. The key distinction is between severities that are used well, done at a single blow and then left off, and those that are badly employed, which multiply over time. A companion rule in 8.7 says injuries should be done all at once and benefits given slowly. Notice how the author's vocabulary of 'injuries' and 'benefits' turns cruelty into a matter of timing and dosage.",
+          "refs": [
+            "8.6",
+            "8.7"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "8.7",
+          "text": "For injuries ought to be done all at one time, so that, being tasted less, they offend less; benefits ought to be given little by little, so that the flavour of them may last longer."
+        }
+      ]
+    },
+    {
+      "part_key": "8",
+      "part_label": "Chapter VIII: CONCERNING THOSE WHO HAVE OBTAINED A PRINCIPALITY BY WICKEDNESS",
+      "level": "advanced",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "interpretation",
+          "text": "The chapter sets up a tension between its opening and its closing claims. In 8.1 and 8.3 the author says neither fortune nor genius can fully account for the successes of Agathocles, and 8.3 stresses that his rise came 'not by the favour of any one' but through his own steps. Yet 8.6 concedes that such rulers keep power by 'aid of God or man,' which brings back an outside factor. The reader should ask whether this concession weakens the earlier claim or refines it. The qualification about severities is also telling. Its phrase 'if of evil it is possible to speak well' admits that the moral vocabulary strains under the subject, and the author uses the word 'properly' against a background of moral judgment he has already rejected. The chapter closes with 8.8, which turns the logic of timing toward the ruler's relations with the people. Late and forced mildness brings no gratitude, so the chapter's advice about cruelty and its advice about kindness share one underlying principle about how subjects perceive a ruler's acts.",
+          "refs": [
+            "8.1",
+            "8.3",
+            "8.6",
+            "8.8"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "8.6",
+          "text": "Those may be called properly used, if of evil it is possible to speak well, that are applied at one blow and are necessary to one’s security"
+        }
+      ]
+    },
+    {
+      "part_key": "9",
+      "part_label": "Chapter IX: CONCERNING A CIVIL PRINCIPALITY",
+      "level": "beginner",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "interpretation",
+          "text": "This chapter asks how a leading citizen can become ruler of his own city through the support of its people or its nobles, rather than through cruelty. Machiavelli says the city has two groups who want opposite things: the people do not want to be ruled or oppressed, and the nobles want to rule and oppress. Notice which group the prince depends on, because that choice shapes the rest of the chapter.",
+          "refs": [
+            "9.1",
+            "9.2"
+          ]
+        },
+        {
+          "kind": "background",
+          "text": "Machiavelli was a Florentine official and writer. The Prince was written around 1513."
+        },
+        {
+          "kind": "interpretation",
+          "text": "Pay attention to how the author compares the two kinds of support. A prince raised by the nobles has rivals around him, while one raised by the people stands more alone but has fewer rivals to manage. Read this comparison closely, because the chapter keeps returning to it.",
+          "refs": [
+            "9.2",
+            "9.3"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "9.2",
+          "text": "finds himself alone, and has none around him, or few, who are not prepared to obey him."
+        },
+        {
+          "kind": "background",
+          "text": "Nabis was a ruler of Sparta around 200 BC. The Gracchi were Roman reformers of the 130s and 120s BC. Giorgio Scali was a Florentine popular leader executed in 1382."
+        }
+      ]
+    },
+    {
+      "part_key": "9",
+      "part_label": "Chapter IX: CONCERNING A CIVIL PRINCIPALITY",
+      "level": "intermediate",
+      "flags": [
+        "too_long"
+      ],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "interpretation",
+          "text": "The chapter sets up the civil principality as a rule reached through the favour of citizens, not through wickedness or violence. Its source is one of two parties, the people or the nobles, whose opposed desires produce a principality, self-government, or anarchy. Note the author's key terms: favour, and the claim that shrewdness rather than genius or fortune is what is needed. He also says a prince raised by the nobles has more difficulty ruling than one raised by the people.",
+          "refs": [
+            "9.1",
+            "9.2"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "9.1",
+          "text": "a happy shrewdness"
+        },
+        {
+          "kind": "interpretation",
+          "text": "The chapter then weighs the two groups as possible enemies. A hostile people can at worst abandon the prince, while hostile nobles may rise against him. Nobles are judged by whether they bind themselves to the prince's fortune, and the chapter separates the rapacious from those who are merely timid or ambitious. The word adversity recurs, marking the test of loyalty.",
+          "refs": [
+            "9.3",
+            "9.4"
+          ]
+        },
+        {
+          "kind": "interpretation",
+          "text": "Two remedies follow. A prince of popular favour should keep the people friendly, and a prince of noble favour should win the people by taking them under his protection. The Nabis example and the proverb about building on the people (9.6) answer the objection that the people are unreliable, with the qualification that the prince must be able to command and have courage.",
+          "refs": [
+            "9.5",
+            "9.6"
+          ]
+        },
+        {
+          "kind": "background",
+          "text": "Machiavelli wrote The Prince around 1513. Nabis was a Spartan ruler around 200 BC."
+        }
+      ]
+    },
+    {
+      "part_key": "9",
+      "part_label": "Chapter IX: CONCERNING A CIVIL PRINCIPALITY",
+      "level": "advanced",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "interpretation",
+          "text": "Watch how the chapter argues for popular support on two grounds: the people's aim is more righteous than the nobles', and a prince can satisfy the people without injury to others. Yet 9.5 advises a prince raised by the nobles to win the people by protecting them, which suggests popular favour is something a ruler can build and not only inherit. Ask whether the ranking of the two supports holds once that advice is in view.",
+          "refs": [
+            "9.3",
+            "9.5"
+          ]
+        },
+        {
+          "kind": "interpretation",
+          "text": "The Nabis example and the proverb about building on the people (9.6) test the people-based foundation. The text grants the proverb only for a private citizen, and only for a prince who keeps the people encouraged. Then 9.7 turns to the move from civil to absolute rule, where loyalty observed in quiet times proves unreliable in troubled ones. The chapter's closing standard, that citizens must always need the state and the prince, makes keeping the people engaged the central question.",
+          "refs": [
+            "9.6",
+            "9.7"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "9.7",
+          "text": "a wise prince ought to adopt such a course that his citizens will always in every sort and kind of circumstance have need of the state and of him"
+        }
+      ]
+    },
+    {
+      "part_key": "10",
+      "part_label": "Chapter X: CONCERNING THE WAY IN WHICH THE STRENGTH OF ALL PRINCIPALITIES OUGHT TO BE MEASURED",
+      "level": "beginner",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Niccolò Machiavelli (1469–1527) was a Florentine writer and official, and The Prince is his short guide to ruling a state."
+        },
+        {
+          "kind": "quote",
+          "ref": "10.1",
+          "text": "whether a prince has such power that, in case of need, he can support himself with his own resources"
+        },
+        {
+          "kind": "interpretation",
+          "text": "This part asks how safe a ruler really is. Machiavelli separates rulers who can raise their own army from those who can only hold out behind walls. For the second kind he advises strong fortifications and stored supplies, and he points to the free cities of Germany as an example. He also says a well-defended city whose people do not hate their ruler is hard to attack. Ask what he means by strength here.",
+          "refs": [
+            "10.1",
+            "10.2",
+            "10.3"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "10",
+      "part_label": "Chapter X: CONCERNING THE WAY IN WHICH THE STRENGTH OF ALL PRINCIPALITIES OUGHT TO BE MEASURED",
+      "level": "intermediate",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "The cities of Germany were free imperial cities within the Holy Roman Empire, which nominally owed allegiance to the emperor."
+        },
+        {
+          "kind": "interpretation",
+          "text": "This part measures a principality's strength by whether its ruler can take the field or must shelter behind walls. Machiavelli sets the second case as a fixed category and gives it a remedy: fortify the town, provision it, and do not defend the countryside. The German cities serve as the model, with their walls, artillery, stored supplies and public work. Note the key condition, that the prince must not be odious to his people. The chapter then takes up an objection about burnt property and answers it through the prince's management of hope and fear. Watch how he turns that objection into an argument for his own position.",
+          "refs": [
+            "10.1",
+            "10.2",
+            "10.3"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "10.3",
+          "text": "a powerful and courageous prince will overcome all such difficulties"
+        }
+      ]
+    },
+    {
+      "part_key": "10",
+      "part_label": "Chapter X: CONCERNING THE WAY IN WHICH THE STRENGTH OF ALL PRINCIPALITIES OUGHT TO BE MEASURED",
+      "level": "advanced",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "interpretation",
+          "text": "The part sets up a binary between rulers who can 'support themselves by their own resources' in the field and those who must 'shelter behind walls'. Its advice to the second kind is notable for what it gives up: the countryside is not to be defended. Strength is then located in the town's walls and in the people's reluctance to attack, where men are 'always adverse to enterprises where difficulties can be seen'. The objection in 10.3, that subjects will abandon a prince whose property is burned during a long siege, is met not with a guarantee but with management of hope and fear, and with the prince's discretion toward over-bold subjects. Chapter 10.4 then reverses the expected harm, since the enemy's ravaging rekindles defence and binds subjects to the prince. Consider whether this reasoning depends on the prince's own conduct staying reliable, and how the earlier condition of not being hated sits with the later claim that a wise prince can keep citizens steadfast.",
+          "refs": [
+            "10.1",
+            "10.2",
+            "10.3",
+            "10.4"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "10.4",
+          "text": "it is the nature of men to be bound by the benefits they confer as much as by those they receive"
+        }
+      ]
+    },
+    {
+      "part_key": "11",
+      "part_label": "Chapter XI: CONCERNING ECCLESIASTICAL PRINCIPALITIES",
+      "level": "beginner",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Niccolò Machiavelli (1469–1527) was a Florentine official and writer. The Prince is a short book of advice for rulers, written in the early 1500s."
+        },
+        {
+          "kind": "quote",
+          "ref": "11.1",
+          "text": "they are sustained by the ancient ordinances of religion, which are so all-powerful, and of such a character that the principalities may be held no matter how their princes behave and live."
+        },
+        {
+          "kind": "interpretation",
+          "text": "Machiavelli first sets church-run states apart. They hold on whatever their rulers do, so he says they are beyond human reckoning. He then says he will still explain how the Church gained worldly power, which he calls something worth recalling. Notice how the chapter moves from a question to a history.",
+          "refs": [
+            "11.1",
+            "11.2"
+          ]
+        },
+        {
+          "kind": "background",
+          "text": "Pope Alexander VI, Pope Julius II and Pope Leo X are the popes named in the chapter. The Duke Valentino is Cesare Borgia, Alexander's son."
+        },
+        {
+          "kind": "interpretation",
+          "text": "The chapter then tells a story in order. Weak popes were held back by rival Roman noble families, and strong popes, Alexander, Julius and Leo, each built on what the one before had done. Watch for the way each pope's success is linked to the next.",
+          "refs": [
+            "11.3",
+            "11.4",
+            "11.5"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "11",
+      "part_label": "Chapter XI: CONCERNING ECCLESIASTICAL PRINCIPALITIES",
+      "level": "intermediate",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "quote",
+          "ref": "11.3",
+          "text": "This was the reason why the temporal powers of the pope were little esteemed in Italy."
+        },
+        {
+          "kind": "interpretation",
+          "text": "The chapter has three moves. It first sets aside ecclesiastical states as held by religion rather than by the prince's own capacity or fortune, then promises to explain the Church's rise in temporal power. The historical account that follows names the cause of weakness: the Roman factions of Orsini and Colonnesi and the short reign of a pope. Watch the key terms of arms and money, which Machiavelli treats as the tools that Alexander used. Note that Alexander's intention was to advance the duke, not the Church, yet the Church inherited the result. Julius is praised for working only for the Church, and Leo is hoped to add goodness to power.",
+          "refs": [
+            "11.1",
+            "11.2",
+            "11.3",
+            "11.4",
+            "11.5"
+          ]
+        },
+        {
+          "kind": "background",
+          "text": "The Orsini and Colonnesi were rival noble families of Rome. The Duke Valentino is Cesare Borgia, Alexander's son."
+        }
+      ]
+    },
+    {
+      "part_key": "11",
+      "part_label": "Chapter XI: CONCERNING ECCLESIASTICAL PRINCIPALITIES",
+      "level": "advanced",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "quote",
+          "ref": "11.5",
+          "text": "inasmuch as he did everything to strengthen the Church and not any private person"
+        },
+        {
+          "kind": "interpretation",
+          "text": "The chapter opens by splitting ecclesiastical states from others, because they are acquired by capacity or good fortune yet held without either. That split matters, since the rest of the chapter explains the Church's gains through arms and money, which are capacity-based tools. Alexander's case complicates this. Machiavelli says his intent was the duke's aggrandizement, yet the result went to the Church, which suggests outcomes can separate from design. Julius's praise rests on his service to the Church and not a private person, which sits oddly with the earlier idea that ecclesiastical rule needs no personal virtue. Leo's close, hoping for goodness and virtues beyond arms, may be read as a shift in the book's emphasis or as a courtly compliment. The unresolved question is whether the chapter's explanation of papal power is structural, as in the ten-year papal life and the factions, or personal.",
+          "refs": [
+            "11.1",
+            "11.3",
+            "11.4",
+            "11.5"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "12",
+      "part_label": "Chapter XII: HOW MANY KINDS OF SOLDIERY THERE ARE, AND CONCERNING MERCENARIES",
+      "level": "beginner",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "The Prince is a short book of political advice by Niccolò Machiavelli, written in the early 1500s. This chapter is about the kinds of soldiers a ruler can depend on."
+        },
+        {
+          "kind": "interpretation",
+          "text": "The chapter starts by saying the author will now look at how each kind of state defends and attacks itself. He treats good laws and good arms as the base of any state, then sets the laws aside to focus on arms.",
+          "refs": [
+            "12.1",
+            "12.2"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "12.3",
+          "text": "Mercenaries and auxiliaries are useless and dangerous"
+        },
+        {
+          "kind": "interpretation",
+          "text": "Notice how strongly the author judges hired soldiers. He sets them against a ruler's own forces and against citizen soldiers. Later he gives historical cases to back this up, and he also claims that a prince should lead his army himself.",
+          "refs": [
+            "12.3",
+            "12.5"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "12",
+      "part_label": "Chapter XII: HOW MANY KINDS OF SOLDIERY THERE ARE, AND CONCERNING MERCENARIES",
+      "level": "intermediate",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Condottieri were professional captains who led companies of hired soldiers in Italy. Charles VIII, king of France, invaded Italy in 1494."
+        },
+        {
+          "kind": "interpretation",
+          "text": "The chapter sorts arms into four types: a prince's own, mercenary, auxiliary, and mixed. It condemns mercenaries and auxiliaries in the strongest terms. The author's key contrast is between arms that belong to the ruler or state and arms that are bought, and he traces the danger back to the way states hire outside forces.",
+          "refs": [
+            "12.3"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "12.5",
+          "text": "the prince ought to go in person and perform the duty of a captain"
+        },
+        {
+          "kind": "interpretation",
+          "text": "Paragraph 12.4 sets up a dilemma. A capable mercenary captain cannot be trusted, and an incompetent one ruins you. Paragraph 12.5 answers the objection that any armed force behaves this way, by distinguishing a prince who leads in person from a republic that sends and recalls its own citizens. The examples in 12.6 and 12.7, including Carthage, Philip of Macedon, and the Florentines and Venetians, test this argument against history.",
+          "refs": [
+            "12.4",
+            "12.5",
+            "12.6",
+            "12.7"
+          ]
+        },
+        {
+          "kind": "interpretation",
+          "text": "Paragraphs 12.8 and 12.9 move from examples to a history of Italy, tracing how the Church and the republics began to hire foreigners and how one early captain set a pattern that later captains followed. The chapter ends on the ruin of Italy, which it blames on those hired armies.",
+          "refs": [
+            "12.8",
+            "12.9"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "12",
+      "part_label": "Chapter XII: HOW MANY KINDS OF SOLDIERY THERE ARE, AND CONCERNING MERCENARIES",
+      "level": "advanced",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "interpretation",
+          "text": "The chapter's opening promises to treat arms as one of two foundations, with laws set aside, but its later argument shows how closely the two depend on each other. The dilemma in 12.4 is the hinge of the chapter: a capable mercenary captain is dangerous, and an incompetent one is ruinous. The Venetian case in 12.7, where Carmignuola was killed because he was valiant but lukewarm, shows that the dilemma cannot be escaped by choosing the right captain alone. The argument therefore leans toward citizen arms, though the author admits in the Florentine case that 'the Florentines in this case have been favoured by chance.'",
+          "refs": [
+            "12.2",
+            "12.4",
+            "12.7"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "12.3",
+          "text": "And as they were the sins of princes, it is the princes who have also suffered the penalty."
+        },
+        {
+          "kind": "interpretation",
+          "text": "The account in 12.8 and 12.9 attributes the rise of mercenary soldiery to the decline of imperial authority, the Church's temporal ambitions, and the reluctance of republics to arm their own citizens. It also makes the captains' strategy, which avoided infantry and risk, a cause of Italy's ruin. Read together, these passages turn the failure of arms into a moral and political story, and the moralizing claim in 12.3 that the sins were princes' sins sits uneasily beside the chapter's claim that the cause is structural.",
+          "refs": [
+            "12.8",
+            "12.9",
+            "12.3"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "13",
+      "part_label": "Chapter XIII: CONCERNING AUXILIARIES, MIXED SOLDIERY, AND ONE’S OWN",
+      "level": "beginner",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Machiavelli was a Florentine official who wrote The Prince for rulers. He wrote about the Italian city-states and the wars of his own time, when rulers often hired soldiers from elsewhere."
+        },
+        {
+          "kind": "interpretation",
+          "text": "This chapter asks where a ruler should get his army. Machiavelli sorts soldiers into three kinds: mercenaries (paid professionals), auxiliaries (troops lent by an ally), and one's own forces (subjects, citizens, or dependents). He argues that borrowed and hired armies are dangerous. Most of the chapter is examples, such as Pope Julius, Cesare Borgia, and David. Each one is meant to prove a point, so ask yourself what each example shows.",
+          "refs": [
+            "13.1",
+            "13.5",
+            "13.6",
+            "13.8"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "13.5",
+          "text": "The wise prince, therefore, has always avoided these arms and turned to his own"
+        },
+        {
+          "kind": "interpretation",
+          "text": "Here he says a wise ruler would rather lose with his own troops than win with someone else's. Read this line slowly and think about why he holds that view.",
+          "refs": [
+            "13.5"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "13",
+      "part_label": "Chapter XIII: CONCERNING AUXILIARIES, MIXED SOLDIERY, AND ONE’S OWN",
+      "level": "intermediate",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Condottieri were Italian captains who led hired companies of soldiers. Machiavelli uses the word to describe the mercenary system he is criticizing."
+        },
+        {
+          "kind": "interpretation",
+          "text": "The chapter makes three moves. It first classifies forces (mercenaries, auxiliaries, mixed soldiery, one's own). It then argues by historical example, with Julius II, Cesare Borgia, Hiero of Syracuse, David, Charles VII and Louis XI, and the Goths. Finally it draws a general conclusion that no principality is secure without its own forces. The Borgia passage is worth noting because it tracks a shift from French to Orsini and Vitelli to his own men, with reputation rising at each stage. Watch the recurring contrast between virtue and fortune, and between danger in defeat and danger in victory.",
+          "refs": [
+            "13.1",
+            "13.6",
+            "13.7",
+            "13.8",
+            "13.9",
+            "13.10",
+            "13.11"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "13.5",
+          "text": "in mercenaries dastardy is most dangerous; in auxiliaries, valour."
+        },
+        {
+          "kind": "interpretation",
+          "text": "This is the chapter's compact statement of the difference between the two hired forces. Consider what each kind of failure threatens, and whether the author treats them as equally serious.",
+          "refs": [
+            "13.5"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "13",
+      "part_label": "Chapter XIII: CONCERNING AUXILIARIES, MIXED SOLDIERY, AND ONE’S OWN",
+      "level": "advanced",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Virtù in Machiavelli denotes skill, courage and capacity to act, and is sometimes rendered as valour in English translations."
+        },
+        {
+          "kind": "interpretation",
+          "text": "The chapter contains a tension. Early on it allows that auxiliaries may be useful and good in themselves, yet claims they are always disadvantageous to the one who calls them. Later, in discussing the French, it concedes that mixed armies are much better than mercenaries alone or auxiliaries alone, while still ranking them far below one's own forces. Julius's escape at Ravenna (13.2) is an unexpected outcome that the author admits his argument does not fully predict, and this sits uneasily with his claim that such ruin is ready made. Consider how the fortune theme in the closing conclusion qualifies the chapter's stress on the ruler's own strength.",
+          "refs": [
+            "13.1",
+            "13.2",
+            "13.9",
+            "13.11"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "13.1",
+          "text": "These arms may be useful and good in themselves, but for him who calls them in they are always disadvantageous"
+        },
+        {
+          "kind": "interpretation",
+          "text": "Test whether the author's absolutes survive the chapter's own exceptions, and how the Roman decline through the Goths (13.10) supports or complicates the case.",
+          "refs": [
+            "13.2",
+            "13.10"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "14",
+      "part_label": "Chapter XIV: THAT WHICH CONCERNS A PRINCE ON THE SUBJECT OF THE ART OF WAR",
+      "level": "beginner",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Machiavelli was a Florentine official who wrote The Prince, a short advice book for rulers, in the early 1500s. Philopoemen was a Greek general in the Achaean League."
+        },
+        {
+          "kind": "quote",
+          "ref": "14.1",
+          "text": "the sole art that belongs to him who rules"
+        },
+        {
+          "kind": "interpretation",
+          "text": "This part argues that a ruler should keep war as his main study, in peace as well as in war. The author gives two ways to do this: practice, such as hunting and learning the land, and study. Watch how he leans on examples from the past. Slow down on the phrase about the sole art, because the whole chapter depends on it.",
+          "refs": [
+            "14.1",
+            "14.2"
+          ]
+        },
+        {
+          "kind": "interpretation",
+          "text": "The later paragraphs offer models: a general who talked through battle plans with friends, and a prince who copied an earlier hero. Notice the stress on being ready for bad luck, not only on winning battles.",
+          "refs": [
+            "14.3",
+            "14.4"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "14",
+      "part_label": "Chapter XIV: THAT WHICH CONCERNS A PRINCE ON THE SUBJECT OF THE ART OF WAR",
+      "level": "intermediate",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Philopoemen was a Greek general of the Achaean League. Alexander the Great, Caesar, Scipio and Cyrus are classical military leaders, and Xenophon wrote a work about Cyrus."
+        },
+        {
+          "kind": "quote",
+          "ref": "14.4",
+          "text": "But to exercise the intellect the prince should read histories"
+        },
+        {
+          "kind": "interpretation",
+          "text": "The chapter sets up a contrast between the armed and the unarmed. Its argument is that a prince without military skill is despised by his soldiers and cannot rely on them. It then names two ways to keep the art of war in view: action, meaning drill and hunting that teach the ground (14.2), and study, meaning reading histories (14.4). Watch the key terms rules, discipline, and art, and the idea of imitation, which links Alexander and Caesar to earlier heroes. Francesco Sforza, mentioned in 14.1, serves as the cautionary and encouraging example.",
+          "refs": [
+            "14.1",
+            "14.2",
+            "14.4"
+          ]
+        },
+        {
+          "kind": "interpretation",
+          "text": "Philopoemen's conversations in 14.3 show study turned into rehearsal during peacetime. Notice the closing demand in 14.4 to build resources in peace so that a prince is ready when fortune turns against him.",
+          "refs": [
+            "14.3",
+            "14.4"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "14",
+      "part_label": "Chapter XIV: THAT WHICH CONCERNS A PRINCE ON THE SUBJECT OF THE ART OF WAR",
+      "level": "advanced",
+      "flags": [
+        "no_quote"
+      ],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "interpretation",
+          "text": "The chapter moves from a claim about the ruler's sole art (14.1) to two ways of keeping that art alive, action and study (14.1, 14.2, 14.4). Read the reasoning about the armed and the unarmed as a claim about trust, not only force: disdain and suspicion cannot work together, so an unskilled prince loses both respect and reliance. The move from knowledge of terrain in 14.2, which transfers from one country to another by resemblance, to the study of exemplars in 14.4 is worth tracing; both rest on the idea that the land and the past can be read as a repeatable pattern. Philopoemen's imagined drills in 14.3 form an intermediate case, turning conversation into rehearsal. Ask whether the closing demand for preparedness against fortune sits comfortably with the chapter's confidence that a skilled prince can plan for every chance.",
+          "refs": [
+            "14.1",
+            "14.2",
+            "14.3",
+            "14.4"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "15",
+      "part_label": "Chapter XV: CONCERNING THINGS FOR WHICH MEN, AND ESPECIALLY PRINCES, ARE PRAISED OR BLAMED",
+      "level": "beginner",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Machiavelli was a Florentine official and writer in the early 1500s, and he wrote this book in Italian."
+        },
+        {
+          "kind": "interpretation",
+          "text": "Here the author says he will skip the idealized picture of how rulers should behave and describe what actually works. He argues that a ruler sometimes must do wrong to keep power. He then lists pairs of traits people praise or blame, such as generous and rapacious, or faithful and faithless. Watch how he claims some admired qualities can ruin a prince, while some blamed ones can keep him safe. Slow down on this line:",
+          "refs": [
+            "15.1",
+            "15.2"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "15.2",
+          "text": "it will be found that something which looks like virtue, if followed, would be his ruin"
+        }
+      ]
+    },
+    {
+      "part_key": "15",
+      "part_label": "Chapter XV: CONCERNING THINGS FOR WHICH MEN, AND ESPECIALLY PRINCES, ARE PRAISED OR BLAMED",
+      "level": "intermediate",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "interpretation",
+          "text": "The chapter opens by setting aside imagined republics and principalities in favor of the real truth of things. The key contrast is between how one lives and how one ought to live. Machiavelli argues that a prince who neglects what is actually done for what ought to be done will be ruined. He then moves to a catalogue of paired qualities, from liberal and miserly to religious and unbelieving, and concedes that a prince would ideally have all the good ones. Since that is impossible, the operative term is necessity: the prince must be prudent enough to avoid vices that would cost him his state, and may accept blame for others the state requires. Notice how appearance and reality recur as the chapter's organizing pressure.",
+          "refs": [
+            "15.1",
+            "15.2"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "15.1",
+          "text": "how one lives is so far distant from how one ought to live"
+        }
+      ]
+    },
+    {
+      "part_key": "15",
+      "part_label": "Chapter XV: CONCERNING THINGS FOR WHICH MEN, AND ESPECIALLY PRINCES, ARE PRAISED OR BLAMED",
+      "level": "advanced",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "interpretation",
+          "text": "The chapter holds two commitments in unresolved tension. It claims to serve a reader who needs what is useful, which it equates with the real truth of the matter, yet it does not abandon the language of ought. Instead it subordinates ought to survival: the gap between how one lives and how one ought to live is treated as a fact to be managed rather than a standard to be dismissed. The second passage makes this explicit. It grants that the ideal prince would possess every admired quality, then argues that they cannot be possessed or observed, so the good ruler must be selective. The phrases if possible and with less hesitation grade the permission to do wrong, and the closing claim about what looks like virtue or vice ties the argument to a distinction between appearance and effect. Consider whether the chapter's test is consequences for the state, or something that remains a standard of conduct even when it is violated.",
+          "refs": [
+            "15.1",
+            "15.2"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "15.1",
+          "text": "how one lives is so far distant from how one ought to live"
+        }
+      ]
+    },
+    {
+      "part_key": "16",
+      "part_label": "Chapter XVI: CONCERNING LIBERALITY AND MEANNESS",
+      "level": "beginner",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Machiavelli wrote in Italy in the early 1500s. In this period, 'liberal' means generous with money, not politically liberal."
+        },
+        {
+          "kind": "interpretation",
+          "text": "This part asks whether a ruler should want to be seen as generous. Machiavelli argues that generosity can ruin a ruler, because lavish spending forces heavy taxes that make the people hate him. He then suggests that being thought mean may cost little, as long as the ruler does not rob his subjects. Watch how he keeps returning to the difference between seeming generous and being generous, and between spending one's own money and other people's.",
+          "refs": [
+            "16.1",
+            "16.2"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "16.5",
+          "text": "a reputation for meanness which brings reproach without hatred"
+        },
+        {
+          "kind": "interpretation",
+          "text": "Slow down on this line. Machiavelli compares two kinds of bad reputation and says one is safer than the other. Ask yourself why hatred matters more to a ruler than criticism.",
+          "refs": [
+            "16.5"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "16",
+      "part_label": "Chapter XVI: CONCERNING LIBERALITY AND MEANNESS",
+      "level": "intermediate",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Julius II was pope from 1503 to 1513 and fought a war against France; Caesar, Cyrus and Alexander are ancient rulers the chapter cites."
+        },
+        {
+          "kind": "interpretation",
+          "text": "The chapter treats liberality as a reputation to be managed rather than a settled good. Machiavelli first argues that liberality exercised openly brings hardship and forces extortion, then that meanness is tolerable if it lets the prince avoid robbery, and finally that it is one of those vices which will enable him to govern. The key terms are reputation, liberality, meanness, and the pair reproach and hatred.",
+          "refs": [
+            "16.1",
+            "16.2",
+            "16.3"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "16.4",
+          "text": "it is only squandering your own that injures you."
+        },
+        {
+          "kind": "interpretation",
+          "text": "Here the argument turns on whose money is spent. Spending the prince's own wealth is dangerous, while spending subjects' or others' wealth can be necessary to keep an army following him, and squandering others' goods even adds to reputation. Notice how the examples of Caesar, Cyrus and Alexander are used to test the earlier rule rather than simply to confirm it.",
+          "refs": [
+            "16.4"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "16",
+      "part_label": "Chapter XVI: CONCERNING LIBERALITY AND MEANNESS",
+      "level": "advanced",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "interpretation",
+          "text": "The chapter sets up a tension between a traditional virtue and a political calculation. Liberality is called a virtue in 16.2, yet 16.3 calls meanness one of the vices that enables government, so the moral vocabulary is strained rather than resolved. The argument depends on conditions: meanness is safe only if the prince does not rob subjects, does not become poor and abject, and is not forced into rapacity. 16.4 complicates the rule by asking whose property is spent, so that generosity with others' goods becomes acceptable and even advisable. Reputation is treated as something gained or lost through such spending, which makes appearances politically consequential rather than superficial.",
+          "refs": [
+            "16.2",
+            "16.3",
+            "16.4"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "16.3",
+          "text": "it is one of those vices which will enable him to govern."
+        },
+        {
+          "kind": "interpretation",
+          "text": "The final paragraph gives a ranking criterion: reproach without hatred is preferred to rapacity with hatred, because hatred is the greater danger to a prince. Test whether this resolves the tensions earlier in the chapter or only shifts them, since the cases of Julius II and the Spanish king were offered to show the effects of meanness and of wars paid for without new taxes.",
+          "refs": [
+            "16.5",
+            "16.3"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "17",
+      "part_label": "Chapter XVII: CONCERNING CRUELTY AND CLEMENCY, AND WHETHER IT IS BETTER TO BE LOVED THAN FEARED",
+      "level": "beginner",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Machiavelli wrote this short guide to princely rule in the early 1500s, when Italian states were fought over by foreign powers and rival cities."
+        },
+        {
+          "kind": "interpretation",
+          "text": "This chapter asks whether a ruler should be loved or feared, and how much cruelty and mercy he should show. Machiavelli does not simply answer. Watch how he weighs harm: he treats a few harsh acts that hit one person as less damaging than disorder that hurts the whole people.",
+          "refs": [
+            "17.1",
+            "17.6"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "17.6",
+          "text": "it is much safer to be feared than loved"
+        },
+        {
+          "kind": "interpretation",
+          "text": "Notice his reason. Love, he says, depends on obligations that people break whenever it suits them, while fear holds through the threat of punishment. He then advises that a ruler be feared without becoming hated, mainly by keeping his hands off his subjects' property and women.",
+          "refs": [
+            "17.6",
+            "17.7"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "17",
+      "part_label": "Chapter XVII: CONCERNING CRUELTY AND CLEMENCY, AND WHETHER IT IS BETTER TO BE LOVED THAN FEARED",
+      "level": "intermediate",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "The Latin lines come from Virgil's Aeneid, where Dido is the queen of Carthage."
+        },
+        {
+          "kind": "interpretation",
+          "text": "The chapter opens by setting clemency against cruelty. Machiavelli holds that a prince should want to seem merciful but must not misuse mercy, and he uses Cesare Borgia as an example of cruelty that restored order. He then turns to new states, which he says cannot avoid the charge of cruelty, and cites a Latin line spoken by Dido, given with a translator's credit.",
+          "refs": [
+            "17.1",
+            "17.2",
+            "17.3",
+            "17.5"
+          ]
+        },
+        {
+          "kind": "interpretation",
+          "text": "The central move is the comparison of love and fear. Machiavelli's key terms are hatred and fear: a prince should aim to avoid hatred, and fear is the tool that can hold subjects without it. Hannibal and Scipio serve as paired examples, one feared and one too forbearing, testing whether the other virtues alone can hold an army together.",
+          "refs": [
+            "17.6",
+            "17.7",
+            "17.8"
+          ]
+        },
+        {
+          "kind": "interpretation",
+          "text": "The close restates the question in terms of control: men love by their own will but fear by the prince's, so the prince should rely on what he controls.",
+          "refs": [
+            "17.9"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "17.9",
+          "text": "a wise prince should establish himself on that which is in his own control and not in that of others"
+        }
+      ]
+    },
+    {
+      "part_key": "17",
+      "part_label": "Chapter XVII: CONCERNING CRUELTY AND CLEMENCY, AND WHETHER IT IS BETTER TO BE LOVED THAN FEARED",
+      "level": "advanced",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "interpretation",
+          "text": "The chapter sets up a tension between the mercy praised in 17.1 and the violence a prince must accept with an army in 17.7, where he must disregard the reputation for cruelty. The closing claim in 17.9 grounds security in what the prince controls, yet love and hatred are the sentiments he must manage, and hatred is to be avoided through restraint in property and life.",
+          "refs": [
+            "17.1",
+            "17.7",
+            "17.9"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "17.6",
+          "text": "men have less scruple in offending one who is beloved than one who is feared"
+        },
+        {
+          "kind": "interpretation",
+          "text": "The Dido passage excuses cruelty as a product of novelty, but 17.4 immediately qualifies this with advice on suspicion and visible fear, which asks whether novelty is really an excuse at all. The Latin in 17.3 is followed by a translator's name in 17.5, so the epigraph is presented as borrowed from another text.",
+          "refs": [
+            "17.2",
+            "17.3",
+            "17.4",
+            "17.5"
+          ]
+        },
+        {
+          "kind": "interpretation",
+          "text": "The Hannibal and Scipio pairing is the sharpest test: cruelty is credited with keeping an army disciplined, while Scipio's forbearance is blamed, yet the Senate's control is said to have turned his flaw into glory. Read the Senate passage to ask what the example proves about the prince's own position, and whether the argument for fear depends on the prince commanding others.",
+          "refs": [
+            "17.8",
+            "17.9"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "18",
+      "part_label": "Chapter XVIII: CONCERNING THE WAY IN WHICH PRINCES SHOULD KEEP FAITH",
+      "level": "beginner",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Alexander VI was a pope who reigned from 1492 to 1503. Cesare Borgia was his son, a military commander."
+        },
+        {
+          "kind": "quote",
+          "ref": "18.1",
+          "text": "the first method is proper to men, the second to beasts"
+        },
+        {
+          "kind": "interpretation",
+          "text": "This chapter asks whether a ruler should keep his promises. Machiavelli says that people admire rulers who are honest, but that successful rulers often break their word. He describes two ways to contest a matter, by law and by force, and says a prince must be ready to use both. Watch the image of the fox and the lion. Slow down on the passages about appearing good, which the chapter treats as more useful than actually being good.",
+          "refs": [
+            "18.1",
+            "18.5",
+            "18.7"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "18",
+      "part_label": "Chapter XVIII: CONCERNING THE WAY IN WHICH PRINCES SHOULD KEEP FAITH",
+      "level": "intermediate",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "quote",
+          "ref": "18.5",
+          "text": "to appear merciful, faithful, humane, religious, upright, and to be so"
+        },
+        {
+          "kind": "interpretation",
+          "text": "The chapter moves in stages. It opens by setting praise of good faith against the record of princes who did great things by craft, then splits power into the law (proper to men) and force (proper to beasts). The Chiron image and the fox and lion give Machiavelli his key pairing: the prince must know how to use both natures. Next comes a shift from conduct to appearance, with the key term appear. Public judgment follows, where the many judge by what a thing seems and by its result. The Alexander examples, the proverb, and the final remark about a peace-preaching prince test that claim.",
+          "refs": [
+            "18.1",
+            "18.2",
+            "18.3",
+            "18.4",
+            "18.5",
+            "18.6",
+            "18.7",
+            "18.8",
+            "18.9"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "18",
+      "part_label": "Chapter XVIII: CONCERNING THE WAY IN WHICH PRINCES SHOULD KEEP FAITH",
+      "level": "advanced",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "quote",
+          "ref": "18.1",
+          "text": "If men were entirely good this precept would not hold"
+        },
+        {
+          "kind": "interpretation",
+          "text": "The chapter's central tension lies between necessity and a residual ideal. The claim that a wise lord cannot keep faith is made conditional on human badness, yet 18.6 still asks the prince not to diverge from the good when he can avoid it. Read this beside 18.5, where appearing virtuous is called useful while having and observing the qualities is called injurious, and 18.2, where dissimulation must be disguised. Ask whether appearance is a means to power or the test of it. 18.7 says judgment falls on the eye and the result, and 18.8 claims the vulgar are the only public there is. Consider how 18.9 turns that logic back on the prince who preaches peace.",
+          "refs": [
+            "18.1",
+            "18.2",
+            "18.5",
+            "18.6",
+            "18.7",
+            "18.8",
+            "18.9"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "19",
+      "part_label": "Chapter XIX: THAT ONE SHOULD AVOID BEING DESPISED AND HATED",
+      "level": "beginner",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "The Prince was written in the early 1500s by Niccolò Machiavelli, a Florentine official. The emperors he discusses ruled Rome roughly between the 2nd and 3rd centuries AD."
+        },
+        {
+          "kind": "interpretation",
+          "text": "This chapter asks how a ruler can avoid being hated or looked down on, since both leave him exposed. Much of it concerns conspiracies: Machiavelli argues that a ruler the people support is hard to plot against. Later he turns to a long run of Roman emperors, so read those examples as tests of the advice, not as separate stories. Pay attention to how he treats the difference between being hated and being despised.",
+          "refs": [
+            "19.1",
+            "19.5",
+            "19.10"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "19.5",
+          "text": "he who conspires against a prince always expects to please them by his removal"
+        },
+        {
+          "kind": "interpretation",
+          "text": "The conspirator is betting that the people will welcome his act, so a ruler the people like is safer.",
+          "refs": [
+            "19.5"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "19",
+      "part_label": "Chapter XIX: THAT ONE SHOULD AVOID BEING DESPISED AND HATED",
+      "level": "intermediate",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Machiavelli's examples come from Roman emperors of roughly the 2nd and 3rd centuries AD, including Marcus, the philosopher emperor, and his son Commodus."
+        },
+        {
+          "kind": "interpretation",
+          "text": "The chapter separates two dangers, being hated and being despised, and treats both as things the prince must avoid. Contempt is tied to looking fickle or irresolute. Its central move is to make the prince's standing with his subjects the main defence against conspiracy. Watch the key phrase two fears: one from within, one from without. The chapter's earlier account of greatness and courage in 19.3 is the first place to see how reputation is built.",
+          "refs": [
+            "19.1",
+            "19.3",
+            "19.4"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "19.4",
+          "text": "a prince ought to have two fears, one from within, on account of his subjects, the other from without, on account of external powers"
+        },
+        {
+          "kind": "interpretation",
+          "text": "The emperor sections add a third pressure, the soldiers, which turns the question into balancing soldiers against people. Machiavelli sorts the emperors by whether they were new to power or inherited it, and by which group they courted. Severus is described as a lion and a fox, a combination the chapter presents as rare.",
+          "refs": [
+            "19.12",
+            "19.13",
+            "19.16"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "19",
+      "part_label": "Chapter XIX: THAT ONE SHOULD AVOID BEING DESPISED AND HATED",
+      "level": "advanced",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "interpretation",
+          "text": "The chapter's advice to keep the people satisfied sits in tension with a later admission. In 19.14 Machiavelli says hatred is acquired as much by good works as by bad ones, and that a prince must sometimes do evil to keep the body he depends on contented. So the goal of being liked does not reduce to acting well. The two fears of 19.4 frame this: internal fear of subjects and external fear of rivals. The emperor cases then test whether a prince can secure both, and the new-prince versus hereditary distinction in 19.13 and 19.23 explains why Marcus succeeded where others failed. Watch whether the case of the Turk and the Soldan in 19.22 qualifies the rule that the people matter more than the soldiers.",
+          "refs": [
+            "19.4",
+            "19.13",
+            "19.14",
+            "19.22",
+            "19.23"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "19.14",
+          "text": "hatred is acquired as much by good works as by bad ones"
+        },
+        {
+          "kind": "interpretation",
+          "text": "Machiavelli's closing advice splits the models: a new prince should take from Severus what founds a state and from Marcus what keeps one stable. Ask how far this division holds, given that Severus is also described as oppressing the people.",
+          "refs": [
+            "19.16",
+            "19.23"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "20",
+      "part_label": "Chapter XX: ARE FORTRESSES, AND MANY OTHER THINGS TO WHICH PRINCES OFTEN RESORT, ADVANTAGEOUS OR HURTFUL?",
+      "level": "beginner",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Niccolò Machiavelli (1469–1527) was a Florentine official and writer. This book gives advice to rulers who have taken or kept power."
+        },
+        {
+          "kind": "interpretation",
+          "text": "This chapter asks whether common tactics that princes use to hold power help or hurt them: disarming subjects, keeping cities divided, making enemies, and building or destroying fortresses. Machiavelli says a final verdict would need the details of each state, but he will speak as broadly as he can. Watch how often he answers that the result depends on the situation.",
+          "refs": [
+            "20.1"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "20.6",
+          "text": "the best possible fortress is—not to be hated by the people"
+        },
+        {
+          "kind": "interpretation",
+          "text": "Near the end, his answer on fortresses is that they help or hurt depending on whom a ruler has more to fear from. Notice the closing lines, where he praises builders and non-builders alike and blames anyone who trusts fortresses while ignoring popular hatred.",
+          "refs": [
+            "20.6"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "20",
+      "part_label": "Chapter XX: ARE FORTRESSES, AND MANY OTHER THINGS TO WHICH PRINCES OFTEN RESORT, ADVANTAGEOUS OR HURTFUL?",
+      "level": "intermediate",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Vailà (Vaila) names the 1509 battle in which Venetian forces were defeated by an alliance that included France."
+        },
+        {
+          "kind": "interpretation",
+          "text": "The chapter works through a list of tactics and tests each against experience. Its first move is to argue from precedent that new princes should arm their subjects, since arms make adherents faithful and leave mercenaries as a weak substitute. It then rejects the old policy of keeping cities divided by factions, calling it a sign of weakness that fails in war. The fourth section treats enmity as a ladder for a new prince's renown, drawing on the idea of fortune. Section 5 holds that distrusted men are often the most useful once they are won over. Section 6 weighs fortresses as bridle and bit against the danger of popular hatred.",
+          "refs": [
+            "20.1",
+            "20.2",
+            "20.3",
+            "20.4",
+            "20.5",
+            "20.6"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "20.3",
+          "text": "such methods for enabling one the more easily to manage subjects are only useful in times of peace"
+        },
+        {
+          "kind": "interpretation",
+          "text": "Watch the recurring key terms, especially adherents, fidelity and renown, and how the author ties each tactic to whether the prince is new or inherited.",
+          "refs": [
+            "20.2",
+            "20.4",
+            "20.5"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "20",
+      "part_label": "Chapter XX: ARE FORTRESSES, AND MANY OTHER THINGS TO WHICH PRINCES OFTEN RESORT, ADVANTAGEOUS OR HURTFUL?",
+      "level": "advanced",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Caterina Sforza was Countess of Forlì, and her case is the chapter's main example of a fortress-holder who was still overthrown."
+        },
+        {
+          "kind": "interpretation",
+          "text": "The chapter's rules are conditional, and they sometimes pull against each other. Section 2 says a new prince should arm subjects, yet it also says a conquered province's men should be disarmed, so the rule turns on whether the state is new or annexed. Section 3 rejects factions as a policy for the present while still citing ancient wisdom, and its Venetian example shows the costs of the tactic in war. Section 4 treats enmity as a ladder to renown, which sits uneasily with section 5, where the more reliable route is to win over former enemies whose hostility came from contentment with the old government. Section 6 then returns to fortresses and turns the question from fortification to hatred. Its Countess of Forlì case shows how a fortress can help once and fail later, and this reframes the chapter's earlier political tactics as ways of managing the people's disposition rather than simply controlling territory.",
+          "refs": [
+            "20.2",
+            "20.3",
+            "20.4",
+            "20.5",
+            "20.6"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "20.6",
+          "text": "Therefore, it would have been safer for her, both then and before, not to have been hated by the people than to have had the fortresses."
+        },
+        {
+          "kind": "interpretation",
+          "text": "Consider whether the chapter's standard for judging a tactic is effectiveness, the prince's reputation, or the relation between ruler and people, and how the answer changes across sections.",
+          "refs": [
+            "20.5",
+            "20.6"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "21",
+      "part_label": "Chapter XXI: HOW A PRINCE SHOULD CONDUCT HIMSELF SO AS TO GAIN RENOWN",
+      "level": "beginner",
+      "flags": [
+        "too_long"
+      ],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Niccolò Machiavelli was a Florentine official and writer. He wrote The Prince around 1513 as advice for rulers."
+        },
+        {
+          "kind": "interpretation",
+          "text": "This chapter asks how a ruler can win lasting fame. Machiavelli's main example is Ferdinand of Aragon, whose many bold undertakings kept his people amazed and kept rivals from having time to act against him. Read the first paragraph slowly, since it sets up the chapter's central idea that a ruler is admired for great deeds and a fine example.",
+          "refs": [
+            "21.1"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "21.1",
+          "text": "Nothing makes a prince so much esteemed as great enterprises and setting a fine example."
+        },
+        {
+          "kind": "interpretation",
+          "text": "Several paragraphs argue about what a ruler should do when two stronger powers go to war. Machiavelli says he should openly take a side instead of staying neutral, because a neutral ruler gets no gratitude from either winner. Notice how the Roman reply in the middle of this section makes the same point.",
+          "refs": [
+            "21.3",
+            "21.4",
+            "21.5"
+          ]
+        },
+        {
+          "kind": "background",
+          "text": "Antiochus III was a king of the Seleucid Empire who fought Rome in Greece around 192 BC. The Achaeans were a Greek league."
+        },
+        {
+          "kind": "interpretation",
+          "text": "The final paragraphs turn to everyday matters: encouraging skilled people, letting merchants and farmers work in peace, and holding festivals. Pay attention to the last sentence, which tells the ruler to be friendly while keeping his dignity.",
+          "refs": [
+            "21.7",
+            "21.8"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "21",
+      "part_label": "Chapter XXI: HOW A PRINCE SHOULD CONDUCT HIMSELF SO AS TO GAIN RENOWN",
+      "level": "intermediate",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "quote",
+          "ref": "21.3",
+          "text": "because he who conquers does not want doubtful friends who will not aid him in the time of trial"
+        },
+        {
+          "kind": "interpretation",
+          "text": "Chapter XXI is built from examples more than from a single line of argument. Machiavelli opens with Ferdinand of Aragon, whose great enterprises keep rivals off balance, and then turns to Messer Bernabo da Milano, whose public rewards and punishments earn a reputation for being remarkable. The central move is the case for declaring for one side when powers are at war, supported by the Roman reply to Antiochus's envoy and by the Venetian and Florentine cases. Watch the contrast between doubtful friends and allies who have shown their commitment. The chapter ends with patronage of skilled men, support for commerce and guilds, and festivals, all meant to keep the prince's majesty intact.",
+          "refs": [
+            "21.1",
+            "21.2",
+            "21.3",
+            "21.4",
+            "21.5",
+            "21.7",
+            "21.8"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "21",
+      "part_label": "Chapter XXI: HOW A PRINCE SHOULD CONDUCT HIMSELF SO AS TO GAIN RENOWN",
+      "level": "advanced",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "quote",
+          "ref": "21.6",
+          "text": "prudence consists in knowing how to distinguish the character of troubles, and for choice to take the lesser evil."
+        },
+        {
+          "kind": "interpretation",
+          "text": "The chapter holds several commitments in tension. Paragraph 21.6 insists that no government can choose perfectly safe courses and that prudence means picking the lesser evil, a sober claim the examples then test. Yet 21.1 praises Ferdinand's conquests and his pious cruelty, with religion serving as a plea, and this sits uneasily with the qualification in 21.4 that a victor must show some regard, especially to justice. Likewise 21.5 warns against depending on a more powerful ally, while 21.3 urges open commitment; the reader must judge whether these fit, since 21.5 allows favouring a side when neutrality cannot be avoided. The qualifier in 21.4 that victories are never so complete also softens the force of the argument. Paragraphs 21.7 and 21.8 move from war to civic management, asking the prince to reward commerce and keep the guilds content while preserving his majesty. Consider whether this shift supports the claim that renown rests on reputation, or whether it presents a different kind of rule.",
+          "refs": [
+            "21.1",
+            "21.3",
+            "21.4",
+            "21.5",
+            "21.6",
+            "21.7",
+            "21.8"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "22",
+      "part_label": "Chapter XXII: CONCERNING THE SECRETARIES OF PRINCES",
+      "level": "beginner",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Here 'servants' means the ruler's trusted officials and advisers, the people who carry out his affairs."
+        },
+        {
+          "kind": "interpretation",
+          "text": "This short chapter asks how a ruler can judge the people he hires. The author argues that a leader's wisdom shows in the helpers he picks and keeps, so bad staff reflects on the ruler. Watch for the test he gives: a servant who thinks mainly of his own gain is a poor choice. Notice too that trust is something a ruler builds by treating servants well, not only by checking them.",
+          "refs": [
+            "22.1",
+            "22.3",
+            "22.4"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "22.1",
+          "text": "for the prime error which he made was in choosing them."
+        }
+      ]
+    },
+    {
+      "part_key": "22",
+      "part_label": "Chapter XXII: CONCERNING THE SECRETARIES OF PRINCES",
+      "level": "intermediate",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Pandolfo Petrucci ruled Siena, a city-state in Tuscany, in the late fifteenth and early sixteenth centuries."
+        },
+        {
+          "kind": "interpretation",
+          "text": "The chapter moves in stages. It opens with a general principle: the ruler is judged by the men he keeps, and choosing them is his main act of judgment. It then gives an example, Venafro serving Pandolfo, and uses a three-part scale of intellects to explain why a ruler who only recognizes good work can still be wise. Next comes a test of loyalty, a servant who puts his own profit first. The final move is reciprocal: the prince must honour, enrich, and share burdens with his servant, while keeping him from standing alone, so that honours and riches do not breed greed. Track the key terms 'capable and faithful', 'discrimination', and 'honest', and see how judgment and loyalty are linked.",
+          "refs": [
+            "22.1",
+            "22.2",
+            "22.3",
+            "22.4"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "22.2",
+          "text": "the third is useless"
+        }
+      ]
+    },
+    {
+      "part_key": "22",
+      "part_label": "Chapter XXII: CONCERNING THE SECRETARIES OF PRINCES",
+      "level": "advanced",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "interpretation",
+          "text": "The chapter ranks rulers by their power of discernment, and the Venafro example turns that power into a matter of recognizing competence rather than producing it. A ruler need not originate ideas to be wise, only to judge what others offer. The test of self-interest in the middle paragraph demands that servants think only of the prince, yet the closing paragraph suggests that the prince should keep servants from standing alone and sets honours and cares so that they stay dependent. Trust is thus partly engineered through dependence, which sits uneasily with the ideal of selfless service. The phrase 'the state of another' also frames office as held in trust, not owned, which shapes how the prince's and servant's interests are meant to align. Consider whether the reciprocity in the last paragraph resolves this tension or only manages it, and how the chapter's view of the ruler's judgment sits with the claim that a poor choice of servants is the prince's prime error.",
+          "refs": [
+            "22.1",
+            "22.2",
+            "22.3",
+            "22.4"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "22.4",
+          "text": "let him see that he cannot stand alone"
+        }
+      ]
+    },
+    {
+      "part_key": "23",
+      "part_label": "Chapter XXIII: HOW FLATTERERS SHOULD BE AVOIDED",
+      "level": "beginner",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "quote",
+          "ref": "23.1",
+          "text": "respect for you abates."
+        },
+        {
+          "kind": "interpretation",
+          "text": "This chapter asks how a ruler can avoid being fooled by flatterers, who gather in courts because people are vain about their own affairs. The author warns that inviting honest talk too openly can backfire and cost the ruler respect. Watch for the middle course proposed in 23.2: choose wise advisers, let them speak only about what he asks, then decide for himself. In 23.6 the argument claims that good advice depends on the prince's own wisdom.",
+          "refs": [
+            "23.1",
+            "23.2",
+            "23.6"
+          ]
+        },
+        {
+          "kind": "background",
+          "text": "Machiavelli had served as an official of the Florentine republic before losing his post in 1512, and he wrote this book as advice for rulers."
+        },
+        {
+          "kind": "interpretation",
+          "text": "The example in 23.3 shows the opposite habit: a secretive ruler who consults no one and cannot keep his plans steady. Read the chapter as a warning against both extremes.",
+          "refs": [
+            "23.3"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "23",
+      "part_label": "Chapter XXIII: HOW FLATTERERS SHOULD BE AVOIDED",
+      "level": "intermediate",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "quote",
+          "ref": "23.2",
+          "text": "the more freely he shall speak, the more he shall be preferred"
+        },
+        {
+          "kind": "interpretation",
+          "text": "The chapter moves through a sequence of steps. It opens with the problem: flatterers thrive because people are self-complacent, and a ruler who guards against them by welcoming truth risks contempt (23.1). The proposed remedy is a limited council, wise men questioned only on what the prince asks, with the prince then forming his own conclusions and keeping steadfast in his resolutions (23.2). Machiavelli supports this with a modern exemplum, the secretive Maximilian, whose lack of counsel leads to reversals (23.3). Key terms such as counsel, contempt and steadfastness recur across these passages.",
+          "refs": [
+            "23.1",
+            "23.2",
+            "23.3"
+          ]
+        },
+        {
+          "kind": "background",
+          "text": "Maximilian was Holy Roman Emperor when Machiavelli wrote, and the chapter calls him the present emperor."
+        },
+        {
+          "kind": "interpretation",
+          "text": "Later paragraphs state the principle more sharply: the prince should consult only when he wishes, and should be angered by anyone who has withheld the truth (23.4). Paragraph 23.5 turns to an axiom about the unwise prince, and 23.6 concludes that good counsel originates in the prince's own wisdom.",
+          "refs": [
+            "23.4",
+            "23.5",
+            "23.6"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "23",
+      "part_label": "Chapter XXIII: HOW FLATTERERS SHOULD BE AVOIDED",
+      "level": "advanced",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "quote",
+          "ref": "23.6",
+          "text": "good counsels, whencesoever they come, are born of the wisdom of the prince, and not the wisdom of the prince from good counsels."
+        },
+        {
+          "kind": "interpretation",
+          "text": "The chapter's prescription in 23.2 depends on the prince having a council that he can read and control, yet 23.5 and 23.6 imply that such a council only works if the prince already has the wisdom to use it. Watch the qualifiers: the case of a single prudent minister is allowed to work, but only 'for a short time' (23.5), and the claim against multiple counsellors applies to a prince who is 'not inexperienced' (23.6). The chapter thus treats counsel as a symptom of judgment rather than a supplement to it, which sits uneasily with its earlier remedy. The Maximilian example in 23.3 is reported second-hand and shows secrecy producing the same incoherence and contempt that 23.1 attributes to flattery. Notice how contempt and respect, introduced in 23.1, organise the argument's stakes throughout.",
+          "refs": [
+            "23.1",
+            "23.2",
+            "23.3",
+            "23.5",
+            "23.6"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "24",
+      "part_label": "Chapter XXIV: WHY THE PRINCES OF ITALY HAVE LOST THEIR STATES",
+      "level": "beginner",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Machiavelli wrote this around 1513, when Italy's many small states were repeatedly invaded by France, Spain, and other powers. A prince is a ruler of a state, and a principality is that state."
+        },
+        {
+          "kind": "interpretation",
+          "text": "This chapter explains why some Italian rulers lost their states. It begins by describing how a new ruler can look more secure than one who inherited power, then turns to the failures of those who lost their lands. Chapter XXIV argues that the losses came from the rulers' own failings, not only from bad luck. Watch how the author switches between praising good management and blaming weak preparation. Slow down on the line about calm times and storms.",
+          "refs": [
+            "24.1",
+            "24.2",
+            "24.4"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "24.4",
+          "text": "it is a common defect in man not to make any provision in the calm against the tempest"
+        }
+      ]
+    },
+    {
+      "part_key": "24",
+      "part_label": "Chapter XXIV: WHY THE PRINCES OF ITALY HAVE LOST THEIR STATES",
+      "level": "intermediate",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "The Prince is a short political treatise written for a ruler, and Machiavelli is a Florentine writer on statecraft. Virtù, often translated as valour, is the quality of skill and resolve he sees as the ruler's own."
+        },
+        {
+          "kind": "interpretation",
+          "text": "The chapter makes three moves. Paragraph 24.1 says a new prince who acts well is watched more closely and wins loyalty more firmly than a hereditary one, so losing an inherited state is a double disgrace. Paragraph 24.2 diagnoses the Italian rulers' losses as two defects: weak arms, and either a hostile people or nobles who were not secured. Paragraph 24.3 gives Philip of Macedon as a counterexample, a ruler with little territory who held on by winning the people and the nobles. Paragraph 24.4 rejects blaming fortune and insists that reliable power depends on oneself and one's valour. Watch how the key terms of arms, the people, the nobles, and dependence on oneself carry the argument.",
+          "refs": [
+            "24.1",
+            "24.2",
+            "24.3",
+            "24.4"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "24.4",
+          "text": "those only are reliable, certain, and durable that depend on yourself and your valour"
+        }
+      ]
+    },
+    {
+      "part_key": "24",
+      "part_label": "Chapter XXIV: WHY THE PRINCES OF ITALY HAVE LOST THEIR STATES",
+      "level": "advanced",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "The chapter follows the French and Spanish invasions of Italy around 1494 to 1504, which ended the independence of Naples and Milan. Philip V of Macedon was defeated by the Roman general Titus Quinctius Flamininus in 197 BCE."
+        },
+        {
+          "kind": "interpretation",
+          "text": "The chapter sets an unresolved tension against its own praise. Paragraph 24.1 says new princes gain more than hereditary ones, because men attend to the present and reward it, yet 24.4 treats any reliance on being restored later as a fragile hope. The diagnosis in 24.2 is hedged: states with enough troops cannot be lost unless one of the two defects is present, which makes the claim conditional rather than general. Philip in 24.3 is a partial case, since he kept the kingdom while losing some cities, so the example qualifies the rule about total loss. Note also that 24.4 moves blame from fortune to sloth, while the chapter's own examples of the people and nobles suggest a dependence on others' consent. Consider whether the emphasis on self-reliance and the emphasis on securing the people and nobles pull in the same direction.",
+          "refs": [
+            "24.1",
+            "24.2",
+            "24.3",
+            "24.4"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "24.4",
+          "text": "they hoped that the people, disgusted with the insolence of the conquerors, would recall them"
+        }
+      ]
+    },
+    {
+      "part_key": "25",
+      "part_label": "Chapter XXV: WHAT FORTUNE CAN EFFECT IN HUMAN AFFAIRS AND HOW TO WITHSTAND HER",
+      "level": "beginner",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "quote",
+          "ref": "25.1",
+          "text": "Fortune is the arbiter of one-half of our actions, but that she still leaves us to direct the other half, or perhaps a little less."
+        },
+        {
+          "kind": "interpretation",
+          "text": "The chapter asks how much of life is controlled by luck and how much by us. Machiavelli grants that fortune governs about half of our actions and leaves the rest to us. Watch for the river image that follows: fortune strikes hardest where people have built no defences. Notice too the claim that success depends on fitting one's way of acting to the times, a point the chapter returns to with an example of a pope.",
+          "refs": [
+            "25.1",
+            "25.2",
+            "25.4"
+          ]
+        },
+        {
+          "kind": "background",
+          "text": "Niccolò Machiavelli was a Florentine official and writer who wrote this in the early 1500s. Here fortune means luck or chance, treated almost as a force that people can resist. Pope Julius II (reigned 1503 to 1513) led a military campaign against Bologna in 1506."
+        }
+      ]
+    },
+    {
+      "part_key": "25",
+      "part_label": "Chapter XXV: WHAT FORTUNE CAN EFFECT IN HUMAN AFFAIRS AND HOW TO WITHSTAND HER",
+      "level": "intermediate",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "quote",
+          "ref": "25.2",
+          "text": "I compare her to one of those raging rivers"
+        },
+        {
+          "kind": "interpretation",
+          "text": "The chapter moves from a general claim to particular cases. It opens by granting fortune control over about half of human action, then turns to the river image: a flood wrecks what is unprotected, yet its force can be channelled once men build barriers. Two key terms recur, fortune and the spirit of the times, to which a man's methods must conform. The later moves test that idea with contrasting methods, caution or haste, force or skill, each of which can succeed or fail, and then with Julius, whose boldness matched the moment. Note how valour appears as the human counterpart to fortune.",
+          "refs": [
+            "25.1",
+            "25.2",
+            "25.4",
+            "25.6"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "25",
+      "part_label": "Chapter XXV: WHAT FORTUNE CAN EFFECT IN HUMAN AFFAIRS AND HOW TO WITHSTAND HER",
+      "level": "advanced",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "quote",
+          "ref": "25.8",
+          "text": "fortune is a woman, and if you wish to keep her under it is necessary to beat and ill-use her"
+        },
+        {
+          "kind": "interpretation",
+          "text": "The chapter's central tension lies between its opening concession and its closing claim. In 25.1 fortune governs only half of our actions, yet 25.8 suggests that boldness can master fortune, which makes that half less fixed than it first seemed. Compare 25.4, where a prince may be ruined without any change of disposition, with 25.5, where the cautious man fails because nature keeps him from changing course. Failure there comes from a fixed character meeting shifting times, not from a lapse of will. The Julius case is qualified in 25.7, where the author concedes that his success was never tested by a reversal, owing partly to a short life. Readers should ask whether the argument proves boldness is better, or only that it fits one moment.",
+          "refs": [
+            "25.1",
+            "25.4",
+            "25.5",
+            "25.7",
+            "25.8"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "26",
+      "part_label": "Chapter XXVI: AN EXHORTATION TO LIBERATE ITALY FROM THE BARBARIANS",
+      "level": "beginner",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Machiavelli wrote this in the early 1500s, when foreign armies from France, Spain and Switzerland were fighting over Italy. In this chapter, 'barbarians' means those foreign powers."
+        },
+        {
+          "kind": "interpretation",
+          "text": "This is a short, rousing call to action that ends The Prince. The author asks whether the present moment is right for a new ruler to free Italy. He builds his case by comparing Italy's suffering to famous stories of people who rose after hardship. Watch how he moves between praise, blame and urgent appeal. He also argues that Italian soldiers are brave as individuals but fail as armies. Notice the closing lines of praise, where he hopes the ruler will be seen as a liberator.",
+          "refs": [
+            "26.1",
+            "26.2",
+            "26.7"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "26.10",
+          "text": "To all of us this barbarous dominion stinks."
+        }
+      ]
+    },
+    {
+      "part_key": "26",
+      "part_label": "Chapter XXVI: AN EXHORTATION TO LIBERATE ITALY FROM THE BARBARIANS",
+      "level": "intermediate",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "interpretation",
+          "text": "This is the final chapter, an exhortation rather than an analysis. It opens by declaring the present time fit for a new prince, then uses a historical analogy: Israel, Persia and Athens were each tested by hardship before their leaders showed their qualities, so Italy must be brought to its lowest point to reveal her virtue. The key terms are the new prince, the new order of things, and virtù, which the poem in the final lines makes explicit. The chapter moves from the political appeal to the family, to a diagnosis of Italian armies, and then to a technical proposal for a new kind of infantry. Watch for how the author treats the failure of Italian armies as a failure of leadership, and how the closing appeal turns a practical programme into a hope for national renewal.",
+          "refs": [
+            "26.1",
+            "26.2",
+            "26.4",
+            "26.7",
+            "26.9",
+            "26.11"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "26.6",
+          "text": "it has always appeared as if military virtue were exhausted"
+        }
+      ]
+    },
+    {
+      "part_key": "26",
+      "part_label": "Chapter XXVI: AN EXHORTATION TO LIBERATE ITALY FROM THE BARBARIANS",
+      "level": "advanced",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "interpretation",
+          "text": "The chapter works through a series of pressures on the idea of a new prince. The Moses, Cyrus and Theseus analogy turns Italy's misery into a necessary stage of providence, yet 26.3 has already shown fortune abandoning an earlier hope, so the argument must hold that providence and fortune can both fail and succeed. 26.5 sets divine help against free will: God has done much, but he 'is not willing to do everything', leaving a share of glory to human action. The claim that a new order honours its founder in 26.6 links the book's central theme of innovation to the earlier distinction between old and new rulers. The infantry argument in 26.9 turns on tactical evidence that the author admits is incomplete, a qualification that weakens the case without disowning it. The poem from Petrarch, quoted in Italian and in Dacre's English translation, makes virtù the power that answers fury, so that the chapter ends by applying the book's key term to the whole nation.",
+          "refs": [
+            "26.2",
+            "26.3",
+            "26.5",
+            "26.6",
+            "26.9",
+            "26.11",
+            "26.12"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "26.6",
+          "text": "Such things when they are well founded and dignified will make him revered and admired"
+        }
+      ]
+    }
+  ]
+}
