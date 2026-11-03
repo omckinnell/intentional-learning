@@ -102,6 +102,7 @@ Sonnet 5.5 became the default (D-034), then Haiku 5.5 (D-035): the founder prefe
 | 2026-11-03 | Haiku 5.5 run 1 | Opus 5.5, medium | [grades](results/2026-11-03-haiku-5-5-run1-faithfulness.json) | **52%** (fail; threshold 90%) | 4 of 4 | $0.32 |
 | 2026-11-03 | Haiku 5.5 run 2 | Opus 5.5, medium | [grades](results/2026-11-03-haiku-5-5-run2-faithfulness.json) | **83%** (fail) | 4 of 4 | $0.27 |
 | 2026-11-03 | Haiku 5.5 run 3 | Opus 5.5, medium | [grades](results/2026-11-03-haiku-5-5-run3-faithfulness.json) | **83%** (fail) | 4 of 4 | $0.26 |
+| 2026-11-03 | Haiku 5.5 run 4 (tried, reverted) | Opus 5.5, medium | [grades](results/2026-11-03-haiku-5-5-run4-faithfulness.json) | **82%** (fail) | 4 of 4 | $0.37 |
 
 **Run 1 notes:** the grader caught all four traps, so its verdicts count. It flagged 14 claims in 11 of 23 answers. Each was read against the texts, and every flag is fair under the rule as written. They fall into three groups:
 - **Reading more into the passage than it says (6):**
@@ -138,7 +139,22 @@ Even allowing the background group, 65% of answers are clean, still under the th
 | Date | Model, effort | Answers | Citation validity | Highlighted passage cited | Coverage | Faithful | Cost |
 |---|---|---|---|---|---|---|---|
 | 2026-11-03 | Haiku 5.5, medium | [run 1](results/2026-11-03-explain-haiku-5-5-run1.json), [grades](results/2026-11-03-explain-haiku-5-5-run1-faithfulness.json) | 100% | 100% | 90% | **80%** (fail; 4 of 4 traps caught) | under 1¢ to answer, $0.14 to grade |
+| 2026-11-03 | Haiku 5.5, round 4 rules (tried, reverted) | [run 2](results/2026-11-03-explain-haiku-5-5-run2.json), [grades](results/2026-11-03-explain-haiku-5-5-run2-faithfulness.json) | 100% | 100% | 90% | **70%** (fail) | $0.22 to grade |
 
 **Run 1 notes:** two claims flagged.
 - `locke-h1` says labour makes the thing "partly his own". Locke says it becomes his property outright.
 - `rep-h1` names Glaucon as the speaker, which the passage doesn't. Haiku does this in companion answers too.
+
+## Round 4: a prompt change that didn't help (reverted)
+
+The shared interpretation rules gained four lines aimed at the habits left after run 3:
+- match the strength of the text's claims
+- give the same count when the text numbers things
+- no background even in brackets
+- don't name a speaker the passages don't name
+
+Results:
+- **Questions** (run 4): faithfulness 82% (run 3 was 83%). A new failure appeared: `lev-04`, a false-premise question, was declined instead of answered. That pushed wrongly declined to 8%, over the 5% limit.
+- **Highlights** (run 2): 70% (run 1 was 80%).
+
+Haiku kept the same habits despite explicit rules: "diffidence (mistrust)" in brackets, "the speaker (Glaucon)", and miscounting Hobbes's six reasons as four. **Conclusion:** on Haiku, faithfulness has levelled off around 80%. The swing from run to run (±5–10 points on 22 answers) is as large as any change a prompt makes. The rules were reverted to run 3's, which is what main runs. The round cost $0.63.

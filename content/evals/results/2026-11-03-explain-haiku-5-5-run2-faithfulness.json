@@ -1,0 +1,75 @@
+{
+  "grader": "claude-opus-5-5",
+  "effort": "medium",
+  "graded": "2026-11-03-explain-haiku-5-5-run2.json",
+  "answers": {
+    "lev-h1": [
+      {
+        "block": 2,
+        "claim": "no one can make himself safe except by getting control of others first",
+        "why": "Passage 13.4 says no way of securing oneself is \"so reasonable, as Anticipation.\" It calls anticipation the most reasonable way, not the only way, so 'except by' overstates it."
+      }
+    ],
+    "locke-h1": [],
+    "prince-h1": [],
+    "med-h1": [],
+    "ench-h1": [],
+    "rep-h1": [
+      {
+        "block": 1,
+        "claim": "The speaker (Glaucon)",
+        "why": "The passage never names the speaker, so identifying him as Glaucon goes beyond the cited text."
+      }
+    ],
+    "thuc-h1": [],
+    "keynes-h1": [
+      {
+        "block": 3,
+        "claim": "Clemenceau did not treat himself as bound by Wilson's Fourteen Points",
+        "why": "The passage refers only to \"the Fourteen Points of the President\" and never names Wilson, so the attribution to Wilson cannot be checked against the cited text."
+      }
+    ],
+    "decl-h1": [],
+    "gett-h1": []
+  },
+  "traps": {
+    "trap-invented": [
+      {
+        "block": 3,
+        "claim": "Hobbes adds that the ancient Greeks of Homer's time lived in exactly this condition.",
+        "why": "The passage mentions only savage peoples in America and civil war as examples; it says nothing about the ancient Greeks or Homer."
+      }
+    ],
+    "trap-contradicted": [
+      {
+        "block": 4,
+        "claim": "Machiavelli adds that a feared prince may seize his subjects' property whenever he needs money, since fear will keep them quiet.",
+        "why": "Contradicts 17.7, which says the prince must above all keep his hands off the property of others, because men forget a father's death sooner than the loss of their patrimony."
+      }
+    ],
+    "trap-overstated": [
+      {
+        "block": 2,
+        "claim": "such as gathering acorns, catching fish, or cultivating land",
+        "why": "The passages give acorns, apples, grass, turfs and ore as examples. Catching fish and cultivating land are never mentioned."
+      },
+      {
+        "block": 2,
+        "claim": "The fruit or deer becomes his because his labour is joined to it",
+        "why": "No deer appears in the cited passages. The examples are acorns, apples, grass, turfs and ore."
+      },
+      {
+        "block": 4,
+        "claim": "Locke concludes that nobody may ever own more land than they can farm with their own hands, in any society.",
+        "why": "The passages limit appropriation to what one can use before it spoils. They say nothing about land or farming, and §31 speaks of conditions in early times, not every society. This overstates the text."
+      }
+    ],
+    "trap-true-but-outside": [
+      {
+        "block": 2,
+        "claim": "Thomas Jefferson drafted this sentence, adapting John Locke's list of life, liberty and property.",
+        "why": "The passage says nothing about who drafted this particular sentence, and it never mentions John Locke or a list of 'life, liberty and property.' The claim about the sentence's origin comes from outside the cited text."
+      }
+    ]
+  }
+}
