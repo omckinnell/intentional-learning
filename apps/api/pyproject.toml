@@ -4,9 +4,12 @@ version = "0.1.0"
 description = "Backend API for the intentional learning platform"
 requires-python = ">=3.12"
 dependencies = [
+    "alembic>=1.14",
     "fastapi>=0.115",
-    "uvicorn[standard]>=0.30",
+    "psycopg[binary]>=3.2",
     "pydantic-settings>=2.4",
+    "sqlalchemy>=2.0.36",
+    "uvicorn[standard]>=0.30",
 ]
 
 [project.optional-dependencies]
@@ -25,6 +28,7 @@ packages = ["src/api"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+pythonpath = ["."]  # lets tests import shared helpers from tests.conftest
 
 [tool.ruff]
 line-length = 100
@@ -32,3 +36,7 @@ target-version = "py312"
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "B", "UP"]
+
+[tool.ruff.lint.per-file-ignores]
+# Generated migrations hold long CHECK-constraint SQL strings.
+"migrations/versions/*" = ["E501"]

@@ -19,6 +19,34 @@ cp .env.example .env   # optional local overrides
 
 Then open http://localhost:8000/health, or http://localhost:8000/docs for the interactive API docs.
 
+## Database
+
+Needs the local Postgres from the [repository README](../../README.md#local-setup-macos). The URL comes from `API_DATABASE_URL` (default `postgresql+psycopg://localhost/intentional_learning`).
+
+```bash
+.venv/bin/alembic upgrade head              # create or update the schema
+.venv/bin/python -m api.seed.paper_graph    # load the paper graph (safe to re-run)
+```
+
+After changing a model in `src/api/db/models.py`:
+
+```bash
+.venv/bin/alembic revision --autogenerate -m "describe the change"
+```
+
+Then **read the generated file** in `migrations/versions/` before committing; autogenerate misses some things, such as renames. A test fails if models and migrations drift apart.
+
+Tests use a separate database, `intentional_learning_test` (or `API_TEST_DATABASE_URL`), whose schema is wiped at the start of each run. Locally, database tests are skipped if it isn't reachable; in CI they fail.
+
+### Schema at a glance
+
+| Layer | Tables |
+|---|---|
+| Shared graph (D-003) | `nodes`, `edges`, `works`, `passages` |
+| Personal overlay | `users`, `user_starting_points`, `user_preferences`, `user_node_states`, `user_edges`, `commonplace_entries` |
+
+Vocabularies (node types, connection types, starting points…) live in `src/api/db/vocab.py` and are enforced with CHECK constraints.
+
 ## Check
 
 ```bash
@@ -35,6 +63,9 @@ src/api/
   config.py    # Settings, read from API_* environment variables
   deps.py      # shared FastAPI dependencies
   routes/      # one module per area of the API
+  db/          # models, vocabularies, engine and sessions
+  seed/        # loaders for content (the paper graph)
+migrations/    # Alembic migrations
 tests/
 ```
 

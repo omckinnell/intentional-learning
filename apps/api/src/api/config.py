@@ -5,8 +5,12 @@ or from ``apps/api/.env``. Secrets never go in code; see ``.env.example`` for th
 """
 
 from functools import lru_cache
+from pathlib import Path
 
 from pydantic_settings import BaseSettings, SettingsConfigDict
+
+# apps/api/src/api/config.py -> repository root
+REPO_ROOT = Path(__file__).resolve().parents[4]
 
 
 class Settings(BaseSettings):
@@ -15,6 +19,9 @@ class Settings(BaseSettings):
     environment: str = "development"
     # Origins allowed to call the API from a browser: the Next.js dev server by default.
     cors_origins: list[str] = ["http://localhost:3000"]
+    # Local Homebrew Postgres by default (see the repository README).
+    database_url: str = "postgresql+psycopg://localhost/intentional_learning"
+    content_dir: Path = REPO_ROOT / "content"
 
 
 @lru_cache
