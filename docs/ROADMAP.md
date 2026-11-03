@@ -39,7 +39,7 @@ Roughly 5–6 months to a polished private beta.
 - [x] **Paper graph draft:** 58 nodes and 73 typed, cited connections across all five starting points, every pair bridged ([content/paper-graph](../content/paper-graph/README.md))
 - [x] Fact-check round (delegated by founder): 71 included, 9 corrected, 2 rejected and replaced
 - [x] Exploration pass (D-021): open questions, competing readings, dead ends removed; now 60 nodes and 87 connections
-- [ ] Founder verdicts on the 16 connections added in the fact-check and exploration passes (E74–E89)
+- [x] Founder verdicts on the 16 connections added in the fact-check and exploration passes (E74–E89): all included
 - [ ] Show the paper graph to ~5 college students
 
 **Exit test:** people find the hand-made connections insightful _before_ any engineering. If they don't, rethink before building.

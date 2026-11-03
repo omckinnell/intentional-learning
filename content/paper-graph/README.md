@@ -86,7 +86,11 @@ These verdicts are marked `claude (fact-check, delegated by founder)` and don't 
 ### Round 2 — exploration pass (2026-11-02)
 - 31 open questions on interpretive connections.
 - Competing readings: E76 (Wills's Scottish Enlightenment reading of the Declaration) sits beside E31 (Locke).
-- 16 new connections (E74–E89) and 2 new nodes (Scottish Enlightenment; Wollstonecraft's *Rights of Woman*), mostly to remove dead ends. These are **pending founder review**.
+- 16 new connections (E74–E89) and 2 new nodes (Scottish Enlightenment; Wollstonecraft's *Rights of Woman*), mostly to remove dead ends.
+
+### Round 3 — founder review of new connections (2026-11-02)
+- Founder included all 16 (E74–E89). Marked `reviewed_by: founder`.
+- Result: **87 included, 2 rejected, 0 pending.**
 
 ## Findings so far
 
@@ -98,6 +102,5 @@ These verdicts are marked `claude (fact-check, delegated by founder)` and don't 
 
 ## Next
 
-1. Founder verdicts on E74–E89.
-2. Show the included set to about 5 college students (the Phase 1 exit test).
-3. Fix what they find weak, then use the result as seed data and as the first gold set for the AI judge.
+1. Show the included set to about 5 college students (the Phase 1 exit test).
+2. Fix what they find weak, then use the result as seed data and as the first gold set for the AI judge.
