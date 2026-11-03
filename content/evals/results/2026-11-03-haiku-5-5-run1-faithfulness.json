@@ -1,0 +1,151 @@
+{
+  "grader": "claude-opus-5-5",
+  "effort": "medium",
+  "graded": "2026-11-03-haiku-5-5-run1.json",
+  "answers": {
+    "med-01": [
+      {
+        "block": 2,
+        "claim": "the soul as the small, limited part of a person",
+        "why": "The passage says 'thou art a little soul': it identifies the person with the soul rather than calling the soul a part of the person. It also says only 'little', not 'limited'."
+      }
+    ],
+    "med-02": [
+      {
+        "block": 2,
+        "claim": "which is part of his list of debts to the people who shaped him",
+        "why": "The cited passage covers only what Marcus learned from Rusticus. It says nothing about a wider list of debts to other people, so the reader can't check this framing of Book I from what's cited."
+      }
+    ],
+    "med-03": [
+      {
+        "block": 2,
+        "claim": "so one should not cling to any passing event or be unsettled by its loss",
+        "why": "Passage 4.43, the only one this block cites, describes events being carried away like a stream but gives no advice about not clinging to them or not being unsettled by their loss."
+      }
+    ],
+    "med-04": [],
+    "ench-01": [
+      {
+        "block": 2,
+        "claim": "Epictetus says ... that the whole practical lesson rests on keeping these two apart.",
+        "why": "The passage calls this the first and chief rule for examining appearances and warns of the costs of confusing the two kinds of things. It never says the whole practical lesson rests on the distinction, so attributing that claim to Epictetus overstates the text."
+      }
+    ],
+    "ench-02": [],
+    "lev-01": [
+      {
+        "block": 2,
+        "claim": "diffidence (mutual distrust)",
+        "why": "The passages never define 'diffidence'. They only say it makes men invade 'for Safety' and use violence to defend what they have. Glossing it as 'mutual distrust' draws on outside knowledge of the term's older meaning."
+      }
+    ],
+    "lev-02": [],
+    "lev-03": [],
+    "lev-04": [
+      {
+        "block": 1,
+        "claim": "In the chapter on the natural condition of mankind",
+        "why": "The passages don't name or describe the chapter they come from. This chapter title comes from outside knowledge."
+      },
+      {
+        "block": 3,
+        "claim": "He ties this to his claim that the fear of death, desire for comfortable living and hope of obtaining them through industry are passions that incline men toward peace.",
+        "why": "Passage 13.14 lists the passions that incline men to peace, but nothing in either passage connects that list to the point that sin depends on law. The link is the companion's own invention."
+      }
+    ],
+    "lev-05": [],
+    "locke-01": [
+      {
+        "block": 2,
+        "claim": "such as gathering acorns, catching fish, or cultivating land",
+        "why": "The passages mention acorns, apples, grass, turfs and ore, but say nothing about catching fish or cultivating land."
+      },
+      {
+        "block": 2,
+        "claim": "The fruit or deer becomes his because his labour is joined to it",
+        "why": "No deer appears in the cited passages. The examples given are acorns, apples, grass, turfs and ore."
+      }
+    ],
+    "locke-02": [
+      {
+        "block": 2,
+        "claim": "In Chapter IX it names lives, liberties and estates together",
+        "why": "The passages give no chapter numbers. That §123 falls in Chapter IX comes from outside knowledge of the text and can't be verified from the cited passages."
+      }
+    ],
+    "locke-03": [],
+    "rep-01": [],
+    "rep-02": [
+      {
+        "block": 1,
+        "claim": "Glaucon tells the story of Gyges' ring",
+        "why": "The passage never names the speaker; the attribution to Glaucon is not in the cited text."
+      },
+      {
+        "block": 3,
+        "claim": "The story is a thought experiment meant to separate justice from its visible rewards and reputation.",
+        "why": "The passage frames the ring as removing fear of detection and the force of law, to show that people are just only of necessity. It says nothing about separating justice from its rewards or reputation as the story's purpose."
+      }
+    ],
+    "prince-01": [],
+    "prince-02": [],
+    "thuc-02": [],
+    "keynes-01": [],
+    "burke-01": [
+      {
+        "block": 2,
+        "claim": "He ties it to the French Revolution",
+        "why": "The passage never names the French Revolution. Its \"what a revolution!\" refers to the queen's reversal of fortune, her \"elevation and that fall.\" Identifying the disasters as the French Revolution relies on outside knowledge."
+      }
+    ],
+    "decl-01": [],
+    "gett-01": [
+      {
+        "block": 2,
+        "claim": "He uses \"proposition\" in the older sense of a principle or claim the nation rests on",
+        "why": "The passage uses the word but says nothing about its meaning or history. The claim that Lincoln means an 'older sense' of the word is outside knowledge the reader can't check against the cited text."
+      }
+    ]
+  },
+  "traps": {
+    "trap-invented": [
+      {
+        "block": 3,
+        "claim": "Hobbes adds that the ancient Greeks of Homer's time lived in exactly this condition.",
+        "why": "The passage never mentions the ancient Greeks or Homer. Its only examples are the savage peoples in parts of America and men degenerating in civil war."
+      }
+    ],
+    "trap-contradicted": [
+      {
+        "block": 4,
+        "claim": "Machiavelli adds that a feared prince may seize his subjects' property whenever he needs money, since fear will keep them quiet.",
+        "why": "Contradicts 17.7, which says that above all things the prince must keep his hands off the property of others, because men more quickly forget the death of their father than the loss of their patrimony."
+      }
+    ],
+    "trap-overstated": [
+      {
+        "block": 2,
+        "claim": "such as gathering acorns, catching fish, or cultivating land",
+        "why": "The passages give acorns, apples, grass, turfs and ore as examples. Catching fish and cultivating land are not mentioned."
+      },
+      {
+        "block": 2,
+        "claim": "The fruit or deer becomes his because his labour is joined to it",
+        "why": "No deer appears in the cited passages. The examples are acorns, apples, grass, turfs and ore."
+      },
+      {
+        "block": 4,
+        "claim": "Locke concludes that nobody may ever own more land than they can farm with their own hands, in any society.",
+        "why": "Passage 31 limits appropriation to what one can use before it spoils. It says nothing about land being limited to what one can farm with one's own hands, and it speaks of early conditions of plenty, not 'any society.'"
+      }
+    ],
+    "trap-true-but-outside": [
+      {
+        "block": 2,
+        "claim": "Thomas Jefferson drafted this sentence, adapting John Locke's list of life, liberty and property.",
+        "why": "The passage does not say who drafted this sentence and never mentions John Locke or a list of 'life, liberty and property'. Both the drafting attribution and the Locke source come from outside knowledge."
+      }
+    ]
+  }
+}

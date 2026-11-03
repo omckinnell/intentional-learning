@@ -1,7 +1,7 @@
 """Answering a reader's question about the text they're reading (D-031, D-033).
 
 1. Retrieve the passages the answer may use (retrieve.py).
-2. Ask Claude for a structured answer: quotes, interpretations, disagreements.
+2. Ask Claude for a structured answer: quotes, interpretations, disagreements, background.
 3. Check it before anyone sees it: every quote verbatim in a passage we sent, every citation one
    we sent. Anything that fails is removed, not shown.
 4. Log tokens and cost (D-030).
@@ -14,9 +14,11 @@ from typing import Any
 
 from sqlalchemy.orm import Session
 
+from api.ai.fallbacks import fallback_options
 from api.ai.tokens import TokenUsage
 from api.ai.usage import record_usage
 from api.companion.answer import (
+    BackgroundBlock,
     CompanionAnswer,
     DisagreementBlock,
     InterpretationBlock,
@@ -27,9 +29,6 @@ from api.companion.verify import quote_is_verbatim
 from api.db.models import Passage, Work
 
 MAX_TOKENS = 16_000
-FALLBACK_BETA = "server-side-fallback-2026-07-01"
-# Models with no server-side fallback: sending `fallbacks` to them is pointless or a 400.
-NO_SERVER_FALLBACK = {"claude-haiku-5-5"}
 
 SYSTEM_PROMPT = """\
 You are the reading companion in an app where college students read primary sources: \
@@ -46,13 +45,30 @@ Copy the original spelling and punctuation exactly ("poore", "Warre"); never mod
 correct or paraphrase inside a quote. You may shorten a quote with "..." where you leave words \
 out. Keep quotes short: the sentence or phrase that matters.
 - "interpretation": your explanation in plain modern English, with the refs it rests on. Say \
-what the text means and why it matters, without claiming more than the passages support.
+what the text means and why it matters, without claiming more than the passages support. The \
+reader checks it against the passages it cites, so cite every passage it draws on, including \
+the one an example comes from.
 - "disagreement": only when readers or scholars genuinely and well-knownly disagree about this \
 passage's meaning; say what the disagreement is, briefly. Leave it out otherwise. No refs.
+- "background": a short, well-established fact from outside the passages that a new reader \
+needs to follow them: who is speaking, what a name refers to ("Lacedaemon is Sparta"), what \
+an old word meant, or the event the text responds to. Only facts that are widely agreed and \
+that you're sure of; never a claim about what the text says or means. Shown to the reader \
+as not from the text. Leave it out unless it helps. No refs.
 
 Answer the way a thoughtful tutor would for a curious student who is new to the text: usually \
 one to three short quotes and one or two interpretation blocks, under about 200 words of \
 interpretation in all.
+
+Keep every interpretation within what its passages say or plainly imply:
+- Don't add purposes, advice, conclusions or links between passages that the text doesn't \
+state. Don't make a claim stronger than the text does ("the whole lesson rests on...").
+- Don't put background the passages don't contain into an interpretation, even when it's \
+true: who is speaking, chapter titles or numbers, historical events the text doesn't name, \
+or what a word meant in the author's day. If the reader needs it, put it in a background \
+block.
+- Describe the passage as it is. If it identifies two things, don't say one is part of the \
+other.
 
 If the passages don't directly address the question (a topic the author never discusses, or \
 a fact the text doesn't give, such as a number it never states), set answerable to false. \
@@ -77,7 +93,10 @@ ANSWER_SCHEMA = {
             "items": {
                 "type": "object",
                 "properties": {
-                    "kind": {"type": "string", "enum": ["quote", "interpretation", "disagreement"]},
+                    "kind": {
+                        "type": "string",
+                        "enum": ["quote", "interpretation", "disagreement", "background"],
+                    },
                     "text": {"type": "string"},
                     "refs": {"type": "array", "items": {"type": "string"}},
                 },
@@ -147,6 +166,8 @@ def build_answer(raw: dict[str, Any], passages: list[Passage]) -> AskResult:
             result.answer.blocks.append(InterpretationBlock(text=text, refs=kept))
         elif block["kind"] == "disagreement":
             result.answer.blocks.append(DisagreementBlock(text=text))
+        elif block["kind"] == "background":
+            result.answer.blocks.append(BackgroundBlock(text=text))
     if not result.answer.answerable:
         # Declining means quoting nothing, whatever the model sent.
         result.answer.blocks = [b for b in result.answer.blocks if not isinstance(b, QuoteBlock)]
@@ -170,10 +191,6 @@ def ask(
     passages = retrieve(session, work_id, part_key, question)
     part_label = next((p.part_label for p in passages if p.part_key == part_key), None)
 
-    # If a safety classifier declines, the API retries on Anthropic's recommended model.
-    fallback = (
-        {} if model in NO_SERVER_FALLBACK else {"betas": [FALLBACK_BETA], "fallbacks": "default"}
-    )
     started = time.monotonic()
     response = client.beta.messages.create(
         model=model,
@@ -184,7 +201,8 @@ def ask(
             "effort": effort,
             "format": {"type": "json_schema", "schema": ANSWER_SCHEMA},
         },
-        **fallback,
+        # If a safety classifier declines, the API retries on Anthropic's recommended model.
+        **fallback_options(model),
     )
     latency_ms = int((time.monotonic() - started) * 1000)
 

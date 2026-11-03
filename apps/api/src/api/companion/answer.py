@@ -1,7 +1,8 @@
 """The shape of a companion answer (D-031).
 
 An answer is a list of blocks the reader sees as distinct things, as in the wireframe's guide
-sheet: words from the source, the guide's interpretation, and where readers disagree. Source
+sheet: words from the source, the guide's interpretation, where readers disagree, and
+background from outside the text. Source
 and interpretation never share a block, so they can never blur (PRD principle 6).
 """
 
@@ -33,7 +34,15 @@ class DisagreementBlock(BaseModel):
     text: str
 
 
-Block = QuoteBlock | InterpretationBlock | DisagreementBlock
+class BackgroundBlock(BaseModel):
+    """Facts from outside the text that a new reader needs, such as who is speaking or that
+    Lacedaemon is Sparta. Shown labelled as not from the text; carries no citations (D-037)."""
+
+    kind: Literal["background"] = "background"
+    text: str
+
+
+Block = QuoteBlock | InterpretationBlock | DisagreementBlock | BackgroundBlock
 
 
 class CompanionAnswer(BaseModel):

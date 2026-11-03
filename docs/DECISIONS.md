@@ -510,6 +510,48 @@ Sonnet keeps Opus's quoting and accuracy at half the cost. Haiku is about 20 tim
 - The cheaper price holds only while the prompt is under 100,000 tokens. Above that the whole request costs 5 times more. Retrieval caps passages at 40,000 characters (roughly 10,000–13,000 tokens), well under the limit.
 - Re-run the eval whenever the prompt or retrieval changes. Opus and Sonnet stay one setting away.
 
+**Update 2026-11-03:** after the first faithfulness runs (D-036), the founder confirmed staying on Haiku even where it trails the larger models. Keeping costs low comes first for now.
+
+## D-036 — A second model checks that explanations are supported
+**Status:** Proposed · **Date:** 2026-11-03 · **Related:** D-031, D-035
+
+**Decision:**
+- **The grader:** a grader model (Opus 5.5 by default, stronger than the model it grades) reads each answered question's explanation blocks against **the passages the answer cites** and lists every claim they don't support.
+- **What counts as unsupported:** added facts, examples, names, dates or motives; overstatement; and contradiction. A claim that's true from general knowledge but not in the cited passages also counts, since the reader can only check what's cited.
+- **Not graded:**
+  - Quote blocks: the verbatim check already covers them.
+  - Declined answers: the abstention check covers them.
+  - Disagreement notes: they're about scholarship, not the passages.
+- **Trap answers check the grader.** Every run also grades four real answers, each with one planted unsupported sentence: invented, contradicted, overstated, and true-but-outside-the-text. If the grader misses any trap, the run doesn't count.
+- **Thresholds, set before any grading:**
+  - At least 90% of answered questions have no unsupported claim.
+  - All four traps are caught.
+- **Logging:** grading calls are logged under a new `eval` usage feature (migration 0005), so their cost stays separate from readers' questions.
+
+**Why:**
+- Verbatim checks prove the quotes are real. They can't see an explanation that drifts beyond its passages, which is the subtler way to blur source and interpretation (PRD principle 6).
+- A grader can be wrong too, so the traps measure it before its verdicts are trusted.
+
+**Tradeoff:**
+- About $0.50–1.25 a run on Opus, mostly reasoning output, against 3¢ to generate the answers. It's run when the prompt, model or retrieval changes, not on every question readers ask.
+- Flags still need a human read. 90% rather than 100% allows for honest grader strictness, but every flagged claim is listed for review.
+
+## D-037 — Background from outside the text gets its own labelled block
+**Status:** Accepted (founder, 2026-11-03) · **Date:** 2026-11-03 · **Related:** D-031, D-033, D-036
+
+**Decision:**
+- **A fourth answer block, `background`:** a short, well-established fact from outside the passages that a new reader needs, such as who is speaking, what a name refers to ("Lacedaemon is Sparta"), what an old word meant, or the event a text responds to.
+- **How it's shown:** labelled as not from the text, with no citations, like disagreement notes.
+- **Interpretations stay tied to their passages.** Outside facts go in a background block, never in an interpretation.
+- **The faithfulness grader skips background blocks**, as it skips disagreement notes.
+
+**Why:**
+- The first faithfulness runs flagged true, useful glosses inside interpretations. The founder's first user, a 20-year-old new to these texts, needs that help.
+- Banning glosses would cost readers; mixing them into interpretations blurs what the text says with what the companion knows (PRD principle 6).
+- A separate, labelled block keeps both honest.
+
+**Tradeoff:** background blocks aren't checked against anything. That's the same risk as disagreement notes, kept small by the prompt: widely agreed facts only, never a claim about what the text means. The four in the first run were all accurate (Rusticus, Socrates, Lacedaemon, Carthage).
+
 ---
 
 ## Template

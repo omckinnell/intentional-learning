@@ -90,7 +90,7 @@ Vector (meaning-based) search is added only if the eval shows keyword retrieval 
 
 - [x] 3a Evaluation harness and gold questions (D-031)
 - [x] 3b Cited Q&A: `POST /works/{id}/parts/{key}/ask`, verified quotes, logged cost (D-033). Retrieval finds an expected passage for 23 of 24 gold questions
-- [ ] 3c Eval passes thresholds: **run 2 (Opus 5.5) passes all five** automatic thresholds (5.0¢ a question); **Sonnet 5.5 also passes all five** at 2.4¢ a question and **Haiku 5.5 passes all five** at 0.12¢; Haiku is now the default (D-035). Neither writes "readers disagree" notes. Still to do: the model-graded check that interpretations are supported
+- [ ] 3c Eval passes thresholds: **run 2 (Opus 5.5) passes all five** automatic thresholds (5.0¢ a question); **Sonnet 5.5 also passes all five** at 2.4¢ a question and **Haiku 5.5 passes all five** at 0.12¢; Haiku is now the default (D-035). Neither writes "readers disagree" notes. The model-graded faithfulness check (D-036) fails so far: Haiku answers were 52% clean, then **83% after tightening the prompt** (threshold 90%; the grader caught every trap). Background from outside the text now has its own labelled block (D-037); run 3 is still 83%. Remaining flags: Haiku sometimes still puts glosses and chapter numbers inside interpretations, and it miscounts Hobbes's six reasons. Still to do: reach 90% on Haiku (D-035: costs first)
 - [ ] 3d Levelled summaries
 - [ ] 3e Highlight-to-explain
 - [ ] 3f Guide sheet in the reader
