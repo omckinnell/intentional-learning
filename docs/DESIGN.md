@@ -63,7 +63,7 @@ Four tabs: **Today · Library · Map · Commonplace**. The **Guide** is a button
 
 ## Built so far (Phase 2)
 
-The reader is live in `apps/web` (`/read/...`), following the Reader wireframe's source-first layout: serif text, citations in the margin, Hobbes's margin notes as small sub-headings, and explicit next and previous links at the end of each part. The **guide sheet** (D-039) opens from a Guide button at the foot of the reader. It's a bottom sheet on phones and a right-hand panel on desktop, with Summary (reviewed orientations at three levels) and Ask (cited Q&A, signed in) tabs. Not built yet: the highlight menu (3e) and the session timer (Phase 5).
+The reader is live in `apps/web` (`/read/...`), following the Reader wireframe's source-first layout: serif text, citations in the margin, Hobbes's margin notes as small sub-headings, and explicit next and previous links at the end of each part. The **guide sheet** (D-039) opens from a Guide button at the foot of the reader. It's a bottom sheet on phones and a right-hand panel on desktop, with Summary (reviewed orientations at three levels) and Ask (cited Q&A, signed in) tabs. Selecting words within a passage shows an **Explain this** button above the Guide button; the explanation opens in the Ask tab (D-040). Save, Note and Connect from the wireframe's highlight menu come in Phases 4–5. Not built yet: the session timer (Phase 5).
 
 **Added since the wireframes:** a "Modern spelling" toggle (D-028). When it's on, an ochre label reads "Modern spelling · not the original text". Ochre is the colour already reserved for "handle with care".
 

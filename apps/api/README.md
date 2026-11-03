@@ -75,6 +75,8 @@ Vocabularies (node types, connection types, starting points…) live in `src/api
 .venv/bin/python -m api.evals.faithfulness --grades grades.json  # re-read saved grades, free
 ```
 
+`POST /works/{work_id}/parts/{part_key}/explain` with `{"ref": "4.3", "text": "..."}` (needs sign-in) explains highlighted words. The words must appear in that passage (or its modern-spelling view), or it returns 422 (D-040). Score it on the highlight gold set with `--gold ../../content/evals/explain_highlights.json`.
+
 ## Levelled summaries
 
 `GET /works/{work_id}/parts/{part_key}/summary?level=beginner|intermediate|advanced` returns a reviewed orientation to read before the part, in the companion's block shape, or 404 if none is reviewed yet (D-038). Open to everyone, like reading: summaries are generated offline, so serving them costs nothing.

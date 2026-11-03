@@ -1,0 +1,220 @@
+{
+  "lev-h1": {
+    "answerable": true,
+    "blocks": [
+      {
+        "kind": "interpretation",
+        "text": "Diffidence means distrust or mutual suspicion: each man doubts that others will leave him alone. In 13.6 it is named as the second of three causes of quarrel, after Competition and before Glory. Passage 13.4 explains it as the reason no one can feel secure, which leads men to seek mastery over others before they can be attacked.",
+        "refs": [
+          "13.4",
+          "13.6"
+        ]
+      },
+      {
+        "kind": "interpretation",
+        "text": "In 13.7, Diffidence is the cause that makes men invade \"for Safety\": they use violence not to gain but to defend themselves and what is theirs.",
+        "refs": [
+          "13.7"
+        ]
+      }
+    ]
+  },
+  "locke-h1": {
+    "answerable": true,
+    "blocks": [
+      {
+        "kind": "interpretation",
+        "text": "Locke says that when a person takes something out of the state nature left it in and works on it, his labour is combined with the thing, so the thing becomes partly his own. The labour is what makes the thing his: the person's labour is his own property, so anything it is joined to becomes his too, and this is how property arises from common things.",
+        "refs": [
+          "27"
+        ]
+      },
+      {
+        "kind": "quote",
+        "ref": "27",
+        "text": "thereby makes it his property"
+      },
+      {
+        "kind": "interpretation",
+        "text": "Locke adds a limit: this only holds 'at least where there is enough, and as good, left in common for others.' The labour excludes other people's common right to that thing, but it does not take away what others still need.",
+        "refs": [
+          "27"
+        ]
+      }
+    ]
+  },
+  "prince-h1": {
+    "answerable": true,
+    "blocks": [
+      {
+        "kind": "quote",
+        "ref": "17.6",
+        "text": "it is much safer to be feared than loved, when, of the two, either must be dispensed with"
+      },
+      {
+        "kind": "interpretation",
+        "text": "Machiavelli is saying that if a prince cannot have both, it is safer to be feared than loved. He admits that being both would be ideal, but he thinks it is hard to achieve both at once. His reason is that men are ungrateful and fickle: their affection depends on benefits, which they drop when it suits them, while fear of punishment holds them in line.",
+        "refs": [
+          "17.6"
+        ]
+      },
+      {
+        "kind": "interpretation",
+        "text": "The passage calls the bond of love a \"link of obligation\" that men break whenever it benefits them, whereas fear works through a \"dread of punishment which never fails.\" Read with 17.7, the point is that a prince should aim to be feared without being hated, since hatred is what would actually endanger him.",
+        "refs": [
+          "17.6",
+          "17.7"
+        ]
+      }
+    ]
+  },
+  "med-h1": {
+    "answerable": true,
+    "blocks": [
+      {
+        "kind": "interpretation",
+        "text": "The highlighted words open a passage that criticizes the habit of looking for escape in a quiet place. Men look for retreats in houses in the country, by the sea, or in the mountains, and the author says the reader too often wants such things. He calls this a mark of the most common sort of men, because the same retreat is always available inside oneself.",
+        "refs": [
+          "4.3"
+        ]
+      },
+      {
+        "kind": "quote",
+        "ref": "4.3",
+        "text": "it is in thy power whenever thou shalt choose to retire into thyself"
+      },
+      {
+        "kind": "interpretation",
+        "text": "The point is that the best retreat is the mind itself. The passage says a person can withdraw into their own soul, especially when it holds thoughts that bring immediate calm, and that tranquillity is the good ordering of the mind.",
+        "refs": [
+          "4.3"
+        ]
+      }
+    ]
+  },
+  "ench-h1": {
+    "answerable": true,
+    "blocks": [
+      {
+        "kind": "background",
+        "text": "Enchiridion means 'handbook'. The work is a short collection of Epictetus' teachings, compiled by his student Arrian."
+      },
+      {
+        "kind": "interpretation",
+        "text": "This is the opening division of everything that happens to us into two kinds. Some things depend on us: our opinions, our impulses toward or away from things, our desires and aversions, and in short all our own acts. Other things do not depend on us: the body, property, reputation, and public office, and in short whatever is not our own act. The rest of the passage builds on this split.",
+        "refs": [
+          "1"
+        ]
+      },
+      {
+        "kind": "quote",
+        "ref": "1",
+        "text": "the things in our power are by nature free, not subject to restraint or hindrance; but the things not in our power are weak, slavish"
+      }
+    ]
+  },
+  "rep-h1": {
+    "answerable": true,
+    "blocks": [
+      {
+        "kind": "interpretation",
+        "text": "The highlighted phrase refers to a story Glaucon tells about a shepherd named Gyges, who finds a ring in an opening in the earth. Turning the ring's collet inward makes him invisible, and turning it outward makes him visible again. Glaucon uses this to imagine a power that would let a person act without being seen and so without fear of punishment. Gyges uses the ring to seduce the queen, conspire against the king, and take the kingdom.",
+        "refs": [
+          "2.17"
+        ]
+      },
+      {
+        "kind": "quote",
+        "ref": "2.17",
+        "text": "turn the collet of the ring inside his hand, when instantly he became invisible"
+      },
+      {
+        "kind": "background",
+        "text": "Gyges is the ancestor of Croesus the Lydian, according to the passage; the story is a traditional tale that Glaucon presents as a thought experiment."
+      }
+    ]
+  },
+  "thuc-h1": {
+    "answerable": true,
+    "blocks": [
+      {
+        "kind": "quote",
+        "ref": "5.126",
+        "text": "the strong do what they can and the weak suffer what they must"
+      },
+      {
+        "kind": "interpretation",
+        "text": "The Athenians are stating a principle they say both sides already know: when it comes to justice, right only counts between parties who are equal in power. Where one side is much stronger, the stronger side does what it is able to do and the weaker side accepts what it has to endure. The Athenians use this to set aside arguments about right and wrong and to focus the talks on what is feasible, given the real power each side holds.",
+        "refs": [
+          "5.126"
+        ]
+      },
+      {
+        "kind": "interpretation",
+        "text": "Read in context, this is the Athenian reason for refusing to argue over justice. They say they will not offer claims to their empire or accusations of wrong, and they ask the Melians to speak about what is feasible. The Melians answer in 5.127 by asking that the appeal to what is fair and right be kept, so the two sides are already disagreeing about what the conference should be about.",
+        "refs": [
+          "5.126",
+          "5.127"
+        ]
+      }
+    ]
+  },
+  "keynes-h1": {
+    "answerable": true,
+    "blocks": [
+      {
+        "kind": "background",
+        "text": "Carthage was a North African city that Rome defeated in the Punic Wars. Its name became shorthand for a harsh peace that strips a defeated enemy of its power."
+      },
+      {
+        "kind": "interpretation",
+        "text": "Keynes says that once one accepts the view that the old order does not change, because human nature stays the same, and rejects the League of Nations ideas, a harsh peace follows, 'to the full extent of the momentary power to impose it.' The 'Carthaginian Peace' is that harsh settlement. The passage ties France's policy to this view: guarantees lead to more irritation, which calls for more provisions to crush Germany, and Clemenceau did not feel bound by the Fourteen Points.",
+        "refs": [
+          "3.9"
+        ]
+      }
+    ]
+  },
+  "decl-h1": {
+    "answerable": true,
+    "blocks": [
+      {
+        "kind": "interpretation",
+        "text": "The phrase says the writers take the following statements as truths so plainly right that they need no proof: \"self-evident\" means obvious to anyone who thinks about it, not something that must be demonstrated. The truths named next are that all men are created equal and have certain unalienable Rights, including Life, Liberty and the pursuit of Happiness.",
+        "refs": [
+          "3"
+        ]
+      },
+      {
+        "kind": "quote",
+        "ref": "3",
+        "text": "We hold these truths to be self-evident, that all men are created equal"
+      },
+      {
+        "kind": "background",
+        "text": "\"Unalienable\" is an older spelling of \"inalienable\", meaning rights that cannot be given away or taken away."
+      }
+    ]
+  },
+  "gett-h1": {
+    "answerable": true,
+    "blocks": [
+      {
+        "kind": "background",
+        "text": "A score is twenty, so four score means eighty. The phrase is an old-fashioned way of saying eighty-seven years, and Lincoln's speech was given in 1863, during the American Civil War. Eighty-seven years before that points to 1776, the year the United States declared independence."
+      },
+      {
+        "kind": "quote",
+        "ref": "1",
+        "text": "Four score and seven years ago our fathers brought forth on this continent, a new nation"
+      },
+      {
+        "kind": "interpretation",
+        "text": "The opening words count back in time: four score (eighty) and seven years. Lincoln is marking how long the nation has existed, presenting its founders as \"our fathers\" who brought forth a new nation on this continent. The speech then contrasts that founding with the present, when the nation is at war.",
+        "refs": [
+          "1"
+        ]
+      }
+    ]
+  }
+}
