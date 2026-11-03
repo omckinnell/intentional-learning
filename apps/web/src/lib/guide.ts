@@ -15,3 +15,21 @@ export type GuideBlock =
 
 /** A part's reviewed orientations, by level; levels without one are missing. */
 export type Summaries = Partial<Record<Level, GuideBlock[]>>;
+
+export type CardNode = { id: string; label: string; type: string; summary: string; readable: boolean };
+
+/** A published connection, with how it was found and checked (D-049). */
+export type ConnectionCard = {
+  id: string;
+  source: CardNode;
+  verb: string;
+  target: CardNode;
+  explanation: string;
+  evidence: string;
+  evidence_link: { work_id: string; part_key: string; ref: string } | null;
+  in_this_part: boolean;
+  debated: boolean;
+  debate_note: string | null;
+  open_question: string | null;
+  review: "curated" | "human_reviewed" | "ai_reviewed";
+};

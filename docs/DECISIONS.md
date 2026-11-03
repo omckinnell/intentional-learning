@@ -827,6 +827,27 @@ No candidate was dropped for a non-verbatim quote or a missing passage.
 - This departs from PRD principle "nothing enters the shared graph unreviewed" and D-016's ≥95% gate. Some wrong connections will be published. The eval suggests roughly one in ten of the judge's calls would differ from a careful human's.
 - The mitigations are the AI-reviewed label, every connection's quoted evidence, and a human re-review of a sample before the beta (Phase 7).
 
+## D-049 — Connection cards in the guide sheet
+**Status:** Proposed · **Date:** 2026-11-03 · **Related:** D-004, D-008, D-016, D-021, D-039, D-048
+
+**Decision:**
+- **The guide sheet gains a Connections tab** next to Summary and Ask. It lists the work's published connections in both directions as cards.
+- **Each card has:**
+  - a sentence, "Burke critiques Machiavelli's The Prince"; the other idea links to the reader when it's a work we have
+  - the other idea's summary
+  - the explanation
+  - the evidence, linked to its passage when it's in one of our texts
+  - an ochre **Debated** note and a blue **Open question**, where the connection has them (D-021)
+- **How it was checked is always shown:** **Curated**, **AI-found · reviewed by a person**, or **AI-found · AI-reviewed** (D-016, D-048). Readers can always tell the judge's calls from a person's.
+- **Order:** connections evidenced in the part being read come first ("In Chapter XXVII"), then curated ones, then AI-reviewed ones. The list visibly ends: "That's every connection for Hobbes's Leviathan, for now."
+- **API:** `GET /works/{id}/connections?part=` is open, like reading, and cached for minutes on the web side so newly published connections appear soon.
+
+**Why:** This is the first place readers meet the graph, which the PRD calls the product's core. It's shown in the reader, where the connection's evidence is one tap away.
+
+**Tradeoff:**
+- Non-work ideas (concepts, events) have no page yet, so they're shown but not linked. Ideas become pages with the local graph view (4h).
+- The wireframe's "another reading" side-by-side view isn't built yet.
+
 ---
 
 ## Template

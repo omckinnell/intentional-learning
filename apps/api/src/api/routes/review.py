@@ -18,6 +18,7 @@ from api.connections.agreement import measure
 from api.connections.judge import TYPE_MEANINGS
 from api.db.models import Edge, Node, Passage
 from api.deps import app_settings, db_session
+from api.routes.works import EvidenceLinkOut as EvidenceLink
 from api.routes.works import api_key
 
 router = APIRouter(prefix="/review", tags=["review"])
@@ -30,14 +31,6 @@ class ReviewNode(BaseModel):
     label: str
     type: str
     summary: str
-
-
-class EvidenceLink(BaseModel):
-    """Where the quoted passage is in the reader."""
-
-    work_id: str
-    part_key: str
-    ref: str
 
 
 class ReviewItem(BaseModel):

@@ -116,7 +116,7 @@ Measure first, as in Phase 3: the judge's eval comes before the judge (D-043).
 - [ ] 4c Candidate generation: from the texts, with quoted evidence, run on all 11 works (D-045): 37 candidates, 24 published by the judge as AI-reviewed (D-048), for $0.43. Still to do: Wikidata / OpenAlex / similarity when the texts run out
 - [x] 4d **Internal review tool:** `/review`, blind, Include / Reject / Skip with optional reasons (D-046)
 - [x] 4e Judge-vs-founder agreement tracking, the basis for automation (D-047): shown on the review page; automation was meant to wait for 100+ decisions and 95% precision, but **for now the judge decides alone, labelled AI-reviewed (D-048)**. Re-review a sample before the beta
-- [ ] 4f Connection cards
+- [x] 4f Connection cards: the guide sheet's Connections tab, with review labels and evidence links (D-049)
 - [ ] 4g Connect two ideas (graph-grounded, honest "not connected")
 - [ ] 4h Local graph view with explored / frontier styling
 

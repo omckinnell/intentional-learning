@@ -6,7 +6,13 @@
  */
 import { cacheLife } from "next/cache";
 
-import { LEVELS, type GuideBlock, type Level, type Summaries } from "@/lib/guide";
+import {
+  LEVELS,
+  type ConnectionCard,
+  type GuideBlock,
+  type Level,
+  type Summaries,
+} from "@/lib/guide";
 import type { Decision, DecisionResult, ReviewQueue } from "@/lib/review";
 
 const API_URL = process.env.API_URL ?? "http://localhost:8000";
@@ -123,6 +129,14 @@ export async function getSummaries(workId: string, partKey: string): Promise<Sum
   return Object.fromEntries(
     [first, ...rest].filter((s) => s).map((s) => [s!.level, s!.blocks]),
   );
+}
+
+/** A work's published connections, those evidenced in ``partKey`` first (D-049). */
+export async function getConnections(workId: string, partKey: string): Promise<ConnectionCard[]> {
+  "use cache";
+  cacheLife("minutes"); // the judge can publish new ones at any time (D-048)
+  const query = `?part=${encodeURIComponent(partKey)}`;
+  return (await getJson<ConnectionCard[]>(`/works/${encodeURIComponent(workId)}/connections${query}`)) ?? [];
 }
 
 export type CompanionAnswer = { answerable: boolean; blocks: GuideBlock[] };

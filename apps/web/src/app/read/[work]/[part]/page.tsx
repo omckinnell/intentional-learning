@@ -5,7 +5,7 @@ import { Suspense } from "react";
 import { BackLink } from "@/components/back-link";
 import { GuideSheet } from "@/components/guide-sheet";
 import { PassageList } from "@/components/passage-list";
-import { getPart, getSummaries, type PartPage } from "@/lib/api";
+import { getConnections, getPart, getSummaries, type PartPage } from "@/lib/api";
 import { signInConfigured } from "@/lib/supabase/config";
 import { createSupabaseServerClient } from "@/lib/supabase/server";
 
@@ -117,8 +117,9 @@ async function isSignedIn(): Promise<boolean | null> {
 }
 
 async function Guide({ page }: { page: PartPage }) {
-  const [summaries, signedIn] = await Promise.all([
+  const [summaries, connections, signedIn] = await Promise.all([
     getSummaries(page.work_id, page.part.key),
+    getConnections(page.work_id, page.part.key),
     isSignedIn(),
   ]);
   return (
@@ -127,6 +128,8 @@ async function Guide({ page }: { page: PartPage }) {
       partKey={page.part.key}
       partLabel={page.part.label}
       summaries={summaries}
+      connections={connections}
+      workTitle={page.work_title}
       refsOnPage={page.passages.map((p) => p.ref)}
       signedIn={signedIn}
     />
