@@ -7,6 +7,7 @@ or from ``apps/api/.env``. Secrets never go in code; see ``.env.example`` for th
 from functools import lru_cache
 from pathlib import Path
 
+from pydantic import Field, SecretStr
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 # apps/api/src/api/config.py -> repository root
@@ -25,6 +26,11 @@ class Settings(BaseSettings):
     # Supabase project URL, e.g. https://abcd.supabase.co. Sign-in tokens are checked against
     # its published public keys, so no secret is needed. Unset: signed-in endpoints return 503.
     supabase_url: str | None = None
+    # Claude API key, read from ANTHROPIC_API_KEY (the SDK's own name, so no API_ prefix).
+    # SecretStr keeps it out of logs and error messages. Unset: the companion returns 503.
+    anthropic_api_key: SecretStr | None = Field(default=None, validation_alias="ANTHROPIC_API_KEY")
+    companion_model: str = "claude-opus-5-5"
+    companion_effort: str = "medium"
 
 
 @lru_cache

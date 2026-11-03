@@ -169,17 +169,70 @@ def format_report(report: EvalReport) -> str:
     return "\n".join(lines)
 
 
+def live_answers(questions: list[GoldQuestion], save_to: Path) -> dict[str, CompanionAnswer]:
+    """Ask the real companion every question (paid calls, each logged in ai_usage)."""
+    import anthropic  # only needed for live runs
+
+    from api.companion.ask import CompanionError, ask
+    from api.db.session import make_engine, make_sessionmaker
+
+    settings = Settings()
+    if settings.anthropic_api_key is None:
+        raise SystemExit("ANTHROPIC_API_KEY isn't set in apps/api/.env")
+    client = anthropic.Anthropic(api_key=settings.anthropic_api_key.get_secret_value())
+    engine = make_engine(settings)
+    answers: dict[str, CompanionAnswer] = {}
+    try:
+        for question in questions:
+            with make_sessionmaker(engine)() as session:
+                try:
+                    result = ask(
+                        session,
+                        client,
+                        work_id=question.work_id,
+                        part_key="" if question.part_key == "all" else question.part_key,
+                        question=question.question,
+                        model=settings.companion_model,
+                        effort=settings.companion_effort,
+                    )
+                    answers[question.id] = result.answer
+                    note = (
+                        f"removed {len(result.removed_quotes)} quote(s)"
+                        if result.removed_quotes
+                        else ""
+                    )
+                    print(f"  {question.id:10} answered {note}")
+                except CompanionError as error:
+                    print(f"  {question.id:10} failed: {error}")
+                session.commit()  # keep the usage rows
+    finally:
+        engine.dispose()
+    save_to.write_text(
+        json.dumps({qid: a.model_dump() for qid, a in answers.items()}, indent=2), encoding="utf-8"
+    )
+    print(f"Saved {len(answers)} answers to {save_to}\n")
+    return answers
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(prog="python -m api.evals.companion")
-    parser.add_argument("--answers", type=Path, required=True, help="JSON: question id -> answer")
+    source = parser.add_mutually_exclusive_group(required=True)
+    source.add_argument("--answers", type=Path, help="score saved answers: question id -> answer")
+    source.add_argument(
+        "--live", type=Path, metavar="SAVE_TO", help="ask the real companion (costs money), save"
+    )
     parser.add_argument(
         "--gold", type=Path, default=Settings().content_dir / "evals" / "companion_questions.json"
     )
     args = parser.parse_args()
+    questions = load_gold(args.gold)
 
-    saved = json.loads(args.answers.read_text(encoding="utf-8"))
-    answers = {qid: CompanionAnswer.model_validate(a) for qid, a in saved.items()}
-    report = evaluate(load_gold(args.gold), lambda q: answers.get(q.id))
+    if args.live:
+        answers = live_answers(questions, args.live)
+    else:
+        saved = json.loads(args.answers.read_text(encoding="utf-8"))
+        answers = {qid: CompanionAnswer.model_validate(a) for qid, a in saved.items()}
+    report = evaluate(questions, lambda q: answers.get(q.id))
     print(format_report(report))
     raise SystemExit(0 if all(report.passes().values()) else 1)
 

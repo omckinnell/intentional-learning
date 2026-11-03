@@ -35,6 +35,8 @@ PRICES: dict[str, Rates] = {
     "claude-sonnet-5-5": rates("2", "2.50", "4", "0.10", "10"),
     "claude-haiku-5-5": rates("0.10", "0.125", "0.20", "0.01", "0.50"),
     "claude-fable-5-1": rates("10", "12.50", "20", "0.25", "50"),
+    # Where server-side refusal fallbacks may route a declined request (D-033).
+    "claude-opus-4-8": rates("5", "6.25", "10", "0.50", "25"),
 }
 
 # Claude Haiku 5.5 charges more when a request's whole prompt (uncached input plus cache reads

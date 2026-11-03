@@ -24,6 +24,8 @@ PASSAGE = "And the life of man, solitary, poore, nasty, brutish, and short."
         "“the life of man, solitary, poore”",  # curly quotes around it are fine
         "the life of man ... brutish, and short",  # an omission marked with an ellipsis
         "And the life of man,\n solitary",  # different line breaks
+        "and the life of man",  # first letter's case changed when lifted from the sentence
+        "Solitary, poore, nasty",
     ],
 )
 def test_verbatim_quotes_are_accepted(quote):
@@ -36,6 +38,7 @@ def test_verbatim_quotes_are_accepted(quote):
         "solitary, poor, nasty, brutish, and short",  # modernized spelling is not the source
         "short ... the life of man",  # pieces out of order
         "the life of man is brutish",  # paraphrase
+        "and the Life of man",  # case differs beyond the first letter
         "",
     ],
 )

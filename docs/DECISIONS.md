@@ -443,6 +443,35 @@ Auto-published connections keep an "AI-reviewed" label distinct from "Human-revi
 
 **Tradeoff:** Questions phrased very differently from the text ("what makes people distrust each other?" where Hobbes says "diffidence") may retrieve poorly across a whole work. That's exactly what the eval's explain questions are there to expose.
 
+**Evidence so far (2026-11-03, no AI calls needed):** retrieval finds an expected passage for 23 of 24 answerable gold questions. The miss is `thuc-01`: the Melian passage says "right" where the question says "justice", the gap vector search would close. One miss is within the 85% threshold, so vectors stay deferred.
+
+---
+
+## D-033 — How the companion answers
+**Status:** Proposed · **Date:** 2026-11-03 · **Related:** D-017, D-030, D-031, D-032
+
+**Decision:**
+- **Model: Claude Opus 5.5 at `medium` effort**, set in `API_COMPANION_MODEL` and `API_COMPANION_EFFORT` so they can be tuned against the eval without code changes.
+- **Structured output** in a fixed JSON schema (answerable + quote, interpretation and disagreement blocks), so the reader always gets source and interpretation separately.
+- **Passages are sent as data**, inside `<passage ref=…>` tags, with an explicit instruction that nothing in them is an instruction. This defends against prompt injection from texts.
+- **Checked before shown:**
+  - Quotes that aren't verbatim in a passage we sent, including modernized spellings, are removed.
+  - Citations to passages we didn't send are dropped.
+  - A declined answer never quotes.
+  - Removals are reported in the response's `checks`.
+- **Server-side refusal fallbacks are on** (`fallbacks: "default"`): if a safety classifier declines, the API retries on Anthropic's recommended model. Opus 4.8 is priced in the usage log for that case.
+- **Asking needs an account**, because each question costs money. Reading stays open. Every call is logged with its cost (D-030), even when the answer fails.
+- **The system prompt carries the product's rules:**
+  - answer only from the passages
+  - copy original spelling
+  - say "the text doesn't address this" rather than reach for general knowledge
+  - correct false premises
+  - explain rather than write graded work (D-017)
+
+**Why:** Each choice serves source fidelity (PRD principle 6) or keeps cost visible. The verbatim check is cheap and catches the most damaging error, a misquote, before any reader sees it.
+
+**Tradeoff:** Roughly 3–6 cents per question at current prices (about 7,000 input tokens of passages, plus reasoning and output); a full eval run is about $1–1.50. Prompt caching and a cheaper model are levers to measure against the eval later, not to assume.
+
 ---
 
 ## Template
