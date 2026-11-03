@@ -90,7 +90,7 @@ These verdicts are marked `claude (fact-check, delegated by founder)` and don't 
 
 ## Findings so far
 
-- **Size:** 60 nodes, 87 active connections, 30 bridges between starting points; every pair is bridged.
+- **Size:** 60 nodes, 87 active connections, 31 bridges between starting points; every pair is bridged.
 - **One dead end remains:** the Marcomannic Wars connect only to the *Meditations*. They'll get more connections when Roman material is added, rather than being given a weak one now.
 - **Two node types were missing** (`Institution`, `Person`), proposed in D-020.
 - **Debated connections are common** (about a quarter), so the UI needs a clear, calm way to show disagreement.
