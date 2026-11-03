@@ -33,3 +33,10 @@ export type ConnectionCard = {
   open_question: string | null;
   review: "curated" | "human_reviewed" | "ai_reviewed";
 };
+
+export type Idea = { id: string; label: string; type: string };
+
+/** Paths between two ideas, each a list of connections from start to end (D-050). */
+export type ConnectResult = { start: Idea; end: Idea; paths: ConnectionCard[][] };
+
+export type ConnectExplanation = ConnectResult & { explanation: string | null; uses: string[] };

@@ -80,9 +80,14 @@ export default function TodayPage() {
           <path d="M9 6l6 6-6 6" />
         </svg>
       </Link>
-      <Link href="/read" className="flex min-h-11 items-center text-[14px] font-medium">
-        Browse the library
-      </Link>
+      <div className="flex flex-wrap gap-x-6">
+        <Link href="/read" className="flex min-h-11 items-center text-[14px] font-medium">
+          Browse the library
+        </Link>
+        <Link href="/connect" className="flex min-h-11 items-center text-[14px] font-medium">
+          Connect two ideas
+        </Link>
+      </div>
 
       <Suspense>
         <AccountStatus />

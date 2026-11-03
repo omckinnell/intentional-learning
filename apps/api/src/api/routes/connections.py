@@ -68,18 +68,11 @@ def review_of(edge: Edge) -> Review:
     return "human_reviewed"
 
 
-@router.get("/{work_id}/connections", response_model=list[ConnectionCard])
-def work_connections(
-    work_id: str,
-    session: Annotated[Session, Depends(db_session)],
-    part: Annotated[str | None, Query(description="the part being read")] = None,
+def build_cards(
+    session: Session, edges: list[Edge], *, work_id: str | None = None, part: str | None = None
 ) -> list[ConnectionCard]:
-    get_work(session, work_id)
-    edges = session.scalars(
-        select(Edge).where(
-            Edge.status == "published", or_(Edge.source_id == work_id, Edge.target_id == work_id)
-        )
-    ).all()
+    """Cards for ``edges``, in the same order. ``work_id`` and ``part`` mark the ones whose
+    evidence is in the part being read."""
     readable = set(session.scalars(select(Passage.work_id).distinct()))
     part_of_ref: dict[tuple[str, str], str] = {}
     wanted = [(e.evidence_work_id, e.evidence_ref) for e in edges if e.evidence_ref]
@@ -126,6 +119,22 @@ def work_connections(
                 review=review_of(e),
             )
         )
+    return cards
+
+
+@router.get("/{work_id}/connections", response_model=list[ConnectionCard])
+def work_connections(
+    work_id: str,
+    session: Annotated[Session, Depends(db_session)],
+    part: Annotated[str | None, Query(description="the part being read")] = None,
+) -> list[ConnectionCard]:
+    get_work(session, work_id)
+    edges = session.scalars(
+        select(Edge).where(
+            Edge.status == "published", or_(Edge.source_id == work_id, Edge.target_id == work_id)
+        )
+    ).all()
+    cards = build_cards(session, list(edges), work_id=work_id, part=part)
     # Connections shown in this part first, then curated ones, then the rest; ties by name.
     order = {"curated": 0, "human_reviewed": 1, "ai_reviewed": 2}
 

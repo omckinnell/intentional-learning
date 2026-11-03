@@ -20,7 +20,16 @@ function NodeName({ node, current }: { node: CardNode; current: string }) {
   return <span className="font-semibold">{node.label}</span>;
 }
 
-function Card({ card, workId, onCite }: { card: ConnectionCard; workId: string; onCite?: () => void }) {
+/** One connection. ``workId`` is the work being read, if any: its name isn't linked. */
+export function Card({
+  card,
+  workId = "",
+  onCite,
+}: {
+  card: ConnectionCard;
+  workId?: string;
+  onCite?: () => void;
+}) {
   const other = card.source.id === workId ? card.target : card.source;
   const link = card.evidence_link;
   const here = link && link.work_id === workId && card.in_this_part;
