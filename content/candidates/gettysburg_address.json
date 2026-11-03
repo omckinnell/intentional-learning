@@ -1,0 +1,11 @@
+{
+  "work_id": "gettysburg_address",
+  "model": "claude-haiku-5-5",
+  "judge_model": "claude-haiku-5-5",
+  "generated_on": "2026-11-03",
+  "windows": 1,
+  "candidates": [],
+  "dropped": {
+    "pair already in the graph": 2
+  }
+}

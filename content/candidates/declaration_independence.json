@@ -1,0 +1,42 @@
+{
+  "work_id": "declaration_independence",
+  "model": "claude-haiku-5-5",
+  "judge_model": "claude-haiku-5-5",
+  "generated_on": "2026-11-03",
+  "windows": 1,
+  "candidates": [
+    {
+      "source_id": "declaration_independence",
+      "type": "shares_premise_with",
+      "target_id": "social_contract",
+      "explanation": "The passage grounds the legitimacy of government in the consent of the governed, which is the core idea of social contract theory that political authority rests on agreement among the people.",
+      "ref": "3",
+      "quote": "deriving their just powers from the consent of the governed",
+      "judge": {
+        "verdict": "include",
+        "reason": null,
+        "contested": false,
+        "confidence": "high",
+        "rationale": "The Declaration's claim that governments derive their just powers from the consent of the governed is a shared core idea with social contract theory, and the type correctly claims a common premise without asserting influence. The evidence quote is citable."
+      }
+    },
+    {
+      "source_id": "declaration_independence",
+      "type": "applies_to",
+      "target_id": "separation_of_powers",
+      "explanation": "The grievance that the king made judges dependent on his will and seized legislative power illustrates the danger that separation of powers is meant to prevent, when one authority holds the branches together.",
+      "ref": "12",
+      "quote": "He has made Judges dependent on his Will alone",
+      "judge": {
+        "verdict": "include",
+        "reason": null,
+        "contested": false,
+        "confidence": "medium",
+        "rationale": "The Declaration's grievance that the king made judges dependent on his will and usurped legislative power is a concrete instance of the concentration of power that separation of powers is designed to prevent, so the source's content illuminates the target. The quoted language is accurate and citable to the Declaration's text."
+      }
+    }
+  ],
+  "dropped": {
+    "pair already in the graph": 1
+  }
+}

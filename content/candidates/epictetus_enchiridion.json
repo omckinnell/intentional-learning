@@ -1,0 +1,12 @@
+{
+  "work_id": "epictetus_enchiridion",
+  "model": "claude-haiku-5-5",
+  "judge_model": "claude-haiku-5-5",
+  "generated_on": "2026-11-03",
+  "windows": 52,
+  "candidates": [],
+  "dropped": {
+    "pair already in the graph": 60,
+    "cites a passage not in the window": 8
+  }
+}

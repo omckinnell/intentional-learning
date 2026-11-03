@@ -1,0 +1,27 @@
+{
+  "work_id": "machiavelli_prince",
+  "model": "claude-haiku-5-5",
+  "judge_model": "claude-haiku-5-5",
+  "generated_on": "2026-11-03",
+  "windows": 27,
+  "candidates": [
+    {
+      "source_id": "machiavelli_prince",
+      "type": "contrasts_with",
+      "target_id": "dichotomy_of_control",
+      "explanation": "Machiavelli holds that Fortune controls about half of human actions and leaves the rest to us, which sets a partial, graded boundary between the controllable and the uncontrollable. The Stoic dichotomy of control draws a sharper line between what is up to us and everything else.",
+      "ref": "25.1",
+      "quote": "Fortune is the arbiter of one-half of our actions, but that she still leaves us to direct the other half",
+      "judge": {
+        "verdict": "include",
+        "reason": null,
+        "contested": false,
+        "confidence": "high",
+        "rationale": "Machiavelli's Prince 25 explicitly divides human action between Fortune and human control, while the Stoic dichotomy of control draws a sharp line between what is up to us and everything else. The comparison of these two boundaries between the controllable and uncontrollable is a documented, instructive contrast, and the quoted passage is citable."
+      }
+    }
+  ],
+  "dropped": {
+    "pair already in the graph": 12
+  }
+}

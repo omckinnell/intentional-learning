@@ -1,0 +1,89 @@
+{
+  "work_id": "marcus_meditations",
+  "model": "claude-haiku-5-5",
+  "judge_model": "claude-haiku-5-5",
+  "generated_on": "2026-11-03",
+  "windows": 12,
+  "candidates": [
+    {
+      "source_id": "marcus_meditations",
+      "type": "applies_to",
+      "target_id": "dichotomy_of_control",
+      "explanation": "The passage sorts what is in one's own power (purpose, judgement, conduct) from what belongs to others, which illustrates the Stoic distinction between what is up to us and what is not.",
+      "ref": "2.17",
+      "quote": "not feeling the need of another man's doing or not doing anything",
+      "judge": {
+        "verdict": "include",
+        "reason": null,
+        "contested": false,
+        "confidence": "high",
+        "rationale": "Meditations repeatedly applies the Stoic distinction between what is up to us and what is not, so the work's ideas illuminate the dichotomy of control, which fits applies_to. The cited passage is loosely quoted, but the relationship is well documented and checkable."
+      }
+    },
+    {
+      "source_id": "marcus_meditations",
+      "type": "shares_premise_with",
+      "target_id": "cbt",
+      "explanation": "Both hold that how a person interprets an event, rather than the event itself, determines how much it hurts.",
+      "ref": "7.14",
+      "quote": "unless I think that what has happened is an evil, am not injured",
+      "judge": {
+        "verdict": "include",
+        "reason": null,
+        "contested": false,
+        "confidence": "high",
+        "rationale": "The Stoic idea that judgments about events, rather than the events themselves, cause distress is documented in Meditations and Epictetus, and it is a shared premise with CBT's cognitive model. The type shares_premise_with fits because the link claims no direct influence, and the Meditations 7.14 evidence is citable."
+      }
+    },
+    {
+      "source_id": "marcus_meditations",
+      "type": "contrasts_with",
+      "target_id": "smith_tms",
+      "explanation": "Smith grounds morality in sympathy with others' feelings, whereas this passage rejects letting the understanding sympathize with the affects of the body, an instructive opposition in the account of emotion and virtue.",
+      "ref": "7.66",
+      "quote": "nor allowing his understanding to sympathize with the affects of the miserable flesh",
+      "judge": {
+        "verdict": "include",
+        "reason": null,
+        "contested": false,
+        "confidence": "medium",
+        "rationale": "Both works take up the idea of sympathy as fellow-feeling with emotional states, and Marcus's 7.66 rejects letting reason sympathize with passions, which is a real and instructive contrast with Smith's sympathy-based account of morality. The explanation slightly overstates the match, since Marcus's passage concerns the body's affects rather than others' feelings, so confidence is medium."
+      }
+    },
+    {
+      "source_id": "marcus_meditations",
+      "type": "responds_to",
+      "target_id": "plato_republic",
+      "explanation": "Marcus tells himself not to expect a Platonic ideal city, dismissing the Republic's ideal as something he should not count on for change. The passage names the Republic directly.",
+      "ref": "9.29",
+      "quote": "nor yet expect Plato’s Republic",
+      "judge": {
+        "verdict": "include",
+        "reason": null,
+        "contested": false,
+        "confidence": "medium",
+        "rationale": "Marcus Aurelius explicitly names Plato's Republic in the Meditations and tells himself not to expect its ideal city, so the passage directly answers the Republic. The exact section number in the evidence may be off (the line is often cited at 5.16), so a reviewer should verify it."
+      }
+    },
+    {
+      "source_id": "marcus_meditations",
+      "type": "shares_premise_with",
+      "target_id": "aristotle_politics",
+      "explanation": "Both rest on the premise that humans are naturally social and political, so that political communities and friendships arise from human nature. No influence is claimed in the passage.",
+      "ref": "9.16",
+      "quote": "rational social animal",
+      "judge": {
+        "verdict": "include",
+        "reason": null,
+        "contested": false,
+        "confidence": "medium",
+        "rationale": "Marcus's 'rational social animal' (Meditations 9.16) and Aristotle's 'political animal' both rest on the claim that human nature is inherently social, a shared premise that does not require any claimed influence. The explanation is specific and citable, though the connection is somewhat generic in the field."
+      }
+    }
+  ],
+  "dropped": {
+    "pair already in the graph": 16,
+    "duplicate": 12,
+    "another type for the same pair": 4
+  }
+}

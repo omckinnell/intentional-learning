@@ -1,0 +1,30 @@
+{
+  "work_id": "thucydides_history",
+  "model": "claude-haiku-5-5",
+  "judge_model": "claude-haiku-5-5",
+  "generated_on": "2026-11-03",
+  "windows": 34,
+  "candidates": [
+    {
+      "source_id": "thucydides_history",
+      "type": "applies_to",
+      "target_id": "might_makes_right",
+      "explanation": "In this passage the Athenian herald argues that conquest gives a right to hold ground, so the claim to right rests on force, which illuminates the view that justice is whatever serves the stronger.",
+      "ref": "4.106",
+      "quote": "They stood where they stood by the right of the sword.",
+      "judge": {
+        "verdict": "include",
+        "reason": null,
+        "contested": false,
+        "confidence": "medium",
+        "rationale": "Thucydides' Melian Dialogue is a standard scholarly comparison to Thrasymachus's view that justice is the advantage of the stronger, so the connection's idea is sound and specific. The cited passage (4.106) is uncertain to me and should be checked, since the Melian Dialogue (5.84-116) is the more usual anchor."
+      }
+    }
+  ],
+  "dropped": {
+    "pair already in the graph": 23,
+    "quote not verbatim": 2,
+    "duplicate": 2,
+    "another type for the same pair": 2
+  }
+}

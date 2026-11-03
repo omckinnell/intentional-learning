@@ -1,0 +1,27 @@
+{
+  "work_id": "plato_republic",
+  "model": "claude-haiku-5-5",
+  "judge_model": "claude-haiku-5-5",
+  "generated_on": "2026-11-03",
+  "windows": 20,
+  "candidates": [
+    {
+      "source_id": "plato_republic",
+      "type": "applies_to",
+      "target_id": "tyranny_of_majority",
+      "explanation": "Socrates describes a democracy that turns on loyal citizens, calling them to account and branding them oligarchs, which illustrates how a democratic majority can punish dissenters.",
+      "ref": "8.303",
+      "quote": "she calls them to account and punishes them",
+      "judge": {
+        "verdict": "include",
+        "reason": null,
+        "contested": true,
+        "confidence": "medium",
+        "rationale": "Plato's Republic Book 8 critiques democracy as a regime where the people's champion turns on the wealthy and dissenters, a recognized precursor to the later concept of majority oppression, though the concept itself is Tocqueville's and Mill's and the explanation's details about whom the democracy targets are loose."
+      }
+    }
+  ],
+  "dropped": {
+    "pair already in the graph": 14
+  }
+}

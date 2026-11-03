@@ -1,0 +1,164 @@
+{
+  "work_id": "burke_reflections",
+  "model": "claude-haiku-5-5",
+  "judge_model": "claude-haiku-5-5",
+  "generated_on": "2026-11-03",
+  "windows": 14,
+  "candidates": [
+    {
+      "source_id": "burke_reflections",
+      "type": "shares_premise_with",
+      "target_id": "social_contract",
+      "explanation": "Burke grounds the legal order in a compact among the people of the state that binds successive generations. This rests on the same premise as social contract theory, that authority comes from an agreement, though Burke does not cite any contract theorist.",
+      "ref": "36",
+      "quote": "original compact of the state",
+      "judge": {
+        "verdict": "include",
+        "reason": null,
+        "contested": true,
+        "confidence": "medium",
+        "rationale": "Burke's Reflections explicitly invokes an 'original compact of the state' binding generations, which shares the premise that political authority rests on agreement, and the evidence points to a checkable passage. Scholars dispute whether Burke is a genuine contract theorist, since he also rejects abstract contractarian reasoning, so this is marked contested."
+      }
+    },
+    {
+      "source_id": "burke_reflections",
+      "type": "contrasts_with",
+      "target_id": "english_civil_war",
+      "explanation": "Burke names an earlier English revolution about forty years before 1688 and says the Old Jewry dissenters confuse it with the Revolution of 1688 and with France. He wants the 1688 settlement kept separate from that earlier upheaval.",
+      "ref": "28",
+      "quote": "a revolution which happened in England about forty years before",
+      "judge": {
+        "verdict": "reject",
+        "reason": "wrong type",
+        "contested": false,
+        "confidence": "medium",
+        "rationale": "Burke does mention the earlier 1640s upheaval and distinguishes it from 1688, so the reference is real and citable. But the contrast he draws is between 1688 and the 1640s, while the link here is between the Reflections and the Civil War event itself, and the Reflections is not an argument against or about that war. The relationship is closer to a passing reference than to an instructive opposition between the two."
+      }
+    },
+    {
+      "source_id": "burke_reflections",
+      "type": "critiques",
+      "target_id": "rousseau_social_contract",
+      "explanation": "Burke argues against the idea that the will of the people, as expressed by majority choice, makes government legitimate or good, which is the general-will view Rousseau defends.",
+      "ref": "96",
+      "quote": "The will of the many, and their interest, must very often differ",
+      "judge": {
+        "verdict": "reject",
+        "reason": "other",
+        "contested": true,
+        "confidence": "medium",
+        "rationale": "Burke's Reflections mainly targets Price, Paine and the National Assembly rather than Rousseau's Social Contract, so the critique of the general will is an inferred opposition, not a documented argument against that work. The quoted line about the will of the many differing from their interest is a general critique of majoritarianism that the evidence does not tie to Rousseau."
+      }
+    },
+    {
+      "source_id": "burke_reflections",
+      "type": "critiques",
+      "target_id": "machiavelli_prince",
+      "explanation": "Burke rejects the Machiavellian approach to policy, which he treats as an odious way of justifying crime in the name of public benefit.",
+      "ref": "151",
+      "quote": "odious maxims of a Machiavelian policy",
+      "judge": {
+        "verdict": "include",
+        "reason": null,
+        "contested": false,
+        "confidence": "medium",
+        "rationale": "Burke explicitly attacks 'the odious maxims of a Machiavelian policy' in the Reflections, rejecting the reason-of-state justification of wrongdoing for public benefit that is associated with The Prince. The engagement is with Machiavellian doctrine more than the text itself, so the confidence is medium."
+      }
+    },
+    {
+      "source_id": "burke_reflections",
+      "type": "critiques",
+      "target_id": "tyranny_of_majority",
+      "explanation": "Burke warns that unrestrained popular authority is the most shameless and dangerous form of power, and that a majority's occasional will can become tyrannical.",
+      "ref": "173",
+      "quote": "A perfect democracy is therefore the most shameless thing in the world.",
+      "judge": {
+        "verdict": "include",
+        "reason": null,
+        "contested": true,
+        "confidence": "medium",
+        "rationale": "Burke's Reflections does argue against unrestrained popular power, including the line 'A perfect democracy is therefore the most shameless thing in the world', so the critique of unchecked majority authority is documented. Whether Burke anticipates the modern concept of majority tyranny over minorities is an interpretive reading, so it is marked as contested."
+      }
+    },
+    {
+      "source_id": "burke_reflections",
+      "type": "applies_to",
+      "target_id": "aristotle_politics",
+      "explanation": "Burke invokes Aristotle's observation that democracy resembles tyranny and agrees with the ancients that pure democracy is not a legitimate form of government.",
+      "ref": "231",
+      "quote": "If I recollect rightly, Aristotle observes, that a democracy has many striking points of resemblance with a tyranny.",
+      "judge": {
+        "verdict": "reject",
+        "reason": "wrong type",
+        "contested": false,
+        "confidence": "high",
+        "rationale": "Burke's Reflections does invoke Aristotle's remark that democracy resembles tyranny, so the link is real and citable. But the type is wrong: Burke's text doesn't illuminate Aristotle's Politics. The relationship runs from the earlier source (Aristotle) to the later one (Burke), which would fit 'influenced' with the direction reversed."
+      }
+    },
+    {
+      "source_id": "burke_reflections",
+      "type": "shares_premise_with",
+      "target_id": "political_realism",
+      "explanation": "Burke treats professed principles like religion, liberty and rights as 'pretexts' that conceal lasting causes of power and vice, which is a realist view of politics. He does not name realism or claim influence.",
+      "ref": "259",
+      "quote": "The pretexts are always found in some specious appearance of a real good.",
+      "judge": {
+        "verdict": "reject",
+        "reason": "factually wrong",
+        "contested": false,
+        "confidence": "medium",
+        "rationale": "Burke's Reflections rests on moral, religious and natural-law foundations for political order, and his 'pretexts' remark targets revolutionary ideologues, not the view that politics is driven by power rather than morality. The claimed shared premise doesn't hold, and the quote doesn't support realism as the concept is defined."
+      }
+    },
+    {
+      "source_id": "burke_reflections",
+      "type": "critiques",
+      "target_id": "stoicism",
+      "explanation": "Burke mocks Cato for trying to govern the commonwealth by the school paradoxes of Stoic philosophy, and argues that such paradoxes should not be treated as serious grounds for political action.",
+      "ref": "299",
+      "quote": "the school paradoxes which exercised the wits of the junior students in the Stoic philosophy",
+      "judge": {
+        "verdict": "include",
+        "reason": null,
+        "contested": false,
+        "confidence": "medium",
+        "rationale": "Burke's Reflections does dismiss Stoic 'school paradoxes' as unfit guidance for political action, with Cato as the example, so the critique is documented and specific. It is a rhetorical jab at Stoicism's political application rather than a full doctrinal refutation, so confidence is moderate."
+      }
+    },
+    {
+      "source_id": "burke_reflections",
+      "type": "responds_to",
+      "target_id": "montesquieu_spirit",
+      "explanation": "Burke invokes Montesquieu's observation about the great legislators' classification of citizens, then contrasts the modern legislators with that practice.",
+      "ref": "329",
+      "quote": "It is for this reason that Montesquieu observed, very justly, that, in their classification of the citizens, the great legislators of antiquity made the greatest display of their powers",
+      "judge": {
+        "verdict": "reject",
+        "reason": "wrong type",
+        "contested": false,
+        "confidence": "high",
+        "rationale": "Burke cites Montesquieu's observation about ancient legislators, but Montesquieu is not the explicit subject of the Reflections, which addresses the French Revolution. The relationship is a citation and an instructive contrast, not a responds_to link. Influenced or contrasts_with would fit better, with Montesquieu as the earlier source."
+      }
+    },
+    {
+      "source_id": "burke_reflections",
+      "type": "shares_premise_with",
+      "target_id": "separation_of_powers",
+      "explanation": "Burke holds that the supreme power should be balanced by an independent judicature, the same premise behind dividing government powers so none dominates.",
+      "ref": "363",
+      "quote": "in some sort to balance it",
+      "judge": {
+        "verdict": "include",
+        "reason": null,
+        "contested": true,
+        "confidence": "medium",
+        "rationale": "Burke's Reflections does defend a balanced constitution with an independent judicature against concentrated revolutionary power, which overlaps with the separation-of-powers idea. Burke favored a mixed, balanced constitution rather than strict separation, and the cited quote's exact page is unverified, so the link is plausible but needs checking."
+      }
+    }
+  ],
+  "dropped": {
+    "pair already in the graph": 9,
+    "duplicate": 9,
+    "another type for the same pair": 6
+  }
+}
