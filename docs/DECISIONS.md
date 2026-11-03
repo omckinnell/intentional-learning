@@ -625,6 +625,22 @@ Sonnet keeps Opus's quoting and accuracy at half the cost. Haiku is about 20 tim
 - One explanation misreads Locke ("partly his own").
 - One names Glaucon as the speaker, a habit Haiku also shows when answering questions (D-036).
 
+## D-041 — Simple questions get short answers
+**Status:** Accepted (founder, 2026-11-03) · **Date:** 2026-11-03 · **Related:** D-031, D-033, D-037
+
+**Decision:**
+- **Fit the answer to the question.** A simple question, such as what a word means or who a name refers to ("Who are the Lacedaemonians?"), gets a sentence or two, usually a single background block. Questions about the argument keep the fuller shape.
+- **The code enforces it.** The answer schema has a `simple` flag, which the model sets first. When it's true, only the answer's background block is kept, or failing that its first interpretation. Telling Haiku to "stop" in the prompt didn't work: it opened with the right sentence and then kept going, 60–150 words in two runs.
+- **Names and words in the text are in scope.** A name, word or reference that appears in the passages is part of the text even when the passages don't explain it, so it's answered with a background block. Topics and facts the text never mentions are still declined strictly (D-031).
+- **Highlights always get the full explanation** (`simple` is always false), since the reader wants the words explained in context.
+- **Measured:** four gloss questions were added to the gold set (Lacedaemonians, diffidence, four score, Clemenceau), with a threshold set before scoring: at least 75% answered in 60 words or fewer.
+
+**Why:** The founder pointed out that a short question often just needs clearing up, and a paragraph with quotes gets in the way. Before this, "Who are the Lacedaemonians?" could also be declined, because Thucydides never explains the name.
+
+**Tradeoff:**
+- If the model wrongly marks an argument question as simple, the reader gets a one-line answer and has to ask again. In the run that set the rule, none of the 27 other questions was shortened.
+- Short answers are background blocks, which the faithfulness grader doesn't check (D-037).
+
 ---
 
 ## Template

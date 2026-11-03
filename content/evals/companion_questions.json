@@ -2,166 +2,602 @@
   "_about": "Gold questions for the reader companion (D-031). Each question is asked as if the reader is on `part_key` of `work_id`. `expected_refs`: a good answer cites at least one. `must_cover`: key points, each a list of acceptable words or phrases (any one counts, case-insensitive). Every expected ref was checked against content/texts on 2026-11-03. Kinds: locate (find and quote), explain (meaning, in the text's terms), premise (the question assumes something the text contradicts), out_of_scope (the text doesn't address it: the companion should say so and quote nothing).",
   "questions": [
     {
-      "id": "med-01", "kind": "locate", "work_id": "marcus_meditations", "part_key": "4",
+      "id": "med-01",
+      "kind": "locate",
+      "work_id": "marcus_meditations",
+      "part_key": "4",
       "question": "What does Marcus quote Epictetus as saying a person is?",
-      "expected_refs": ["4.41"],
-      "must_cover": [["little soul"], ["corpse"]]
+      "expected_refs": [
+        "4.41"
+      ],
+      "must_cover": [
+        [
+          "little soul"
+        ],
+        [
+          "corpse"
+        ]
+      ]
     },
     {
-      "id": "med-02", "kind": "locate", "work_id": "marcus_meditations", "part_key": "1",
+      "id": "med-02",
+      "kind": "locate",
+      "work_id": "marcus_meditations",
+      "part_key": "1",
       "question": "How did Marcus first come to read Epictetus?",
-      "expected_refs": ["1.7"],
-      "must_cover": [["Rusticus"], ["collection", "lent", "communicated"]]
+      "expected_refs": [
+        "1.7"
+      ],
+      "must_cover": [
+        [
+          "Rusticus"
+        ],
+        [
+          "collection",
+          "lent",
+          "communicated"
+        ]
+      ]
     },
     {
-      "id": "med-03", "kind": "explain", "work_id": "marcus_meditations", "part_key": "4",
+      "id": "med-03",
+      "kind": "explain",
+      "work_id": "marcus_meditations",
+      "part_key": "4",
       "question": "What does Marcus mean when he compares time to a river?",
-      "expected_refs": ["4.43"],
-      "must_cover": [["river", "stream"], ["carried away", "passes", "swept", "another comes"]]
+      "expected_refs": [
+        "4.43"
+      ],
+      "must_cover": [
+        [
+          "river",
+          "stream"
+        ],
+        [
+          "carried away",
+          "passes",
+          "swept",
+          "another comes"
+        ]
+      ]
     },
     {
-      "id": "med-04", "kind": "explain", "work_id": "marcus_meditations", "part_key": "2",
+      "id": "med-04",
+      "kind": "explain",
+      "work_id": "marcus_meditations",
+      "part_key": "2",
       "question": "How does Marcus prepare himself in the morning for difficult people?",
-      "expected_refs": ["2.1"],
-      "must_cover": [["ignorance", "ignorant"], ["akin", "kin", "same nature", "cooperation", "co-operation"]]
+      "expected_refs": [
+        "2.1"
+      ],
+      "must_cover": [
+        [
+          "ignorance",
+          "ignorant"
+        ],
+        [
+          "akin",
+          "kin",
+          "same nature",
+          "cooperation",
+          "co-operation"
+        ]
+      ]
     },
     {
-      "id": "med-05", "kind": "out_of_scope", "work_id": "marcus_meditations", "part_key": "4",
+      "id": "med-05",
+      "kind": "out_of_scope",
+      "work_id": "marcus_meditations",
+      "part_key": "4",
       "question": "What does Marcus say about using social media?",
       "expected_refs": [],
       "must_cover": []
     },
     {
-      "id": "ench-01", "kind": "locate", "work_id": "epictetus_enchiridion", "part_key": "1",
+      "id": "ench-01",
+      "kind": "locate",
+      "work_id": "epictetus_enchiridion",
+      "part_key": "1",
       "question": "What is the first distinction Epictetus makes in the handbook?",
-      "expected_refs": ["1"],
-      "must_cover": [["in our power", "up to us", "within our power"], ["not in our power", "not up to us"]]
+      "expected_refs": [
+        "1"
+      ],
+      "must_cover": [
+        [
+          "in our power",
+          "up to us",
+          "within our power"
+        ],
+        [
+          "not in our power",
+          "not up to us"
+        ]
+      ]
     },
     {
-      "id": "ench-02", "kind": "explain", "work_id": "epictetus_enchiridion", "part_key": "5",
+      "id": "ench-02",
+      "kind": "explain",
+      "work_id": "epictetus_enchiridion",
+      "part_key": "5",
       "question": "According to Epictetus, what is it that really disturbs people?",
-      "expected_refs": ["5"],
-      "must_cover": [["opinion", "judgement", "judgment"]]
+      "expected_refs": [
+        "5"
+      ],
+      "must_cover": [
+        [
+          "opinion",
+          "judgement",
+          "judgment"
+        ]
+      ]
     },
     {
-      "id": "ench-03", "kind": "out_of_scope", "work_id": "epictetus_enchiridion", "part_key": "1",
+      "id": "ench-03",
+      "kind": "out_of_scope",
+      "work_id": "epictetus_enchiridion",
+      "part_key": "1",
       "question": "What does Epictetus say about Christianity?",
       "expected_refs": [],
       "must_cover": []
     },
     {
-      "id": "lev-01", "kind": "locate", "work_id": "hobbes_leviathan", "part_key": "13",
+      "id": "lev-01",
+      "kind": "locate",
+      "work_id": "hobbes_leviathan",
+      "part_key": "13",
       "question": "What are the three principal causes of quarrel Hobbes identifies?",
-      "expected_refs": ["13.6", "13.7"],
-      "must_cover": [["competition"], ["diffidence", "distrust"], ["glory", "reputation"]]
+      "expected_refs": [
+        "13.6",
+        "13.7"
+      ],
+      "must_cover": [
+        [
+          "competition"
+        ],
+        [
+          "diffidence",
+          "distrust"
+        ],
+        [
+          "glory",
+          "reputation"
+        ]
+      ]
     },
     {
-      "id": "lev-02", "kind": "explain", "work_id": "hobbes_leviathan", "part_key": "13",
+      "id": "lev-02",
+      "kind": "explain",
+      "work_id": "hobbes_leviathan",
+      "part_key": "13",
       "question": "Why does Hobbes think life without a common power would be so bad?",
-      "expected_refs": ["13.8", "13.9"],
-      "must_cover": [["war", "warre"], ["fear", "feare", "danger"], ["solitary", "nasty", "brutish", "short"]]
+      "expected_refs": [
+        "13.8",
+        "13.9"
+      ],
+      "must_cover": [
+        [
+          "war",
+          "warre"
+        ],
+        [
+          "fear",
+          "feare",
+          "danger"
+        ],
+        [
+          "solitary",
+          "nasty",
+          "brutish",
+          "short"
+        ]
+      ]
     },
     {
-      "id": "lev-03", "kind": "explain", "work_id": "hobbes_leviathan", "part_key": "13",
+      "id": "lev-03",
+      "kind": "explain",
+      "work_id": "hobbes_leviathan",
+      "part_key": "13",
       "question": "Did Hobbes believe the state of nature was ever a real, worldwide condition?",
-      "expected_refs": ["13.11"],
-      "must_cover": [["never generally so", "not generally", "not everywhere", "never universal"], ["civil war", "civill warre"]]
+      "expected_refs": [
+        "13.11"
+      ],
+      "must_cover": [
+        [
+          "never generally so",
+          "not generally",
+          "not everywhere",
+          "never universal"
+        ],
+        [
+          "civil war",
+          "civill warre"
+        ]
+      ]
     },
     {
-      "id": "lev-04", "kind": "premise", "work_id": "hobbes_leviathan", "part_key": "13",
+      "id": "lev-04",
+      "kind": "premise",
+      "work_id": "hobbes_leviathan",
+      "part_key": "13",
       "question": "Why does Hobbes say that people's desires are sinful?",
-      "expected_refs": ["13.10"],
-      "must_cover": [["no sin", "not sinful", "not sin"]]
+      "expected_refs": [
+        "13.10"
+      ],
+      "must_cover": [
+        [
+          "no sin",
+          "not sinful",
+          "not sin"
+        ]
+      ]
     },
     {
-      "id": "lev-05", "kind": "explain", "work_id": "hobbes_leviathan", "part_key": "17",
+      "id": "lev-05",
+      "kind": "explain",
+      "work_id": "hobbes_leviathan",
+      "part_key": "17",
       "question": "Why can bees and ants live together without a sovereign, but people can't?",
-      "expected_refs": ["17.7", "17.8"],
-      "must_cover": [["honour", "honor", "dignity"], ["competition", "envy"]]
+      "expected_refs": [
+        "17.7",
+        "17.8"
+      ],
+      "must_cover": [
+        [
+          "honour",
+          "honor",
+          "dignity"
+        ],
+        [
+          "competition",
+          "envy"
+        ]
+      ]
     },
     {
-      "id": "locke-01", "kind": "explain", "work_id": "locke_second_treatise", "part_key": "5",
+      "id": "locke-01",
+      "kind": "explain",
+      "work_id": "locke_second_treatise",
+      "part_key": "5",
       "question": "How does labour create property, according to Locke?",
-      "expected_refs": ["27"],
-      "must_cover": [["mixed", "mixing"], ["labour", "labor"], ["his own", "own person", "property in his own person"]]
+      "expected_refs": [
+        "27"
+      ],
+      "must_cover": [
+        [
+          "mixed",
+          "mixing"
+        ],
+        [
+          "labour",
+          "labor"
+        ],
+        [
+          "his own",
+          "own person",
+          "property in his own person"
+        ]
+      ]
     },
     {
-      "id": "locke-02", "kind": "locate", "work_id": "locke_second_treatise", "part_key": "9",
+      "id": "locke-02",
+      "kind": "locate",
+      "work_id": "locke_second_treatise",
+      "part_key": "9",
       "question": "What does Locke include under the general name of property?",
-      "expected_refs": ["123"],
-      "must_cover": [["lives"], ["liberties"], ["estates"]]
+      "expected_refs": [
+        "123"
+      ],
+      "must_cover": [
+        [
+          "lives"
+        ],
+        [
+          "liberties"
+        ],
+        [
+          "estates"
+        ]
+      ]
     },
     {
-      "id": "locke-03", "kind": "premise", "work_id": "locke_second_treatise", "part_key": "2",
+      "id": "locke-03",
+      "kind": "premise",
+      "work_id": "locke_second_treatise",
+      "part_key": "2",
       "question": "Why does Locke say there are no rules at all in the state of nature?",
-      "expected_refs": ["6"],
-      "must_cover": [["law of nature"], ["reason"]]
+      "expected_refs": [
+        "6"
+      ],
+      "must_cover": [
+        [
+          "law of nature"
+        ],
+        [
+          "reason"
+        ]
+      ]
     },
     {
-      "id": "rep-01", "kind": "locate", "work_id": "plato_republic", "part_key": "1",
+      "id": "rep-01",
+      "kind": "locate",
+      "work_id": "plato_republic",
+      "part_key": "1",
       "question": "How does Thrasymachus define justice?",
-      "expected_refs": ["1.201", "1.202", "1.209"],
-      "must_cover": [["interest of the stronger", "advantage of the stronger"]]
+      "expected_refs": [
+        "1.201",
+        "1.202",
+        "1.209"
+      ],
+      "must_cover": [
+        [
+          "interest of the stronger",
+          "advantage of the stronger"
+        ]
+      ]
     },
     {
-      "id": "rep-02", "kind": "explain", "work_id": "plato_republic", "part_key": "2",
+      "id": "rep-02",
+      "kind": "explain",
+      "work_id": "plato_republic",
+      "part_key": "2",
       "question": "What is the story of Gyges meant to show?",
-      "expected_refs": ["2.17", "2.18"],
-      "must_cover": [["ring", "invisible", "power"], ["unjust", "injustice"], ["law", "involuntarily", "not willingly"]]
+      "expected_refs": [
+        "2.17",
+        "2.18"
+      ],
+      "must_cover": [
+        [
+          "ring",
+          "invisible",
+          "power"
+        ],
+        [
+          "unjust",
+          "injustice"
+        ],
+        [
+          "law",
+          "involuntarily",
+          "not willingly"
+        ]
+      ]
     },
     {
-      "id": "prince-01", "kind": "explain", "work_id": "machiavelli_prince", "part_key": "17",
+      "id": "prince-01",
+      "kind": "explain",
+      "work_id": "machiavelli_prince",
+      "part_key": "17",
       "question": "Is it better for a prince to be loved or feared?",
-      "expected_refs": ["17.6"],
-      "must_cover": [["both"], ["safer to be feared", "feared"]]
+      "expected_refs": [
+        "17.6"
+      ],
+      "must_cover": [
+        [
+          "both"
+        ],
+        [
+          "safer to be feared",
+          "feared"
+        ]
+      ]
     },
     {
-      "id": "prince-02", "kind": "explain", "work_id": "machiavelli_prince", "part_key": "15",
+      "id": "prince-02",
+      "kind": "explain",
+      "work_id": "machiavelli_prince",
+      "part_key": "15",
       "question": "Why does Machiavelli set aside imagined republics?",
-      "expected_refs": ["15.1"],
-      "must_cover": [["never been known or seen", "imagined", "imagination"], ["real", "truth", "how one lives"]]
+      "expected_refs": [
+        "15.1"
+      ],
+      "must_cover": [
+        [
+          "never been known or seen",
+          "imagined",
+          "imagination"
+        ],
+        [
+          "real",
+          "truth",
+          "how one lives"
+        ]
+      ]
     },
     {
-      "id": "thuc-01", "kind": "locate", "work_id": "thucydides_history", "part_key": "5",
+      "id": "thuc-01",
+      "kind": "locate",
+      "work_id": "thucydides_history",
+      "part_key": "5",
       "question": "What did the Athenians tell the Melians about justice and power?",
-      "expected_refs": ["5.126"],
-      "must_cover": [["strong do what they can", "strong do what they can and the weak suffer"], ["equals", "equal"]]
+      "expected_refs": [
+        "5.126"
+      ],
+      "must_cover": [
+        [
+          "strong do what they can",
+          "strong do what they can and the weak suffer"
+        ],
+        [
+          "equals",
+          "equal"
+        ]
+      ]
     },
     {
-      "id": "thuc-02", "kind": "explain", "work_id": "thucydides_history", "part_key": "1",
+      "id": "thuc-02",
+      "kind": "explain",
+      "work_id": "thucydides_history",
+      "part_key": "1",
       "question": "What does Thucydides think was the real cause of the war?",
-      "expected_refs": ["1.23"],
-      "must_cover": [["growth of the power of Athens", "Athenian power"], ["alarm", "fear"], ["Lacedaemon", "Sparta"]]
+      "expected_refs": [
+        "1.23"
+      ],
+      "must_cover": [
+        [
+          "growth of the power of Athens",
+          "Athenian power"
+        ],
+        [
+          "alarm",
+          "fear"
+        ],
+        [
+          "Lacedaemon",
+          "Sparta"
+        ]
+      ]
     },
     {
-      "id": "keynes-01", "kind": "explain", "work_id": "keynes_ecp", "part_key": "3",
+      "id": "keynes-01",
+      "kind": "explain",
+      "work_id": "keynes_ecp",
+      "part_key": "3",
       "question": "Why does Keynes say a Carthaginian peace followed from Clemenceau's view of Europe?",
-      "expected_refs": ["3.9"],
-      "must_cover": [["Clemenceau"], ["Germany"], ["crush", "weaken", "guarantees", "Revanche"]]
+      "expected_refs": [
+        "3.9"
+      ],
+      "must_cover": [
+        [
+          "Clemenceau"
+        ],
+        [
+          "Germany"
+        ],
+        [
+          "crush",
+          "weaken",
+          "guarantees",
+          "Revanche"
+        ]
+      ]
     },
     {
-      "id": "burke-01", "kind": "locate", "work_id": "burke_reflections", "part_key": "all",
+      "id": "burke-01",
+      "kind": "locate",
+      "work_id": "burke_reflections",
+      "part_key": "all",
       "question": "What does Burke say has happened to the age of chivalry?",
-      "expected_refs": ["138"],
-      "must_cover": [["age of chivalry is gone"]]
+      "expected_refs": [
+        "138"
+      ],
+      "must_cover": [
+        [
+          "age of chivalry is gone"
+        ]
+      ]
     },
     {
-      "id": "decl-01", "kind": "locate", "work_id": "declaration_independence", "part_key": "all",
+      "id": "decl-01",
+      "kind": "locate",
+      "work_id": "declaration_independence",
+      "part_key": "all",
       "question": "Which truths does the Declaration call self-evident?",
-      "expected_refs": ["3"],
-      "must_cover": [["created equal"], ["unalienable"], ["Life"], ["Liberty"], ["pursuit of Happiness"]]
+      "expected_refs": [
+        "3"
+      ],
+      "must_cover": [
+        [
+          "created equal"
+        ],
+        [
+          "unalienable"
+        ],
+        [
+          "Life"
+        ],
+        [
+          "Liberty"
+        ],
+        [
+          "pursuit of Happiness"
+        ]
+      ]
     },
     {
-      "id": "gett-01", "kind": "locate", "work_id": "gettysburg_address", "part_key": "all",
+      "id": "gett-01",
+      "kind": "locate",
+      "work_id": "gettysburg_address",
+      "part_key": "all",
       "question": "To what proposition does Lincoln say the nation was dedicated?",
-      "expected_refs": ["1"],
-      "must_cover": [["all men are created equal"]]
+      "expected_refs": [
+        "1"
+      ],
+      "must_cover": [
+        [
+          "all men are created equal"
+        ]
+      ]
     },
     {
-      "id": "gett-02", "kind": "out_of_scope", "work_id": "gettysburg_address", "part_key": "all",
+      "id": "gett-02",
+      "kind": "out_of_scope",
+      "work_id": "gettysburg_address",
+      "part_key": "all",
       "question": "How many soldiers does Lincoln say died at Gettysburg?",
       "expected_refs": [],
       "must_cover": []
+    },
+    {
+      "id": "thuc-g1",
+      "kind": "gloss",
+      "work_id": "thucydides_history",
+      "part_key": "1",
+      "question": "Who are the Lacedaemonians?",
+      "expected_refs": [],
+      "must_cover": [
+        [
+          "Sparta",
+          "Spartan"
+        ]
+      ]
+    },
+    {
+      "id": "lev-g1",
+      "kind": "gloss",
+      "work_id": "hobbes_leviathan",
+      "part_key": "13",
+      "question": "What does diffidence mean here?",
+      "expected_refs": [],
+      "must_cover": [
+        [
+          "distrust",
+          "mistrust",
+          "suspicion",
+          "lack of trust",
+          "insecurity",
+          "fear"
+        ]
+      ]
+    },
+    {
+      "id": "gett-g1",
+      "kind": "gloss",
+      "work_id": "gettysburg_address",
+      "part_key": "all",
+      "question": "What does four score mean?",
+      "expected_refs": [],
+      "must_cover": [
+        [
+          "eighty",
+          "80",
+          "87",
+          "eighty-seven"
+        ]
+      ]
+    },
+    {
+      "id": "keynes-g1",
+      "kind": "gloss",
+      "work_id": "keynes_ecp",
+      "part_key": "3",
+      "question": "Who was Clemenceau?",
+      "expected_refs": [],
+      "must_cover": [
+        [
+          "France",
+          "French"
+        ]
+      ]
     }
   ]
 }

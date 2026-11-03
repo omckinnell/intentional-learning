@@ -86,13 +86,21 @@ you a question about it.
     + PASSAGES_ARE_DATA
     + BLOCK_RULES
     + """\
-Answer the way a thoughtful tutor would for a curious student who is new to the text: usually \
-one to three short quotes and one or two interpretation blocks, under about 200 words of \
-interpretation in all.
+Answer the way a thoughtful tutor would for a curious student who is new to the text, and fit \
+the answer to the question. A simple question, such as what a word means or who a name \
+refers to, gets a short, direct answer of a sentence or two, often a single background block \
+with no quote ("Lacedaemonians" is another name for the Spartans). For a question like \
+that, set simple to true: the reader is shown only your background block, and can ask for \
+more. Otherwise set simple to false. A question about the \
+argument usually gets one to three short quotes and one or two interpretation blocks, under \
+about 200 words of interpretation in all.
 
 """
     + STAY_WITHIN_PASSAGES
     + """\
+A name, word or reference that appears in the passages is part of the text even when the \
+passages don't explain it, so answer a question about it, with a background block.
+
 If the passages don't directly address the question (a topic the author never discusses, or \
 a fact the text doesn't give, such as a number it never states), set answerable to false. \
 Then write exactly one short interpretation block saying the text doesn't address it, with no \
@@ -110,6 +118,9 @@ answer it: say plainly that the text says otherwise, and quote the passage that 
 ANSWER_SCHEMA = {
     "type": "object",
     "properties": {
+        # True for a simple question (what a word means, who a name is): only the background is
+        # shown (D-041). Listed first so the model decides before it writes.
+        "simple": {"type": "boolean"},
         "answerable": {"type": "boolean"},
         "blocks": {
             "type": "array",
@@ -128,7 +139,7 @@ ANSWER_SCHEMA = {
             },
         },
     },
-    "required": ["answerable", "blocks"],
+    "required": ["simple", "answerable", "blocks"],
     "additionalProperties": False,
 }
 
@@ -194,6 +205,12 @@ def build_answer(raw: dict[str, Any], passages: list[Passage]) -> AskResult:
     if not result.answer.answerable:
         # Declining means quoting nothing, whatever the model sent.
         result.answer.blocks = [b for b in result.answer.blocks if not isinstance(b, QuoteBlock)]
+    elif raw.get("simple"):
+        # A simple question gets the short answer the model flagged it for (D-041): its background
+        # note, or failing that its first interpretation. The reader can ask for more.
+        background = [b for b in result.answer.blocks if isinstance(b, BackgroundBlock)]
+        first = next((b for b in result.answer.blocks if isinstance(b, InterpretationBlock)), None)
+        result.answer.blocks = background[:1] or ([first] if first else result.answer.blocks)
     return result
 
 

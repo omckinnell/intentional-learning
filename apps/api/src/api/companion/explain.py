@@ -45,8 +45,9 @@ include one only if another line makes the highlight clearer.
 """
     + STAY_WITHIN_PASSAGES
     + """\
-Set answerable to true. Only if the highlight is something no explanation could help with \
-(a lone citation number, say) set it to false, with one short interpretation block saying so.
+Set simple to false and answerable to true. Only if the highlight is something no explanation \
+could help with (a lone citation number, say) set answerable to false, with one short \
+interpretation block saying so.
 
 """
     + NO_GRADED_WORK
