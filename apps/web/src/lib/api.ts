@@ -1,10 +1,12 @@
 /**
- * Typed access to the reading endpoints of the FastAPI backend (apps/api).
+ * Typed access to the FastAPI backend (apps/api): reading, summaries and the companion.
  *
  * These types mirror the API's response models by hand for now; once there are more
  * endpoints they'll be generated from its OpenAPI schema (D-009).
  */
 import { cacheLife } from "next/cache";
+
+import { LEVELS, type GuideBlock, type Level, type Summaries } from "@/lib/guide";
 
 const API_URL = process.env.API_URL ?? "http://localhost:8000";
 
@@ -91,6 +93,62 @@ export async function getPart(
   return getJson(
     `/works/${encodeURIComponent(workId)}/parts/${encodeURIComponent(partKey)}${query}`,
   );
+}
+
+type PartSummaryOut = {
+  level: Level;
+  blocks: GuideBlock[];
+  levels_available: Level[];
+};
+
+/** The part's reviewed orientations at each level that has one (D-038); {} if none yet. */
+export async function getSummaries(workId: string, partKey: string): Promise<Summaries> {
+  "use cache";
+  cacheLife("hours");
+  const path = `/works/${encodeURIComponent(workId)}/parts/${encodeURIComponent(partKey)}/summary`;
+  const first = await getJson<PartSummaryOut>(path);
+  if (!first) {
+    // Beginner may be held back by its checks while another level is shown.
+    const others = await Promise.all(
+      LEVELS.slice(1).map((level) => getJson<PartSummaryOut>(`${path}?level=${level}`)),
+    );
+    return Object.fromEntries(others.filter((s) => s).map((s) => [s!.level, s!.blocks]));
+  }
+  const rest = await Promise.all(
+    first.levels_available
+      .filter((level) => level !== first.level)
+      .map((level) => getJson<PartSummaryOut>(`${path}?level=${level}`)),
+  );
+  return Object.fromEntries(
+    [first, ...rest].filter((s) => s).map((s) => [s!.level, s!.blocks]),
+  );
+}
+
+export type CompanionAnswer = { answerable: boolean; blocks: GuideBlock[] };
+
+export type AskResponse = {
+  answer: CompanionAnswer;
+  checks: { quotes_removed: number; citations_removed: number; passages_used: number };
+};
+
+/** Ask the companion about a part (D-033). Never cached: each question is its own paid call. */
+export async function askCompanion(
+  accessToken: string,
+  workId: string,
+  partKey: string,
+  question: string,
+): Promise<{ ok: true; data: AskResponse } | { ok: false; status: number }> {
+  const response = await fetch(
+    `${API_URL}/works/${encodeURIComponent(workId)}/parts/${encodeURIComponent(partKey)}/ask`,
+    {
+      method: "POST",
+      headers: { Authorization: `Bearer ${accessToken}`, "Content-Type": "application/json" },
+      body: JSON.stringify({ question }),
+      cache: "no-store",
+    },
+  );
+  if (!response.ok) return { ok: false, status: response.status };
+  return { ok: true, data: (await response.json()) as AskResponse };
 }
 
 export type Me = { id: string; display_name: string | null; created_at: string };

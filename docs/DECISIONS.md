@@ -578,6 +578,32 @@ Sonnet keeps Opus's quoting and accuracy at half the cost. Haiku is about 20 tim
 - Burke's *Reflections* is one 430-paragraph part, too long to orient as a single piece. It waits until it's split.
 - The model-graded check hasn't been run on orientations yet.
 
+## D-039 — The guide sheet in the reader
+**Status:** Proposed · **Date:** 2026-11-03 · **Related:** D-008, D-017, D-023, D-033, D-037, D-038
+
+**Decision:**
+- **Where it lives:** a **Guide** button floats at the foot of the reader and opens the guide as a sheet. On phones it's a bottom sheet; from desktop width up it's a panel down the right-hand side. It's a native `<dialog>`, so focus, Escape and screen readers work without extra code. The guide is never a page of its own (D-008).
+- **Two tabs, Summary and Ask.** Connections joins them in Phase 4. No empty tab is shown before then.
+- **Summary** shows the part's reviewed orientation (D-038).
+  - Three level chips: "New to this", "Familiar" and "Advanced". A level with no orientation is greyed out.
+  - The chosen level is remembered on the device only, not in the account. Q11 decides how levels attach to a reader.
+  - It's open to everyone, signed in or not, because summaries cost nothing to serve.
+- **Ask** is the cited Q&A (D-033).
+  - It needs sign-in, because each question is paid for.
+  - Questions and answers stay in the sheet for the visit and aren't saved.
+  - If verification removed a quote, a quiet line says so.
+- **How blocks look** follows the design system (D-023):
+  - Quotes are in the reading typeface, marked "From the source", with their citation.
+  - The guide's words are in the interface typeface, marked "Guide's interpretation", with "Rests on…" citations.
+  - "Readers disagree" sits in an ochre box, and "Background · not from the text" in a neutral one (D-037).
+  - Citations to passages on the page link to them and close the sheet.
+
+**Why:** It's the wireframe's "ask the guide" sheet, built from the blocks the API already returns, so source and interpretation can't blur on screen.
+
+**Tradeoff:**
+- Answers vanish when the reader leaves the page. Saving one belongs to the commonplace book (Phase 5).
+- Citations to passages outside the current page are shown but not linked, because the API doesn't yet say which part a ref belongs to.
+
 ---
 
 ## Template

@@ -3,8 +3,11 @@ import { notFound } from "next/navigation";
 import { Suspense } from "react";
 
 import { BackLink } from "@/components/back-link";
+import { GuideSheet } from "@/components/guide-sheet";
 import { PassageList } from "@/components/passage-list";
-import { getPart } from "@/lib/api";
+import { getPart, getSummaries, type PartPage } from "@/lib/api";
+import { signInConfigured } from "@/lib/supabase/config";
+import { createSupabaseServerClient } from "@/lib/supabase/server";
 
 type Props = PageProps<"/read/[work]/[part]">;
 
@@ -17,7 +20,8 @@ function isMostlyUppercase(text: string): boolean {
 export default function ReaderPage(props: Props) {
   return (
     // Side padding leaves room on phones and, from sm up, a margin for the hanging citations.
-    <main className="mx-auto flex w-full max-w-[44rem] flex-1 flex-col gap-5 px-7 pt-5 pb-10 sm:px-16">
+    // The bottom padding keeps the last links clear of the Guide button.
+    <main className="mx-auto flex w-full max-w-[44rem] flex-1 flex-col gap-5 px-7 pt-5 pb-28 sm:px-16">
       <Suspense fallback={<p className="text-ink-muted">Opening the text…</p>}>
         <Reader params={props.params} searchParams={props.searchParams} />
       </Suspense>
@@ -64,6 +68,11 @@ async function Reader({ params, searchParams }: Pick<Props, "params" | "searchPa
         modernAvailable={page.modern_spelling_available}
       />
 
+      {/* Its own boundary: sign-in reads cookies, and the text shouldn't wait for it. */}
+      <Suspense fallback={null}>
+        <Guide page={page} />
+      </Suspense>
+
       <nav aria-label="Keep reading" className="mt-4 flex flex-col gap-3 border-t border-rule pt-5">
         {morePassages ? (
           <Link
@@ -97,5 +106,29 @@ async function Reader({ params, searchParams }: Pick<Props, "params" | "searchPa
         )}
       </nav>
     </>
+  );
+}
+
+async function isSignedIn(): Promise<boolean | null> {
+  if (!signInConfigured) return null;
+  const supabase = await createSupabaseServerClient();
+  const { data } = await supabase.auth.getClaims();
+  return Boolean(data?.claims);
+}
+
+async function Guide({ page }: { page: PartPage }) {
+  const [summaries, signedIn] = await Promise.all([
+    getSummaries(page.work_id, page.part.key),
+    isSignedIn(),
+  ]);
+  return (
+    <GuideSheet
+      workId={page.work_id}
+      partKey={page.part.key}
+      partLabel={page.part.label}
+      summaries={summaries}
+      refsOnPage={page.passages.map((p) => p.ref)}
+      signedIn={signedIn}
+    />
   );
 }

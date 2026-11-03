@@ -1,0 +1,220 @@
+"use client";
+
+import Link from "next/link";
+import { useActionState, useRef, useState } from "react";
+
+import { GuideBlocks } from "@/components/guide-blocks";
+import { LEVELS, type Level, type Summaries } from "@/lib/guide";
+import { askGuide, type AskOutcome } from "@/lib/guide-actions";
+
+type GuideSheetProps = {
+  workId: string;
+  partKey: string;
+  partLabel: string | null;
+  summaries: Summaries;
+  refsOnPage: string[];
+  /** null when sign-in isn't configured at all (local development). */
+  signedIn: boolean | null;
+};
+
+const LEVEL_KEY = "guide-level";
+
+const LEVEL_NAMES: Record<Level, string> = {
+  beginner: "New to this",
+  intermediate: "Familiar",
+  advanced: "Advanced",
+};
+
+const PROBLEMS: Record<Exclude<AskOutcome, { ok: true }>["problem"], string> = {
+  "sign-in": "Your sign-in has expired. Sign in again to ask.",
+  length: "Ask a question between 3 and 500 characters.",
+  unavailable: "The guide isn't available right now.",
+  failed: "The guide couldn't answer that just now. Try again, or ask it another way.",
+};
+
+/**
+ * The guide, as a sheet over the reader (D-008: a companion, never a destination). Summary is a
+ * reviewed orientation to read before the part (D-038); Ask is cited Q&A (D-033).
+ */
+export function GuideSheet({ workId, partKey, partLabel, summaries, refsOnPage, signedIn }: GuideSheetProps) {
+  const dialog = useRef<HTMLDialogElement>(null);
+  const [tab, setTab] = useState<"summary" | "ask">("summary");
+  const [level, setLevel] = useState<Level>("beginner");
+  const refs = new Set(refsOnPage);
+  const close = () => dialog.current?.close();
+
+  // The reader's level is remembered on this device only; it's a convenience, not an account setting.
+  const open = () => {
+    try {
+      const saved = localStorage.getItem(LEVEL_KEY);
+      if (saved && (LEVELS as string[]).includes(saved)) setLevel(saved as Level);
+    } catch {}
+    dialog.current?.showModal();
+  };
+  const chooseLevel = (next: Level) => {
+    setLevel(next);
+    try {
+      localStorage.setItem(LEVEL_KEY, next);
+    } catch {}
+  };
+
+  const [history, ask, asking] = useActionState(
+    async (previous: AskOutcome[], form: FormData) => [
+      ...previous,
+      await askGuide(workId, partKey, String(form.get("question") ?? "")),
+    ],
+    [],
+  );
+
+  const available = LEVELS.filter((l) => summaries[l]);
+  const blocks = summaries[level];
+
+  return (
+    <>
+      <button
+        type="button"
+        onClick={open}
+        className="fixed bottom-5 left-1/2 z-10 min-h-12 -translate-x-1/2 rounded-full border border-rule-strong bg-surface px-6 text-[15px] font-medium text-accent shadow-[0_2px_10px_rgba(30,34,38,0.12)]"
+      >
+        Guide
+      </button>
+
+      <dialog
+        ref={dialog}
+        aria-label="Guide"
+        // A bottom sheet on phones; a panel down the right-hand side from lg up.
+        className="fixed inset-x-0 top-auto bottom-0 m-0 h-[85dvh] max-h-[85dvh] w-full max-w-none overflow-y-auto rounded-t-2xl border border-rule bg-surface text-ink backdrop:bg-ink/30 lg:inset-y-0 lg:right-0 lg:left-auto lg:h-dvh lg:max-h-none lg:w-[28rem] lg:rounded-none lg:border-y-0 lg:border-r-0"
+      >
+        <div className="flex flex-col gap-5 px-5 pt-4 pb-8">
+          <div className="flex items-center justify-between gap-3">
+            <div role="tablist" aria-label="Guide" className="flex gap-1 rounded-full bg-neutral-wash p-1">
+              {(["summary", "ask"] as const).map((t) => (
+                <button
+                  key={t}
+                  type="button"
+                  role="tab"
+                  aria-selected={tab === t}
+                  onClick={() => setTab(t)}
+                  className={`min-h-10 rounded-full px-4 text-[14px] font-medium ${
+                    tab === t ? "bg-surface text-ink shadow-sm" : "text-ink-muted"
+                  }`}
+                >
+                  {t === "summary" ? "Summary" : "Ask"}
+                </button>
+              ))}
+            </div>
+            <button type="button" onClick={close} className="min-h-11 px-2 text-[14px] font-medium text-ink-muted">
+              Close
+            </button>
+          </div>
+
+          {tab === "summary" ? (
+            <section role="tabpanel" aria-label="Summary" className="flex flex-col gap-4">
+              {available.length === 0 ? (
+                <p className="text-[15px] text-ink-muted">
+                  There&apos;s no summary for {partLabel ?? "this part"} yet. You can still ask the guide about it.
+                </p>
+              ) : (
+                <>
+                  <div role="radiogroup" aria-label="Reading level" className="flex flex-wrap gap-2">
+                    {LEVELS.map((l) => (
+                      <button
+                        key={l}
+                        type="button"
+                        role="radio"
+                        aria-checked={level === l}
+                        disabled={!summaries[l]}
+                        onClick={() => chooseLevel(l)}
+                        className={`min-h-10 rounded-full border px-3.5 text-[13px] font-medium disabled:opacity-40 ${
+                          level === l ? "border-accent bg-accent-wash text-accent-deep" : "border-rule-strong text-ink"
+                        }`}
+                      >
+                        {LEVEL_NAMES[l]}
+                      </button>
+                    ))}
+                  </div>
+                  {blocks ? (
+                    <GuideBlocks blocks={blocks} refsOnPage={refs} onCite={close} />
+                  ) : (
+                    <p className="text-[15px] text-ink-muted">
+                      No summary at this level for this part. Try {LEVEL_NAMES[available[0]].toLowerCase()}.
+                    </p>
+                  )}
+                  <p className="border-t border-rule pt-3 text-[12px] leading-relaxed text-ink-muted">
+                    A short orientation to read before the part, not instead of it. Written by the guide
+                    (AI), checked against the text, and reviewed.
+                  </p>
+                </>
+              )}
+            </section>
+          ) : (
+            <section role="tabpanel" aria-label="Ask" className="flex flex-col gap-5">
+              {history.map((outcome, i) => (
+                <article key={i} className="flex flex-col gap-3 border-b border-rule pb-5">
+                  <p className="font-medium">{outcome.question}</p>
+                  {outcome.ok ? (
+                    <>
+                      <GuideBlocks blocks={outcome.data.answer.blocks} refsOnPage={refs} onCite={close} />
+                      {outcome.data.checks.quotes_removed > 0 && (
+                        <p className="text-[12px] text-ink-muted">
+                          {outcome.data.checks.quotes_removed === 1
+                            ? "One quote was left out because it didn't match the text exactly."
+                            : `${outcome.data.checks.quotes_removed} quotes were left out because they didn't match the text exactly.`}
+                        </p>
+                      )}
+                    </>
+                  ) : (
+                    <p role="alert" className="text-[14px] text-ink-muted">
+                      {PROBLEMS[outcome.problem]}
+                      {outcome.problem === "sign-in" && (
+                        <>
+                          {" "}
+                          <Link href="/sign-in">Sign in</Link>
+                        </>
+                      )}
+                    </p>
+                  )}
+                </article>
+              ))}
+
+              {signedIn ? (
+                <form action={ask} className="flex flex-col gap-3">
+                  <label htmlFor="guide-question" className="text-[14px] text-ink-muted">
+                    Ask about {partLabel ?? "this text"}. The guide answers from the text and shows you where.
+                  </label>
+                  <textarea
+                    id="guide-question"
+                    name="question"
+                    required
+                    minLength={3}
+                    maxLength={500}
+                    rows={3}
+                    disabled={asking}
+                    className="rounded-lg border border-rule-strong bg-paper px-3 py-2.5 text-[16px] leading-snug"
+                  />
+                  <button
+                    type="submit"
+                    disabled={asking}
+                    className="min-h-12 rounded-full bg-accent px-5 text-[15px] font-medium text-surface disabled:opacity-60"
+                  >
+                    {asking ? "Reading the passages…" : "Ask"}
+                  </button>
+                  <p className="text-[12px] leading-relaxed text-ink-muted">
+                    It explains and cites; it won&apos;t write essays or graded work.
+                  </p>
+                </form>
+              ) : signedIn === false ? (
+                <p className="text-[15px] text-ink-muted">
+                  <Link href="/sign-in">Sign in</Link> to ask the guide about this text. Reading and
+                  summaries stay open to everyone.
+                </p>
+              ) : (
+                <p className="text-[15px] text-ink-muted">Asking needs sign-in, which isn&apos;t set up here.</p>
+              )}
+            </section>
+          )}
+        </div>
+      </dialog>
+    </>
+  );
+}
