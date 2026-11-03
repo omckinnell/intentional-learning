@@ -12,6 +12,19 @@ npm run dev
 
 Then open http://localhost:3000.
 
+The reading pages need the API running (see [apps/api](../api/README.md)); set `API_URL` if it isn't at `http://localhost:8000`.
+
+## Routes
+
+| Route | Page |
+|---|---|
+| `/` | Today: the three doors (static for now), continue reading, library link |
+| `/read` | Library: every work with text |
+| `/read/[work]` | A work: source chips, "About this text" (edition, citation scheme, notes), contents |
+| `/read/[work]/[part]` | The reader: one book or chapter, citations in the margin, optional modern spelling (D-028), previous and next links |
+
+Pages that depend on the URL fetch from the API at request time inside `<Suspense>`, so `npm run build` never needs the API. Fetched text is cached for an hour with `"use cache"` (Next.js 16 Cache Components), since it only changes when texts are re-ingested.
+
 ## Check
 
 ```bash

@@ -61,6 +61,12 @@ Four tabs: **Today · Library · Map · Commonplace**. The **Guide** is a button
 | **Onboarding** | Pick starting points (interactive) | One or more of the five (D-015); "Not sure? Start with a mix" |
 | **Session end** | After a 15-minute session | Summarizes what you read, not time spent; one optional "idea to carry"; next step is *saved for later*, never started automatically; "Keep reading anyway" respects autonomy |
 
+## Built so far (Phase 2)
+
+The reader is live in `apps/web` (`/read/...`), following the Reader wireframe's source-first layout: serif text, citations in the margin, Hobbes's margin notes as small sub-headings, and explicit next and previous links at the end of each part. Not built yet: the guide sheet and highlight menu (Phase 3), and the session timer (Phase 5).
+
+**Added since the wireframes:** a "Modern spelling" toggle (D-028). When it's on, an ochre label reads "Modern spelling · not the original text". Ochre is the colour already reserved for "handle with care".
+
 ## Not yet designed
 
 Library browse · Summary tab · Socratic mode · settings and privacy page · dark mode · desktop layout · steps 2–3 of onboarding (level per starting point, avoid-list).

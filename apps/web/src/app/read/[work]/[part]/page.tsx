@@ -1,0 +1,101 @@
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { Suspense } from "react";
+
+import { BackLink } from "@/components/back-link";
+import { PassageList } from "@/components/passage-list";
+import { getPart } from "@/lib/api";
+
+type Props = PageProps<"/read/[work]/[part]">;
+
+/** Titles printed in capitals (e.g. Hobbes's chapter titles) are set smaller so they don't shout. */
+function isMostlyUppercase(text: string): boolean {
+  const letters = text.replace(/[^A-Za-z]/g, "");
+  return letters.length > 12 && letters.replace(/[^A-Z]/g, "").length / letters.length > 0.8;
+}
+
+export default function ReaderPage(props: Props) {
+  return (
+    // Side padding leaves room on phones and, from sm up, a margin for the hanging citations.
+    <main className="mx-auto flex w-full max-w-[44rem] flex-1 flex-col gap-5 px-7 pt-5 pb-10 sm:px-16">
+      <Suspense fallback={<p className="text-ink-muted">Opening the text…</p>}>
+        <Reader params={props.params} searchParams={props.searchParams} />
+      </Suspense>
+    </main>
+  );
+}
+
+async function Reader({ params, searchParams }: Pick<Props, "params" | "searchParams">) {
+  const { work: workId, part: partKey } = await params;
+  const from = Number((await searchParams).from ?? 0);
+  const offset = Number.isInteger(from) && from > 0 ? from : 0;
+
+  const page = await getPart(workId, partKey, offset);
+  if (!page) notFound();
+
+  const shownTo = page.offset + page.passages.length;
+  const morePassages = shownTo < page.total;
+  const base = `/read/${page.work_id}`;
+  const title = page.part.label ?? page.work_title;
+
+  return (
+    <>
+      <BackLink href={base}>{page.work_title}</BackLink>
+      <header className="flex flex-col gap-1">
+        <h1
+          className={`font-serif leading-snug font-semibold ${
+            isMostlyUppercase(title)
+              ? "text-[17px] tracking-[0.02em] sm:text-[19px]"
+              : "text-[21px] sm:text-[24px]"
+          }`}
+        >
+          {title}
+        </h1>
+        {page.total > page.limit && (
+          <p className="text-[13px] text-ink-muted">
+            Passages {page.offset + 1}–{shownTo} of {page.total}
+          </p>
+        )}
+      </header>
+
+      <PassageList
+        passages={page.passages}
+        partLabel={page.part.label}
+        modernAvailable={page.modern_spelling_available}
+      />
+
+      <nav aria-label="Keep reading" className="mt-4 flex flex-col gap-3 border-t border-rule pt-5">
+        {morePassages ? (
+          <Link
+            href={`${base}/${page.part.key}?from=${shownTo}`}
+            className="flex min-h-12 items-center justify-center rounded-full bg-accent px-5 text-[15px] font-medium text-surface no-underline hover:text-surface"
+          >
+            Continue this section
+          </Link>
+        ) : page.next_part ? (
+          <Link
+            href={`${base}/${page.next_part.key}`}
+            className="flex min-h-12 flex-col items-center justify-center rounded-full bg-accent px-5 text-center text-[15px] font-medium text-surface no-underline hover:text-surface"
+          >
+            Next: {page.next_part.label}
+          </Link>
+        ) : (
+          <p className="text-center text-[14px] text-ink-muted">That&apos;s the end of the work.</p>
+        )}
+        {page.previous_part && page.offset === 0 && (
+          <Link
+            href={`${base}/${page.previous_part.key}`}
+            className="flex min-h-11 items-center justify-center text-[14px] text-ink-muted no-underline"
+          >
+            Previous: {page.previous_part.label}
+          </Link>
+        )}
+        {page.citation_scheme && (
+          <p className="text-center text-xs leading-relaxed text-ink-muted">
+            Citations: {page.citation_scheme}
+          </p>
+        )}
+      </nav>
+    </>
+  );
+}
