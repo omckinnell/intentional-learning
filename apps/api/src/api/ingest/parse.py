@@ -24,8 +24,10 @@ class ParseError(ValueError):
 class ParsedPassage:
     ref: str
     seq: int
-    section: str | None
+    section: str | None  # full heading label, including any subheading
     body: str
+    part_key: str = ""  # the top-level section (book or chapter) this passage belongs to
+    part_label: str | None = None
 
 
 def roman_to_int(numeral: str) -> int:
@@ -83,7 +85,15 @@ def parse_text(text: str, spec: WorkSpec) -> list[ParsedPassage]:
         return ref.strip(".")
 
     def add(ref: str, body: str) -> None:
-        passages.append({"ref": ref, "section": heading_label, "body": body})
+        passages.append(
+            {
+                "ref": ref,
+                "section": heading_label,
+                "body": body,
+                "part_key": section_key,
+                "part_label": section_label,
+            }
+        )
 
     def append(body: str) -> None:
         last = passages[-1]

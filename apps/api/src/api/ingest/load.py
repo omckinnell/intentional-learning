@@ -39,18 +39,23 @@ def load_work(session: Session, spec: WorkSpec, text: str) -> int:
     # unique constraint halfway through the upsert.
     session.execute(update(Passage).where(Passage.work_id == spec.work_id).values(seq=-Passage.seq))
     rows = [
-        {"work_id": spec.work_id, "ref": p.ref, "seq": p.seq, "section": p.section, "body": p.body}
+        {
+            "work_id": spec.work_id,
+            "ref": p.ref,
+            "seq": p.seq,
+            "section": p.section,
+            "part_key": p.part_key,
+            "part_label": p.part_label,
+            "body": p.body,
+        }
         for p in passages
     ]
     stmt = insert(Passage).values(rows)
+    updated = ("seq", "section", "part_key", "part_label", "body")
     session.execute(
         stmt.on_conflict_do_update(
             index_elements=["work_id", "ref"],
-            set_={
-                "seq": stmt.excluded.seq,
-                "section": stmt.excluded.section,
-                "body": stmt.excluded.body,
-            },
+            set_={col: stmt.excluded[col] for col in updated},
         )
     )
     session.execute(

@@ -8,13 +8,16 @@ from fastapi.middleware.cors import CORSMiddleware
 
 from api import __version__
 from api.config import Settings, get_settings
-from api.routes import health
+from api.db.session import make_engine, make_sessionmaker
+from api.routes import health, works
 
 
 def create_app(settings: Settings | None = None) -> FastAPI:
     settings = settings or get_settings()
     app = FastAPI(title="Intentional Learning API", version=__version__)
     app.state.settings = settings
+    # Creating the engine doesn't connect; the first query does.
+    app.state.sessionmaker = make_sessionmaker(make_engine(settings))
     app.add_middleware(
         CORSMiddleware,
         allow_origins=settings.cors_origins,
@@ -22,6 +25,7 @@ def create_app(settings: Settings | None = None) -> FastAPI:
         allow_headers=["*"],
     )
     app.include_router(health.router)
+    app.include_router(works.router)
     return app
 
 
