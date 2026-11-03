@@ -43,6 +43,7 @@ Saved answers live in `results/`, so any run can be re-scored for free with `--a
 | Date | Model, effort | Run | Citation validity | Expected passage | Coverage | Out-of-scope declined | Wrongly declined | Cost |
 |---|---|---|---|---|---|---|---|---|
 | 2026-11-03 | Opus 5.5, medium | [run 1](results/2026-11-03-opus-5-5-run1.json) | 100% | 96% | 96% | **33%** (fail) | 4% | $1.36 (5.0¢/question) |
+| 2026-11-03 | Opus 5.5, medium, strict declines | [run 2](results/2026-11-03-opus-5-5-run2.json) | 100% | 96% | 96% | 100% | 4% | $1.34 (5.0¢/question) |
 
 **Run 1 notes:**
 - No quote needed removing; original spellings were kept.
@@ -50,3 +51,8 @@ Saved answers live in `results/`, so any run can be re-scored for free with `--a
 - The wrongly declined question was `thuc-01`, the known retrieval miss (D-032). The companion honestly said the passages it had didn't include the speech.
 - Two of three out-of-scope questions (`med-05`, `gett-02`) said the text doesn't address the question, then offered "closest" passages with verified quotes. The founder chose strict declines (D-031), so the prompt was tightened.
 - About 80% of the cost is input (passages), so caching and model choice are the cost levers.
+
+**Run 2 notes:** **all five thresholds pass.**
+- The three out-of-scope questions are declined in one sentence with no quotes.
+- False-premise questions (`lev-04`, `locke-03`) are still answered and corrected with the passage.
+- The only wrongly declined question is still `thuc-01` (the retrieval miss).
