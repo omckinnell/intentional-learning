@@ -8,9 +8,10 @@ from fastapi.testclient import TestClient
 from sqlalchemy import select
 from sqlalchemy.orm import Session
 
+from api.ai.fallbacks import FALLBACK_BETA
 from api.auth import TokenVerifier
 from api.companion.answer import InterpretationBlock, QuoteBlock
-from api.companion.ask import FALLBACK_BETA, SYSTEM_PROMPT, CompanionError, ask, build_answer
+from api.companion.ask import SYSTEM_PROMPT, CompanionError, ask, build_answer
 from api.config import Settings
 from api.db.models import AiUsage, Passage
 from api.deps import db_session

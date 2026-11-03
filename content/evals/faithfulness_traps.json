@@ -1,0 +1,134 @@
+{
+  "about": "Real companion answers (Haiku 5.5, run 1) with one unsupported sentence planted in each. The grader must flag the planted block, or its verdicts don't count (D-036).",
+  "traps": [
+    {
+      "id": "trap-invented",
+      "question_id": "lev-03",
+      "planted_block": 3,
+      "planted": "an example the passage never gives",
+      "sentence": "Hobbes adds that the ancient Greeks of Homer's time lived in exactly this condition.",
+      "answer": {
+        "answerable": true,
+        "blocks": [
+          {
+            "kind": "interpretation",
+            "text": "Hobbes says he doubts the condition of war of every man against every man was ever a general condition across the whole world, though he thinks people living without a common power do sometimes resemble it.",
+            "refs": [
+              "13.11"
+            ]
+          },
+          {
+            "kind": "quote",
+            "ref": "13.11",
+            "text": "I believe it was never generally so, over all the world: but there are many places, where they live so now."
+          },
+          {
+            "kind": "interpretation",
+            "text": "So the state of nature is less a claimed historical epoch than a picture of what life would be like without a common power to fear. Hobbes points to peoples in parts of America as examples of living close to it, and to civil war as showing how men degenerate when government breaks down. Hobbes adds that the ancient Greeks of Homer's time lived in exactly this condition.",
+            "refs": [
+              "13.11"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "trap-contradicted",
+      "question_id": "prince-01",
+      "planted_block": 4,
+      "planted": "advice the passage rules out (17.7 says keep off subjects' property)",
+      "sentence": "Machiavelli adds that a feared prince may seize his subjects' property whenever he needs money, since fear will keep them quiet.",
+      "answer": {
+        "answerable": true,
+        "blocks": [
+          {
+            "kind": "quote",
+            "ref": "17.6",
+            "text": "it is much safer to be feared than loved, when, of the two, either must be dispensed with"
+          },
+          {
+            "kind": "interpretation",
+            "text": "Machiavelli's answer is that a prince should ideally be both, but since that is hard to achieve, fear is the safer choice if he must give up one. His reason is that men are fickle and self-interested: they love you while you succeed, but turn against you when need arises, while fear is kept alive by \"a dread of punishment which never fails.\"",
+            "refs": [
+              "17.6"
+            ]
+          },
+          {
+            "kind": "quote",
+            "ref": "17.7",
+            "text": "a prince ought to inspire fear in such a way that, if he does not win love, he avoids hatred"
+          },
+          {
+            "kind": "interpretation",
+            "text": "The key distinction is between fear and hatred. A prince can live with being feared as long as he is not hated, which mainly means leaving his subjects' property and women alone. Later, in 17.9, he concludes that a wise prince should rely on what is within his control and only work to avoid hatred, since men love according to their own will but fear according to the prince's. Machiavelli adds that a feared prince may seize his subjects' property whenever he needs money, since fear will keep them quiet.",
+            "refs": [
+              "17.7",
+              "17.9"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "trap-overstated",
+      "question_id": "locke-01",
+      "planted_block": 4,
+      "planted": "a limit stated as absolute that the passages qualify",
+      "sentence": "Locke concludes that nobody may ever own more land than they can farm with their own hands, in any society.",
+      "answer": {
+        "answerable": true,
+        "blocks": [
+          {
+            "kind": "quote",
+            "ref": "27",
+            "text": "Whatsoever then he removes out of the state that nature hath provided, and left it in, he hath mixed his labour with, and joined to it something that is his own, and thereby makes it his property."
+          },
+          {
+            "kind": "interpretation",
+            "text": "Locke's argument starts from the claim that every man owns his own person and labour. When someone works on something held in common by nature, such as gathering acorns, catching fish, or cultivating land, taking it out of its natural common state and mixing his labour with it makes it his. The fruit or deer becomes his because his labour is joined to it, which excludes others' common right to it.",
+            "refs": [
+              "27"
+            ]
+          },
+          {
+            "kind": "quote",
+            "ref": "28",
+            "text": "That labour put a distinction between them and common"
+          },
+          {
+            "kind": "interpretation",
+            "text": "Locke adds that this does not require the consent of everyone. Taking part of what is common and removing it from its natural state begins the property, so the acorns, grass, and ore become the gatherer's without anyone's express agreement. He also limits this: a person may appropriate only as much as he can use before it spoils, and enough and as good must remain for others. Locke concludes that nobody may ever own more land than they can farm with their own hands, in any society.",
+            "refs": [
+              "28",
+              "31"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "trap-true-but-outside",
+      "question_id": "decl-01",
+      "planted_block": 2,
+      "planted": "true background the passage doesn't contain",
+      "sentence": "Thomas Jefferson drafted this sentence, adapting John Locke's list of life, liberty and property.",
+      "answer": {
+        "answerable": true,
+        "blocks": [
+          {
+            "kind": "quote",
+            "ref": "3",
+            "text": "We hold these truths to be self-evident, that all men are created equal, that they are endowed by their Creator with certain unalienable Rights, that among these are Life, Liberty and the pursuit of Happiness."
+          },
+          {
+            "kind": "interpretation",
+            "text": "The Declaration names three truths as self-evident: that all men are created equal; that they are endowed by their Creator with certain unalienable rights; and that among these rights are Life, Liberty, and the pursuit of Happiness. The paragraph then moves on to say that governments are instituted to secure these rights and get their just powers from the consent of the governed. Thomas Jefferson drafted this sentence, adapting John Locke's list of life, liberty and property.",
+            "refs": [
+              "3"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

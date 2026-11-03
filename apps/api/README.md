@@ -71,6 +71,8 @@ Vocabularies (node types, connection types, starting points…) live in `src/api
 ```bash
 .venv/bin/python -m api.evals.companion --live answers.json   # ask all 27 gold questions (~3¢ on Haiku 5.5)
 .venv/bin/python -m api.evals.companion --answers answers.json  # re-score saved answers, free
+.venv/bin/python -m api.evals.faithfulness --answers answers.json --save grades.json  # grade explanations (~$0.50–1.25 on Opus)
+.venv/bin/python -m api.evals.faithfulness --grades grades.json  # re-read saved grades, free
 ```
 
 ## AI usage and cost

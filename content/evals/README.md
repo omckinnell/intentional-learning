@@ -36,6 +36,23 @@ cd apps/api
 
 Add a question whenever the companion gets something wrong, and for every new work. Check each expected citation against `content/texts` before committing; the tests will fail if a citation or required point isn't in the text.
 
+## Faithfulness (model-graded)
+
+The checks above prove quotes are verbatim and citations real. `api.evals.faithfulness` adds a second model that reads each answer's explanation blocks against the passages the answer cites and lists claims they don't support (D-036).
+
+| Metric | Threshold |
+|---|---|
+| Answered questions with no unsupported claim | ≥ 90% |
+| Planted claims caught in [`faithfulness_traps.json`](faithfulness_traps.json) | 100%, or the run doesn't count |
+
+The four traps are real answers, each with one planted sentence:
+- one invented
+- one contradicted by the text
+- one overstated
+- one true from general knowledge but not in the passages
+
+Each run's grades are saved in `results/` next to the answers they grade.
+
 ## Results log
 
 Saved answers live in `results/`, so any run can be re-scored for free with `--answers`.

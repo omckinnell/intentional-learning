@@ -47,6 +47,7 @@ AI_FEATURES = (
     "guide",  # the guide panel: suggestions, session plans
     "connection_judge",  # offline: reviewing proposed connections
     "ingest",  # offline: tagging and extraction during ingestion
+    "eval",  # offline: model-graded checks of AI output (D-036)
 )
 
 
