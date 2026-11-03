@@ -62,19 +62,23 @@ export function PassageList({ passages, partLabel, modernAvailable }: PassageLis
                 {sub}
               </h2>
             )}
-            <div className="flex gap-2 sm:gap-3">
-              <a
-                href={`#p-${passage.ref}`}
-                aria-label={`Passage ${passage.ref}`}
-                className="w-8 flex-none pt-1.5 text-right font-sans text-[11px] text-ink-muted no-underline sm:w-10"
-              >
-                {passage.ref}
-              </a>
-              <div className="flex min-w-0 flex-col gap-3 font-serif text-[18px] leading-[1.65]">
-                {body.split("\n\n").map((paragraph, j) => (
-                  <p key={j}>{paragraph}</p>
-                ))}
-              </div>
+            {/* The citation sits inline before the text on phones and hangs in the left
+                margin from sm up, so the text column itself stays centred. */}
+            <div className="relative flex flex-col gap-3 font-serif text-[17px] leading-[1.6] sm:text-[18px] sm:leading-[1.65]">
+              {body.split("\n\n").map((paragraph, j) => (
+                <p key={j}>
+                  {j === 0 && (
+                    <a
+                      href={`#p-${passage.ref}`}
+                      aria-label={`Passage ${passage.ref}`}
+                      className="mr-1.5 align-[0.3em] font-sans text-[10px] text-ink-muted no-underline sm:absolute sm:top-[0.4em] sm:-left-14 sm:mr-0 sm:w-11 sm:text-right sm:align-baseline sm:text-[11px]"
+                    >
+                      {passage.ref}
+                    </a>
+                  )}
+                  {paragraph}
+                </p>
+              ))}
             </div>
           </section>
         );

@@ -8,9 +8,16 @@ import { getPart } from "@/lib/api";
 
 type Props = PageProps<"/read/[work]/[part]">;
 
+/** Titles printed in capitals (e.g. Hobbes's chapter titles) are set smaller so they don't shout. */
+function isMostlyUppercase(text: string): boolean {
+  const letters = text.replace(/[^A-Za-z]/g, "");
+  return letters.length > 12 && letters.replace(/[^A-Z]/g, "").length / letters.length > 0.8;
+}
+
 export default function ReaderPage(props: Props) {
   return (
-    <main className="mx-auto flex w-full max-w-[38rem] flex-1 flex-col gap-5 px-5 pt-5 pb-10">
+    // Side padding leaves room on phones and, from sm up, a margin for the hanging citations.
+    <main className="mx-auto flex w-full max-w-[44rem] flex-1 flex-col gap-5 px-7 pt-5 pb-10 sm:px-16">
       <Suspense fallback={<p className="text-ink-muted">Opening the text…</p>}>
         <Reader params={props.params} searchParams={props.searchParams} />
       </Suspense>
@@ -29,13 +36,20 @@ async function Reader({ params, searchParams }: Pick<Props, "params" | "searchPa
   const shownTo = page.offset + page.passages.length;
   const morePassages = shownTo < page.total;
   const base = `/read/${page.work_id}`;
+  const title = page.part.label ?? page.work_title;
 
   return (
     <>
       <BackLink href={base}>{page.work_title}</BackLink>
       <header className="flex flex-col gap-1">
-        <h1 className="font-serif text-[24px] leading-snug font-semibold">
-          {page.part.label ?? page.work_title}
+        <h1
+          className={`font-serif leading-snug font-semibold ${
+            isMostlyUppercase(title)
+              ? "text-[17px] tracking-[0.02em] sm:text-[19px]"
+              : "text-[21px] sm:text-[24px]"
+          }`}
+        >
+          {title}
         </h1>
         {page.total > page.limit && (
           <p className="text-[13px] text-ink-muted">
