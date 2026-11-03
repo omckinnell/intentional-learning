@@ -1,59 +1,61 @@
 id,label,type,starting_point,date,summary,text_source
 plato_republic,Plato's Republic,Work,philosophy,c. 375 BCE,"A dialogue asking what justice is and whether the just life is better than the unjust one, answered by imagining an ideal city.",Jowett translation (1871) - public domain
 might_makes_right,Justice as the advantage of the stronger,Concept,philosophy,5th c. BCE,"The view that justice is whatever serves those in power, voiced by Thrasymachus in the Republic.",
-aristotle_ethics,Aristotle's Nicomachean Ethics,Work,philosophy,c. 340 BCE,"An account of the good life (eudaimonia) as living well through virtues developed by habit.",W. D. Ross translation (1908) - public domain
+aristotle_ethics,Aristotle's Nicomachean Ethics,Work,philosophy,c. 340 BCE,An account of the good life (eudaimonia) as living well through virtues developed by habit.,W. D. Ross translation (1908) - public domain
 aristotle_politics,Aristotle's Politics,Work,philosophy,c. 350 BCE,"A study of the city, constitutions and citizenship, starting from the claim that humans are political animals.",Jowett translation (1885) - public domain
-stoicism,Stoicism,School,philosophy,c. 300 BCE - 200 CE,"A Greek and Roman philosophy holding that virtue is the only true good and that we should focus on what is within our control.",
+stoicism,Stoicism,School,philosophy,c. 300 BCE - 200 CE,A Greek and Roman philosophy holding that virtue is the only true good and that we should focus on what is within our control.,
 epictetus_enchiridion,Epictetus' Enchiridion,Work,philosophy,c. 125 CE,"A short handbook of Epictetus' Stoic teaching, compiled by his student Arrian.",George Long translation (1877) - public domain
 marcus_meditations,Marcus Aurelius' Meditations,Work,philosophy,c. 170-180 CE,"Private notes in which a Roman emperor works through Stoic ideas about duty, mortality and self-command.",George Long translation (1862) - public domain
-dichotomy_of_control,The dichotomy of control,Concept,philosophy,c. 125 CE,"The Stoic distinction between what is up to us (our judgements and choices) and what is not (everything else).",
+dichotomy_of_control,The dichotomy of control,Concept,philosophy,c. 125 CE,The Stoic distinction between what is up to us (our judgements and choices) and what is not (everything else).,
 utilitarianism,Utilitarianism,School,philosophy,1789 -,"The view that the right action is the one that produces the greatest happiness, developed by Jeremy Bentham and John Stuart Mill.",
-mill_on_liberty,Mill's On Liberty,Work,philosophy,1859,"An argument that society may limit individual freedom only to prevent harm to others.",Original English (1859) - public domain
-cbt,Cognitive behavioural therapy,Concept,philosophy,1960s -,"A modern psychotherapy built on the idea that how we interpret events shapes how we feel about them.",
-machiavelli_prince,Machiavelli's The Prince,Work,politics,1513 (pub. 1532),"A handbook on gaining and keeping power that describes how rulers actually behave rather than how they ought to.",W. K. Marriott translation (1908) - public domain
+mill_on_liberty,Mill's On Liberty,Work,philosophy,1859,An argument that society may limit individual freedom only to prevent harm to others.,Original English (1859) - public domain
+cbt,Cognitive behavioural therapy,Concept,philosophy,1960s -,A modern psychotherapy built on the idea that how we interpret events shapes how we feel about them.,
+scottish_enlightenment,The Scottish Enlightenment,School,philosophy,c. 1730-1800,"Hutcheson, Hume, Smith and others, who rebuilt moral philosophy and economics on observation of human nature.",
+machiavelli_prince,Machiavelli's The Prince,Work,politics,1513 (pub. 1532),A handbook on gaining and keeping power that describes how rulers actually behave rather than how they ought to.,W. K. Marriott translation (1908) - public domain
 political_realism,Political realism,Concept,politics,modern label,"The view that politics, especially between states, is driven by power and interest rather than morality.",
 hobbes_leviathan,Hobbes's Leviathan,Work,politics,1651,"An argument that without a powerful sovereign, life would be a war of all against all.",Original English (1651) - public domain
 social_contract,Social contract theory,Concept,politics,17th-18th c.,"The idea that political authority rests on an agreement, real or hypothetical, among the people governed.",
 locke_second_treatise,Locke's Second Treatise of Government,Work,politics,1689,"An argument that government exists to protect natural rights to life, liberty and property, and may be resisted when it fails.",Original English (1689) - public domain
-rousseau_social_contract,Rousseau's The Social Contract,Work,politics,1762,"An argument that legitimate authority comes from the general will of the people.",G. D. H. Cole translation (1913) - public domain
-montesquieu_spirit,Montesquieu's The Spirit of the Laws,Work,politics,1748,"A comparative study of governments that argues liberty depends on dividing power.",Thomas Nugent translation (1750) - public domain
+rousseau_social_contract,Rousseau's The Social Contract,Work,politics,1762,An argument that legitimate authority comes from the general will of the people.,G. D. H. Cole translation (1913) - public domain
+montesquieu_spirit,Montesquieu's The Spirit of the Laws,Work,politics,1748,A comparative study of governments that argues liberty depends on dividing power.,Thomas Nugent translation (1750) - public domain
 separation_of_powers,Separation of powers,Concept,politics,17th-18th c.,"Dividing government into legislative, executive and judicial branches so no single body holds all power.",
 federalist_papers,The Federalist Papers,Work,politics,1787-1788,"Essays by Hamilton, Madison and Jay urging ratification of the US Constitution.",Original English (1788) - public domain
 tocqueville_democracy,Tocqueville's Democracy in America,Work,politics,1835-1840,"A French observer's study of American democracy, its strengths and its dangers.",Henry Reeve translation (1835-1840) - public domain
-tyranny_of_majority,Tyranny of the majority,Concept,politics,18th-19th c.,"The danger that a democratic majority will oppress minorities or dissenters.",
+tyranny_of_majority,Tyranny of the majority,Concept,politics,18th-19th c.,The danger that a democratic majority will oppress minorities or dissenters.,
 thucydides_history,Thucydides' History of the Peloponnesian War,Work,war,c. 400 BCE,"An account of the war between Athens and Sparta that explains events through power, fear and interest.",Jowett translation (1881) - public domain
-melian_dialogue,The Melian Dialogue,Passage,war,416 BCE (written c. 400 BCE),"Athenian envoys tell the neutral island of Melos to submit or be destroyed.",Thucydides 5.84-116
+melian_dialogue,The Melian Dialogue,Passage,war,416 BCE (written c. 400 BCE),Athenian envoys tell the neutral island of Melos to submit or be destroyed.,Thucydides 5.84-116
 marcomannic_wars,The Marcomannic Wars,Event,war,166-180 CE,"Rome's long wars against Germanic peoples on the Danube frontier, fought under Marcus Aurelius.",
-english_civil_war,The English Civil War,Event,war,1642-1651,"Wars between Crown and Parliament that ended with the execution of Charles I.",
-levee_en_masse,The levée en masse,Event,war,1793,"Revolutionary France's decree mobilizing the whole nation for war.",
-napoleonic_wars,The Napoleonic Wars,Event,war,1803-1815,"Wars between Napoleon's France and shifting European coalitions.",
-clausewitz_on_war,Clausewitz's On War,Work,war,1832,"A Prussian officer's theory of war as an instrument of politics.",J. J. Graham translation (1873) - public domain
-american_civil_war,The American Civil War,Event,war,1861-1865,"The war between the Union and the slaveholding Confederacy.",
-gettysburg_address,The Gettysburg Address,Work,war,1863,"Lincoln's short speech dedicating a military cemetery and redefining the war's purpose.",US public domain
-wwi,The First World War,Event,war,1914-1918,"The global war centred on Europe that destroyed four empires.",
+english_civil_war,The English Civil War,Event,war,1642-1651,Wars between Crown and Parliament that ended with the execution of Charles I.,
+levee_en_masse,The levée en masse,Event,war,1793,Revolutionary France's decree mobilizing the whole nation for war.,
+napoleonic_wars,The Napoleonic Wars,Event,war,1803-1815,Wars between Napoleon's France and shifting European coalitions.,
+clausewitz_on_war,Clausewitz's On War,Work,war,1832,A Prussian officer's theory of war as an instrument of politics.,J. J. Graham translation (1873) - public domain
+american_civil_war,The American Civil War,Event,war,1861-1865,The war between the Union and the slaveholding Confederacy.,
+gettysburg_address,The Gettysburg Address,Work,war,1863,Lincoln's short speech dedicating a military cemetery and redefining the war's purpose.,US public domain
+wwi,The First World War,Event,war,1914-1918,The global war centred on Europe that destroyed four empires.,
 treaty_versailles,The Treaty of Versailles,Event,war,1919,"The peace settlement with Germany, including war guilt and reparations.",US public domain (treaty text)
 smith_wealth,Smith's The Wealth of Nations,Work,money,1776,"The founding work of political economy, arguing that specialization and free exchange create wealth.",Original English (1776) - public domain
-smith_tms,Smith's The Theory of Moral Sentiments,Work,money,1759,"Smith's account of morality as grounded in sympathy and the judgement of an impartial spectator.",Original English (1759) - public domain
+smith_tms,Smith's The Theory of Moral Sentiments,Work,money,1759,Smith's account of morality as grounded in sympathy and the judgement of an impartial spectator.,Original English (1759) - public domain
 division_of_labour,Division of labour,Concept,money,ancient -,"Splitting work into specialized tasks, which raises productivity.",
-invisible_hand,The invisible hand,Concept,money,1759 / 1776,"Smith's metaphor for how individual self-interest can produce unintended public benefit.",
-mercantilism,Mercantilism,Concept,money,16th-18th c.,"The doctrine that national wealth means accumulating gold through trade surpluses and protection.",
+invisible_hand,The invisible hand,Concept,money,1759 / 1776,Smith's metaphor for how individual self-interest can produce unintended public benefit.,
+mercantilism,Mercantilism,Concept,money,16th-18th c.,The doctrine that national wealth means accumulating gold through trade surpluses and protection.,
 ricardo_principles,Ricardo's Principles of Political Economy,Work,money,1817,"A rigorous treatment of value, rent and trade, including the theory of comparative advantage.",Original English (1817) - public domain
-labour_theory_of_value,Labour theory of value,Concept,money,18th-19th c.,"The idea that the value of goods depends on the labour required to produce them.",
-marx_capital,Marx's Capital (Volume I),Work,money,1867,"A critique of capitalism arguing that profit comes from the unpaid labour of workers.",Moore and Aveling translation (1887) - public domain
-keynes,John Maynard Keynes,Person,money,1883-1946,"British economist who shaped both the peace after WWI and economic policy after the Great Depression.",
-keynes_ecp,Keynes's The Economic Consequences of the Peace,Work,money,1919,"Keynes's attack on the Treaty of Versailles as economically ruinous.",Original English (1919) - public domain in the US
-keynes_general_theory,Keynes's The General Theory,Work,money,1936,"Keynes's argument that economies can remain stuck with mass unemployment without active policy.",In copyright - link out only
-great_depression,The Great Depression,Event,money,1929-1939,"The worst economic collapse of the industrial era.",
-federal_reserve,The Federal Reserve,Institution,money,1913 -,"The central bank of the United States.",
-bretton_woods,The Bretton Woods conference,Event,money,1944,"The conference that designed the postwar monetary system and created the IMF and World Bank.",US State Department proceedings (1948) - public domain
-marshall_plan,The Marshall Plan,Event,money,1948-1952,"US aid to rebuild Western European economies after WWII.",Marshall's Harvard address (1947) - public domain
+labour_theory_of_value,Labour theory of value,Concept,money,18th-19th c.,The idea that the value of goods depends on the labour required to produce them.,
+marx_capital,Marx's Capital (Volume I),Work,money,1867,A critique of capitalism arguing that profit comes from the unpaid labour of workers.,Moore and Aveling translation (1887) - public domain
+keynes,John Maynard Keynes,Person,money,1883-1946,British economist who shaped both the peace after WWI and economic policy after the Great Depression.,
+keynes_ecp,Keynes's The Economic Consequences of the Peace,Work,money,1919,Keynes's attack on the Treaty of Versailles as economically ruinous.,Original English (1919) - public domain in the US
+keynes_general_theory,Keynes's The General Theory,Work,money,1936,Keynes's argument that economies can remain stuck with mass unemployment without active policy.,In copyright - link out only
+great_depression,The Great Depression,Event,money,1929-1939,The worst economic collapse of the industrial era.,
+federal_reserve,The Federal Reserve,Institution,money,1913 -,The central bank of the United States.,
+bretton_woods,The Bretton Woods conference,Event,money,1944,The conference that designed the postwar monetary system and created the IMF and World Bank.,US State Department proceedings (1948) - public domain
+marshall_plan,The Marshall Plan,Event,money,1948-1952,US aid to rebuild Western European economies after WWII.,Marshall's Harvard address (1947) - public domain
 rate_question,Why are interest rates where they are?,StandingQuestion,money,ongoing,"A standing Understand question about central banks, inflation and the cost of borrowing.",
 declaration_independence,The Declaration of Independence,Work,revolutions,1776,"The American colonies' justification for breaking with Britain, grounded in natural rights.",US public domain
-french_revolution,The French Revolution,Event,revolutions,1789-1799,"The overthrow of the French monarchy and the old social order.",
-burke_reflections,Burke's Reflections on the Revolution in France,Work,revolutions,1790,"A defence of tradition and gradual reform against revolutionary abstraction.",Original English (1790) - public domain
-paine_rights_of_man,Paine's Rights of Man,Work,revolutions,1791,"A defence of the French Revolution and of natural rights against Burke.",Original English (1791) - public domain
+french_revolution,The French Revolution,Event,revolutions,1789-1799,The overthrow of the French monarchy and the old social order.,
+burke_reflections,Burke's Reflections on the Revolution in France,Work,revolutions,1790,A defence of tradition and gradual reform against revolutionary abstraction.,Original English (1790) - public domain
+paine_rights_of_man,Paine's Rights of Man,Work,revolutions,1791,A defence of the French Revolution and of natural rights against Burke.,Original English (1791) - public domain
 wollstonecraft_rights_of_men,Wollstonecraft's A Vindication of the Rights of Men,Work,revolutions,1790,"The first published reply to Burke, defending reason and rights against custom.",Original English (1790) - public domain
-tocqueville_old_regime,Tocqueville's The Old Regime and the Revolution,Work,revolutions,1856,"An argument that the Revolution continued the centralization begun by the monarchy it overthrew.",John Bonner translation (1856) - public domain
+wollstonecraft_rights_of_woman,Wollstonecraft's A Vindication of the Rights of Woman,Work,revolutions,1792,An argument that women are rational beings who deserve the same education and rights as men.,Original English (1792) - public domain
+tocqueville_old_regime,Tocqueville's The Old Regime and the Revolution,Work,revolutions,1856,An argument that the Revolution continued the centralization begun by the monarchy it overthrew.,John Bonner translation (1856) - public domain
 industrial_revolution,The Industrial Revolution,Era,revolutions,c. 1760-1840,"The shift to machine production, factories and fossil-fuel power, beginning in Britain.",
-engels_condition,Engels's The Condition of the Working Class in England,Work,revolutions,1845,"A first-hand account of factory workers' lives in Manchester.",Florence Kelley Wischnewetzky translation (1887) - public domain
-cotton_famine,The Lancashire Cotton Famine,Event,revolutions,1861-1865,"Mass unemployment in Britain's cotton mills when the American Civil War cut off cotton supplies.",
+engels_condition,Engels's The Condition of the Working Class in England,Work,revolutions,1845,A first-hand account of factory workers' lives in Manchester and other industrial towns.,Florence Kelley Wischnewetzky translation (1887) - public domain
+cotton_famine,The Lancashire Cotton Famine,Event,revolutions,1861-1865,Mass unemployment in Britain's cotton mills when the American Civil War cut off cotton supplies.,
