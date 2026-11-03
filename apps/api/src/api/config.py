@@ -22,6 +22,9 @@ class Settings(BaseSettings):
     # Local Homebrew Postgres by default (see the repository README).
     database_url: str = "postgresql+psycopg://localhost/intentional_learning"
     content_dir: Path = REPO_ROOT / "content"
+    # Supabase project URL, e.g. https://abcd.supabase.co. Sign-in tokens are checked against
+    # its published public keys, so no secret is needed. Unset: signed-in endpoints return 503.
+    supabase_url: str | None = None
 
 
 @lru_cache

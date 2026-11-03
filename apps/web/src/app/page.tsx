@@ -1,5 +1,7 @@
 import Link from "next/link";
+import { Suspense } from "react";
 
+import { AccountStatus } from "@/components/account-status";
 import { DoorCard } from "@/components/door-card";
 
 const iconProps = {
@@ -81,6 +83,10 @@ export default function TodayPage() {
       <Link href="/read" className="flex min-h-11 items-center text-[14px] font-medium">
         Browse the library
       </Link>
+
+      <Suspense>
+        <AccountStatus />
+      </Suspense>
 
       <p className="mt-auto pt-6 text-center text-[13px] text-ink-muted">
         That&apos;s everything for today.

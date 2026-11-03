@@ -368,6 +368,23 @@ Auto-published connections keep an "AI-reviewed" label distinct from "Human-revi
 
 ---
 
+## D-029 — Sign-in with Supabase Auth, email links, reading stays open
+**Status:** Proposed · **Date:** 2026-11-02 · **Related:** D-013, D-026
+
+**Decision:**
+- **Supabase Auth with emailed sign-in links** (no passwords). Supabase creates the account on first use.
+- **Reading never requires an account.** Sign-in matters only for things that save: commonplace book, map state, starting points.
+- **The web app** uses `@supabase/ssr`: the Next.js proxy refreshes the session cookie on each navigation, and `/auth/callback` turns the emailed link into a session.
+- **The API verifies every token itself** against the project's published public keys (JWKS), checking signature, issuer, audience (`authenticated`) and expiry. It uses only the token's `sub` (user id). No Supabase secret is stored anywhere in our code.
+- **Supabase holds the email; our database holds only the id** (D-026). `GET /me` creates the `users` row on first sign-in.
+- **New dependencies:** `@supabase/ssr`, `@supabase/supabase-js` (web) and `pyjwt[crypto]` (API). **New service:** a free-tier Supabase project, created and owned by the founder.
+
+**Why:** Email links suit students on phones and avoid us handling passwords. Verifying tokens in the API, instead of trusting the web app, means a forged or expired token is rejected even if the web app has a bug. Keeping reading open honours the anti-friction, anti-engagement principles: nobody hits an account wall to read Marcus Aurelius.
+
+**Tradeoff:** Supabase's built-in email sender is heavily rate-limited and meant for development. Before the beta, sign-in emails need a proper sending service (custom SMTP), a small paid or free-tier add-on (see Q21). Emailed links must be opened on the same device and browser that requested them.
+
+---
+
 ## D-030 — Log every AI request's tokens and cost
 **Status:** Proposed · **Date:** 2026-11-02 · **Related:** D-014, D-018
 

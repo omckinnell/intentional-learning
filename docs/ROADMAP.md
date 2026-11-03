@@ -1,7 +1,7 @@
 # Roadmap
 
 **Last updated:** 2026-11-02
-**Current phase:** 2 — Foundation (Phase 1 student test running in parallel, by founder decision on 2026-11-02)
+**Current phase:** 2 complete; Phase 3 (reader companion) next. Phase 1 student test still to run
 
 Claude builds in small branches; the founder reviews before merge (D-019). Estimates assume founder review time keeps pace. Each phase has an exit test; don't start the next phase until it passes.
 
@@ -9,7 +9,7 @@ Claude builds in small branches; the founder reviews before merge (D-019). Estim
 |---|---|---|
 | 0. Decisions | 1 | Done |
 | 1. Design + paper graph | 2–3 | Student test pending |
-| 2. Foundation | 2–3 | **In progress** |
+| 2. Foundation | 2–3 | Done |
 | 3. Reader companion | 3 | Not started |
 | 4. Connection engine v1 | 3–4 | Not started |
 | 5. Core loop | 3 | Not started |
@@ -69,7 +69,7 @@ Built as a sequence of small pull requests, each reviewable on its own:
 - [x] 2e (part 1) Reader API: works, parts, passages, modern-spelling view (D-028)
 - [x] 2e (part 2) Reader screen in the web app: library, work page, reader with modern-spelling toggle
 - [x] Exit test: founder read Long's _Meditations_ on their phone (2026-11-02). After one round of changes (calmer, centred mobile layout), approved
-- [ ] 2f Sign-in: built (PR #10); paused until the email sign-in can be confirmed end to end
+- [x] 2f Sign-in: emailed links via Supabase, tokens verified by the API, account row with no email (D-029). Confirmed end to end by the founder on 2026-11-03
 - [x] 2g AI usage logging: tokens and cost per request, feature and reader, plus a report command (D-030)
 
 **Exit test:** reading Long's _Meditations_ comfortably on phone and desktop.
