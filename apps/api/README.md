@@ -64,6 +64,31 @@ Tests use a separate database, `intentional_learning_test` (or `API_TEST_DATABAS
 
 Vocabularies (node types, connection types, starting points…) live in `src/api/db/vocab.py` and are enforced with CHECK constraints.
 
+## AI usage and cost
+
+Every model call must be logged (D-030):
+
+```python
+from api.ai.tokens import TokenUsage
+from api.ai.usage import record_usage
+
+record_usage(
+    session,
+    feature="companion",  # one of api.db.vocab.AI_FEATURES
+    model="claude-opus-5-5",
+    usage=TokenUsage.from_response_usage(response.usage),
+    user_id=reader_id,  # or None
+    latency_ms=elapsed_ms,
+    request_id=response_request_id,
+)
+```
+
+Costs come from `src/api/ai/pricing.py`, whose header gives the source page and the date the prices were checked. Update both when prices change or a new model is used.
+
+```bash
+.venv/bin/python -m api.ai.report --days 30   # cost by feature and model, per reader
+```
+
 ## Check
 
 ```bash
@@ -84,6 +109,7 @@ src/api/
   seed/        # loaders for content (the paper graph)
   ingest/      # fetch, parse and load primary texts
   texts/       # reading-time helpers (modern-spelling view)
+  ai/          # AI usage logging, prices and the cost report
 migrations/    # Alembic migrations
 tests/
 ```

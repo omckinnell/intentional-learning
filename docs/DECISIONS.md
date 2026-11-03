@@ -385,6 +385,23 @@ Auto-published connections keep an "AI-reviewed" label distinct from "Human-revi
 
 ---
 
+## D-030 — Log every AI request's tokens and cost
+**Status:** Proposed · **Date:** 2026-11-02 · **Related:** D-014, D-018
+
+**Decision:**
+- **Every feature that calls a model records it** with `record_usage(...)`: feature, model, uncached input, output, 5-minute and 1-hour cache writes, cache reads, cost in USD, latency, the API request id, and the reader (if signed in).
+- **Cost is computed when logged** from a price table in `api/ai/pricing.py`, taken from Anthropic's pricing page and dated. Haiku 5.5's higher rate for prompts over 100,000 tokens is applied. An unpriced model raises an error rather than logging a guessed cost.
+- **Features are a fixed list** (`companion`, `connections`, `guide`, `connection_judge`, `ingest`), enforced in the database, so cost can always be read per feature.
+- **Deleting a reader keeps their usage rows for totals** but removes the link to them.
+- **`python -m api.ai.report --days 30`** prints cost by feature and model, total spend, and average cost per signed-in reader.
+- **No Anthropic SDK dependency yet.** `TokenUsage.from_response_usage` reads the SDK's `response.usage` shape, and the SDK arrives with the first feature that calls a model (Phase 3).
+
+**Why:** D-018 requires per-user and per-feature cost data before choosing a payment model. Recording cost at request time means a later price change doesn't rewrite history, and refusing unknown models keeps the numbers trustworthy.
+
+**Tradeoff:** The price table must be updated by hand when prices change or a new model is used. The test suite checks the table's arithmetic, not that it's current.
+
+---
+
 ## Template
 
 ```markdown
