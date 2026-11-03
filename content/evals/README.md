@@ -195,3 +195,19 @@ In run 7, no argument question was cut to a single block, and out-of-scope quest
 ```
 
 Add a false friend whenever review finds the judge fooled by a shared word.
+
+### Judge runs
+
+| Date | Model, effort | Verdicts | False friends rejected | Wrong type rejected | Gold included | Contested included | Cost |
+|---|---|---|---|---|---|---|---|
+| 2026-11-03 | Haiku 5.5, medium | [run 1](results/2026-11-03-judge-haiku-5-5-run1.json) | **85%** (fail) | 100% | 90% | 100% | 1.6¢ |
+
+**Run 1 notes:**
+- **All 11 hand-written false friends were rejected,** 10 of them as keyword-only, with clear rationales. For example: "Burke's Peerage was compiled by John Burke (1826), not Edmund Burke".
+- **All 6 reversed or retyped pairs were rejected as wrong type.**
+- **The two misses on false friends are the founder's own paper-graph rejections:**
+  - `E13`, Machiavelli *critiques* Plato. The judge called it a recognized but disputed reading.
+  - `E68`, the Depression *applies to* interest rates. The judge cited Bernanke's 2002 remarks.
+
+  These are judgment calls, not shared-word traps, and they stay in the set as the founder's calls.
+- **The two gold misses are both `contributed_to`:** the Enchiridion → dichotomy of control, and the Industrial Revolution → Engels. The judge read the type more strictly than the paper graph does.

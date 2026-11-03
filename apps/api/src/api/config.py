@@ -31,6 +31,9 @@ class Settings(BaseSettings):
     anthropic_api_key: SecretStr | None = Field(default=None, validation_alias="ANTHROPIC_API_KEY")
     companion_model: str = "claude-haiku-5-5"  # D-035
     companion_effort: str = "medium"
+    # The connection judge (D-044); offline, so it's tuned against its eval like the companion.
+    judge_model: str = "claude-haiku-5-5"
+    judge_effort: str = "medium"
 
 
 @lru_cache

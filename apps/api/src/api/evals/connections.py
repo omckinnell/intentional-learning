@@ -1,12 +1,13 @@
 """Scoring the connection judge against known right and wrong connections (Phase 4a, D-043).
 
     .venv/bin/python -m api.evals.connections --verdicts verdicts.json
+    .venv/bin/python -m api.evals.connections --live verdicts.json   # ask the judge (costs money)
 
 ``content/evals/connection_judge.json`` holds proposed connections in four sets: ``gold`` (the
 judge must include), ``contested`` (include, and flag as debated), ``wrong_type`` (a real pair
 with the direction or type changed: reject) and ``false_friend`` (shared words, no real
-relationship: reject). ``verdicts.json`` maps item ids to the judge's verdicts. The judge itself
-comes in 4b; these checks are automatic and free.
+relationship: reject). ``verdicts.json`` maps item ids to the judge's verdicts; ``--live`` asks
+the judge (api.connections.judge) and saves them. Scoring is automatic and free.
 
 Thresholds were set before any verdict was scored.
 """
@@ -173,16 +174,65 @@ def check_items(items: list[JudgeItem]) -> list[str]:
     return problems
 
 
+def live_verdicts(
+    items: list[JudgeItem], save_to: Path, model: str, effort: str
+) -> dict[str, Verdict]:
+    """Ask the real judge about every item (paid calls, each logged in ai_usage)."""
+    import anthropic  # only needed for live runs
+
+    from api.connections.judge import JudgeError, Node, Proposal, judge
+    from api.db.session import make_engine, make_sessionmaker
+
+    settings = Settings()
+    if settings.anthropic_api_key is None:
+        raise SystemExit("ANTHROPIC_API_KEY isn't set in apps/api/.env")
+    client = anthropic.Anthropic(api_key=settings.anthropic_api_key.get_secret_value())
+    engine = make_engine(settings)
+    verdicts: dict[str, Verdict] = {}
+    try:
+        for item in items:
+            proposal = Proposal(
+                source=Node(item.source.label, item.source.type, item.source.summary),
+                type=item.type,
+                target=Node(item.target.label, item.target.type, item.target.summary),
+                explanation=item.explanation,
+                evidence=item.evidence,
+            )
+            with make_sessionmaker(engine)() as session:
+                try:
+                    verdicts[item.id] = judge(session, client, proposal, model=model, effort=effort)
+                    print(f"  {item.id:34} {verdicts[item.id].verdict}")
+                except JudgeError as error:
+                    print(f"  {item.id:34} failed: {error}")
+                session.commit()  # keep the usage row
+    finally:
+        engine.dispose()
+    save_to.write_text(
+        json.dumps({k: v.model_dump() for k, v in verdicts.items()}, indent=2, ensure_ascii=False),
+        encoding="utf-8",
+    )
+    print(f"Saved {len(verdicts)} verdicts to {save_to}\n")
+    return verdicts
+
+
 def main() -> None:
+    settings = Settings()
     parser = argparse.ArgumentParser(prog="python -m api.evals.connections")
-    parser.add_argument("--verdicts", type=Path, required=True, help="item id -> verdict JSON")
+    source = parser.add_mutually_exclusive_group(required=True)
+    source.add_argument("--verdicts", type=Path, help="score saved verdicts: item id -> verdict")
+    source.add_argument("--live", type=Path, metavar="SAVE_TO", help="ask the judge (costs money)")
+    parser.add_argument("--model", default=settings.judge_model)
+    parser.add_argument("--effort", default=settings.judge_effort)
     parser.add_argument(
         "--gold", type=Path, default=Settings().content_dir / "evals" / "connection_judge.json"
     )
     args = parser.parse_args()
     items = load_items(args.gold)
-    saved = json.loads(args.verdicts.read_text(encoding="utf-8"))
-    verdicts = {k: Verdict.model_validate(v) for k, v in saved.items()}
+    if args.live:
+        verdicts = live_verdicts(items, args.live, args.model, args.effort)
+    else:
+        saved = json.loads(args.verdicts.read_text(encoding="utf-8"))
+        verdicts = {k: Verdict.model_validate(v) for k, v in saved.items()}
     report = evaluate(items, lambda i: verdicts.get(i.id))
     print(format_report(report))
     raise SystemExit(0 if all(report.passes().values()) else 1)
