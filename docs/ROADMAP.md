@@ -115,7 +115,7 @@ Measure first, as in Phase 3: the judge's eval comes before the judge (D-043).
 - [ ] 4b AI judge with rubric: built (D-044). Haiku run 1: all written false friends and wrong types rejected, but 85% on the false-friend bar (it missed the founder's two judgment-call rejections)
 - [ ] 4c Candidate generation: from the texts, with quoted evidence, built and piloted on Leviathan and Keynes (D-045). Still to do: the other nine works, then Wikidata / OpenAlex / similarity when the texts run out
 - [x] 4d **Internal review tool:** `/review`, blind, Include / Reject / Skip with optional reasons (D-046)
-- [ ] 4e Judge-vs-founder agreement tracking, the basis for automation
+- [x] 4e Judge-vs-founder agreement tracking, the basis for automation (D-047): shown on the review page; automation waits for 100+ decisions and 95% precision on high-confidence includes
 - [ ] 4f Connection cards
 - [ ] 4g Connect two ideas (graph-grounded, honest "not connected")
 - [ ] 4h Local graph view with explored / frontier styling

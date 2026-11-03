@@ -22,7 +22,20 @@ export type ReviewItem = {
   evidence_link: { work_id: string; part_key: string; ref: string } | null;
 };
 
-export type ReviewQueue = { item: ReviewItem | null; remaining: number; reviewed: number };
+/** How often the judge has agreed with human reviewers (D-047). */
+export type Agreement = {
+  decisions: number;
+  rate: number | null;
+  judge_include_human_reject: number;
+  automation_ready: boolean;
+};
+
+export type ReviewQueue = {
+  item: ReviewItem | null;
+  remaining: number;
+  reviewed: number;
+  agreement: Agreement;
+};
 
 export type Decision = { verdict: "include" | "reject" | "skip"; reason?: RejectReason | null };
 

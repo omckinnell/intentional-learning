@@ -67,6 +67,8 @@ export function ReviewCard({ queue }: { queue: ReviewQueue }) {
     <div className="flex flex-col gap-5">
       <p className="text-[13px] text-ink-muted">
         {queue.remaining} to review · {queue.reviewed} decided
+        {queue.agreement.rate !== null &&
+          ` · the judge agreed with you on ${Math.round(queue.agreement.rate * 100)}% of ${queue.agreement.decisions}`}
       </p>
 
       {last && (

@@ -14,6 +14,7 @@ from sqlalchemy.orm import Session
 
 from api.auth import CurrentUserId
 from api.config import Settings
+from api.connections.agreement import measure
 from api.connections.judge import TYPE_MEANINGS
 from api.db.models import Edge, Node, Passage
 from api.deps import app_settings, db_session
@@ -50,10 +51,20 @@ class ReviewItem(BaseModel):
     evidence_link: EvidenceLink | None
 
 
+class AgreementOut(BaseModel):
+    """How often the judge has agreed with human reviewers so far (D-047)."""
+
+    decisions: int
+    rate: float | None
+    judge_include_human_reject: int
+    automation_ready: bool
+
+
 class ReviewQueue(BaseModel):
     item: ReviewItem | None  # None when the queue is empty
     remaining: int  # including the item shown
     reviewed: int
+    agreement: AgreementOut
 
 
 class Decision(BaseModel):
@@ -145,7 +156,14 @@ def next_item(reviewer: Reviewer, session: SessionDep) -> ReviewQueue:
             evidence=edge.evidence,
             evidence_link=evidence_link(session, edge),
         )
-    return ReviewQueue(item=item, remaining=remaining, reviewed=reviewed)
+    a = measure(session)
+    agreement = AgreementOut(
+        decisions=a.decisions,
+        rate=a.rate,
+        judge_include_human_reject=a.judge_include_human_reject,
+        automation_ready=a.automation_ready,
+    )
+    return ReviewQueue(item=item, remaining=remaining, reviewed=reviewed, agreement=agreement)
 
 
 @router.post("/{edge_id}", response_model=DecisionResult)

@@ -788,6 +788,27 @@ No candidate was dropped for a non-verbatim quote or a missing passage.
 - No inline editing (D-016): a good idea with a weak explanation is rejected and regenerated.
 - Decided connections can't be re-opened from the tool yet.
 
+## D-047 — Measuring judge-founder agreement
+**Status:** Proposed · **Date:** 2026-11-03 · **Related:** D-016, D-022, D-044, D-046
+
+**Decision:**
+- **What's counted:** `api/connections/agreement.py` compares the judge's verdict with the reviewer's on every AI-proposed connection a person has included or rejected. Claude's delegated verdicts don't count as human labels (D-022), and skips don't count.
+- **The four outcomes:**
+  - both included
+  - both rejected
+  - judge included, founder rejected: what automation would wrongly publish
+  - judge rejected, founder included: good connections the judge would hold back
+- **Automation's gate (D-016):** auto-publishing the judge's **high-confidence includes** needs both:
+  - at least 100 human decisions
+  - at least 95% of those high-confidence includes kept by the founder
+
+  For AI-proposed edges, `confidence` is the judge's confidence. Neither gate is relaxed after seeing results.
+- **Where it shows:** the review page shows the running agreement rate after each decision, e.g. "· the judge agreed with you on 54% of 13". `python -m api.connections.agreement` prints the breakdown.
+
+**Why:** D-016's path to automation needs a number that's honest (review is blind, D-046) and aimed at the right risk: publishing something wrong. That's why the gate is on the precision of what would be published, not on overall agreement.
+
+**Tradeoff:** A gate of 100 decisions means automation can't start until the founder has reviewed at least that many, which is roughly 20–30 minutes of review at D-016's pace.
+
 ---
 
 ## Template
