@@ -1,0 +1,72 @@
+# Design
+
+**Status:** Phase 1 wireframes, v1 · **Last updated:** 2026-11-02
+
+**Wireframes (clickable):** https://claude.ai/artifact/KFDnMiKHc5onZkfdz7n4D9. The canvas is private to the founder; share it from its Share menu before sending the link to anyone else.
+
+All screens are phone-first (390 × 844) per D-017, and use real content from the paper graph.
+
+## Visual identity: "Reading Room" (D-023)
+
+A library, not a feed. Quiet, credible and timeless, with one calm accent and nothing competing for attention.
+
+### Colour tokens
+
+| Token | Hex | Use | Contrast |
+|---|---|---|---|
+| `paper` | `#F6F3EC` | Page ground | — |
+| `surface` | `#FFFDF8` | Cards, sheets, nav | — |
+| `rule` | `#DDD6C8` | Borders and dividers | — |
+| `ink` | `#1E2226` | Body text | 14.4:1 on paper |
+| `ink-muted` | `#585D63` | Secondary text | 6.0:1 on paper |
+| `accent` | `#2C5870` | The one accent: links, selection, explored ideas | 6.9:1 on paper |
+| `accent-wash` | `#E3ECF0` | Selected states, "established fact" | text `#1F4254` at 8.9:1 |
+| `debated` | `#7A5212` | Disagreement only | 5.7:1 on its wash |
+| `debated-wash` | `#F3E8D3` | "Disputed" and "Readers disagree" boxes | — |
+| `dusk` | `#EFEBE2` | Reflect ground | muted ink 5.6:1 |
+
+Every text pairing meets WCAG AA (4.5:1). Debated items use ochre, never red: disagreement is normal, not an error.
+
+### Type
+
+| Typeface | Role | Why |
+|---|---|---|
+| **Literata** (Google Fonts) | Primary sources, headings, quotations | Designed for long-form reading on screens |
+| **IBM Plex Sans** (Google Fonts) | Interface, labels, everything the guide writes | Neutral and legible at small sizes |
+
+**Two typefaces are how source and AI stay separate (PRD principle 6).** Source text is always in Literata with a citation. The guide's words are always in Plex Sans under a "Guide's interpretation" label. Reading body: 18px with 1.65 line height, about 60 characters a line.
+
+### Always / never
+
+- **Always:** a visible end to every list · the reason behind every suggestion · touch targets of 44px or more · AA contrast · disagreement shown calmly.
+- **Never:** streaks or badges · red notification dots · infinite scroll · autoplaying next items · like counts · urgent colours · animation beyond a gentle fade.
+
+## Navigation
+
+Four tabs: **Today · Library · Map · Commonplace**. The **Guide** is a button available everywhere and a sheet inside the reader, never a tab (D-008: the AI is a companion, not a destination).
+
+## Screens
+
+| Screen | What it shows | Key decisions |
+|---|---|---|
+| **Today** | Three doors + one "continue reading" | Nothing else on the screen; ends with "That's everything for today" |
+| **Explore** | Three suggestions + "connect two ideas" | Each suggestion names the starting points it bridges and says *why this*; the list visibly ends |
+| **Reader: highlight** | Leviathan ch. 13, source-first | Source labels (primary source, author and date, rights status); highlight menu: Explain · Save · Note · Connect |
+| **Reader: ask the guide** | Guide sheet answering a question | Three distinct blocks: *From the source* (quote + citation) · *Guide's interpretation* · *Readers disagree* |
+| **Connection** | Thucydides → influenced → Leviathan | Type, status chips, evidence links, why it's debated, **open question** with "Think it through", and **another reading** (English Civil War) side by side (D-021) |
+| **Map** | Local graph centred on Leviathan | One step out only (D-005); explored ideas solid, unexplored ones dashed; an accessible list of ways onward under the graph |
+| **Understand** | "Why are interest rates where they are?" | The seven-part structure; every claim carries a label (fact, disputed, interpretation, speculation); live figures are placeholders until sourced |
+| **Reflect** | One Epictetus passage + one question | Different ground colour; nothing is saved unless chosen; "Just sit with it" is a full option |
+| **Commonplace book** | Passages, ideas to carry, saved open questions | Optional "Revisit" prompt asks you to *explain a connection* rather than recall a fact; export/delete link always present |
+| **Onboarding** | Pick starting points (interactive) | One or more of the five (D-015); "Not sure? Start with a mix" |
+| **Session end** | After a 15-minute session | Summarizes what you read, not time spent; one optional "idea to carry"; next step is *saved for later*, never started automatically; "Keep reading anyway" respects autonomy |
+
+## Not yet designed
+
+Library browse · Summary tab · Socratic mode · settings and privacy page · dark mode · desktop layout · steps 2–3 of onboarding (level per starting point, avoid-list).
+
+## Open design questions
+
+- Does the reader's guide sheet (Summary · Ask · Connections) need a fourth view for your notes on the passage?
+- How should the map behave past one step out: tap to recentre, or a separate "zoom out" view?
+- Should "Revisit" prompts appear in the Commonplace book only, or occasionally on Today?
