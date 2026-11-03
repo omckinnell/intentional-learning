@@ -12,7 +12,12 @@
       "6/advanced",
       "11/advanced"
     ],
-    "verdicts": {},
+    "verdicts": {
+      "1/intermediate": "yes",
+      "2/advanced": "yes",
+      "6/advanced": "yes",
+      "11/advanced": "yes"
+    },
     "notes": {}
   },
   "orientations": [

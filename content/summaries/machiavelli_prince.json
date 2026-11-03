@@ -17,7 +17,17 @@
       "26/beginner",
       "26/advanced"
     ],
-    "verdicts": {},
+    "verdicts": {
+      "ded/intermediate": "yes",
+      "1/advanced": "yes",
+      "3/advanced": "yes",
+      "11/advanced": "yes",
+      "21/beginner": "yes",
+      "21/advanced": "yes",
+      "25/beginner": "yes",
+      "26/beginner": "yes",
+      "26/advanced": "yes"
+    },
     "notes": {}
   },
   "orientations": [

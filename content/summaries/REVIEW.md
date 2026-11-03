@@ -6,14 +6,14 @@ Readers see a work's orientations only once every sampled one below is a **yes**
 
 | Work | Orientations | Flagged by checks | Sample | Status |
 |---|---|---|---|---|
-| machiavelli_prince | 81 | 7 | 0 of 9 reviewed | **pending** |
-| marcus_meditations | 36 | 1 | 0 of 4 reviewed | **pending** |
+| machiavelli_prince | 81 | 7 | 9 of 9 reviewed | **approved** |
+| marcus_meditations | 36 | 1 | 4 of 4 reviewed | **approved** |
 
 ## machiavelli_prince
 
 Generated 2026-11-03 by claude-haiku-5-5 (medium effort).
 
-### `ded/intermediate` · Dedication · pending
+### `ded/intermediate` · Dedication · yes
 
 The dedication works as a gift letter. It opens with the convention of courtiers presenting valuable objects to princes (ded.1), then replaces those objects with the author's own offering: knowledge of great men's actions, gained from experience in contemporary affairs and study of antiquity (ded.2). The author stresses plainness, rejecting 'swelling or magnificent words' and asking that the work be judged by 'the truth of the matter' (ded.3). The landscape analogy in ded.4 justifies a man of low condition writing about princes, since each side sees the other best from its own position. The close asks the prince to read and to recall the author's misfortune, a request that ties the gift to a plea for favour (ded.5). Note the key terms 'fortune' and 'greatness', which recur in the closing lines. _(ded.1, ded.2, ded.3, ded.4, ded.5)_
 
@@ -35,7 +35,7 @@ The dedication works as a gift letter. It opens with the convention of courtiers
 
 </details>
 
-### `1/advanced` · Chapter I: HOW MANY KINDS OF PRINCIPALITIES THERE ARE, AND BY WHAT MEANS THEY ARE ACQUIRED · pending
+### `1/advanced` · Chapter I: HOW MANY KINDS OF PRINCIPALITIES THERE ARE, AND BY WHAT MEANS THEY ARE ACQUIRED · yes
 
 > members annexed to the hereditary state of the prince who has acquired them — _1.3_
 
@@ -53,7 +53,7 @@ The chapter's taxonomy is exhaustive by design: the 'either republics or princip
 
 </details>
 
-### `3/advanced` · Chapter III: CONCERNING MIXED PRINCIPALITIES · pending
+### `3/advanced` · Chapter III: CONCERNING MIXED PRINCIPALITIES · yes
 
 The chapter sets colonies against garrisons on cost and loyalty, but its logic is harder than simple economy. The advice to injure people so they cannot take revenge sits uneasily beside the earlier insistence on the goodwill of the natives, so the reader should ask how these two claims fit together. _(3.2, 3.7, 3.8)_
 
@@ -79,7 +79,7 @@ Louis's failures are counted as five errors, then a sixth, and the verdict is fr
 
 </details>
 
-### `11/advanced` · Chapter XI: CONCERNING ECCLESIASTICAL PRINCIPALITIES · pending
+### `11/advanced` · Chapter XI: CONCERNING ECCLESIASTICAL PRINCIPALITIES · yes
 
 > inasmuch as he did everything to strengthen the Church and not any private person — _11.5_
 
@@ -97,7 +97,7 @@ The chapter opens by splitting ecclesiastical states from others, because they a
 
 </details>
 
-### `21/beginner` · Chapter XXI: HOW A PRINCE SHOULD CONDUCT HIMSELF SO AS TO GAIN RENOWN · pending
+### `21/beginner` · Chapter XXI: HOW A PRINCE SHOULD CONDUCT HIMSELF SO AS TO GAIN RENOWN · yes
 
 **Background (not from the text):** Niccolò Machiavelli was a Florentine official and writer. He wrote The Prince around 1513 as advice for rulers.
 
@@ -129,7 +129,7 @@ Flagged: too_long
 
 </details>
 
-### `21/advanced` · Chapter XXI: HOW A PRINCE SHOULD CONDUCT HIMSELF SO AS TO GAIN RENOWN · pending
+### `21/advanced` · Chapter XXI: HOW A PRINCE SHOULD CONDUCT HIMSELF SO AS TO GAIN RENOWN · yes
 
 > prudence consists in knowing how to distinguish the character of troubles, and for choice to take the lesser evil. — _21.6_
 
@@ -153,7 +153,7 @@ The chapter holds several commitments in tension. Paragraph 21.6 insists that no
 
 </details>
 
-### `25/beginner` · Chapter XXV: WHAT FORTUNE CAN EFFECT IN HUMAN AFFAIRS AND HOW TO WITHSTAND HER · pending
+### `25/beginner` · Chapter XXV: WHAT FORTUNE CAN EFFECT IN HUMAN AFFAIRS AND HOW TO WITHSTAND HER · yes
 
 > Fortune is the arbiter of one-half of our actions, but that she still leaves us to direct the other half, or perhaps a little less. — _25.1_
 
@@ -171,7 +171,7 @@ The chapter asks how much of life is controlled by luck and how much by us. Mach
 
 </details>
 
-### `26/beginner` · Chapter XXVI: AN EXHORTATION TO LIBERATE ITALY FROM THE BARBARIANS · pending
+### `26/beginner` · Chapter XXVI: AN EXHORTATION TO LIBERATE ITALY FROM THE BARBARIANS · yes
 
 **Background (not from the text):** Machiavelli wrote this in the early 1500s, when foreign armies from France, Spain and Switzerland were fighting over Italy. In this chapter, 'barbarians' means those foreign powers.
 
@@ -191,7 +191,7 @@ This is a short, rousing call to action that ends The Prince. The author asks wh
 
 </details>
 
-### `26/advanced` · Chapter XXVI: AN EXHORTATION TO LIBERATE ITALY FROM THE BARBARIANS · pending
+### `26/advanced` · Chapter XXVI: AN EXHORTATION TO LIBERATE ITALY FROM THE BARBARIANS · yes
 
 The chapter works through a series of pressures on the idea of a new prince. The Moses, Cyrus and Theseus analogy turns Italy's misery into a necessary stage of providence, yet 26.3 has already shown fortune abandoning an earlier hope, so the argument must hold that providence and fortune can both fail and succeed. 26.5 sets divine help against free will: God has done much, but he 'is not willing to do everything', leaving a share of glory to human action. The claim that a new order honours its founder in 26.6 links the book's central theme of innovation to the earlier distinction between old and new rulers. The infantry argument in 26.9 turns on tactical evidence that the author admits is incomplete, a qualification that weakens the case without disowning it. The poem from Petrarch, quoted in Italian and in Dacre's English translation, makes virtù the power that answers fury, so that the chapter ends by applying the book's key term to the whole nation. _(26.2, 26.3, 26.5, 26.6, 26.9, 26.11, 26.12)_
 
@@ -219,7 +219,7 @@ The chapter works through a series of pressures on the idea of a new prince. The
 
 Generated 2026-11-03 by claude-haiku-5-5 (medium effort).
 
-### `1/intermediate` · Book I · pending
+### `1/intermediate` · Book I · yes
 
 Book I is a catalogue of debts. Each section names a person (grandfather, parents, teachers, brother, friends) and the quality Marcus learned from them. Watch how the sections move from family to teachers to philosophers, and how the same virtues recur: self-government, steadiness, freedom from display, and simplicity. Marcus often defines his models by what they refused, as in the rejection of circus partisanship in 1.5 and of showy performance in 1.7. Track the recurring terms 'nature,' 'reason,' and 'philosophy.' The closing section, 1.17, turns the whole list into thanks to the gods, and its phrase about living according to nature names the aim behind the list. _(1.5, 1.7, 1.17)_
 
@@ -239,7 +239,7 @@ Among the Quadi at the Granua.
 
 </details>
 
-### `2/advanced` · Book II · pending
+### `2/advanced` · Book II · yes
 
 **Background (not from the text):** Theophrastus was a student of Aristotle who led the Peripatetic school; the Cynic Monimus is known only from brief anecdotes preserved in later sources.
 
@@ -271,7 +271,7 @@ This in Carnuntum.
 
 </details>
 
-### `6/advanced` · Book VI · pending
+### `6/advanced` · Book VI · yes
 
 > The universe is either a confusion, and a mutual involution of things, and a dispersion, or it is unity and order and providence. — _6.10_
 
@@ -293,7 +293,7 @@ Book VI keeps two standards side by side. The notes lean on a cosmic frame: 6.10
 
 </details>
 
-### `11/advanced` · Book XI · pending
+### `11/advanced` · Book XI · yes
 
 > hence is the origin of justice, and in justice the other virtues have their foundation — _11.10_
 

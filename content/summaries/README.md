@@ -19,7 +19,7 @@ Then `python -m api.summaries load` puts what readers may see into the database.
 
 | Work | Parts | Orientations | Flagged | Review |
 |---|---|---|---|---|
-| marcus_meditations | 12 | 36 | 1 | waiting on 4 verdicts |
-| machiavelli_prince | 27 | 81 | 7 | waiting on 9 verdicts |
+| marcus_meditations | 12 | 36 | 1 | **approved** (4 of 4 yes, founder, 2026-11-03); 35 shown |
+| machiavelli_prince | 27 | 81 | 7 | **approved** (9 of 9 yes, founder, 2026-11-03); 74 shown |
 
 The pilot cost $0.09 on Haiku 5.5. Burke's *Reflections* (one 430-paragraph part) waits until it's split into sections.
