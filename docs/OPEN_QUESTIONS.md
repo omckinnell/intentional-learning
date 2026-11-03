@@ -4,11 +4,6 @@ Unresolved questions that affect the design. When one is answered, record the an
 
 ## Open — needs founder input
 
-### Q19 — Original or modernized spelling?
-The public-domain *Leviathan* keeps Hobbes's 1651 spelling ("solitary, poore, nasty, brutish, and short"; "Warre"). The wireframes showed modernized spelling. Options: (a) show the original as is; (b) find a public-domain modernized edition; (c) show the original with an optional AI-modernized reading view, clearly labelled as not the source. The same question will come up for Locke and Burke.
-**Affects:** reader design, D-027, source-fidelity labelling.
-**Answer:** _pending_
-
 ### Q20 — How much do standard citation numbers matter?
 *Meditations*, the *Enchiridion* and Locke use the numbering scholars use. The *Republic* (no Stephanus numbers, e.g. 338c) and Thucydides (no 5.89-style numbers) use our own paragraph numbers, which a professor or a secondary source won't recognize. Worth finding editions with standard numbering, or adding a mapping, before the beta?
 **Affects:** citations in the reader, the paper graph's evidence links, student trust.
@@ -60,3 +55,7 @@ The public-domain *Leviathan* keeps Hobbes's 1651 spelling ("solitary, poore, na
 ### Q15 — Academic integrity stance · Resolved 2026-11-02
 **Answer:** Keep it as proposed for now: the companion explains, cites, compares and quizzes, but doesn't draft graded work.
 **Outcome:** D-017 accepted. Can be revisited after the beta.
+
+### Q19 — Original or modernized spelling? · Resolved 2026-11-02
+**Answer:** Show the original, with an optional modern view that is clearly labelled.
+**Outcome:** D-028. The modern view changes spelling only, from a reviewed word list rather than AI rewriting, so no wording can drift from the source.
