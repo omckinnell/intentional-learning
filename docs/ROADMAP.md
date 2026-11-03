@@ -1,7 +1,7 @@
 # Roadmap
 
-**Last updated:** 2026-11-02
-**Current phase:** 2 complete; Phase 3 (reader companion) next. Phase 1 student test still to run
+**Last updated:** 2026-11-03
+**Current phase:** 3 — Reader companion (Phase 1 student test still to run)
 
 Claude builds in small branches; the founder reviews before merge (D-019). Estimates assume founder review time keeps pace. Each phase has an exit test; don't start the next phase until it passes.
 
@@ -10,7 +10,7 @@ Claude builds in small branches; the founder reviews before merge (D-019). Estim
 | 0. Decisions | 1 | Done |
 | 1. Design + paper graph | 2–3 | Student test pending |
 | 2. Foundation | 2–3 | Done |
-| 3. Reader companion | 3 | Not started |
+| 3. Reader companion | 3 | **In progress** |
 | 4. Connection engine v1 | 3–4 | Not started |
 | 5. Core loop | 3 | Not started |
 | 6. Understand + Reflect | 2 | Not started |
@@ -75,12 +75,25 @@ Built as a sequence of small pull requests, each reviewable on its own:
 **Exit test:** reading Long's _Meditations_ comfortably on phone and desktop.
 
 ## Phase 3 — Reader companion
-- [ ] Hybrid retrieval (keyword + vector)
-- [ ] Levelled summaries (cached for canonical works)
-- [ ] Highlight-to-explain
-- [ ] Cited Q&A with verbatim-quote and claim-support checks
-- [ ] Visual separation of source vs. "Guide's interpretation"
-- [ ] **Evaluation harness** with gold questions per work
+Measure first: the evaluation harness comes before the feature it measures (D-031).
+
+| PR | Scope | Needs first |
+|---|---|---|
+| **3a** | Gold questions (27, citations verified) and the automatic eval harness; the companion's answer shape | — |
+| **3b** | Cited Q&A: Claude call, keyword retrieval over the work, verbatim-quote check before showing, usage logging | Anthropic API key |
+| **3c** | Run the eval live; tune until thresholds pass; add a model-graded check that interpretations are supported | 3b |
+| **3d** | Levelled summaries per part, generated once, cached and reviewed | 3b |
+| **3e** | Highlight-to-explain | 3b |
+| **3f** | The guide sheet in the reader: From the source · Guide's interpretation · Readers disagree | 3b–3e |
+
+Vector (meaning-based) search is added only if the eval shows keyword retrieval missing passages (D-032).
+
+- [x] 3a Evaluation harness and gold questions (D-031)
+- [ ] 3b Cited Q&A
+- [ ] 3c Eval passes thresholds
+- [ ] 3d Levelled summaries
+- [ ] 3e Highlight-to-explain
+- [ ] 3f Guide sheet in the reader
 
 **Exit test:** citation accuracy and answer quality meet thresholds set at the start of the phase.
 
