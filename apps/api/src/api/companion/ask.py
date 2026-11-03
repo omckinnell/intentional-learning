@@ -28,6 +28,8 @@ from api.db.models import Passage, Work
 
 MAX_TOKENS = 16_000
 FALLBACK_BETA = "server-side-fallback-2026-07-01"
+# Models with no server-side fallback: sending `fallbacks` to them is pointless or a 400.
+NO_SERVER_FALLBACK = {"claude-haiku-5-5"}
 
 SYSTEM_PROMPT = """\
 You are the reading companion in an app where college students read primary sources: \
@@ -168,6 +170,10 @@ def ask(
     passages = retrieve(session, work_id, part_key, question)
     part_label = next((p.part_label for p in passages if p.part_key == part_key), None)
 
+    # If a safety classifier declines, the API retries on Anthropic's recommended model.
+    fallback = (
+        {} if model in NO_SERVER_FALLBACK else {"betas": [FALLBACK_BETA], "fallbacks": "default"}
+    )
     started = time.monotonic()
     response = client.beta.messages.create(
         model=model,
@@ -178,9 +184,7 @@ def ask(
             "effort": effort,
             "format": {"type": "json_schema", "schema": ANSWER_SCHEMA},
         },
-        # If a safety classifier declines, the API retries on Anthropic's recommended model.
-        betas=[FALLBACK_BETA],
-        fallbacks="default",
+        **fallback,
     )
     latency_ms = int((time.monotonic() - started) * 1000)
 

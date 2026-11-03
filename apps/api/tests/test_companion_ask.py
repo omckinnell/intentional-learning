@@ -163,6 +163,22 @@ def test_request_sends_passages_as_data_with_format_effort_and_fallbacks(leviath
     assert result.passages_sent > 0 and result.answer.blocks
 
 
+def test_models_without_server_fallback_are_not_sent_it(leviathan: Session):
+    client = FakeClaude(GOOD)
+
+    ask(
+        leviathan,
+        client,
+        work_id="hobbes_leviathan",
+        part_key="13",
+        question="Why war?",
+        model="claude-haiku-5-5",
+        effort="medium",
+    )
+
+    assert "fallbacks" not in client.requests[0] and "betas" not in client.requests[0]
+
+
 def test_prompt_keeps_out_of_scope_declines_strict():
     # Founder decision 2026-11-03 (D-031): decline, quote nothing, no "closest passages".
     assert 'Don\'t offer related or "closest" passages' in SYSTEM_PROMPT

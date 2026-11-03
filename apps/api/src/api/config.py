@@ -29,7 +29,7 @@ class Settings(BaseSettings):
     # Claude API key, read from ANTHROPIC_API_KEY (the SDK's own name, so no API_ prefix).
     # SecretStr keeps it out of logs and error messages. Unset: the companion returns 503.
     anthropic_api_key: SecretStr | None = Field(default=None, validation_alias="ANTHROPIC_API_KEY")
-    companion_model: str = "claude-opus-5-5"
+    companion_model: str = "claude-sonnet-5-5"  # D-034
     companion_effort: str = "medium"
 
 

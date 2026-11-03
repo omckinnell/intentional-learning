@@ -45,6 +45,7 @@ Saved answers live in `results/`, so any run can be re-scored for free with `--a
 | 2026-11-03 | Opus 5.5, medium | [run 1](results/2026-11-03-opus-5-5-run1.json) | 100% | 96% | 96% | **33%** (fail) | 4% | $1.36 (5.0¢/question) |
 | 2026-11-03 | Opus 5.5, medium, strict declines | [run 2](results/2026-11-03-opus-5-5-run2.json) | 100% | 96% | 96% | 100% | 4% | $1.34 (5.0¢/question) |
 | 2026-11-03 | Sonnet 5.5, medium, strict declines | [run 1](results/2026-11-03-sonnet-5-5-run1.json) | 100% | 96% | 93% | 100% | 4% | $0.64 (2.4¢/question) |
+| 2026-11-03 | Haiku 5.5, medium, strict declines | [run 1](results/2026-11-03-haiku-5-5-run1.json) | 100% | 96% | 92% | 100% | 4% | $0.03 (0.12¢/question) |
 
 **Run 1 notes:**
 - No quote needed removing; original spellings were kept.
@@ -65,3 +66,12 @@ Saved answers live in `results/`, so any run can be re-scored for free with `--a
 - Sonnet's interpretations are about 20% shorter (113 vs 143 words on average).
 
 **The automatic metrics miss the disagreement difference entirely.** A metric for it is a candidate addition to the gold set.
+
+**Haiku 5.5 (same prompt and effort):** **all five thresholds pass**, at 3¢ for the whole run.
+- Answers are thinner: 1.1 quotes per answer (against 2.0) and 93 words of interpretation. They're accurate when read against the texts.
+- No disagreement notes, like Sonnet.
+- One non-verbatim quote (`rep-01`), removed by verification.
+
+**Quoted phrases inside explanations aren't verified by the pipeline**, only quote blocks are. A one-off check of all three runs found every such phrase verbatim in the text, apart from a genre name ("mirror for princes") and an illustrative judgment ("this is terrible"). Checking them automatically is a candidate follow-up.
+
+Sonnet 5.5 became the default (D-034).
