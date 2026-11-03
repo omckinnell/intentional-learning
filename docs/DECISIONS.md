@@ -276,7 +276,7 @@ Auto-published connections keep an "AI-reviewed" label distinct from "Human-revi
 ---
 
 ## D-023 — "Reading Room" visual identity
-**Status:** Proposed · **Date:** 2026-11-02
+**Status:** Accepted (2026-11-02, founder review of wireframes) · **Date:** 2026-11-02
 
 **Decision:** Warm paper ground, one ink-blue accent, ochre reserved for disagreement, Literata for sources and headings, IBM Plex Sans for the interface and the guide. Full tokens and rules are in [DESIGN.md](DESIGN.md).
 

@@ -36,7 +36,7 @@ Roughly 5–6 months to a polished private beta.
 - [x] Phone-first wireframes: Today, Explore, Understand, Reflect, Reader (highlight + guide), Connection view, Map, Commonplace, Session end, Onboarding ([DESIGN.md](DESIGN.md))
 - [x] Visual identity v1: type, light colour tokens, reading widths (D-023). Dark mode still to do
 - [x] Clickable prototype of Today → Reader → Connection (links between all screens)
-- [ ] Founder review of wireframes and D-023
+- [x] Founder review of wireframes and D-023: approved
 - [x] **Paper graph draft:** 58 nodes and 73 typed, cited connections across all five starting points, every pair bridged ([content/paper-graph](../content/paper-graph/README.md))
 - [x] Fact-check round (delegated by founder): 71 included, 9 corrected, 2 rejected and replaced
 - [x] Exploration pass (D-021): open questions, competing readings, dead ends removed; now 60 nodes and 87 connections
