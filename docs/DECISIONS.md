@@ -335,6 +335,23 @@ Auto-published connections keep an "AI-reviewed" label distinct from "Human-revi
 
 ---
 
+## D-027 — Text sources, citations and ingestion
+**Status:** Proposed · **Date:** 2026-11-02 · **Related:** D-002, D-015, D-026
+
+**Decision:**
+- **Texts are saved in the repository** (`content/texts/`), cut to the work itself, with a manifest recording source, edition, translator, retrieval date and what was omitted. Loading never needs the network.
+- **Prefer the authoritative transcription over convenience.** Project Gutenberg for literary texts; the National Archives and National Park Service for the Declaration and the Gettysburg Address, after Gutenberg's versions proved unreliable.
+- **Citations use standard numbering where the edition has it** (*Meditations* 4.41, *Enchiridion* 5, Locke §27). Otherwise passages get our own book or chapter plus paragraph numbers, and each work says which it uses (`citation_scheme`), so readers are never shown a made-up citation as if it were standard.
+- **Keep original spelling;** remove editors' footnotes and formatting markers, and record every such change in the work's `notes`.
+- **Reloads keep passage ids,** so readers' saved passages survive re-ingestion.
+- **Tests pin passage counts and check cited quotations,** making the ingested texts a regression check on the project's own citations.
+
+**Why:** Source fidelity is a core principle (PRD principle 6). Checking the texts already caught a misquotation in the Reflect wireframe and a translator mismatch: the paper graph named Jowett's Thucydides, but the public-domain text available is Crawley's.
+
+**Tradeoff:** About 5 MB of text in the repository. Several works cite by our own paragraph numbers until editions with standard numbering (Stephanus for Plato, chapter.section for Thucydides) are found; see Q20.
+
+---
+
 ## Template
 
 ```markdown

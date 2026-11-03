@@ -26,7 +26,10 @@ Needs the local Postgres from the [repository README](../../README.md#local-setu
 ```bash
 .venv/bin/alembic upgrade head              # create or update the schema
 .venv/bin/python -m api.seed.paper_graph    # load the paper graph (safe to re-run)
+.venv/bin/python -m api.ingest load         # load the primary texts as passages (safe to re-run)
 ```
+
+Text sources, editions and citation rules are documented in [content/texts](../../content/texts/README.md).
 
 After changing a model in `src/api/db/models.py`:
 
@@ -65,6 +68,7 @@ src/api/
   routes/      # one module per area of the API
   db/          # models, vocabularies, engine and sessions
   seed/        # loaders for content (the paper graph)
+  ingest/      # fetch, parse and load primary texts
 migrations/    # Alembic migrations
 tests/
 ```

@@ -4,7 +4,15 @@ Unresolved questions that affect the design. When one is answered, record the an
 
 ## Open — needs founder input
 
-_None right now._
+### Q19 — Original or modernized spelling?
+The public-domain *Leviathan* keeps Hobbes's 1651 spelling ("solitary, poore, nasty, brutish, and short"; "Warre"). The wireframes showed modernized spelling. Options: (a) show the original as is; (b) find a public-domain modernized edition; (c) show the original with an optional AI-modernized reading view, clearly labelled as not the source. The same question will come up for Locke and Burke.
+**Affects:** reader design, D-027, source-fidelity labelling.
+**Answer:** _pending_
+
+### Q20 — How much do standard citation numbers matter?
+*Meditations*, the *Enchiridion* and Locke use the numbering scholars use. The *Republic* (no Stephanus numbers, e.g. 338c) and Thucydides (no 5.89-style numbers) use our own paragraph numbers, which a professor or a secondary source won't recognize. Worth finding editions with standard numbering, or adding a mapping, before the beta?
+**Affects:** citations in the reader, the paper graph's evidence links, student trust.
+**Answer:** _pending_
 
 ## Secondary — can wait
 

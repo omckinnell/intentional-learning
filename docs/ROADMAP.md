@@ -65,7 +65,7 @@ Built as a sequence of small pull requests, each reviewable on its own:
 - [x] 2a Monorepo, API skeleton, CI ([apps/api](../apps/api/README.md))
 - [x] 2b Web app scaffold ([apps/web](../apps/web/README.md))
 - [x] 2c Schema, migrations, paper-graph seed (D-026)
-- [ ] 2d Ingest the first 10 works
+- [x] 2d Ingest the first works: 11 texts, 8,672 passages ([content/texts](../content/texts/README.md), D-027)
 - [ ] 2e Reader
 - [ ] 2f Sign-in
 - [ ] 2g AI usage logging
