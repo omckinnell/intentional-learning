@@ -13,7 +13,7 @@ Each candidate has:
 - the passage `ref` it rests on, with a `quote` checked to be verbatim
 - the judge's verdict (D-044)
 
-`dropped` counts what was filtered out before judging, and why. Nothing here is published until it's reviewed (D-016).
+`dropped` counts what was filtered out before judging, and why. Loading publishes what the judge includes and rejects the rest, labelled AI-reviewed (D-048). Set `API_TRUST_JUDGE=false` to send candidates to `/review` instead.
 
 | Work | Candidates | Judge included | Generated |
 |---|---|---|---|

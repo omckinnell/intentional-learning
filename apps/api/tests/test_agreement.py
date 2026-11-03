@@ -59,6 +59,7 @@ def test_claudes_delegated_verdicts_are_not_human_labels(graph: Session):
     decided(graph, 1, "include", "include", by="claude (fact-check, delegated by founder)")
     assert measure(graph).decisions == 0
     assert is_human("founder") and not is_human(None)
+    assert not is_human("judge (claude-haiku-5-5)")
 
 
 def test_automation_needs_enough_decisions_and_precision():

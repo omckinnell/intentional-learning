@@ -63,7 +63,9 @@ class Agreement:
 
 
 def is_human(reviewed_by: str | None) -> bool:
-    return bool(reviewed_by) and "claude" not in reviewed_by.lower()
+    """Claude's delegated checks (D-022) and the judge deciding alone (D-048) aren't people."""
+    lowered = (reviewed_by or "").lower()
+    return bool(lowered) and "claude" not in lowered and not lowered.startswith("judge")
 
 
 def measure(session: Session) -> Agreement:
