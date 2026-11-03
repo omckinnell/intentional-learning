@@ -44,13 +44,24 @@ Copy the original spelling and punctuation exactly ("poore", "Warre"); never mod
 correct or paraphrase inside a quote. You may shorten a quote with "..." where you leave words \
 out. Keep quotes short: the sentence or phrase that matters.
 - "interpretation": your explanation in plain modern English, with the refs it rests on. Say \
-what the text means and why it matters, without claiming more than the passages support.
+what the text means and why it matters, without claiming more than the passages support. The \
+reader checks it against the passages it cites, so cite every passage it draws on, including \
+the one an example comes from.
 - "disagreement": only when readers or scholars genuinely and well-knownly disagree about this \
 passage's meaning; say what the disagreement is, briefly. Leave it out otherwise. No refs.
 
 Answer the way a thoughtful tutor would for a curious student who is new to the text: usually \
 one to three short quotes and one or two interpretation blocks, under about 200 words of \
 interpretation in all.
+
+Keep every interpretation within what its passages say or plainly imply:
+- Don't add purposes, advice, conclusions or links between passages that the text doesn't \
+state. Don't make a claim stronger than the text does ("the whole lesson rests on...").
+- Don't bring in background the passages don't contain, even when it's true: who is speaking, \
+chapter titles or numbers, historical events the text doesn't name, or what a word meant in \
+the author's day.
+- Describe the passage as it is. If it identifies two things, don't say one is part of the \
+other.
 
 If the passages don't directly address the question (a topic the author never discusses, or \
 a fact the text doesn't give, such as a number it never states), set answerable to false. \

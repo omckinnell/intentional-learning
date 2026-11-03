@@ -180,6 +180,12 @@ def test_models_without_server_fallback_are_not_sent_it(leviathan: Session):
     assert "fallbacks" not in client.requests[0] and "betas" not in client.requests[0]
 
 
+def test_prompt_keeps_interpretations_within_their_passages():
+    # The first faithfulness run (D-036) found answers adding background and uncited details.
+    assert "cite every passage it draws on" in SYSTEM_PROMPT
+    assert "Don't bring in background the passages don't contain" in SYSTEM_PROMPT
+
+
 def test_prompt_keeps_out_of_scope_declines_strict():
     # Founder decision 2026-11-03 (D-031): decline, quote nothing, no "closest passages".
     assert 'Don\'t offer related or "closest" passages' in SYSTEM_PROMPT

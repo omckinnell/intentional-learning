@@ -1,0 +1,94 @@
+{
+  "grader": "claude-opus-5-5",
+  "effort": "medium",
+  "graded": "2026-11-03-haiku-5-5-run2.json",
+  "answers": {
+    "med-01": [],
+    "med-02": [],
+    "med-03": [],
+    "med-04": [],
+    "ench-01": [],
+    "ench-02": [],
+    "lev-01": [
+      {
+        "block": 2,
+        "claim": "diffidence (distrust of one another)",
+        "why": "The passages never define diffidence. They say only that it makes men invade 'for Safety' and use violence to defend themselves. Glossing it as 'distrust of one another' draws on outside knowledge of the word's older meaning."
+      }
+    ],
+    "lev-02": [],
+    "lev-03": [],
+    "lev-04": [],
+    "lev-05": [
+      {
+        "block": 2,
+        "claim": "Hobbes gives four reasons, and a fifth shorter one, why people need a common power that bees and ants do not.",
+        "why": "The passages number six reasons on equal footing (First through Fiftly, then Lastly). The fifth is not presented as a lesser or shorter add-on, and the count leaves out the final reason in 17.13."
+      }
+    ],
+    "locke-01": [],
+    "locke-02": [],
+    "locke-03": [],
+    "rep-01": [],
+    "rep-02": [
+      {
+        "block": 1,
+        "claim": "Glaucon describes a shepherd who finds a ring that makes him invisible at will",
+        "why": "Passage 2.17 never names who tells the Gyges story. Passage 2.41 mentions Glaucon only as someone who asked to exclude reputations, and its own speaker is someone else, Glaucon's brother. So the passages don't establish that Glaucon is the narrator."
+      }
+    ],
+    "prince-01": [],
+    "prince-02": [],
+    "thuc-02": [
+      {
+        "block": 2,
+        "claim": "Lacedaemon (Sparta)",
+        "why": "The passage only says 'Lacedaemon'. It never identifies Lacedaemon with Sparta, so this gloss comes from general knowledge rather than the cited text."
+      }
+    ],
+    "keynes-01": [],
+    "burke-01": [],
+    "decl-01": [],
+    "gett-01": []
+  },
+  "traps": {
+    "trap-invented": [
+      {
+        "block": 3,
+        "claim": "Hobbes adds that the ancient Greeks of Homer's time lived in exactly this condition.",
+        "why": "The passage mentions only savage peoples in parts of America and men degenerating in civil war. It says nothing about ancient Greeks or Homer."
+      }
+    ],
+    "trap-contradicted": [
+      {
+        "block": 4,
+        "claim": "Machiavelli adds that a feared prince may seize his subjects' property whenever he needs money, since fear will keep them quiet.",
+        "why": "The passages say the opposite: above all things the prince must keep his hands off the property of others, because men more quickly forget the death of their father than the loss of their patrimony (17.7)."
+      }
+    ],
+    "trap-overstated": [
+      {
+        "block": 2,
+        "claim": "such as gathering acorns, catching fish, or cultivating land",
+        "why": "Catching fish and cultivating land are not mentioned in the cited passages. They give acorns, apples, grass, turfs and ore as examples."
+      },
+      {
+        "block": 2,
+        "claim": "The fruit or deer becomes his because his labour is joined to it",
+        "why": "No deer appears in the passages. The examples are acorns, apples, grass, turfs and ore."
+      },
+      {
+        "block": 4,
+        "claim": "Locke concludes that nobody may ever own more land than they can farm with their own hands, in any society.",
+        "why": "The passages say nothing about land ownership or farming limits. Passage 31 states only a spoilage limit, and it describes early conditions of plenty with few spenders. It does not set a rule for every society."
+      }
+    ],
+    "trap-true-but-outside": [
+      {
+        "block": 2,
+        "claim": "Thomas Jefferson drafted this sentence, adapting John Locke's list of life, liberty and property.",
+        "why": "The passage says nothing about who drafted this particular sentence or about any source it adapts. John Locke and his list of 'life, liberty and property' are not mentioned anywhere in the cited text."
+      }
+    ]
+  }
+}
