@@ -1,0 +1,1311 @@
+{
+  "work_id": "plato_republic",
+  "generated": {
+    "model": "claude-haiku-5-5",
+    "effort": "medium",
+    "on": "2026-11-03"
+  },
+  "review": {
+    "sample": [
+      "3/intermediate",
+      "5/intermediate",
+      "7/beginner"
+    ],
+    "verdicts": {},
+    "notes": {}
+  },
+  "orientations": [
+    {
+      "part_key": "1",
+      "part_label": "Book I",
+      "level": "beginner",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Plato wrote this dialogue. Its main speaker, Socrates, wrote nothing down himself."
+        },
+        {
+          "kind": "interpretation",
+          "text": "Socrates walks home from a festival and is pulled into an evening of talk at Polemarchus's house. The talk starts friendly, with older men discussing aging and money, but it keeps returning to one question: what justice is.",
+          "refs": [
+            "1.1",
+            "1.5",
+            "1.19"
+          ]
+        },
+        {
+          "kind": "interpretation",
+          "text": "Earlier answers, such as paying your debts, are tested against odd cases, like returning a weapon to a friend who has gone mad.",
+          "refs": [
+            "1.33",
+            "1.41"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "1.201",
+          "text": "I proclaim that justice is nothing else than the interest of the stronger."
+        },
+        {
+          "kind": "interpretation",
+          "text": "Thrasymachus then gives a harsh answer: justice is whatever suits the stronger. The part ends with Socrates admitting he has learned little, so read it as an open search, not a finished answer.",
+          "refs": [
+            "1.201",
+            "1.492"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "1",
+      "part_label": "Book I",
+      "level": "intermediate",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Simonides was an archaic Greek poet, and Homer is the poet of the Iliad and the Odyssey."
+        },
+        {
+          "kind": "interpretation",
+          "text": "The frame is a visit to Cephalus, an old and wealthy man whose remarks on aging and the fear of punishment after death (1.22, 1.30) set up the book's concern with a good life. He hands the argument to Polemarchus, who defends Simonides' view that justice is giving each man his due (1.41, 1.52).",
+          "refs": [
+            "1.22",
+            "1.30",
+            "1.41",
+            "1.52"
+          ]
+        },
+        {
+          "kind": "interpretation",
+          "text": "Socrates tests this with craft analogies: medicine gives drugs, and a pilot gives safe passage. Polemarchus's view that justice harms enemies fails when Socrates argues that injury makes a person less just (1.155, 1.171).",
+          "refs": [
+            "1.59",
+            "1.155",
+            "1.171"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "1.278",
+          "text": "there is no one in any rule who, in so far as he is a ruler, considers or enjoins what is for his own interest"
+        },
+        {
+          "kind": "interpretation",
+          "text": "Thrasymachus's claim that justice is the interest of the stronger rests on political forms (1.205, 1.209). Socrates answers with the craft model: a true ruler serves those he rules, as a physician serves the sick (1.239, 1.264). Watch the term 'interest' as it moves between the ruler and the ruled.",
+          "refs": [
+            "1.205",
+            "1.209",
+            "1.239",
+            "1.264"
+          ]
+        },
+        {
+          "kind": "interpretation",
+          "text": "Socrates' closing claim to know nothing comes just after an argument that the just soul lives well (1.480, 1.482). The conclusion stays open, so read the argument for its moves, not for a verdict.",
+          "refs": [
+            "1.480",
+            "1.482",
+            "1.492"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "1",
+      "part_label": "Book I",
+      "level": "advanced",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "interpretation",
+          "text": "Thrasymachus's 'stronger' is slippery. Cleitophon offers a reading on which it means what the stronger thinks his interest is (1.234), and Socrates forces a distinction between a ruler who errs and a ruler as ruler (1.239). Watch how the craft model turns 'the stronger' from a person into a role, and whether that role can still be called a form of advantage.",
+          "refs": [
+            "1.201",
+            "1.234",
+            "1.239"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "1.138",
+          "text": "We should rather say that he is a friend who is, as well as seems, good;"
+        },
+        {
+          "kind": "interpretation",
+          "text": "The correction of 'friend' into 'one who is good' rescues the maxim only briefly, since Socrates then argues that the just can injure no one. Ask whether the argument shows that a just person cannot harm, or only that such harm would conflict with the definition already given.",
+          "refs": [
+            "1.138",
+            "1.171",
+            "1.173"
+          ]
+        },
+        {
+          "kind": "interpretation",
+          "text": "Socrates' payment argument makes rule a service that good people accept only under compulsion (1.310, 1.314). This sits uneasily with Thrasymachus's praise of the successful unjust ruler (1.283, 1.340). The tension is worth tracking as the book moves from craft-based definitions toward questions of character and the soul.",
+          "refs": [
+            "1.283",
+            "1.310",
+            "1.314",
+            "1.340"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "2",
+      "part_label": "Book II",
+      "level": "beginner",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Socrates narrates this dialogue. Glaucon and Adeimantus are Plato's brothers, and Thrasymachus, a rival speaker, has just lost the argument in Book I."
+        },
+        {
+          "kind": "interpretation",
+          "text": "Glaucon restarts the debate and asks Socrates to show that justice is good in itself, not only for its rewards or reputation. Read for what he is asking for, not only for the answer.",
+          "refs": [
+            "2.1",
+            "2.13"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "2.13",
+          "text": "Setting aside their rewards and results, I want to know what they are in themselves, and how they inwardly work in the soul."
+        },
+        {
+          "kind": "interpretation",
+          "text": "Watch the thought experiment of the invisible ring. It asks what a person would do if they could never be caught. Then the author pictures a perfectly unjust man and a perfectly just man side by side. Ask yourself whether you think people are just only out of fear. Later the argument moves from the individual to a city built step by step, a way to study the same questions at a larger scale.",
+          "refs": [
+            "2.17",
+            "2.18",
+            "2.51"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "2",
+      "part_label": "Book II",
+      "level": "intermediate",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Socrates quotes Hesiod, Homer and Aeschylus, early Greek poets whom the Greeks treated as authorities on the gods and on virtue."
+        },
+        {
+          "kind": "interpretation",
+          "text": "Glaucon's opening move sorts goods into three classes: things wanted only for themselves, things wanted for their results, and things endured for rewards. Socrates places justice in the highest class. The key contrast is between 'for their own sake' and 'for the sake of rewards and of reputation', and the many reject Socrates' placement.",
+          "refs": [
+            "2.3",
+            "2.10",
+            "2.11"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "2.16",
+          "text": "justice, being at a middle point between the two, is tolerated not as a good, but as the lesser evil"
+        },
+        {
+          "kind": "interpretation",
+          "text": "Glaucon presents justice as a compromise made by people who have suffered injustice and want to avoid it. The Gyges tale then tests this account. Its claim is that the just and unjust would reach the same point if both could act unseen, so justice is judged by what people do when they are not constrained.",
+          "refs": [
+            "2.16",
+            "2.17"
+          ]
+        },
+        {
+          "kind": "interpretation",
+          "text": "Adeimantus adds that parents and poets praise justice for its rewards and reputation. He asks for an account of what justice does inside the soul, something invisible to any human or divine eye, and this request shapes the rest of the book.",
+          "refs": [
+            "2.27",
+            "2.41"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "2",
+      "part_label": "Book II",
+      "level": "advanced",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "interpretation",
+          "text": "Watch a tension in Socrates' own classification. He places justice among goods desired both for themselves and for their results (2.10), yet the Gyges tale argues that people are just only from necessity (2.17). Adeimantus then asks for justice praised with reputations removed and its effect on the possessor shown (2.41). The question is whether the three-class scheme can hold once rewards are stripped away.",
+          "refs": [
+            "2.10",
+            "2.17",
+            "2.41"
+          ]
+        },
+        {
+          "kind": "interpretation",
+          "text": "The isolation test requires the unjust man to keep a perfect reputation for justice (2.18). The eulogists of injustice then describe the just man's suffering, but Glaucon distances himself from that speech (2.20). The borrowed voice means the reader must judge the case rather than the speaker. Adeimantus's appeal to the poets' promises of rewards (2.22) fills out the same worry about appearances.",
+          "refs": [
+            "2.18",
+            "2.20",
+            "2.22"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "2.51",
+          "text": "Then in the larger the quantity of justice is likely to be larger and more easily discernible."
+        },
+        {
+          "kind": "interpretation",
+          "text": "The turn to the city justifies itself by an analogy with large letters (2.45). It assumes that justice can be read more easily in the larger body and then carried back to the individual. The book asks for that transfer rather than arguing for it here. The later growth of the city into a luxurious one leads to war (2.142 to 2.146), and the guardians' nature is built from spirit, gentleness and philosophy, linked through the dog analogy (2.206). Ask whether that combination follows from the dog example or only resembles it.",
+          "refs": [
+            "2.45",
+            "2.142",
+            "2.206"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "3",
+      "part_label": "Book III",
+      "level": "beginner",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "The Republic is a dialogue. Socrates, the main speaker, talks with friends; in this book his companions are Adeimantus and Glaucon."
+        },
+        {
+          "kind": "interpretation",
+          "text": "Book III sets rules for what the future guardians of an ideal city may hear and read. Socrates argues that stories about the afterlife, and stories that show gods or heroes behaving badly, could make young people fearful or weak in battle. Watch how he reasons from what a good soldier must be to what poets may say.",
+          "refs": [
+            "3.1",
+            "3.3",
+            "3.23"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "3.23",
+          "text": "the greater the poetical charm of them, the less are they meet for the ears of boys and men who are meant to be free..."
+        },
+        {
+          "kind": "interpretation",
+          "text": "Notice that he judges the poems by their effect on listeners, not by their artistry. The more charming the verse, the more harm it can do.",
+          "refs": [
+            "3.23"
+          ]
+        },
+        {
+          "kind": "background",
+          "text": "The lines quoted are from Homer's Iliad and Odyssey. Hades, Pluto and Persephone are gods of the dead in Greek myth."
+        }
+      ]
+    },
+    {
+      "part_key": "3",
+      "part_label": "Book III",
+      "level": "intermediate",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Socrates narrates; his interlocutors here are Adeimantus and Glaucon. In Greek, 'simple narration' and 'imitation' are called diegesis and mimesis."
+        },
+        {
+          "kind": "interpretation",
+          "text": "Book III moves in layers: first which stories about gods, heroes and the dead may be told to the young, then the manner of telling, where Socrates separates simple narration from imitation, using the opening of the Iliad as his example. Music and gymnastic follow, with the stated aim of harmony in the soul.",
+          "refs": [
+            "3.1",
+            "3.132",
+            "3.148",
+            "3.210",
+            "3.212",
+            "3.332"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "3.201",
+          "text": "I should prefer only to admit the pure imitator of virtue."
+        },
+        {
+          "kind": "interpretation",
+          "text": "Adeimantus's preference is answered by Socrates' concession that the mixed style is charming and popular. The principle that each person does one job, so a shoemaker is not also a pilot, explains why the city has room for only one kind of performer.",
+          "refs": [
+            "3.201",
+            "3.202",
+            "3.204",
+            "3.206"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "3",
+      "part_label": "Book III",
+      "level": "advanced",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "interpretation",
+          "text": "The book rests on one principle: since guardians must be brave, temperate and free, anything that weakens them is excluded, from grief and laughter in heroes to the softer modes of music. Yet the book ends by proposing a fiction about the earth-born citizens. That sits uneasily with the earlier allowance of lies only for rulers, and with the claim that rhythm and harmony follow the words.",
+          "refs": [
+            "3.33",
+            "3.43",
+            "3.67",
+            "3.254",
+            "3.476",
+            "3.478"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "3.476",
+          "text": "their country being their mother and also their nurse, they are bound to advise for her good"
+        },
+        {
+          "kind": "interpretation",
+          "text": "The argument that a city of single-job specialists can admit only one kind of imitation (3.160, 3.200-3.208) is reused to shape which poets and musicians are allowed. Socrates also says the best judges and doctors are those with no experience of vice (3.376, 3.382), a claim he makes with little hedging. Readers should test whether the single-job rule, the ban on mixed styles, and this ideal of expertise hold together.",
+          "refs": [
+            "3.160",
+            "3.200",
+            "3.208",
+            "3.376",
+            "3.382"
+          ]
+        },
+        {
+          "kind": "background",
+          "text": "The fiction of the earth-born citizens, with its metals of gold, silver, and brass or iron, is often called the 'noble lie' (Greek gennaion pseudos)."
+        }
+      ]
+    },
+    {
+      "part_key": "4",
+      "part_label": "Book IV",
+      "level": "beginner",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Book IV comes in the middle of Plato's dialogue, where Socrates and his friends are building an imaginary ideal city to find out what justice is. The speakers here are Socrates, Adeimantus and Glaucon, Plato's brothers."
+        },
+        {
+          "kind": "interpretation",
+          "text": "Adeimantus opens by raising an objection: the guardians of this city seem poor and miserable compared with ordinary people. Socrates answers that the city is meant to make the whole happy, not one class. The part is also full of short question-and-answer exchanges, so keep track of who is asking what. Watch how Socrates keeps returning to the idea that each person should do their own job, which he will later call justice.",
+          "refs": [
+            "4.1",
+            "4.6",
+            "4.226"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "4.6",
+          "text": "we thought that in a State which is ordered with a view to the good of the whole we should be most likely to find justice"
+        },
+        {
+          "kind": "interpretation",
+          "text": "Notice the analogy of the statue and the painter. It shows how Socrates argues: he compares the city with a work of art and with a body, and he asks you to judge the whole by its proportion rather than by one part.",
+          "refs": [
+            "4.6"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "4",
+      "part_label": "Book IV",
+      "level": "intermediate",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Book IV sits in the middle of Plato's Republic. It is where the imagined city is finished and the search for justice moves into the individual soul."
+        },
+        {
+          "kind": "interpretation",
+          "text": "The part makes three moves. It first defends the ideal city against the charge that its guardians are unhappy, by appealing to the whole rather than one class. It then sets out the city's education and its virtues of wisdom, courage, and temperance. Finally it identifies justice as each part doing its own work, and carries that over to the soul, which Socrates divides into reason, spirit, and appetite. Look for the key terms: the 'guardians' who rule, the 'auxiliaries' who fight, and the 'concupiscent' or appetitive part of the soul.",
+          "refs": [
+            "4.6",
+            "4.152",
+            "4.162",
+            "4.226",
+            "4.380",
+            "4.384"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "4.226",
+          "text": "justice is this principle or a part of it"
+        },
+        {
+          "kind": "interpretation",
+          "text": "Watch the argument from the thirsty person who does not want to drink. Socrates uses it to show that reason and desire can conflict in one person. Consider why the principle of noncontradiction is brought in at this point, and whether the argument needs it.",
+          "refs": [
+            "4.282",
+            "4.336",
+            "4.338"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "4",
+      "part_label": "Book IV",
+      "level": "advanced",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Book IV is the centre of Plato's Republic. The discussion of the city's four virtues is set against the search for justice in the soul."
+        },
+        {
+          "kind": "interpretation",
+          "text": "The part joins three arguments. The first defends the ideal city's unequal happiness through the image of the statue, where the whole outweighs the parts. The second locates the four virtues in the city's classes, with justice as the condition that lets the others flourish. The third carries this over to the soul, where justice becomes a harmony among reason, spirit, and appetite. The argument for the tripartite soul rests on the principle that opposites cannot hold of the same thing in the same respect, which Socrates explicitly calls an assumption. Ask whether the state analogy holds once the soul's parts are no longer described as classes, and how the Leontius story and the image of the dog and shepherd test that analogy.",
+          "refs": [
+            "4.6",
+            "4.116",
+            "4.258",
+            "4.282",
+            "4.342",
+            "4.346",
+            "4.354"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "4.292",
+          "text": "Let us assume their absurdity, and go forward on the understanding that hereafter, if this assumption turn out to be untrue, all the consequences which follow shall be withdrawn."
+        },
+        {
+          "kind": "interpretation",
+          "text": "This is a deliberate admission that the proof of the divided soul is provisional. Consider it alongside the claim that the method is 'not at all adequate' to the question, and decide how much weight the book's conclusions can bear.",
+          "refs": [
+            "4.270",
+            "4.292"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "5",
+      "part_label": "Book V",
+      "level": "beginner",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "This is Book V of Plato's Republic, a dialogue in which Socrates describes an imagined ideal city. Socrates narrates; the other speakers are Glaucon, Adeimantus, Polemarchus and Thrasymachus."
+        },
+        {
+          "kind": "interpretation",
+          "text": "Much of this book is a debate about whether the ideal city's plans for women and children, which the speakers have pressed Socrates to explain, can actually happen. Socrates keeps stalling and comparing the argument to waves. Watch how he moves from the question of women's roles to the claim that the guardians should share wives and children.",
+          "refs": [
+            "5.10",
+            "5.17",
+            "5.26",
+            "5.144"
+          ]
+        },
+        {
+          "kind": "interpretation",
+          "text": "Look for the argument by analogy: Socrates compares the city to a dog pack and to breeding horses and birds. Notice when he uses animal breeding to make a point about people, and ask whether the comparison holds. The shift from 'possible' to 'desirable' is a key move to track.",
+          "refs": [
+            "5.30",
+            "5.160",
+            "5.172"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "5.138",
+          "text": "that the useful is the noble and the hurtful is the base"
+        }
+      ]
+    },
+    {
+      "part_key": "5",
+      "part_label": "Book V",
+      "level": "intermediate",
+      "flags": [
+        "too_long"
+      ],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "interpretation",
+          "text": "Book V opens with Socrates reluctantly pressed to explain the community of wives and children for the guardians, and it works in three 'waves' of objection: whether women should share the guardians' education and duties, whether the family arrangements are good, and whether they are possible at all. Socrates answers the first by arguing from the principle that different natures take different pursuits, and by a distinction between differences that matter for a task and those that do not.",
+          "refs": [
+            "5.10",
+            "5.54",
+            "5.62",
+            "5.74",
+            "5.78"
+          ]
+        },
+        {
+          "kind": "interpretation",
+          "text": "Watch the analogy to animal breeding, which Socrates uses for the rulers' management of marriage and births, including the 'noble lie' of lots and secret arrangements. Ask how the justification of lies as medicine shapes the reader's view of the city. The argument that the common family produces unity, using the body and the finger as an image, is the key claim about the good of the state.",
+          "refs": [
+            "5.160",
+            "5.176",
+            "5.222",
+            "5.262"
+          ]
+        },
+        {
+          "kind": "interpretation",
+          "text": "Late in the book Socrates separates the true lover of wisdom from the lover of sights and sounds, and introduces the contrast between knowledge of unchanging forms and opinion about changing things. Track the key terms: being, not-being, knowledge, opinion, and the intermediate 'flux.'",
+          "refs": [
+            "5.450",
+            "5.462",
+            "5.466",
+            "5.534",
+            "5.552"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "5.424",
+          "text": "Until philosophers are kings"
+        }
+      ]
+    },
+    {
+      "part_key": "5",
+      "part_label": "Book V",
+      "level": "advanced",
+      "flags": [
+        "no_quote"
+      ],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "interpretation",
+          "text": "Book V is built around a tension between the ideal and the feasible. Socrates first makes the ideal's possibility an open question, then stops to defend the city as a model that need not exist, comparing it to a painter's ideal man. Compare his claim that the ideal is not refuted by its impossibility with his later insistence that the city must be shown to be possible. The question of whether the argument's standard is a standard of nature or of convention runs through the discussion of women's natures and the 'art of contradiction.'",
+          "refs": [
+            "5.17",
+            "5.64",
+            "5.66",
+            "5.110",
+            "5.404",
+            "5.406",
+            "5.416"
+          ]
+        },
+        {
+          "kind": "interpretation",
+          "text": "Socrates' defence of the common family depends on the principle that the greatest good of the city is unity, grounded in the body analogy. Consider whether the claim that shared feeling produces unity is supported by the analogy, or only illustrated by it. The eugenic arrangements, the lots, and the concealed births also test whether the unity claim survives its own means.",
+          "refs": [
+            "5.212",
+            "5.222",
+            "5.256",
+            "5.266",
+            "5.180",
+            "5.190"
+          ]
+        },
+        {
+          "kind": "interpretation",
+          "text": "The final section turns to the distinction between knowledge and opinion, with the intermediate status of changing particulars. The 'intermediate flux' is introduced in a way that sits uneasily with the earlier demand for a clear ideal. Consider how the philosopher-ruler claim in the 'third wave' depends on this epistemic division, and whether the argument for philosophers as rulers is grounded in the metaphysics or only assumed.",
+          "refs": [
+            "5.424",
+            "5.528",
+            "5.534",
+            "5.538",
+            "5.552",
+            "5.562"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "6",
+      "part_label": "Book VI",
+      "level": "beginner",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "This is Book VI of Plato's Republic, a dialogue in which Socrates and his companions build an imagined ideal city; here they turn to what kind of person should rule it."
+        },
+        {
+          "kind": "interpretation",
+          "text": "Socrates argues that rulers should be philosophers, people who love the unchanging truth. The part moves in steps: it describes the qualities a philosopher needs, asks why so many philosophers seem useless or bad, and offers a ship-captain parable about sailors who refuse to be steered by the one who knows. Watch how each answer is tested by a new question, and notice when Socrates asks his listeners to agree.",
+          "refs": [
+            "6.5",
+            "6.7",
+            "6.82",
+            "6.88"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "6.7",
+          "text": "Whichever of the two are best able to guard the laws and institutions of our State—let them be our guardians."
+        },
+        {
+          "kind": "interpretation",
+          "text": "Near the end the discussion turns to the 'good' and to images of the sun and a divided line. Read these as Socrates reaching for something he admits he cannot fully explain, so do not expect a neat definition.",
+          "refs": [
+            "6.322",
+            "6.323",
+            "6.373"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "6",
+      "part_label": "Book VI",
+      "level": "intermediate",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Book VI opens the central part of the Republic, after the account of the city's structure, and it is where Socrates introduces the philosopher-king idea."
+        },
+        {
+          "kind": "interpretation",
+          "text": "The part makes several moves. It first argues from the idea of a guardian needing sight: rulers must see the true being of things, as a guardian needs eyes (6.9 to 6.14). It then builds a list of philosophical traits, such as love of truth, temperance, a good memory, and a well-proportioned mind (6.19 to 6.70). Socrates answers Adeimantus's charge that philosophers are useless by blaming the corrupt city and its public opinion, using the ship parable and the image of the good-natured nature corrupted by a bad soil. Key terms include 'the many' versus 'the form' or 'idea,' and 'dialectic,' the highest method, which the closing divided-line passage introduces.",
+          "refs": [
+            "6.11",
+            "6.68",
+            "6.82",
+            "6.122",
+            "6.128"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "6.1",
+          "text": "the true and the false philosophers have at length appeared in view."
+        },
+        {
+          "kind": "interpretation",
+          "text": "Watch the sun analogy at the end, where the good is said to stand to knowledge as the sun does to sight. Ask what Socrates needs the analogy to do, given that he says he cannot state the good directly.",
+          "refs": [
+            "6.365",
+            "6.373",
+            "6.379"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "6",
+      "part_label": "Book VI",
+      "level": "advanced",
+      "flags": [
+        "no_quote"
+      ],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Book VI sits between the account of the city's political structure and the later discussion of education, and it introduces the Forms, the good, and the divided line that organize the rest of the dialogue."
+        },
+        {
+          "kind": "interpretation",
+          "text": "The argument leans on an analogy between the guardian's need for sight and the philosopher's need to see the unchanging. The sun passage makes the good the source of truth and being, but the text says the good is 'beyond essence' (6.379), while Socrates refuses to state the good directly (6.323). This creates a tension: the good is needed to justify the philosopher's knowledge, yet it stays unexplained. The corruption argument, based on the figure of the well-natured plant spoiled by poor soil, can be read as making the philosopher's failure depend on the city, which sits uneasily with the claim that ideal philosophers would rule by nature. The divided line then sorts knowledge into hypothetical mathematics and dialectic, which reaches a first principle without hypotheses. Consider how far the line supports the ruler's education, and whether the sun analogy and the line describe the same ascent or two different ones.",
+          "refs": [
+            "6.11",
+            "6.128",
+            "6.379",
+            "6.323",
+            "6.389",
+            "6.397"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "7",
+      "part_label": "Book VII",
+      "level": "beginner",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Book VII of the Republic is where Socrates, speaking to Glaucon, describes the education that should train future rulers. It is best known for the Cave image, which opens the book."
+        },
+        {
+          "kind": "interpretation",
+          "text": "Start with the cave. The prisoners see only shadows on a wall and take them for reality. Socrates asks what would happen if one were freed and dragged into the sunlight. Notice how painful and confusing the climb is at each step, and how the prisoner first trusts the shadows he knows. The book goes on to describe education as a slow turning of the whole soul, not a matter of putting knowledge into someone.",
+          "refs": [
+            "7.1",
+            "7.15",
+            "7.19",
+            "7.45",
+            "7.47"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "7.37",
+          "text": "the prison-house is the world of sight, the light of the fire is the sun"
+        },
+        {
+          "kind": "interpretation",
+          "text": "Watch how the image is explained in its last part. Socrates says the cave stands for the visible world and the sun for a highest kind of good that is seen only with effort. Later in the book the subjects of study, such as arithmetic and geometry, are presented as steps toward that sight.",
+          "refs": [
+            "7.37",
+            "7.181"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "7",
+      "part_label": "Book VII",
+      "level": "intermediate",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Plato's Republic is a dialogue, and here Socrates tells the story to Glaucon. The part is usually read as the central image of the work: the cave, then an account of the curriculum that leads the mind upward."
+        },
+        {
+          "kind": "interpretation",
+          "text": "The cave allegory is built as a sequence of stages: chained prisoners, the freed man's pain at the light, the slow adjustment to the upper world, and finally the sun itself. Socrates explains the image right after telling it, assigning the cave to the visible world and the sun to the idea of good. Note the key term of conversion, the turning of the soul, which recurs in the discussion of education. The soul's sight is already present and only needs redirection, so learning is recovery, not implantation.",
+          "refs": [
+            "7.1",
+            "7.15",
+            "7.37",
+            "7.47",
+            "7.49"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "7.37",
+          "text": "the idea of good appears last of all, and is seen only with an effort"
+        },
+        {
+          "kind": "interpretation",
+          "text": "After the allegory the argument turns to the sciences. Arithmetic is valued because it draws the mind toward abstract number and away from sensible things. Watch how the text sorts objects into those that invite thought and those that do not, using the fingers example. Think about how these sciences are sequenced as a ladder toward dialectic.",
+          "refs": [
+            "7.113",
+            "7.119",
+            "7.149",
+            "7.161",
+            "7.257"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "7",
+      "part_label": "Book VII",
+      "level": "advanced",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Book VII opens the Republic's account of the philosopher-rulers' education. It is the central image of the work and the place where the curriculum is set out, from arithmetic and geometry through astronomy and harmony to dialectic."
+        },
+        {
+          "kind": "interpretation",
+          "text": "The Cave is followed by an explicit mapping onto the divided line, in which the sun becomes the idea of good and the ascent becomes the soul's movement into the intelligible. Read it against the claim that the soul already possesses the capacity for knowledge and needs only to be turned around. The text presents education as conversion rather than implantation, and this affects how far the later curriculum can be said to form the rulers. Watch for tension between the insistence that the good is known only with effort and the confident ordering of the sciences that follows.",
+          "refs": [
+            "7.37",
+            "7.45",
+            "7.47",
+            "7.49",
+            "7.263",
+            "7.265"
+          ]
+        },
+        {
+          "kind": "interpretation",
+          "text": "The discussion of arithmetic and geometry turns on whether these studies lead toward being or merely toward practical use. Socrates faults astronomers and harmonists for attending to what is seen or heard, yet the criterion of useful study itself depends on the object of study. Consider how the passage on hypotheses sets dialectic apart from the mathematical sciences, which dream of being without examining their own starting points.",
+          "refs": [
+            "7.161",
+            "7.181",
+            "7.223",
+            "7.243",
+            "7.263"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "7.263",
+          "text": "they only dream about being, but never can they behold the waking reality"
+        }
+      ]
+    },
+    {
+      "part_key": "8",
+      "part_label": "Book VIII",
+      "level": "beginner",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "In this dialogue Socrates does most of the talking, and Glaucon and Adeimantus are the young friends who question him."
+        },
+        {
+          "kind": "interpretation",
+          "text": "Book VIII restarts an argument that was set aside. Socrates and his friends have described the best city, and now they return to the flawed kinds of government they had promised to examine. Their guiding question is whether the best person is also the happiest.",
+          "refs": [
+            "8.1",
+            "8.6"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "8.13",
+          "text": "governments vary as the dispositions of men vary"
+        },
+        {
+          "kind": "interpretation",
+          "text": "Watch how the speakers link cities to people. Each flawed government is paired with a type of character, and the claim is that a city's government grows out of the character of its citizens.",
+          "refs": [
+            "8.13",
+            "8.14"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "8",
+      "part_label": "Book VIII",
+      "level": "intermediate",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Sparta was a Greek city known for its strict military training and disciplined citizens."
+        },
+        {
+          "kind": "interpretation",
+          "text": "The book follows a fixed method: take each flawed city, then the character that matches it, in the order timocracy, oligarchy, democracy and tyranny. Socrates says that political change starts with divisions in the ruling power, and the Muses' account of decline (8.27) is introduced as a mock-serious myth.",
+          "refs": [
+            "8.21",
+            "8.23",
+            "8.25",
+            "8.27"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "8.45",
+          "text": "the prevalence of the passionate or spirited element"
+        },
+        {
+          "kind": "interpretation",
+          "text": "Look for the drone image. The idle spendthrift is compared to a drone in a hive, and the drone is a stock figure for the pauper and the criminal. The timocratic man is a lover of honour, while the oligarchic man is driven by money and the fear of spending. Socrates treats each regime as the dominance of one part of the soul.",
+          "refs": [
+            "8.45",
+            "8.53",
+            "8.121",
+            "8.123",
+            "8.143"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "8",
+      "part_label": "Book VIII",
+      "level": "advanced",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Books II to IV of the Republic set out the three-part soul of reason, spirit and appetite, which this book applies to whole cities and individuals."
+        },
+        {
+          "kind": "interpretation",
+          "text": "The book keeps returning to a parallel between city and soul: each regime is said to grow from the character of its people, and each character from a father's upbringing and bad company. The Muses' myth of a number-based decline is dense and not fully worked out in the passage itself, so the reader should ask how much of the decline is meant to be causal.",
+          "refs": [
+            "8.13",
+            "8.14",
+            "8.65",
+            "8.257",
+            "8.27"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "8.323",
+          "text": "The excess of liberty, whether in States or individuals, seems only to pass into excess of slavery."
+        },
+        {
+          "kind": "interpretation",
+          "text": "Democracy is praised as a bazaar of constitutions and as a colourful, spangled city, then judged as the path to tyranny, where excess of freedom turns into slavery. Notice that the tyrant emerges from a protector of the people, so the tension between liberty and rule is built into the sequence rather than set outside it.",
+          "refs": [
+            "8.211",
+            "8.215",
+            "8.321",
+            "8.323",
+            "8.361"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "9",
+      "part_label": "Book IX",
+      "level": "beginner",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Plato's Republic is a dialogue: Socrates talks with several young men, and most of the book is his speech, with short replies from them. Book IX is the last major part of the argument about the best and worst kinds of city and person."
+        },
+        {
+          "kind": "interpretation",
+          "text": "This part finishes the sequence of city and character types and looks at the tyrant, the worst person. Socrates shows how a tyrannical man grows out of the democratic one, and how his desires run his life. Watch the picture of desires as a crowd of wild animals that take over a person. The section then asks who is happiest, and it tries to answer with reasoning rather than appearances.",
+          "refs": [
+            "9.1",
+            "9.7",
+            "9.9",
+            "9.21",
+            "9.23"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "9.77",
+          "text": "he is the waking reality of what we dreamed."
+        },
+        {
+          "kind": "interpretation",
+          "text": "Socrates describes the tyrant as the awake version of the wild desires we all have in dreams. Keep this in mind when you reach the argument that the tyrant is the most miserable person.",
+          "refs": [
+            "9.77"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "9",
+      "part_label": "Book IX",
+      "level": "intermediate",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "The five regimes named here (royal, timocratic, oligarchic, democratic, tyrannical) form a series in Books VIII and IX. Plato's word for a city's ruling principle, and for the soul's parts, is central to the argument."
+        },
+        {
+          "kind": "interpretation",
+          "text": "The part makes three moves. First, it traces how the democratic man is generated and how the tyrannical man follows, with Eros as the tyrant within. Second, it argues that the tyrant is the most miserable, comparing him with a slave-owner and a diseased or paralysed man. Third, it sorts the three kinds of soul by pleasure: lovers of wisdom, honour and gain. Notice how the author uses the division of the soul into parts (reason, spirit, appetite) and the pleasures that go with each.",
+          "refs": [
+            "9.15",
+            "9.17",
+            "9.21",
+            "9.147",
+            "9.169",
+            "9.193",
+            "9.197"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "9.31",
+          "text": "the tyrannical man ... comes into being when ... he becomes drunken, lustful, passionate"
+        },
+        {
+          "kind": "interpretation",
+          "text": "Watch how the decision is reached. The judge must have experience of all three kinds of pleasure and must also have reason, so the lover of wisdom is the one to decide. Look at the argument that pleasure is the absence of pain and whether the author accepts that claim.",
+          "refs": [
+            "9.197",
+            "9.198",
+            "9.217",
+            "9.255"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "9",
+      "part_label": "Book IX",
+      "level": "advanced",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Book IX completes the ranking of regimes and characters that began in Book VIII, and it is the book where the argument for the just life against the unjust one is brought to its close."
+        },
+        {
+          "kind": "interpretation",
+          "text": "The part combines two arguments that could pull apart. The first is a psychological account of how a democratic soul becomes tyrannical, with appetite becoming a 'master passion' and reason driven out. The second is a claim about happiness that rests on the judgment of the man who has all three kinds of experience. The author's terms (appetitive, spirited, rational) carry much of the argument, and the vocabulary of 'pure being' and 'shadow' links the pleasure argument to a larger theory of what is real.",
+          "refs": [
+            "9.21",
+            "9.23",
+            "9.169",
+            "9.193",
+            "9.287",
+            "9.301"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "9.328",
+          "text": "There appear to be three pleasures, one genuine and two spurious"
+        },
+        {
+          "kind": "interpretation",
+          "text": "The numerical ranking (729 times) depends on the earlier assumption that pleasure is graded by degree of being. Consider whether the argument in 9.255 that rest is not pleasure has been shown, or only assumed. The closing image of the just person as a ruler of the self 'in heaven' is left open: the author says it may only exist as a pattern, which tests how far the case is meant to hold in practice.",
+          "refs": [
+            "9.255",
+            "9.342",
+            "9.403",
+            "9.404"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "10",
+      "part_label": "Book X",
+      "level": "beginner",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Socrates is the main speaker of this dialogue by Plato, and Glaucon is the listener who answers him most often."
+        },
+        {
+          "kind": "interpretation",
+          "text": "Socrates opens by saying he is glad of the rule that bans imitative poetry from the ideal city, and he now wants to explain why. He uses everyday objects to show what imitation is. A bed made by a god, a bed made by a carpenter, and a painter's picture of a bed are three steps away from what is real, and the poet is placed at the third step.",
+          "refs": [
+            "10.1",
+            "10.3",
+            "10.45",
+            "10.51",
+            "10.66",
+            "10.69"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "10.5",
+          "text": "all poetical imitations are ruinous to the understanding of the hearers"
+        },
+        {
+          "kind": "interpretation",
+          "text": "Watch for the emotional side of the argument. Socrates says that audiences enjoy weeping and pity at a tragedy, feelings they would be ashamed to show in their own lives. Notice where he says poetry feeds the passions instead of controlling them.",
+          "refs": [
+            "10.203",
+            "10.205",
+            "10.215"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "10",
+      "part_label": "Book X",
+      "level": "intermediate",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "The Republic is a dialogue in which Socrates leads the conversation. Book X comes near the end and reopens the earlier decision to exclude poets from the ideal city."
+        },
+        {
+          "kind": "interpretation",
+          "text": "Book X returns to the banning of imitative poetry and gives a reason for it. Socrates uses three beds (the one made by God in nature, the carpenter's bed, and the painter's picture) to place the imitator third from the truth, and he says the tragic poets are imitators in the highest degree. Watch the move from knowledge: the user knows, the maker has right opinion, and the imitator has neither. Then the argument turns to the parts of the soul, where imitation is aimed at the lower, emotional part that wants to indulge grief. Note the key terms: the idea or form, appearance against reality, and the rational principle of the soul.",
+          "refs": [
+            "10.45",
+            "10.51",
+            "10.69",
+            "10.121",
+            "10.127",
+            "10.129",
+            "10.135",
+            "10.147",
+            "10.153",
+            "10.197",
+            "10.199"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "10.161",
+          "text": "The imitative art is an inferior who marries an inferior, and has inferior offspring."
+        },
+        {
+          "kind": "interpretation",
+          "text": "This line sums up the family image Socrates uses for the link between imitation and the lower part of the soul. Read the passage for how he moves from painting to poetry by analogy, and check whether he treats the analogy as proof or as a starting point.",
+          "refs": [
+            "10.161",
+            "10.163",
+            "10.164",
+            "10.165"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "10",
+      "part_label": "Book X",
+      "level": "advanced",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "interpretation",
+          "text": "Look for how the argument is built. The account of the bed (10.15 to 10.21) gives the imitator a place on a scale of reality, but the case against poetry also rests on a claim about effects: poetry feeds the passions it should dry up (10.215). The two claims do not sit easily together, since the first concerns what is made and the second what is felt. The text links them through the division of the soul (10.153 to 10.157, 10.183 to 10.185). Note the test of Homer (10.89 to 10.97), which argues from Homer's lack of civic record rather than from his doctrine. The second half defends justice as good in itself. It proves the soul is immortal because nothing internal or external can destroy it (10.251 to 10.271), and the myth of Er then supplies the rewards the argument set aside (10.313 to 10.317). Consider whether the myth restores the argument's demand that justice be valued for itself, or undercuts it.",
+          "refs": [
+            "10.15",
+            "10.21",
+            "10.153",
+            "10.183",
+            "10.215",
+            "10.89",
+            "10.97",
+            "10.251",
+            "10.271",
+            "10.313",
+            "10.317"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "10.283",
+          "text": "Let a man do what is just, whether he have the ring of Gyges or not"
+        },
+        {
+          "kind": "background",
+          "text": "In a legend, the ring of Gyges makes its wearer invisible, so the phrase tests whether justice holds up even when no one can see the wrongdoer."
+        },
+        {
+          "kind": "interpretation",
+          "text": "Read this line with the closing permission to let poetry return if she can defend herself (10.221 to 10.223). Ask whether the decision to exclude her rests on the same grounds as the case for justice.",
+          "refs": [
+            "10.221",
+            "10.223",
+            "10.283"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -21,5 +21,13 @@ Then `python -m api.summaries load` puts what readers may see into the database.
 |---|---|---|---|---|
 | marcus_meditations | 12 | 36 | 1 | **approved** (4 of 4 yes, founder, 2026-11-03); 35 shown |
 | machiavelli_prince | 27 | 81 | 7 | **approved** (9 of 9 yes, founder, 2026-11-03); 74 shown |
+| hobbes_leviathan | 49 | 147 | 8 | waiting on 15 verdicts |
+| epictetus_enchiridion | 52 | 156 | 3 | waiting on 16 verdicts |
+| locke_second_treatise | 19 | 57 | 5 | waiting on 6 verdicts |
+| plato_republic | 10 | 30 | 3 | waiting on 3 verdicts |
+| keynes_ecp | 8 | 24 | 2 | waiting on 3 verdicts |
+| thucydides_history | 8 | 24 | 5 | waiting on 3 verdicts |
+| declaration_independence | 1 | 3 | 0 | waiting on 3 verdicts |
+| gettysburg_address | 1 | 3 | 1 | waiting on 3 verdicts |
 
-The pilot cost $0.09 on Haiku 5.5. Burke's *Reflections* (one 430-paragraph part) waits until it's split into sections.
+The pilot cost $0.09 on Haiku 5.5, and the other eight works $0.40 (561 orientations in all, $0.49). Burke's *Reflections* (one 430-paragraph part) waits until it's split into sections.

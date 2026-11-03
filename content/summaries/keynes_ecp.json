@@ -1,0 +1,881 @@
+{
+  "work_id": "keynes_ecp",
+  "generated": {
+    "model": "claude-haiku-5-5",
+    "effort": "medium",
+    "on": "2026-11-03"
+  },
+  "review": {
+    "sample": [
+      "preface/advanced",
+      "1/intermediate",
+      "5/intermediate"
+    ],
+    "verdicts": {},
+    "notes": {}
+  },
+  "orientations": [
+    {
+      "part_key": "preface",
+      "part_label": "Preface",
+      "level": "beginner",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "The First World War ended in 1918. The Paris Peace Conference of 1919 set the peace terms, including the Treaty of Versailles with Germany. The Chancellor of the Exchequer is Britain's finance minister."
+        },
+        {
+          "kind": "interpretation",
+          "text": "This short preface explains who is writing and why he has authority to judge the peace. The author worked for the British Treasury and represented it at the Paris talks until June 1919. He resigned once it seemed the draft peace terms would not change much.",
+          "refs": [
+            "preface.1"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "preface.1",
+          "text": "The grounds of his objection to the Treaty, or rather to the whole policy of the Conference towards the economic problems of Europe, will appear in the following chapters."
+        },
+        {
+          "kind": "interpretation",
+          "text": "Notice that the objection is aimed at more than one document. The author says it concerns the whole economic policy of the Conference, and he promises to give his reasons later rather than in this preface. Watch for how he describes his evidence as public and known to everyone.",
+          "refs": [
+            "preface.1"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "preface",
+      "part_label": "Preface",
+      "level": "intermediate",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "interpretation",
+          "text": "The preface works as a statement of position. The author establishes his credentials: a temporary attachment to the British Treasury, service as official representative at the Paris Peace Conference up to June 7, 1919, and deputy work on the Supreme Economic Council. He then explains that he resigned when hope of substantial modification in the draft Terms of Peace had gone.",
+          "refs": [
+            "preface.1"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "preface.1",
+          "text": "They are entirely of a public character, and are based on facts known to the whole world."
+        },
+        {
+          "kind": "interpretation",
+          "text": "This sentence is the key move. The author presents his objections as public and factual, not personal or private. Note his phrase 'the economic problems of Europe', which widens the target from the Treaty alone to the Conference's whole approach. The contents list then previews a path from 'Europe Before the War' through 'Reparation' to 'Remedies', and the signature gives a date and place, November 1919, at King's College, Cambridge.",
+          "refs": [
+            "preface.1",
+            "preface.2",
+            "preface.4"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "preface",
+      "part_label": "Preface",
+      "level": "advanced",
+      "flags": [
+        "no_quote"
+      ],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "interpretation",
+          "text": "The preface makes a claim it will need to earn. It rests the objection on 'facts known to the whole world', which implies that the disagreement is about how known facts are weighed, not about hidden information. The author also shifts the object of criticism from 'the Treaty' to 'the whole policy of the Conference towards the economic problems of Europe'. That broader target lets him argue about aims and method, not just clauses. His resignation, given as the point when modification seemed hopeless, presents the critique as the result of a failed insider effort.",
+          "refs": [
+            "preface.1"
+          ]
+        },
+        {
+          "kind": "interpretation",
+          "text": "The contents list reads as a diagnosis followed by a cure: a survey of prewar Europe and the Conference is followed by treaty terms, reparation, and postwar Europe, ending in remedies. The preface promises reasons 'in the following chapters' but gives none yet. A reader should test whether the book's account of economic fact supports its moral and political judgment, and whether its remedies follow from the earlier diagnosis.",
+          "refs": [
+            "preface.1",
+            "preface.4"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "1",
+      "part_label": "Chapter I",
+      "level": "beginner",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "John Maynard Keynes was a British economist who took part in the peace negotiations in Paris after the First World War."
+        },
+        {
+          "kind": "quote",
+          "ref": "1.1",
+          "text": "Very few of us realize with conviction the intensely unusual, unstable, complicated, unreliable, temporary nature of the economic organization"
+        },
+        {
+          "kind": "interpretation",
+          "text": "Keynes opens by saying that people get used to their circumstances and stop seeing how fragile the European economy of the last fifty years was. The chapter then contrasts England, which still feels normal, with continental Europe, where ordinary life is collapsing. Keynes writes as someone who saw the Paris talks up close, and he treats the peace settlement as a risk that could damage the economy it should repair. Watch the contrast between England's calm and Europe's suffering, since it drives the whole chapter.",
+          "refs": [
+            "1.1",
+            "1.2",
+            "1.3",
+            "1.5"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "1",
+      "part_label": "Chapter I",
+      "level": "intermediate",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "quote",
+          "ref": "1.6",
+          "text": "the word was not flesh, that it was futile"
+        },
+        {
+          "kind": "interpretation",
+          "text": "The chapter moves in three steps. It opens with a claim about how people become habituated to a fragile economic order (1.1), then sets England's unconcern against a continental Europe where life and death are at stake (1.2, 1.3). The Paris scene follows, presented as a European \"nightmare\" in which Keynes, a Briton, becomes \"a European in his cares and outlook\" (1.5). Keynes's key terms here are the \"economic organization\" and the \"European family\" bound together by \"hidden psychic and economic bonds.\" In 1.6 he uses the sense that events are fated, citing Tolstoy and Hardy, to describe the Paris decisions as both weighty and empty. Notice how the verse interludes (1.8, 1.12) push the same sense of impersonal fate.",
+          "refs": [
+            "1.1",
+            "1.2",
+            "1.3",
+            "1.5",
+            "1.6",
+            "1.8",
+            "1.12"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "1",
+      "part_label": "Chapter I",
+      "level": "advanced",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "quote",
+          "ref": "1.13",
+          "text": "which will destroy great institutions, but may also create a new world."
+        },
+        {
+          "kind": "interpretation",
+          "text": "The chapter holds two frames in tension. Its account of Europe as a single, interdependent body (1.5) makes the economic stakes of the peace collective, yet its opening blames a German \"insane delusion\" (1.1) while warning that the Allies may complete the ruin, which implies a shared responsibility that the chapter never fully divides. The Paris section then borrows Tolstoy and Hardy to present events as moving \"uninfluenced and unaffected by the cerebrations of Statesmen\" (1.6), a fatalism that sits oddly beside Keynes's claim that the decisions are \"charged with consequences\" in the same paragraph. The verse interludes (1.8, 1.12) lend that fatalism a formal voice. The final sentence (1.13) keeps the outcome open, so the reader must decide whether the argument is a diagnosis of inevitability or a plea for choices still open to the statesmen.",
+          "refs": [
+            "1.1",
+            "1.5",
+            "1.6",
+            "1.8",
+            "1.12",
+            "1.13"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "2",
+      "part_label": "Chapter II",
+      "level": "beginner",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "This chapter comes from a 1919 book by the British economist John Maynard Keynes, written just after the First World War, which ended in 1918. It describes the economy of Europe before the war began in 1914."
+        },
+        {
+          "kind": "interpretation",
+          "text": "The chapter is a picture of how Europe's economy worked before 1914. Keynes is building a case for why the war damaged it so badly. Watch how he moves between population, how the economy was organized, and the habits of saving and spending. He wants you to see the prewar system as fragile, not just prosperous.",
+          "refs": [
+            "2.1",
+            "2.2",
+            "2.5"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "2.36",
+          "text": "The war had so shaken this system as to endanger the life of Europe altogether."
+        },
+        {
+          "kind": "interpretation",
+          "text": "Slow down on the section about saving. Keynes says the wealthy saved most of their income, and that this was what built the railways and factories. Ask yourself what he thinks that arrangement depended on, and whether he expects it to last.",
+          "refs": [
+            "2.23",
+            "2.25"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "2",
+      "part_label": "Chapter II",
+      "level": "intermediate",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "interpretation",
+          "text": "The chapter moves through four headings: population, organization, the psychology of society, and the relation of the Old World to the New. Each one is a source of instability that Keynes thinks the peace settlement must deal with. The part is also a set-up for later chapters, which evaluate the actual peace. Keynes uses the image of a top that must spin faster to stay balanced, and of a cake that grows but is never eaten. Both images carry his argument about accumulation.",
+          "refs": [
+            "2.5",
+            "2.7",
+            "2.25"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "2.7",
+          "text": "The German machine was like a top which to maintain its equilibrium must spin ever faster and faster."
+        },
+        {
+          "kind": "interpretation",
+          "text": "Notice the key term equilibrium and the related idea of \"equipoise.\" Keynes treats Europe's prewar balance as something that rests on several factors at once, including German trade, capital export, and cheap American food. Consider whether he treats the Malthusian population worry as settled or as a risk he reopens. Compare how the passage on Russia (2.11) treats revolution as a product of demographic pressure.",
+          "refs": [
+            "2.14",
+            "2.16",
+            "2.31",
+            "2.32",
+            "2.11"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "2",
+      "part_label": "Chapter II",
+      "level": "advanced",
+      "flags": [
+        "no_quote"
+      ],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "interpretation",
+          "text": "The chapter's central tension is between its praise of accumulation and its account of the fragility that accumulation created. Keynes calls the saving system a \"double bluff\" and says it depended on the laboring classes accepting a small share of the cake. He then treats the war as having exposed that bluff. Look at how he frames the Malthusian and compound-interest images, which set population growth against the geometric growth of capital. The passage in 2.26 is a hinge: it defends the prewar generation's self-denial while noting that the \"cake\" was never meant to be eaten. This tension is worth testing against the rest of the book, which often treats the same accumulation as a ground for reform.",
+          "refs": [
+            "2.25",
+            "2.26",
+            "2.28"
+          ]
+        },
+        {
+          "kind": "interpretation",
+          "text": "Keynes also qualifies his own economic story. In 2.11 he suggests that demographic pressure may explain the Russian upheaval more than ideas or leadership, but he hedges with \"may.\" Similarly, in 2.33 and 2.34 the claim that diminishing returns had returned is stated against a background of abundant world wheat. Track which of his claims are firm and which are speculative, since the argument for instability rests on several of these soft points at once.",
+          "refs": [
+            "2.11",
+            "2.33",
+            "2.34"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "3",
+      "part_label": "Chapter III",
+      "level": "beginner",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "The Paris Peace Conference of 1919 ended the First World War. Its top body, the Council of Four, was made up of Woodrow Wilson (United States), David Lloyd George (Britain), Georges Clemenceau (France), and Vittorio Orlando (Italy). Wilson's Fourteen Points were his 1918 statement of peace aims. Keynes was a British economist who took part in the conference."
+        },
+        {
+          "kind": "interpretation",
+          "text": "This chapter steps back from the treaty's details to ask why its economic terms look as they do. The author describes the four leaders in person, then argues that France's policy shaped the economic terms and that Wilson gave way under pressure. Watch for where the author moves from describing events to giving his own judgments. He also admits that questions of motive are hard to judge fairly.",
+          "refs": [
+            "3.1",
+            "3.3",
+            "3.4"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "3.13",
+          "text": "The clock cannot be set back."
+        },
+        {
+          "kind": "interpretation",
+          "text": "This short line sums up the author's main objection. He thinks that trying to return Central Europe to its earlier state would cause new strains. Keep this sentence in mind when you read his criticisms of the French plan.",
+          "refs": [
+            "3.13"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "3",
+      "part_label": "Chapter III",
+      "level": "intermediate",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Clemenceau was France's prime minister at the conference. Wilson's Fourteen Points were the peace program he announced in 1918, which the Germans had accepted as a basis for ending the war."
+        },
+        {
+          "kind": "interpretation",
+          "text": "Chapter III is a personal account of how the Treaty's economic terms were made. Its first movement explains French policy as a deliberate aim: France, the author says, wants to set the clock back by weakening Germany's population and industry, which he calls a Carthaginian Peace. The second movement turns to Wilson, whose Fourteen Points the author argues were gradually bent by compromise and by gloss and interpretation. Watch the key terms of the argument, such as guarantees, the Fourteen Points, and self-determination, and notice how the author tests the Treaty's wording against the President's promises. Read his claims about motive with caution.",
+          "refs": [
+            "3.9",
+            "3.10",
+            "3.31",
+            "3.35"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "3.31",
+          "text": "he remained a man of principle and the Fourteen Points a contract absolutely binding upon him."
+        }
+      ]
+    },
+    {
+      "part_key": "3",
+      "part_label": "Chapter III",
+      "level": "advanced",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "quote",
+          "ref": "3.24",
+          "text": "There can seldom have been a statesman of the first rank more incompetent than the President in the agilities of the council chamber."
+        },
+        {
+          "kind": "interpretation",
+          "text": "The chapter gives two explanations that do not fully fit together. Passages 3.8 to 3.12 treat French policy as a structural product of France's long-run position and Clemenceau's view that European conflict recurs. Passages 3.14 to 3.41 explain the outcome through Wilson's temperament and moral conscience, while the author admits in 3.1 that motives are uncertain. The tension lies between a policy that aimed to dictate and a President who was, in the author's own words, sincere yet compromised. Notice that the author says Clemenceau alone had an idea, which makes his account of French intentions depend on his later account of the President's failure. Also test his use of the Treaty's own wording, especially the Austria and Danzig clauses, as evidence of a gap between language and substance.",
+          "refs": [
+            "3.3",
+            "3.4",
+            "3.1",
+            "3.8",
+            "3.12",
+            "3.14",
+            "3.35",
+            "3.36",
+            "3.40"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "4",
+      "part_label": "Chapter IV",
+      "level": "beginner",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "The Economic Consequences of the Peace is Keynes's 1919 book, written as a British economist and Treasury adviser who had attended the Paris Peace Conference that ended the First World War."
+        },
+        {
+          "kind": "interpretation",
+          "text": "This chapter is about the Treaty of Versailles as it bore on Germany's economy. Keynes first argues that the Allies had, in effect, made a binding promise in the armistice talks based on Woodrow Wilson's Fourteen Points, and then lists the economic terms that seem to break it. Watch how often he sets the treaty's terms against what the Germans were promised. The chapter is organized by topic: overseas trade and property, coal and iron, then transport and tariffs.",
+          "refs": [
+            "4.3",
+            "4.6",
+            "4.9"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "4.6",
+          "text": "The nature of the Contract between Germany and the Allies resulting from this exchange of documents is plain and unequivocal."
+        },
+        {
+          "kind": "interpretation",
+          "text": "Notice that Keynes is making a case, not just describing. He says he will leave the justice of the peace to others and look at its wisdom and its consequences. Ask yourself whether the economic details he lists support that claim.",
+          "refs": [
+            "4.15"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "4",
+      "part_label": "Chapter IV",
+      "level": "intermediate",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "Woodrow Wilson's Fourteen Points (January 1918) were the American war-aims program. Clemenceau led the French delegation at Paris, and the 'Carthaginian Peace' is Keynes's name for a harsh settlement."
+        },
+        {
+          "kind": "interpretation",
+          "text": "The chapter has two jobs. First, it builds a contract argument: the October-November 1918 notes, which Keynes treats as binding on the Allies, tied the peace to Wilson's Addresses. Second, it inventories the economic clauses under three headings (I, II, III). The Treaty is treated as a set of concrete measures, with the coal and iron provisions read as the largest damage to German industry. Keynes's recurring terms are 'spoliation,' 'extirpation,' and 'dictatorial powers,' and his claim that these clauses serve neither justice nor long-run wisdom. Note how he separates the argument about the contract from the argument about consequences, and check whether the second depends on the first.",
+          "refs": [
+            "4.6",
+            "4.7",
+            "4.17",
+            "4.34"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "4.66",
+          "text": "Germany cannot and will not furnish the Allies with a contribution of 40,000,000 tons annually."
+        },
+        {
+          "kind": "interpretation",
+          "text": "This sentence is the chapter's economic conclusion, based on Keynes's own estimates, which he calls hypothetical. Compare how confidently he states it with how openly he admits the uncertainty of his numbers.",
+          "refs": [
+            "4.66"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "4",
+      "part_label": "Chapter IV",
+      "level": "advanced",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "interpretation",
+          "text": "Chapter IV works through two registers at once. The contract argument (4.3 to 4.7, 4.12) treats the armistice exchange as a legal instrument, and the Wilsonian Addresses as its terms, so that Allied departures become breaches of honor. Keynes is careful to concede that the Addresses are largely about 'spirit, purpose, and intention' and that 'every man must judge for himself' (4.7). The economic inventory then proceeds as a separate, almost forensic survey, and its force depends on the claim that the clauses defeat their own stated purposes (see 4.66 and 4.71). Keynes's coal arithmetic is hedged as 'hypothetical and dubious,' yet the conclusion is stated flatly, and the reader should ask how far the moral and the economic indictments support each other. The clauses on transport (4.80 to 4.95) are classed as 'pin-pricks' and dishonorable rather than consequential, which sits uneasily with the claim that the Treaty's economic clauses are comprehensive in impoverishing Germany. Watch also the chapter's movement from property to coal to rivers, where the argument shifts from confiscation to the sovereignty of states.",
+          "refs": [
+            "4.6",
+            "4.7",
+            "4.12",
+            "4.66",
+            "4.71",
+            "4.80",
+            "4.95",
+            "4.96"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "4.26",
+          "text": "the sharp distinction, approved by custom and convention during the past two centuries, between the property and rights of a State and the property and rights of its nationals is an artificial one"
+        },
+        {
+          "kind": "interpretation",
+          "text": "This is a key concession. Keynes grants that the expropriation strikes at a principle of international law while calling the distinction artificial. Consider whether his economic argument needs this claim or is independent of it.",
+          "refs": [
+            "4.26"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "5",
+      "part_label": "Chapter V",
+      "level": "beginner",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "This is Chapter V of Keynes's 1919 book, written just after the First World War as the Allies negotiated the Treaty of Versailles. Keynes was a British economist who attended the Paris peace talks as a Treasury official."
+        },
+        {
+          "kind": "interpretation",
+          "text": "The chapter asks how much Germany should be made to pay, and what it could actually pay. Keynes first tests the Allies' claims against the promises made before the armistice, then estimates the losses, then judges Germany's capacity to pay. Watch for the difference between what the Allies were promised and what they were demanding.",
+          "refs": [
+            "5.2",
+            "5.4",
+            "5.41"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "5.4",
+          "text": "Few sentences in history have given so much work to the sophists and the lawyers"
+        },
+        {
+          "kind": "interpretation",
+          "text": "Keynes's own estimates are full of figures, but he also says plainly that they are guesswork. Notice how he moves from what the Allies could legitimately claim to what he thinks they could collect, and how often he stresses the difference.",
+          "refs": [
+            "5.41",
+            "5.80",
+            "5.161"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "5",
+      "part_label": "Chapter V",
+      "level": "intermediate",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "The chapter concerns the Treaty of Versailles and its reparation clauses, and the Fourteen Points and November 1918 Note on which the Allies based their claims."
+        },
+        {
+          "kind": "interpretation",
+          "text": "The part makes three moves: it reads the pre-armistice engagements narrowly, limiting claims to damage to civilians and their property; it then builds an itemized estimate by country; and it turns to Germany's capacity to pay. Keynes's key term is the distinction between a claim that 'lie[s]' under the engagements and what the Allies might prefer to demand. Pay attention to how the 'strict' reading of the engagements shapes every figure that follows.",
+          "refs": [
+            "5.2",
+            "5.4",
+            "5.5",
+            "5.9"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "5.4",
+          "text": "the entire cost of the war has to be met by taxation, and such taxation is \"damaging to the civilian population.\""
+        },
+        {
+          "kind": "interpretation",
+          "text": "Keynes treats the Belgian and French estimates with explicit scepticism, weighing physical damage against the country's total wealth. The sums in this section are where his argument becomes a test of plausibility rather than a simple tally.",
+          "refs": [
+            "5.23",
+            "5.27",
+            "5.31"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "5",
+      "part_label": "Chapter V",
+      "level": "advanced",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "The Fourteen Points, the Allied Note of 5 November 1918, and the Treaty's Articles 231 to 232 and Annexes I and II form the frame for these arguments."
+        },
+        {
+          "kind": "interpretation",
+          "text": "The chapter has a double structure: a legal reading of the pre-armistice engagements, which narrows the claim to direct damage to civilians, and an economic reading of capacity, which argues the Treaty's bill exceeds Germany's ability to pay. The two arguments are linked. Keynes's narrow legal reading makes the Treaty's pensions and separation allowances look like an illegitimate extension, yet his capacity estimate does not depend on that legal point. Notice whether his capacity figures would hold if the claim were smaller, and where the chapter's moral and economic registers meet.",
+          "refs": [
+            "5.2",
+            "5.4",
+            "5.75",
+            "5.158",
+            "5.159"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "5.139",
+          "text": "Germany can pay in the long-run in goods, and in goods only"
+        },
+        {
+          "kind": "interpretation",
+          "text": "The final section is more tentative than its tone suggests. Keynes grants several provisos that could raise Germany's capacity, and his closing moral appeal stands apart from the numerical argument. Ask which of his conclusions rest on the figures and which rest on the claim that the Treaty is unjust.",
+          "refs": [
+            "5.163",
+            "5.164",
+            "5.165",
+            "5.212"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "6",
+      "part_label": "Chapter VI",
+      "level": "beginner",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "This is Chapter VI of a book by the British economist John Maynard Keynes, published in 1919, just after the Paris Peace Conference that ended the First World War."
+        },
+        {
+          "kind": "interpretation",
+          "text": "Keynes calls this chapter pessimistic. He argues the peace treaty did almost nothing for Europe's economic recovery, so he sets the Paris negotiations aside and looks at Europe itself. Read for the chain of problems he links together: food, coal, transport, and money. Notice that 'Europe' means the whole continent, not one country.",
+          "refs": [
+            "6.1",
+            "6.3"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "6.4",
+          "text": "The danger confronting us, therefore, is the rapid depression of the standard of life"
+        },
+        {
+          "kind": "interpretation",
+          "text": "Keynes spends several paragraphs on money. He argues that inflation secretly and arbitrarily moves wealth from some people to others, and he credits Lenin with the idea that it could overturn capitalism. Keynes agrees that it is very destructive, so watch how strongly he puts that claim.",
+          "refs": [
+            "6.13",
+            "6.14"
+          ]
+        },
+        {
+          "kind": "background",
+          "text": "Lenin was the leader of the Bolshevik revolution in Russia in 1917, and 'Bolshevist' refers to his followers."
+        }
+      ]
+    },
+    {
+      "part_key": "6",
+      "part_label": "Chapter VI",
+      "level": "intermediate",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "interpretation",
+          "text": "This part moves from the peace conference to the state of Europe 'as the War and the Peace have made it' (6.3). Keynes first describes a densely populated continent that depends on imported food and raw materials, and that can no longer pay for them (6.4). He then uses the German Economic Commission's report and Mr. Hoover's warnings to show that productivity has fallen (6.5, 6.8). Watch the key terms: the 'standard of life', productivity, and the 'circle of production and exchange'. Later the chapter turns to inflation, which Keynes calls 'inflationism', and to the 'profiteers' whom governments blame for rising prices (6.15).",
+          "refs": [
+            "6.3",
+            "6.4",
+            "6.5",
+            "6.8",
+            "6.15"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "6.12",
+          "text": "The problem of the re-inauguration of the perpetual circle of production and exchange in foreign trade"
+        },
+        {
+          "kind": "interpretation",
+          "text": "The section on currency is a digression, as Keynes calls it, and it returns to the question of trade. Test his claim that inflation distorts prices at home and abroad. Also check the 'budgetary position' passages: he compares France, Italy, and Germany using government expenditure and taxation (6.27, 6.28, 6.29). Keynes treats tax failure as a cause of the inflation, not only as a result of it.",
+          "refs": [
+            "6.12",
+            "6.26",
+            "6.27",
+            "6.28",
+            "6.29"
+          ]
+        },
+        {
+          "kind": "background",
+          "text": "Lloyd George was Prime Minister of Britain, and Clemenceau was Prime Minister of France during the 1919 peace negotiations."
+        }
+      ]
+    },
+    {
+      "part_key": "6",
+      "part_label": "Chapter VI",
+      "level": "advanced",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "interpretation",
+          "text": "The chapter's account of causes shifts across its paragraphs. Keynes admires Lenin's insight that debasing the currency overturns society (6.14), but in the next paragraph he blames the governments that practise inflation and direct popular anger at profiteers, who are 'a consequence and not a cause of rising prices' (6.15). Then he attributes the weakness of the capitalist class to its own timidity and suggests that no social order 'perishes save by its own hand' (6.16). Consider whether these three diagnoses fit together or compete.",
+          "refs": [
+            "6.14",
+            "6.15",
+            "6.16"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "6.23",
+          "text": "There are therefore three separate obstacles to the revival of trade"
+        },
+        {
+          "kind": "interpretation",
+          "text": "This sentence summarizes the argument of 6.22, where Keynes separates three obstacles: prices at home fall out of line with prices abroad, merchants lack foreign credit, and an unstable currency makes credit hazardous. The argument on France and Italy (6.24, 6.25) adds a further problem, since their trade balance depends on loans that are ending. Ask whether the three obstacles are independent or whether one causes the others.",
+          "refs": [
+            "6.22",
+            "6.23",
+            "6.24",
+            "6.25"
+          ]
+        },
+        {
+          "kind": "interpretation",
+          "text": "Paragraphs 6.18 and 6.19 treat the public's trust in paper money as partly sustaining it and partly poisoning it. Keynes says that price regulation 'contains in itself... the seeds of final economic decay'. The tables that follow (6.35 to 6.39) are presented as evidence for French trade, and Keynes says their apparent prosperity is 'spurious'. He leaves the reader to weigh that judgment against the figures.",
+          "refs": [
+            "6.19",
+            "6.37"
+          ]
+        },
+        {
+          "kind": "background",
+          "text": "'Immanent Will' is a metaphysical phrase from nineteenth-century German philosophy. Louis Klotz was French Minister of Finance in 1919."
+        }
+      ]
+    },
+    {
+      "part_key": "7",
+      "part_label": "Chapter VII",
+      "level": "beginner",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "John Maynard Keynes was a British economist who worked for the British Treasury at the 1919 Paris peace conference. The Treaty of Versailles was the settlement that formally ended the First World War with Germany."
+        },
+        {
+          "kind": "interpretation",
+          "text": "This chapter turns from criticism to proposals. Keynes first asks readers to set their gloom against two contrasts, England and Russia, then sets out a program in numbered headings. Treat those headings as a map: revising the treaty, settling debts between the Allies, an international loan, and relations with Russia.",
+          "refs": [
+            "7.1",
+            "7.6"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "7.1",
+          "text": "too bad to be true"
+        },
+        {
+          "kind": "interpretation",
+          "text": "Watch his doubts about the League of Nations. He says its rule requiring unanimous agreement may make it useless for changing the treaty, yet he still asks that revision go through the League first. Notice how he holds both views at once.",
+          "refs": [
+            "7.15",
+            "7.17"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "7",
+      "part_label": "Chapter VII",
+      "level": "intermediate",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "interpretation",
+          "text": "Keynes moves from diagnosis to remedies, organized under four headings: revision of the Treaty, settlement of inter-Ally indebtedness, an international loan with currency reform, and the relations of Central Europe to Russia. Under the first heading he names three changes, Reparation, Coal and Iron, and Tariffs, and proposes a Free Trade Union to counter the many new national frontiers. Revision is his central term, and he tests it against the League of Nations, whose Articles V and X he treats as obstacles.",
+          "refs": [
+            "7.6",
+            "7.18",
+            "7.34",
+            "7.15"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "7.16",
+          "text": "an unwieldy polyglot debating society"
+        },
+        {
+          "kind": "interpretation",
+          "text": "The debt section argues partly from fairness to Britain and partly from what would keep the Allies friendly. Keynes also says debts between governments are fragile and will not keep being paid, so hold that claim against his proposals.",
+          "refs": [
+            "7.48",
+            "7.50",
+            "7.55"
+          ]
+        }
+      ]
+    },
+    {
+      "part_key": "7",
+      "part_label": "Chapter VII",
+      "level": "advanced",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "interpretation",
+          "text": "The tension to track is between Keynes's program and his own account of the institutions it depends on. He wants treaty revision to go first through a League whose unanimity rule and Article X he has just called disastrous blots, and he asks Britain to waive its claims so it can request revision with clean hands. The Inter-Ally debt section rests on an argument about who really bears the sacrifice, which he calls barren, while the Russia section recasts economic interdependence as a reason for policy. The chapter's final turn to opinion and to a silent new generation retreats from the machinery the earlier sections need.",
+          "refs": [
+            "7.16",
+            "7.17",
+            "7.38",
+            "7.46",
+            "7.80",
+            "7.87"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "7.76",
+          "text": "we are blockading not so much Russia as ourselves."
+        }
+      ]
+    }
+  ]
+}

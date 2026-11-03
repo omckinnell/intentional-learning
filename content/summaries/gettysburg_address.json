@@ -1,0 +1,100 @@
+{
+  "work_id": "gettysburg_address",
+  "generated": {
+    "model": "claude-haiku-5-5",
+    "effort": "medium",
+    "on": "2026-11-03"
+  },
+  "review": {
+    "sample": [
+      "all/beginner",
+      "all/intermediate",
+      "all/advanced"
+    ],
+    "verdicts": {},
+    "notes": {}
+  },
+  "orientations": [
+    {
+      "part_key": "",
+      "part_label": null,
+      "level": "beginner",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "This speech was given in November 1863 at the dedication of a national cemetery on the battlefield at Gettysburg, Pennsylvania, during the American Civil War. \"Four score and seven years\" means 87 years, counting back to the nation's founding in 1776."
+        },
+        {
+          "kind": "interpretation",
+          "text": "The speech is short and built like a ceremony. It starts by looking back at the nation's founding, then asks whether a nation built on equality can survive this war. The speaker says the living cannot make the ground holy, because the dead already did that. Then he turns to the living, whose job is to finish what the dead began and to keep their sacrifice from being wasted. Watch the repeated \"we can not dedicate\" and \"we can not consecrate,\" and notice how the ending defines government.",
+          "refs": [
+            "1"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "1",
+          "text": "The world will little note, nor long remember what we say here but it can never forget what they did here."
+        }
+      ]
+    },
+    {
+      "part_key": "",
+      "part_label": null,
+      "level": "intermediate",
+      "flags": [],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "The speech was delivered in November 1863 at the dedication of the Gettysburg National Cemetery, during the American Civil War."
+        },
+        {
+          "kind": "interpretation",
+          "text": "The address makes three moves. It opens with a founding frame, a nation \"conceived in liberty\" and dedicated to equality, and tests that frame against the current war. It then reverses the expected ceremony: the speaker says the living cannot dedicate, consecrate, or hallow the ground, since the dead have done so already. Finally, the speech turns to the living with \"It is for us the living rather to be dedicated,\" making dedication a task rather than a rite. Key terms to track are \"dedicate,\" \"consecrate,\" \"unfinished work,\" \"new birth of freedom,\" and \"in vain.\" Note how the closing phrase \"under God\" joins the nation's renewal to a higher authority.",
+          "refs": [
+            "1"
+          ]
+        },
+        {
+          "kind": "quote",
+          "ref": "1",
+          "text": "we here highly resolve that these dead shall not have died in vain"
+        }
+      ]
+    },
+    {
+      "part_key": "",
+      "part_label": null,
+      "level": "advanced",
+      "flags": [
+        "no_quote"
+      ],
+      "checks": {
+        "quotes_removed": 0,
+        "citations_removed": 0
+      },
+      "blocks": [
+        {
+          "kind": "background",
+          "text": "The speech was delivered in November 1863 at the dedication of the Gettysburg National Cemetery, during the American Civil War. \"Four score\" means eighty, and the founding is dated to 1776."
+        },
+        {
+          "kind": "interpretation",
+          "text": "The part is a single, tightly built passage that works by redefining its occasion. It presents a dedication ceremony and then argues that the dead have already performed the sanctifying act, so the living are left with obligation rather than ceremony. The word \"dedicate\" is used in two senses, a formal rite and an ongoing commitment, and the shift between them carries the argument. A tension sits at the center: the speaker claims the world will \"little note\" what is said, yet the speech is itself a crafted statement meant to be remembered. The founding proposition of equality and the present test of endurance are joined by the phrase \"new birth of freedom,\" which implies refounding rather than mere preservation. Watch how \"unfinished work\" and \"the last full measure of devotion\" relate sacrifice to a continuing duty, and ask whether the closing triad, government \"of the people by the people for the people,\" names a result or a demand.",
+          "refs": [
+            "1"
+          ]
+        }
+      ]
+    }
+  ]
+}
