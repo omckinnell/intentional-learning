@@ -140,4 +140,15 @@ def test_an_empty_queue_says_so(client: TestClient, queue: Session):
     for edge in queue.scalars(select(Edge).where(Edge.provenance == "ai")):
         client.post(f"/review/{edge.id}", json={"verdict": "include"}, headers=AS_FOUNDER)
     body = client.get("/review/next", headers=AS_FOUNDER).json()
-    assert body == {"item": None, "remaining": 0, "reviewed": 2}
+    assert {k: body[k] for k in ("item", "remaining", "reviewed")} == {
+        "item": None,
+        "remaining": 0,
+        "reviewed": 2,
+    }
+    # The judge included STOIC and rejected MEAN; the founder included both.
+    assert body["agreement"] == {
+        "decisions": 2,
+        "rate": 0.5,
+        "judge_include_human_reject": 0,
+        "automation_ready": False,
+    }

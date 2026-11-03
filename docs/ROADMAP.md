@@ -113,9 +113,9 @@ Measure first, as in Phase 3: the judge's eval comes before the judge (D-043).
 
 - [x] 4a Gold set and false-friends set in the eval harness (D-043)
 - [ ] 4b AI judge with rubric: built (D-044). Haiku run 1: all written false friends and wrong types rejected, but 85% on the false-friend bar (it missed the founder's two judgment-call rejections)
-- [ ] 4c Candidate generation: from the texts, with quoted evidence, built and piloted on Leviathan and Keynes (D-045). Still to do: the other nine works, then Wikidata / OpenAlex / similarity when the texts run out
+- [ ] 4c Candidate generation: from the texts, with quoted evidence, run on all 11 works (D-045): 37 candidates, 24 published by the judge as AI-reviewed (D-048), for $0.43. Still to do: Wikidata / OpenAlex / similarity when the texts run out
 - [x] 4d **Internal review tool:** `/review`, blind, Include / Reject / Skip with optional reasons (D-046)
-- [ ] 4e Judge-vs-founder agreement tracking, the basis for automation
+- [x] 4e Judge-vs-founder agreement tracking, the basis for automation (D-047): shown on the review page; automation was meant to wait for 100+ decisions and 95% precision, but **for now the judge decides alone, labelled AI-reviewed (D-048)**. Re-review a sample before the beta
 - [ ] 4f Connection cards
 - [ ] 4g Connect two ideas (graph-grounded, honest "not connected")
 - [ ] 4h Local graph view with explored / frontier styling

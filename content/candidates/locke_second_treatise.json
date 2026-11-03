@@ -1,0 +1,74 @@
+{
+  "work_id": "locke_second_treatise",
+  "model": "claude-haiku-5-5",
+  "judge_model": "claude-haiku-5-5",
+  "generated_on": "2026-11-03",
+  "windows": 20,
+  "candidates": [
+    {
+      "source_id": "locke_second_treatise",
+      "type": "responds_to",
+      "target_id": "aristotle_politics",
+      "explanation": "Locke's footnote in chapter VI cites the view of 'the archphilosopher' that the head of each household was a king, and then argues against using that view to justify political rule by paternal right.",
+      "ref": "74",
+      "quote": "the archphilosopher was of, that the chief person in every houshold was always, as it were, a king",
+      "judge": {
+        "verdict": "reject",
+        "reason": "factually wrong",
+        "contested": false,
+        "confidence": "medium",
+        "rationale": "Locke's footnote in chapter VI quotes 'the archphilosopher' on the household head as king, and that passage is documented as citing Aristotle's Nicomachean Ethics (Book VIII), not the Politics. The connection therefore points to the wrong target work, so the stated relationship is not accurate as written."
+      }
+    },
+    {
+      "source_id": "locke_second_treatise",
+      "type": "critiques",
+      "target_id": "might_makes_right",
+      "explanation": "Locke argues that conquest by bare force gives no true title, rejecting the view that the stronger may rightly seize whatever they can. The passage explicitly calls this a title no better than force.",
+      "ref": "184",
+      "quote": "gives no other title than what bare force gives to the stronger over the weaker",
+      "judge": {
+        "verdict": "include",
+        "reason": null,
+        "contested": false,
+        "confidence": "medium",
+        "rationale": "Locke's Second Treatise §184 explicitly denies that conquest by bare force gives rightful title, which is a documented argument against the view that the stronger may rightly take what they can. The critique is limited to conquest rather than justice in general, so it is narrower than the target concept."
+      }
+    },
+    {
+      "source_id": "locke_second_treatise",
+      "type": "contrasts_with",
+      "target_id": "political_realism",
+      "explanation": "Locke holds that the practice of the powerful is not the measure of right, whereas political realism treats power and interest as what actually drives politics. The passage denies that power settles questions of right.",
+      "ref": "180",
+      "quote": "the practice of the strong and powerful, how universal soever it may be, is seldom the rule of right",
+      "judge": {
+        "verdict": "include",
+        "reason": null,
+        "contested": false,
+        "confidence": "medium",
+        "rationale": "The contrast is instructive: Locke grounds government in natural right and treats the power of the strong as not the measure of right, while political realism treats power and interest as what drives politics. The quoted line from Locke's Second Treatise supports the opposition, though I could not verify the section number."
+      }
+    },
+    {
+      "source_id": "locke_second_treatise",
+      "type": "contrasts_with",
+      "target_id": "tyranny_of_majority",
+      "explanation": "Locke considers the majority of the people as the body that may rightly resist an oppressive government, the reverse of the graph's concept of a majority oppressing minorities.",
+      "ref": "209",
+      "quote": "if either these illegal acts have extended to the majority of the people",
+      "judge": {
+        "verdict": "reject",
+        "reason": "other",
+        "contested": false,
+        "confidence": "medium",
+        "rationale": "The explanation sets Locke's majority resisting tyranny against the concept of majority oppression, but these are different claims rather than opposed positions, and Locke's text does not address minority oppression. The cited passage (§209) supports only the resistance point, so the comparison is not documented as an instructive opposition."
+      }
+    }
+  ],
+  "dropped": {
+    "pair already in the graph": 26,
+    "duplicate": 1,
+    "another type for the same pair": 1
+  }
+}

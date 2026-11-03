@@ -788,6 +788,45 @@ No candidate was dropped for a non-verbatim quote or a missing passage.
 - No inline editing (D-016): a good idea with a weak explanation is rejected and regenerated.
 - Decided connections can't be re-opened from the tool yet.
 
+## D-047 — Measuring judge-founder agreement
+**Status:** Proposed · **Date:** 2026-11-03 · **Related:** D-016, D-022, D-044, D-046
+
+**Decision:**
+- **What's counted:** `api/connections/agreement.py` compares the judge's verdict with the reviewer's on every AI-proposed connection a person has included or rejected. Claude's delegated verdicts don't count as human labels (D-022), and skips don't count.
+- **The four outcomes:**
+  - both included
+  - both rejected
+  - judge included, founder rejected: what automation would wrongly publish
+  - judge rejected, founder included: good connections the judge would hold back
+- **Automation's gate (D-016):** auto-publishing the judge's **high-confidence includes** needs both:
+  - at least 100 human decisions
+  - at least 95% of those high-confidence includes kept by the founder
+
+  For AI-proposed edges, `confidence` is the judge's confidence. Neither gate is relaxed after seeing results.
+- **Where it shows:** the review page shows the running agreement rate after each decision, e.g. "· the judge agreed with you on 54% of 13". `python -m api.connections.agreement` prints the breakdown.
+
+**Why:** D-016's path to automation needs a number that's honest (review is blind, D-046) and aimed at the right risk: publishing something wrong. That's why the gate is on the precision of what would be published, not on overall agreement.
+
+**Tradeoff:** A gate of 100 decisions means automation can't start until the founder has reviewed at least that many, which is roughly 20–30 minutes of review at D-016's pace.
+
+## D-048 — For now, the judge decides alone
+**Status:** Accepted (founder, 2026-11-03) · **Date:** 2026-11-03 · **Supersedes:** for now, the human-review step of D-016 · **Related:** D-003, D-016, D-022, D-044, D-047
+
+**Decision:**
+- **The judge's verdict is final for now.** Loading candidates publishes what the judge includes and rejects what it rejects, without waiting for a person (`API_TRUST_JUDGE`, on by default). Candidates the judge failed on still go to the review queue.
+- **Labelled, never disguised.** Such connections are recorded as `reviewed_by = "judge (<model>)"`, D-016's "AI-reviewed" label. Readers will see it on connection cards (4f), distinct from "Human-reviewed", and agreement tracking never counts them as human labels (D-047).
+- **The 13 pilot decisions were redone.** The founder's 13 pilot Includes were a test of the tool, so they were replaced by the judge's verdicts, each with a `review_note` saying so. That un-published, among others, "Hobbes critiques Smith's invisible hand", which is impossible: Hobbes died in 1679.
+- **The review tool and agreement tracking stay**, for re-reviewing a sample later or switching human review back on (`API_TRUST_JUDGE=false`).
+
+**Why:** The founder doesn't have review time right now and would rather the graph grow. The judge's measured quality (D-044) was:
+- every hand-written false friend and wrong-type pair rejected
+- 90% of gold connections kept
+- misses only on the founder's own judgment calls
+
+**Tradeoff:**
+- This departs from PRD principle "nothing enters the shared graph unreviewed" and D-016's ≥95% gate. Some wrong connections will be published. The eval suggests roughly one in ten of the judge's calls would differ from a careful human's.
+- The mitigations are the AI-reviewed label, every connection's quoted evidence, and a human re-review of a sample before the beta (Phase 7).
+
 ---
 
 ## Template

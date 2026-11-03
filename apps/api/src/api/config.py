@@ -37,6 +37,9 @@ class Settings(BaseSettings):
     # Who may use the review tool (D-046): Supabase user id -> the name recorded as reviewed_by
     # (D-022), e.g. API_REVIEWERS='{"6f96...": "founder"}'. Empty: nobody can review.
     reviewers: dict[str, str] = {}
+    # Publish or reject candidates on the judge's verdict alone, labelled AI-reviewed (D-048,
+    # founder's choice). False sends them to the review queue instead.
+    trust_judge: bool = True
 
 
 @lru_cache

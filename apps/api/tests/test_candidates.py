@@ -187,6 +187,17 @@ def test_one_candidate_reaches_review_per_pair(leviathan: Session):
     assert result.dropped["another type for the same pair"] == 1
 
 
+def test_trusting_the_judge_publishes_its_includes_as_ai_reviewed(leviathan: Session, tmp_path):
+    result, _ = run(leviathan, [NEW])
+    save(tmp_path, result)
+
+    load_candidates(leviathan, tmp_path, trust_judge=True)
+
+    edge = leviathan.scalars(select(Edge).where(Edge.provenance == "ai")).one()
+    assert edge.status == "published" and edge.verdict == "include"
+    assert edge.reviewed_by == "judge (claude-haiku-5-5)"
+
+
 def test_loading_adds_proposed_ai_edges_once(leviathan: Session, tmp_path):
     result, _ = run(leviathan, [NEW])
     save(tmp_path, result)

@@ -337,9 +337,36 @@ def load_file(path: Path) -> WorkCandidates:
     return WorkCandidates(**data)
 
 
-def load_candidates(session: Session, directory: Path) -> dict[str, int]:
-    """Add every saved candidate as a proposed, AI-provenance edge. Safe to re-run: existing
-    edges (including ones already reviewed) are left alone. The caller commits."""
+def judge_reviewer(model: str) -> str:
+    """``reviewed_by`` for a connection the judge decided alone: "AI-reviewed" (D-016, D-048)."""
+    return f"judge ({model})"
+
+
+def judge_decision(verdict: dict[str, Any], model: str) -> dict[str, Any]:
+    """The edge fields for publishing or rejecting on the judge's word alone (D-048)."""
+    if verdict.get("verdict") == "include":
+        return {
+            "status": "published",
+            "verdict": "include",
+            "reject_reason": None,
+            "reviewed_by": judge_reviewer(model),
+        }
+    if verdict.get("verdict") == "reject":
+        return {
+            "status": "rejected",
+            "verdict": "reject",
+            "reject_reason": verdict.get("reason"),
+            "reviewed_by": judge_reviewer(model),
+        }
+    return {}  # no verdict (the judge failed): leave it for a person
+
+
+def load_candidates(
+    session: Session, directory: Path, *, trust_judge: bool = False
+) -> dict[str, int]:
+    """Add every saved candidate as an AI-provenance edge: proposed for review, or, with
+    ``trust_judge``, published or rejected on the judge's verdict (D-048). Safe to re-run:
+    existing edges (including ones already decided) are left alone. The caller commits."""
     loaded = {}
     for path in sorted(directory.glob("*.json")):
         result = load_file(path)
@@ -366,6 +393,10 @@ def load_candidates(session: Session, directory: Path) -> dict[str, int]:
                     "judge_model": result.judge_model,
                     "evidence_work_id": result.work_id,
                     "evidence_ref": c.ref,
+                    "verdict": None,
+                    "reject_reason": None,
+                    "reviewed_by": None,
+                    **(judge_decision(verdict, result.judge_model) if trust_judge else {}),
                 }
             )
         if rows:
@@ -400,7 +431,7 @@ def main() -> None:
     try:
         if args.command == "load":
             with make_sessionmaker(engine)() as session:
-                loaded = load_candidates(session, directory)
+                loaded = load_candidates(session, directory, trust_judge=settings.trust_judge)
                 session.commit()
             for work_id, count in loaded.items():
                 print(f"  {work_id}: {count} candidates")
