@@ -1035,6 +1035,36 @@ No candidate was dropped for a non-verbatim quote or a missing passage.
 - **The premises are Claude's drafts,** checked against the connections, and need the founder's read (`content/threads/README.md`).
 - **"Branchable" means leaving at any stop** through the idea page. There are no forks inside a thread.
 
+## D-057 — Reading sessions: a timer, focus mode and a closing prompt, kept on the device
+**Status:** Proposed · **Date:** 2026-11-04 · **Related:** D-055, D-054, D-053, DESIGN.md "Session end", PRD §6 and §8
+
+**Decision:**
+- **Sessions are optional.** "Start a reading session" on Today opens `/session`:
+  - **Length:** 5, 15 or 30 minutes, or no timer.
+  - **Focus mode:** on by default.
+  - **Start** goes straight to the reading: where you left off, or a first read from your starting point (D-053).
+- **The session lives only on the reader's device:** its start time, length and focus flag, in browser storage. Nothing about sessions is stored on our servers.
+- **A quiet strip at the top of every page shows the session.**
+  - It reads "15-minute session · about 9 min left", updated every 15 seconds, never ticking in seconds.
+  - When time is up it turns soft blue and says so, with **Wrap up** and **Keep going**. It never interrupts, and Keep going turns the session open-ended.
+  - **End** is always there.
+- **Focus mode** hides the guide (the Guide and Explain this buttons). Keep this still works, because keeping is part of reading.
+- **The end of a session (`/session/end`) follows the wireframe:**
+  - **What you read, never how long:** the parts opened, ideas new to you, and how many things you kept. This comes from `GET /me/session?since=…`, read from the existing overlay.
+  - **One idea to carry:** optional, one sentence in your own words, kept in the commonplace book as an **idea to carry**. That's an idea entry with only your words (D-055), labelled as such in the book and the export.
+  - **One suggested next step:** Explore's first suggestion (D-054), with **Save for later**, which keeps it in the book. It's never opened or started for you.
+  - **Finish** ends the session and returns to Today. **Keep reading anyway** goes back to the text, with no timer.
+- Signed-out readers can run a session (timer and focus). The summary and keeping need an account, and the end page says so.
+
+**Why:**
+- The PRD's session is a bounded, intentional stretch that ends with reflection rather than "one more".
+- Keeping it on the device means no new table and no new data about readers. The summary reuses what the overlay already records.
+
+**Tradeoff:**
+- A session doesn't follow the reader to another device, and clearing browser data ends it.
+- "What you read" lists the latest part per work, not every part opened. Reading positions keep one per work (D-053).
+- Sessions leave no history, so a "time spent" metric would need one. That's deliberate for now.
+
 ---
 
 ## Template

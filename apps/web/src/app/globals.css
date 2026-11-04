@@ -41,3 +41,8 @@ body {
     color: var(--color-accent-deep);
   }
 }
+
+/* Focus mode during a reading session (D-057): the guide and other ways away step aside. */
+html[data-focus="on"] [data-focus-hide] {
+  display: none;
+}

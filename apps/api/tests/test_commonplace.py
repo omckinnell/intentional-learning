@@ -129,3 +129,10 @@ def test_export_is_markdown_with_citations(client: TestClient, session: Session)
     text = response.text
     assert "> of War, where" in text and "13.9" in text and "modern spelling" in text
     assert text.index("of War, where") < text.index("state of nature")  # oldest first
+
+
+def test_an_idea_to_carry_is_the_readers_words_alone(client: TestClient):
+    carry = {"kind": "idea", "body": "Fear, more than greed, holds Hobbes's state together."}
+    first, second = keep(client, **carry).json(), keep(client, **carry).json()
+    assert first["id"] != second["id"]  # each session's idea is its own entry
+    assert (first["idea"], first["connection"], first["passage"]) == (None, None, None)

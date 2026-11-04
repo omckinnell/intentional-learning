@@ -141,9 +141,11 @@ Each PR builds on the one before: Today and Explore need the reader's starting p
 - [x] 5c Explore suggestions with "why this": `/explore`, three from your frontier, a bridge first when there is one, then a visible end (D-054)
 - [x] 5d Commonplace book: keep highlighted words (checked against the source), ideas, connections and notes; export as Markdown; delete one or all (D-055). Open questions wait for Reflect; ideas to carry come with sessions
 - [x] 5e Threads and bridges: 13 written threads over curated connections, a bridge for every pair of starting points; `/threads`, `/thread/{id}`, and one featured bridge on Explore (D-056). Premises await the founder's read
-- [ ] Sessions: timer, focus mode, "one idea to carry", one suggested next step
+- [x] 5f Sessions: timer (5/15/30 min or none), focus mode, "what you read", one idea to carry, one next step saved for later; kept on the device (D-057)
 
 **Exit test:** the example journey in PRD §7 works end to end.
+
+**Status (2026-11-04):** all six PRs built (5a–5f). The journey works from Explore onwards: connection card → idea page → bridge → reader → highlight → keep → session end with an idea to carry. Its first steps (an Understand explainer) and last (Reflect resurfacing the idea) are Phase 6, so the full journey can only be tested end to end once Phase 6 lands.
 
 ## Phase 6 — Understand + Reflect
 - [ ] 3–5 standing questions with the 7-part structure and claim labels

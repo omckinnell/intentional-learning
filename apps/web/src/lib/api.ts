@@ -491,3 +491,18 @@ export async function getThread(threadId: string): Promise<ThreadDetail | null> 
   cacheLife("minutes");
   return getJson(`/threads/${encodeURIComponent(threadId)}`);
 }
+
+/** What the reader did since a session began (D-057): never how long it took. */
+export type SessionSummary = {
+  parts: { work_id: string; work_title: string; part_key: string; part_label: string | null }[];
+  explored: { id: string; label: string; type: string }[];
+  kept: number;
+};
+
+export async function getSessionSummary(accessToken: string, since: string): Promise<SessionSummary | null> {
+  const response = await fetch(`${API_URL}/me/session?since=${encodeURIComponent(since)}`, {
+    headers: { Authorization: `Bearer ${accessToken}` },
+    cache: "no-store",
+  });
+  return response.ok ? ((await response.json()) as SessionSummary) : null;
+}

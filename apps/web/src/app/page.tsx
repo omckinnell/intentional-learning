@@ -71,6 +71,9 @@ export default function TodayPage() {
         <Link href="/commonplace" className="flex min-h-11 items-center text-[14px] font-medium">
           Commonplace book
         </Link>
+        <Link href="/session" className="flex min-h-11 items-center text-[14px] font-medium">
+          Start a reading session
+        </Link>
       </div>
 
       <Suspense>
