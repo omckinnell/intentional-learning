@@ -22,6 +22,7 @@ from api.routes import (
     me,
     onboarding,
     review,
+    threads,
     works,
 )
 
@@ -55,6 +56,7 @@ def create_app(settings: Settings | None = None) -> FastAPI:
     app.include_router(ideas.router)
     app.include_router(explore.router)
     app.include_router(commonplace.router)
+    app.include_router(threads.router)
     return app
 
 

@@ -381,6 +381,7 @@ export type Explore = {
     first_part: string | null;
     first_part_minutes: number | null;
   }[];
+  featured: ThreadSummary | null;
   explored: number;
   exhausted: boolean;
 };
@@ -457,4 +458,36 @@ export async function exportCommonplace(accessToken: string): Promise<Response> 
     headers: { Authorization: `Bearer ${accessToken}` },
     cache: "no-store",
   });
+}
+
+/** A thread or bridge (D-056): 3-6 stops, each joined to the next by a reviewed connection. */
+export type ThreadSummary = {
+  id: string;
+  title: string;
+  premise: string;
+  bridge: boolean;
+  from_point: StartingPointId;
+  to_point: StartingPointId;
+  stops: {
+    id: string;
+    label: string;
+    type: string;
+    summary: string;
+    starting_point: StartingPointId;
+    readable: boolean;
+  }[];
+};
+
+export type ThreadDetail = ThreadSummary & { steps: ConnectionCard[] };
+
+export async function getThreads(): Promise<ThreadSummary[]> {
+  "use cache";
+  cacheLife("minutes");
+  return (await getJson<ThreadSummary[]>("/threads")) ?? [];
+}
+
+export async function getThread(threadId: string): Promise<ThreadDetail | null> {
+  "use cache";
+  cacheLife("minutes");
+  return getJson(`/threads/${encodeURIComponent(threadId)}`);
 }
