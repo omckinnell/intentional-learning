@@ -6,9 +6,16 @@ import { BackLink } from "@/components/back-link";
 import { GuideSheet } from "@/components/guide-sheet";
 import { MarkExplored } from "@/components/mark-explored";
 import { PassageList } from "@/components/passage-list";
-import { getConnections, getPart, getSummaries, type PartPage } from "@/lib/api";
+import {
+  getConnections,
+  getOnboarding,
+  getPart,
+  getSummaries,
+  getWork,
+  type PartPage,
+} from "@/lib/api";
 import { signInConfigured } from "@/lib/supabase/config";
-import { createSupabaseServerClient } from "@/lib/supabase/server";
+import { readerAccessToken } from "@/lib/supabase/token";
 
 type Props = PageProps<"/read/[work]/[part]">;
 
@@ -110,18 +117,20 @@ async function Reader({ params, searchParams }: Pick<Props, "params" | "searchPa
   );
 }
 
-async function isSignedIn(): Promise<boolean | null> {
-  if (!signInConfigured) return null;
-  const supabase = await createSupabaseServerClient();
-  const { data } = await supabase.auth.getClaims();
-  return Boolean(data?.claims);
+/** The level the reader gave this work's starting point at onboarding, if they gave one (D-052). */
+async function accountLevel(token: string | null, workId: string) {
+  if (!token) return null;
+  const [onboarding, work] = await Promise.all([getOnboarding(token), getWork(workId)]);
+  return onboarding?.starting_points.find((c) => c.starting_point === work?.starting_point)?.level ?? null;
 }
 
 async function Guide({ page }: { page: PartPage }) {
-  const [summaries, connections, signedIn] = await Promise.all([
+  const token = await readerAccessToken();
+  const signedIn = signInConfigured ? Boolean(token) : null;
+  const [summaries, connections, level] = await Promise.all([
     getSummaries(page.work_id, page.part.key),
     getConnections(page.work_id, page.part.key),
-    isSignedIn(),
+    accountLevel(token, page.work_id),
   ]);
   return (
     <>
@@ -136,6 +145,7 @@ async function Guide({ page }: { page: PartPage }) {
       workTitle={page.work_title}
       refsOnPage={page.passages.map((p) => p.ref)}
       signedIn={signedIn}
+      accountLevel={level}
       />
     </>
   );

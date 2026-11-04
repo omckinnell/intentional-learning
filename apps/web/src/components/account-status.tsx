@@ -1,6 +1,6 @@
 import Link from "next/link";
 
-import { getMe } from "@/lib/api";
+import { getMe, getOnboarding } from "@/lib/api";
 import { signInConfigured } from "@/lib/supabase/config";
 import { createSupabaseServerClient } from "@/lib/supabase/server";
 
@@ -20,17 +20,37 @@ export async function AccountStatus() {
 
   // The claims above are verified; the session supplies the token our API checks for itself.
   const { data: session } = await supabase.auth.getSession();
-  const account = session.session ? await getMe(session.session.access_token) : null;
+  const accessToken = session.session?.access_token;
+  const [account, onboarding] = accessToken
+    ? await Promise.all([getMe(accessToken), getOnboarding(accessToken)])
+    : [null, null];
   const email = typeof data.claims.email === "string" ? data.claims.email : null;
 
   return (
-    <div className="flex flex-wrap items-center justify-between gap-2 text-[13px] text-ink-muted">
-      <span>{account ? `Signed in${email ? ` as ${email}` : ""}` : "Signed in, but the library can't see your account yet"}</span>
-      <form action="/auth/sign-out" method="post">
-        <button type="submit" className="min-h-11 px-1 font-medium text-accent">
-          Sign out
-        </button>
-      </form>
-    </div>
+    <>
+      {onboarding && !onboarding.done && (
+        <Link
+          href="/welcome"
+          className="flex min-h-11 items-center justify-center rounded-full bg-accent px-5 text-[15px] font-medium text-surface no-underline hover:text-surface"
+        >
+          Choose where to start
+        </Link>
+      )}
+      <div className="flex flex-wrap items-center justify-between gap-2 text-[13px] text-ink-muted">
+        <span>{account ? `Signed in${email ? ` as ${email}` : ""}` : "Signed in, but the library can't see your account yet"}</span>
+        <span className="flex items-center gap-3">
+          {onboarding?.done && (
+            <Link href="/welcome" className="flex min-h-11 items-center px-1 font-medium">
+              Starting points
+            </Link>
+          )}
+          <form action="/auth/sign-out" method="post">
+            <button type="submit" className="min-h-11 px-1 font-medium text-accent">
+              Sign out
+            </button>
+          </form>
+        </span>
+      </div>
+    </>
   );
 }

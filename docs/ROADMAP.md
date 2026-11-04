@@ -1,7 +1,7 @@
 # Roadmap
 
-**Last updated:** 2026-11-03
-**Current phase:** 4 — Connection engine v1 (Phase 1 student test still to run)
+**Last updated:** 2026-11-04
+**Current phase:** 5 — Core loop (Phase 1 student test still to run)
 
 Claude builds in small branches; the founder reviews before merge (D-019). Estimates assume founder review time keeps pace. Each phase has an exit test; don't start the next phase until it passes.
 
@@ -11,8 +11,8 @@ Claude builds in small branches; the founder reviews before merge (D-019). Estim
 | 1. Design + paper graph | 2–3 | Student test pending |
 | 2. Foundation | 2–3 | Done |
 | 3. Reader companion | 3 | Done, faithfulness below the bar by choice (D-042) |
-| 4. Connection engine v1 | 3–4 | **In progress** |
-| 5. Core loop | 3 | Not started |
+| 4. Connection engine v1 | 3–4 | Done, false-friend rejection below the bar by choice (D-048) |
+| 5. Core loop | 3 | **In progress** |
 | 6. Understand + Reflect | 2 | Not started |
 | 7. Private beta | 3–4 | Not started |
 | 8. Mobile decision | — | Not started |
@@ -125,7 +125,18 @@ The Phase 1 student test checks that students find the hand-made connections wor
 **Exit test:** false-friend rejection rate and reviewer approval rate meet thresholds.
 
 ## Phase 5 — Core loop
-- [ ] Onboarding (starting points, level, avoid-list)
+Each PR builds on the one before: Today and Explore need the reader's starting points, and sessions end by saving to the commonplace book.
+
+| PR | Scope | Needs first |
+|---|---|---|
+| **5a** | Onboarding: starting points, a level for each, avoid-list | — |
+| **5b** | Today: real doors and a "continue reading" card from where you left off | 5a |
+| **5c** | Explore: three suggestions from your frontier, each with "why this", and a visible end | 5a |
+| **5d** | Commonplace book: save passages, ideas and connections, with notes; export | — |
+| **5e** | Threads and bridges: short paths of 3–6 stops, and bridges between starting points | 5c |
+| **5f** | Sessions: optional timer, focus mode, "one idea to carry", one suggested next step | 5d |
+
+- [x] 5a Onboarding (starting points, level, avoid-list): `/welcome`, three screens, the level sets the guide's default (D-052)
 - [ ] Today with three doors + continue
 - [ ] Explore suggestions with "why this"
 - [ ] Threads and bridges
