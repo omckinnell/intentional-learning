@@ -12,6 +12,7 @@ from api.auth import make_verifier
 from api.config import Settings, get_settings
 from api.db.session import make_engine, make_sessionmaker
 from api.routes import (
+    commonplace,
     companion,
     connect,
     connections,
@@ -53,6 +54,7 @@ def create_app(settings: Settings | None = None) -> FastAPI:
     app.include_router(connect.router)
     app.include_router(ideas.router)
     app.include_router(explore.router)
+    app.include_router(commonplace.router)
     return app
 
 

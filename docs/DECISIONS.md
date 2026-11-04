@@ -973,6 +973,37 @@ No candidate was dropped for a non-verbatim quote or a missing passage.
 - **There's no "not for me" button yet.** Hidden ideas are respected, but there's no way to hide one from the card. Adding it means deciding whether a dismissal should be replaced, which is close to "load more".
 - **With today's small graph** (about 60 connected ideas), a reader who explores widely will reach the end soon. The end line says so honestly.
 
+## D-055 — The commonplace book: keep passages, ideas, connections and notes
+**Status:** Proposed · **Date:** 2026-11-04 · **Related:** D-007, D-028, D-040, D-049, D-051, PRD §8 and §13
+
+**Decision:**
+- **"Keep" is the verb, after the core loop's Read → Connect → Keep.** There are three ways in:
+  - **In the reader,** selected words now offer **Keep this** beside Explain this (D-040). That opens a small sheet with the words and their citation, and an optional note.
+  - **On idea pages** (D-051), a Keep button next to Read it.
+  - **On every connection card** (D-049), a Keep button by the review label. That covers the guide sheet, idea pages and Connect two ideas.
+- **`/commonplace` lists everything newest first, with three kinds of entry:**
+  - **passage:** the kept words with their citation, linked back to the reader
+  - **idea:** an idea or a connection
+  - **note:** a note in your own words, written at the top of the page
+- **The source's words and the reader's are kept apart (PRD principle 6).** Kept words are checked against the passage, so a quote in the book is always the source's text. If they came from the modern-spelling view (D-028), they're labelled "Modern spelling · not the original text", in the book and in the export. Notes sit under a "Your note" label in the interface font.
+- **Private, exportable, deletable (PRD §13):**
+  - The book needs an account and is visible only to its owner.
+  - "Export as Markdown" downloads the whole book, oldest first, with citations.
+  - Every entry can be deleted, and there's "Delete everything". Both take a second tap to confirm, because deleting can't be undone.
+- **Keeping the same idea or connection twice keeps it once.** Passages can be kept as often as you like, since different words or notes from one passage are different entries.
+- **API:** `GET`, `POST` and `DELETE /me/commonplace`, `DELETE /me/commonplace/{id}`, and `GET /me/commonplace/export`. Migration **0010** adds `highlight` and `modern_spelling` to `commonplace_entries`.
+
+**Why:**
+- The book is half of the core loop: reading and connecting go nowhere without a place to keep what mattered.
+- Checking kept words against the source means the book can't quietly collect misquotations.
+
+**Tradeoff — not in this PR:**
+- **Open questions** ("question" entries, from connection cards' open questions) wait for Reflect, which resurfaces them (Phase 6).
+- **"Ideas to carry"** come with sessions (5f).
+- **User-drawn connections** (`user_edges`, the wireframe's **Connect** in the highlight menu) wait until there's a clear way to draw one on a phone.
+- **"Revisit" prompts** are still an open design question.
+- **Notes can't be edited yet,** only deleted and rewritten.
+
 ---
 
 ## Template

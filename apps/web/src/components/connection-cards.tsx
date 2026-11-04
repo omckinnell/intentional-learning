@@ -1,5 +1,6 @@
 import Link from "next/link";
 
+import { KeepButton } from "@/components/keep-button";
 import type { CardNode, ConnectionCard } from "@/lib/guide";
 
 export const REVIEW_LABELS: Record<ConnectionCard["review"], string> = {
@@ -66,7 +67,13 @@ export function Card({
           <span className="font-semibold">Open question:</span> {card.open_question}
         </div>
       )}
-      <p className="text-[11px] tracking-[0.04em] text-ink-muted uppercase">{REVIEW_LABELS[card.review]}</p>
+      <div className="-mb-2 flex flex-wrap items-center justify-between gap-x-3">
+        <p className="text-[11px] tracking-[0.04em] text-ink-muted uppercase">{REVIEW_LABELS[card.review]}</p>
+        <KeepButton
+          entry={{ kind: "idea", edge_id: card.id }}
+          what={`the connection: ${card.source.label} ${card.verb} ${card.target.label}`}
+        />
+      </div>
     </article>
   );
 }

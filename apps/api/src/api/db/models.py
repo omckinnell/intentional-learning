@@ -343,6 +343,9 @@ class CommonplaceEntry(Base):
     kind: Mapped[str] = mapped_column(Text)
     body: Mapped[str | None] = mapped_column(Text)  # the reader's own words, if any
     passage_id: Mapped[int | None] = mapped_column(ForeignKey("passages.id", ondelete="SET NULL"))
+    # The words selected within the passage, verbatim; in modern spelling if read that way.
+    highlight: Mapped[str | None] = mapped_column(Text)
+    modern_spelling: Mapped[bool] = mapped_column(Boolean, server_default=text("false"))
     node_id: Mapped[str | None] = mapped_column(ForeignKey("nodes.id", ondelete="SET NULL"))
     edge_id: Mapped[str | None] = mapped_column(ForeignKey("edges.id", ondelete="SET NULL"))
     created_at: Mapped[datetime] = created_at_column()
