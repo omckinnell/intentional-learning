@@ -137,7 +137,7 @@ Each PR builds on the one before: Today and Explore need the reader's starting p
 | **5f** | Sessions: optional timer, focus mode, "one idea to carry", one suggested next step | 5d |
 
 - [x] 5a Onboarding (starting points, level, avoid-list): `/welcome`, three screens, the level sets the guide's default (D-052)
-- [ ] Today with three doors + continue
+- [x] 5b Today with three doors + continue: the last part you opened, or a short first read from your starting point; Understand and Reflect say "Not open yet" until Phase 6 (D-053)
 - [ ] Explore suggestions with "why this"
 - [ ] Threads and bridges
 - [ ] Commonplace book
