@@ -941,6 +941,38 @@ No candidate was dropped for a non-verbatim quote or a missing passage.
 - The position is the part, not the passage: you land at the top of the chapter you were in. Scroll position can come later if long parts make it matter.
 - Finishing a work doesn't clear it. Continue still points at its last part until you open something else.
 
+## D-054 — Explore: three suggestions from your frontier, each with its reason
+**Status:** Proposed · **Date:** 2026-11-04 · **Related:** D-005, D-048, D-051, D-052, D-053, PRD §7 and §10
+
+**Decision:**
+- **`/explore` shows at most three suggestions and then a visible end.** There's no "load more" (PRD §7). The end line says why it ended, and Connect two ideas sits under it. Today's Explore door now leads here (D-053 pointed it at Connect two ideas until now).
+- **Suggestions come from the frontier.** That's ideas one published connection away from something you've explored (seen or read, D-051) that you haven't explored yet. **The connection is the "why this"**: it shows the sentence ("Hobbes's Leviathan critiques Aristotle's Politics"), its explanation and its review label (D-049).
+- **Before you've explored anything,** you get the best-connected ideas in your starting points, one per starting point where possible, as ways in. Signed-out readers get these across all five.
+- **Choosing three is plain rules, with no model call.** The same reading always gives the same three, and every reason is a real reviewed connection:
+  1. **One bridge first, if there is one:** an idea outside your starting points, reached from inside them, labelled "Bridge into …" (PRD principle 3, and the discovery metric).
+  2. **Then the best of the rest, from different explored ideas where possible,** so the three reasons differ. "Best" means:
+     - the most trustworthy connection first: curated, then reviewed by a person, then AI-reviewed alone
+     - then the idea most tied to what you've explored
+     - then name
+- **Never suggested:**
+  - ideas in an avoided starting point (D-052)
+  - hidden ideas
+  - passages and standing questions, which aren't places to explore yet
+- **Each card shows:**
+  - what the idea is: its summary, which is "what you'd learn"
+  - why it was picked
+  - one next step. For a readable work, that's its first part with a rough reading time (230 words a minute). Otherwise it's the idea's page.
+- **API:** `GET /explore` (open) and `GET /me/explore` (signed in).
+
+**Why:**
+- Rules over a reviewed graph are cheap, explainable and stable. A student can see exactly why each idea is there.
+- An LLM ranking would cost money per visit, and could give reasons that aren't in the graph.
+
+**Tradeoff:**
+- **Difficulty isn't shown yet:** nodes have no difficulty data. Reading time is the only effort signal for now.
+- **There's no "not for me" button yet.** Hidden ideas are respected, but there's no way to hide one from the card. Adding it means deciding whether a dismissal should be replaced, which is close to "load more".
+- **With today's small graph** (about 60 connected ideas), a reader who explores widely will reach the end soon. The end line says so honestly.
+
 ---
 
 ## Template

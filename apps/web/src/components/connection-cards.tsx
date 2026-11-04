@@ -2,7 +2,7 @@ import Link from "next/link";
 
 import type { CardNode, ConnectionCard } from "@/lib/guide";
 
-const REVIEW_LABELS: Record<ConnectionCard["review"], string> = {
+export const REVIEW_LABELS: Record<ConnectionCard["review"], string> = {
   curated: "Curated",
   human_reviewed: "AI-found · reviewed by a person",
   ai_reviewed: "AI-found · AI-reviewed",
