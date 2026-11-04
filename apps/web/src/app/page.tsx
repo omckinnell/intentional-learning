@@ -27,8 +27,8 @@ export default function TodayPage() {
       <DoorCard
         title="Explore"
         prompt="I want to discover something interesting."
-        hint="Connect two ideas"
-        href="/connect"
+        hint="Three ideas picked for you"
+        href="/explore"
         icon={
           <svg {...iconProps}>
             <circle cx="12" cy="12" r="9" />
@@ -64,6 +64,9 @@ export default function TodayPage() {
       <div className="flex flex-wrap gap-x-6">
         <Link href="/read" className="flex min-h-11 items-center text-[14px] font-medium">
           Browse the library
+        </Link>
+        <Link href="/connect" className="flex min-h-11 items-center text-[14px] font-medium">
+          Connect two ideas
         </Link>
       </div>
 

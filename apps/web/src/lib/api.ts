@@ -352,3 +352,45 @@ export async function getContinue(accessToken: string): Promise<ContinueReading 
     return null;
   }
 }
+
+export type SuggestedIdea = {
+  id: string;
+  label: string;
+  type: string;
+  summary: string;
+  date_label: string | null;
+  starting_point: StartingPointId;
+  readable: boolean;
+};
+
+/** Explore's suggestions (D-054): at most three, each with the connection that's its reason. */
+export type Explore = {
+  suggestions: {
+    idea: SuggestedIdea;
+    via: SuggestedIdea | null;
+    reason: {
+      connection_id: string;
+      source: string;
+      verb: string;
+      target: string;
+      explanation: string;
+      review: ConnectionCard["review"];
+    } | null;
+    connections: number;
+    bridge: boolean;
+    first_part: string | null;
+    first_part_minutes: number | null;
+  }[];
+  explored: number;
+  exhausted: boolean;
+};
+
+/** The signed-in reader's suggestions, from what they've explored; otherwise ways in for anyone. */
+export async function getExplore(accessToken: string | null): Promise<Explore> {
+  const response = await fetch(`${API_URL}${accessToken ? "/me/explore" : "/explore"}`, {
+    headers: accessToken ? { Authorization: `Bearer ${accessToken}` } : {},
+    cache: "no-store",
+  });
+  if (!response.ok) throw new Error(`API explore failed: ${response.status}`);
+  return response.json() as Promise<Explore>;
+}

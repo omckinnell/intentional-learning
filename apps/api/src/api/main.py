@@ -15,6 +15,7 @@ from api.routes import (
     companion,
     connect,
     connections,
+    explore,
     health,
     ideas,
     me,
@@ -51,6 +52,7 @@ def create_app(settings: Settings | None = None) -> FastAPI:
     app.include_router(connections.router)
     app.include_router(connect.router)
     app.include_router(ideas.router)
+    app.include_router(explore.router)
     return app
 
 
