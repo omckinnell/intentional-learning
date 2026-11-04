@@ -8,7 +8,10 @@ import { cacheLife } from "next/cache";
 
 import {
   LEVELS,
+  type ConnectExplanation,
+  type ConnectResult,
   type ConnectionCard,
+  type Idea,
   type GuideBlock,
   type Level,
   type Summaries,
@@ -137,6 +140,36 @@ export async function getConnections(workId: string, partKey: string): Promise<C
   cacheLife("minutes"); // the judge can publish new ones at any time (D-048)
   const query = `?part=${encodeURIComponent(partKey)}`;
   return (await getJson<ConnectionCard[]>(`/works/${encodeURIComponent(workId)}/connections${query}`)) ?? [];
+}
+
+/** Ideas with at least one published connection, for choosing two to connect. */
+export async function getIdeas(): Promise<Idea[]> {
+  "use cache";
+  cacheLife("minutes");
+  return (await getJson<Idea[]>("/ideas")) ?? [];
+}
+
+/** Paths between two ideas through the published graph (D-050); null if an id is unknown. */
+export async function getPaths(start: string, end: string): Promise<ConnectResult | null> {
+  "use cache";
+  cacheLife("minutes");
+  const query = new URLSearchParams({ start, end });
+  return getJson(`/connect?${query}`);
+}
+
+/** The guide's explanation of those paths. A paid call, so it's never cached. */
+export async function explainConnection(
+  accessToken: string,
+  start: string,
+  end: string,
+): Promise<ConnectExplanation | null> {
+  const response = await fetch(`${API_URL}/connect/explain`, {
+    method: "POST",
+    headers: { Authorization: `Bearer ${accessToken}`, "Content-Type": "application/json" },
+    body: JSON.stringify({ start, end }),
+    cache: "no-store",
+  });
+  return response.ok ? ((await response.json()) as ConnectExplanation) : null;
 }
 
 export type CompanionAnswer = { answerable: boolean; blocks: GuideBlock[] };

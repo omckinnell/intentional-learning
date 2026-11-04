@@ -117,7 +117,7 @@ Measure first, as in Phase 3: the judge's eval comes before the judge (D-043).
 - [x] 4d **Internal review tool:** `/review`, blind, Include / Reject / Skip with optional reasons (D-046)
 - [x] 4e Judge-vs-founder agreement tracking, the basis for automation (D-047): shown on the review page; automation was meant to wait for 100+ decisions and 95% precision, but **for now the judge decides alone, labelled AI-reviewed (D-048)**. Re-review a sample before the beta
 - [x] 4f Connection cards: the guide sheet's Connections tab, with review labels and evidence links (D-049)
-- [ ] 4g Connect two ideas (graph-grounded, honest "not connected")
+- [x] 4g Connect two ideas: `/connect`, paths through published connections only, an honest "not yet", and a short grounded explanation (D-050)
 - [ ] 4h Local graph view with explored / frontier styling
 
 The Phase 1 student test checks that students find the hand-made connections worth following. It's best run before 4d, when the review queue starts asking for the founder's time.

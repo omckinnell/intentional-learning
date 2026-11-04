@@ -848,6 +848,28 @@ No candidate was dropped for a non-verbatim quote or a missing passage.
 - Non-work ideas (concepts, events) have no page yet, so they're shown but not linked. Ideas become pages with the local graph view (4h).
 - The wireframe's "another reading" side-by-side view isn't built yet.
 
+## D-050 — Connect two ideas
+**Status:** Proposed · **Date:** 2026-11-03 · **Related:** D-004, D-021, D-041, D-048, D-049
+
+**Decision:**
+- **Where it is:** `/connect`, linked from Today. A reader picks two ideas from native pickers, grouped by type; it's a plain GET form, so it works before scripts load.
+- **Paths are found, not generated.** The routes come from a search of **published** connections only, walked in either direction. Paths are at most three steps, and up to three are shown: shortest first, then those resting least on AI-reviewed connections. Each step is shown as a connection card (D-049), with its review label.
+- **The honest "not yet":** if there's no path within three steps, the page says so ("…aren't connected in the library yet, within three steps"). No AI call is made, so it costs nothing and can't invent a link.
+- **"Explain how they connect"** (signed in, since it's a paid call) gives the guide's 40–80-word account, written only from the connections on the paths.
+  - The prompt forbids added links or facts, and treats a chain through a shared idea as a relationship, not influence.
+  - The model names the connections it used; any id not on a path is dropped.
+  - Calls are logged under `connections`.
+- **API:**
+  - `GET /ideas`: ideas with at least one published connection.
+  - `GET /connect?start=&end=`: open.
+  - `POST /connect/explain`: needs sign-in; free when there's no path.
+
+**Why:** This is the PRD's connect-two flow. The graph supplies the route, and the model only puts it into words, so the reader can check every step against its card.
+
+**Tradeoff:**
+- Three steps is a judgment call; longer chains get tenuous. For now the graph is small, so some pairs honestly have no route.
+- The explanation isn't graded for faithfulness yet. A spot check of three live pairs found every claim on a card, and no influence overstated.
+
 ---
 
 ## Template
