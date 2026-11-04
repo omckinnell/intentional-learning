@@ -293,6 +293,23 @@ class UserNodeState(Base):
     )
 
 
+class UserReadingPosition(Base):
+    """Where the reader last was in each work: the part they last opened (Today's "continue")."""
+
+    __tablename__ = "user_reading_positions"
+
+    user_id: Mapped[uuid.UUID] = mapped_column(
+        ForeignKey("users.id", ondelete="CASCADE"), primary_key=True
+    )
+    work_id: Mapped[str] = mapped_column(
+        ForeignKey("works.node_id", ondelete="CASCADE"), primary_key=True
+    )
+    part_key: Mapped[str] = mapped_column(Text)
+    updated_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now())
+
+    __table_args__ = (Index("ix_user_reading_positions_recent", "user_id", "updated_at"),)
+
+
 class UserEdge(Base):
     """A connection the reader drew themselves. Private to them; never enters the shared graph."""
 

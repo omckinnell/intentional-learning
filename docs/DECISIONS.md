@@ -918,6 +918,29 @@ No candidate was dropped for a non-verbatim quote or a missing passage.
 - The avoid-list is coarse: a whole starting point, not a topic like "graphic violence". Hiding single ideas can come later through the overlay's `hidden` flag.
 - Signed-out readers can't onboard. Their choices would have nowhere to live, and suggestions need an account anyway.
 
+## D-053 — Today: real doors and a "continue reading" card
+**Status:** Proposed · **Date:** 2026-11-04 · **Related:** D-052, D-051, PRD §8–9
+
+**Decision:**
+- **Today is still three doors plus one card, and nothing else (PRD §8).**
+- **The card is "Continue reading" once you've read something.** It shows the part you opened most recently, with its work, part and starting point. Before then it's **"Start here"**: a short, self-contained first read from the starting point you picked first. Signed-out readers get the Politics one.
+  - Philosophy: Epictetus, *Enchiridion* §1
+  - Politics: Hobbes, *Leviathan* ch. XIII
+  - War: the Gettysburg Address
+  - Money: Keynes, *Economic Consequences of the Peace* ch. I
+  - Revolutions: the Declaration of Independence
+- **Positions are one per work, and the latest visit wins.** Opening a part in the reader records it privately in the overlay (`user_reading_positions`, migration 0009). That one request also marks the work read for the map (D-051), so the reader page makes one call, not two.
+- **Doors lead only where something is built.**
+  - Explore goes to Connect two ideas until Explore's suggestions arrive (5c).
+  - Understand and Reflect (Phase 6) aren't links, and say "Not open yet". A door that opens onto nothing would be worse than an honest label.
+- **API:** `POST /me/reading` (refuses parts that don't exist) and `GET /me/continue` (null before any reading).
+
+**Why:** The fake "Continue reading: Hobbes ch. 13" and the made-up door hints were wireframe placeholders. A student's first test would have tripped on them.
+
+**Tradeoff:**
+- The position is the part, not the passage: you land at the top of the chapter you were in. Scroll position can come later if long parts make it matter.
+- Finishing a work doesn't clear it. Continue still points at its last part until you open something else.
+
 ---
 
 ## Template

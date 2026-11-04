@@ -18,7 +18,7 @@ import {
   type Summaries,
 } from "@/lib/guide";
 import type { Decision, DecisionResult, ReviewQueue } from "@/lib/review";
-import type { OnboardingState } from "@/lib/starting-points";
+import type { OnboardingState, StartingPointId } from "@/lib/starting-points";
 
 const API_URL = process.env.API_URL ?? "http://localhost:8000";
 
@@ -321,4 +321,34 @@ export async function putOnboarding(
     cache: "no-store",
   });
   return response.ok;
+}
+
+export async function postReading(accessToken: string, workId: string, partKey: string): Promise<void> {
+  await fetch(`${API_URL}/me/reading`, {
+    method: "POST",
+    headers: { Authorization: `Bearer ${accessToken}`, "Content-Type": "application/json" },
+    body: JSON.stringify({ work_id: workId, part_key: partKey }),
+    cache: "no-store",
+  });
+}
+
+/** The part the reader opened most recently (Today's "continue reading"). */
+export type ContinueReading = {
+  work_id: string;
+  work_title: string;
+  part_key: string;
+  part_label: string | null;
+  starting_point: StartingPointId;
+};
+
+export async function getContinue(accessToken: string): Promise<ContinueReading | null> {
+  try {
+    const response = await fetch(`${API_URL}/me/continue`, {
+      headers: { Authorization: `Bearer ${accessToken}` },
+      cache: "no-store",
+    });
+    return response.ok ? ((await response.json()) as ContinueReading | null) : null;
+  } catch {
+    return null;
+  }
 }

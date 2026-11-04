@@ -4,8 +4,8 @@ import { Suspense } from "react";
 
 import { BackLink } from "@/components/back-link";
 import { GuideSheet } from "@/components/guide-sheet";
-import { MarkExplored } from "@/components/mark-explored";
 import { PassageList } from "@/components/passage-list";
+import { RecordReading } from "@/components/record-reading";
 import {
   getConnections,
   getOnboarding,
@@ -134,8 +134,8 @@ async function Guide({ page }: { page: PartPage }) {
   ]);
   return (
     <>
-      {/* Reading a work explores it, for the reader's map (D-051). */}
-      {signedIn && <MarkExplored nodeId={page.work_id} how="read" />}
+      {/* Where the reader is, for "continue reading"; it also explores the work (D-051). */}
+      {signedIn && <RecordReading workId={page.work_id} partKey={page.part.key} />}
       <GuideSheet
       workId={page.work_id}
       partKey={page.part.key}

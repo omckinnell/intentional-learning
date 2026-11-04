@@ -27,3 +27,15 @@ export type OnboardingState = {
   starting_points: { starting_point: StartingPointId; level: Level }[];
   avoid: StartingPointId[];
 };
+
+/** A short, self-contained first read for each starting point: Today's "start here" (5b). */
+export const FIRST_READS: Record<
+  StartingPointId,
+  { work_id: string; work_title: string; part_key: string; part_label: string | null }
+> = {
+  philosophy: { work_id: "epictetus_enchiridion", work_title: "Epictetus' Enchiridion", part_key: "1", part_label: "Section I" },
+  politics: { work_id: "hobbes_leviathan", work_title: "Hobbes's Leviathan", part_key: "13", part_label: "Chapter XIII" },
+  war: { work_id: "gettysburg_address", work_title: "The Gettysburg Address", part_key: "all", part_label: null },
+  money: { work_id: "keynes_ecp", work_title: "Keynes's The Economic Consequences of the Peace", part_key: "1", part_label: "Chapter I" },
+  revolutions: { work_id: "declaration_independence", work_title: "The Declaration of Independence", part_key: "all", part_label: null },
+};
