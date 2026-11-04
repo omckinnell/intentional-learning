@@ -1,0 +1,82 @@
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { Suspense } from "react";
+
+import { BackLink } from "@/components/back-link";
+import { Card } from "@/components/connection-cards";
+import { LocalMap } from "@/components/local-map";
+import { MarkExplored } from "@/components/mark-explored";
+import { getExplored, getIdea } from "@/lib/api";
+import { readerAccessToken } from "@/lib/supabase/token";
+
+type Props = PageProps<"/idea/[id]">;
+
+/** An idea's page: its local map, one step out (D-005), and every way onward as a card (D-051). */
+export default function IdeaPage(props: Props) {
+  return (
+    <main className="mx-auto flex w-full max-w-xl flex-1 flex-col gap-5 px-7 pt-5 pb-10">
+      <BackLink href="/">Today</BackLink>
+      <Suspense fallback={<p className="text-ink-muted">Opening the map…</p>}>
+        <Idea params={props.params} />
+      </Suspense>
+    </main>
+  );
+}
+
+async function Idea({ params }: Pick<Props, "params">) {
+  const { id } = await params;
+  const data = await getIdea(id);
+  if (!data) notFound();
+  const { idea, connections } = data;
+  const token = await readerAccessToken();
+  const explored = token ? await getExplored(token) : new Set<string>();
+
+  return (
+    <>
+      <MarkExplored nodeId={idea.id} how="seen" />
+      <header className="flex flex-col gap-1.5">
+        <p className="text-[11px] font-semibold tracking-[0.06em] text-ink-muted uppercase">
+          {idea.type}
+          {idea.date_label ? ` · ${idea.date_label}` : ""}
+        </p>
+        <h1 className="font-serif text-[26px] leading-tight font-semibold">{idea.label}</h1>
+        <p className="text-[15px] leading-relaxed text-ink-soft">{idea.summary}</p>
+        {idea.readable && (
+          <Link
+            href={`/read/${idea.id}`}
+            className="mt-1 flex min-h-11 items-center self-start rounded-full bg-accent px-5 text-[15px] font-medium text-surface no-underline hover:text-surface"
+          >
+            Read it
+          </Link>
+        )}
+      </header>
+
+      {connections.length > 0 ? (
+        <>
+          <LocalMap ideaId={idea.id} ideaLabel={idea.label} connections={connections} explored={explored} />
+          <p className="-mt-2 text-[12px] leading-relaxed text-ink-muted">
+            {token
+              ? "Solid: ideas you've explored. Dashed: ones you haven't yet."
+              : "Sign in to see which of these you've explored."}{" "}
+            Tap an idea to move the map there.
+          </p>
+
+          <section className="flex flex-col gap-3">
+            <h2 className="text-[11px] font-semibold tracking-[0.06em] text-ink-muted uppercase">
+              {connections.length} {connections.length === 1 ? "way" : "ways"} onward
+            </h2>
+            {connections.map((card) => (
+              <Card key={card.id} card={card} workId={idea.id} />
+            ))}
+            <p className="text-center text-[12px] text-ink-muted">
+              That&apos;s every connection for {idea.label}, for now.{" "}
+              <Link href={`/connect?start=${idea.id}`}>Connect it to something else</Link>
+            </p>
+          </section>
+        </>
+      ) : (
+        <p className="text-[15px] text-ink-muted">No published connections for {idea.label} yet.</p>
+      )}
+    </>
+  );
+}

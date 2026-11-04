@@ -8,16 +8,14 @@ const REVIEW_LABELS: Record<ConnectionCard["review"], string> = {
   ai_reviewed: "AI-found · AI-reviewed",
 };
 
+/** Every idea has a page with its local map (D-051); the current one isn't linked. */
 function NodeName({ node, current }: { node: CardNode; current: string }) {
   if (node.id === current) return <span>{node.label}</span>;
-  if (node.readable) {
-    return (
-      <Link href={`/read/${node.id}`} className="font-semibold">
-        {node.label}
-      </Link>
-    );
-  }
-  return <span className="font-semibold">{node.label}</span>;
+  return (
+    <Link href={`/idea/${node.id}`} className="font-semibold">
+      {node.label}
+    </Link>
+  );
 }
 
 /** One connection. ``workId`` is the work being read, if any: its name isn't linked. */
@@ -115,7 +113,8 @@ export function ConnectionCards({
         </>
       )}
       <p className="pt-1 text-center text-[12px] text-ink-muted">
-        That&apos;s every connection for {workTitle}, for now.
+        That&apos;s every connection for {workTitle}, for now.{" "}
+        <Link href={`/idea/${workId}`}>See it on the map</Link>
       </p>
     </div>
   );

@@ -4,6 +4,7 @@ import { Suspense } from "react";
 
 import { BackLink } from "@/components/back-link";
 import { GuideSheet } from "@/components/guide-sheet";
+import { MarkExplored } from "@/components/mark-explored";
 import { PassageList } from "@/components/passage-list";
 import { getConnections, getPart, getSummaries, type PartPage } from "@/lib/api";
 import { signInConfigured } from "@/lib/supabase/config";
@@ -123,7 +124,10 @@ async function Guide({ page }: { page: PartPage }) {
     isSignedIn(),
   ]);
   return (
-    <GuideSheet
+    <>
+      {/* Reading a work explores it, for the reader's map (D-051). */}
+      {signedIn && <MarkExplored nodeId={page.work_id} how="read" />}
+      <GuideSheet
       workId={page.work_id}
       partKey={page.part.key}
       partLabel={page.part.label}
@@ -132,6 +136,7 @@ async function Guide({ page }: { page: PartPage }) {
       workTitle={page.work_title}
       refsOnPage={page.passages.map((p) => p.ref)}
       signedIn={signedIn}
-    />
+      />
+    </>
   );
 }

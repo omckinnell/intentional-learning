@@ -40,3 +40,16 @@ export type Idea = { id: string; label: string; type: string };
 export type ConnectResult = { start: Idea; end: Idea; paths: ConnectionCard[][] };
 
 export type ConnectExplanation = ConnectResult & { explanation: string | null; uses: string[] };
+
+export type IdeaDetail = {
+  id: string;
+  label: string;
+  type: string;
+  summary: string;
+  date_label: string | null;
+  starting_point: string;
+  readable: boolean;
+};
+
+/** An idea with every published connection touching it: one step out (D-005). */
+export type Neighbourhood = { idea: IdeaDetail; connections: ConnectionCard[] };

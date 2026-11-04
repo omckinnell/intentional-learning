@@ -12,6 +12,7 @@ import {
   type ConnectResult,
   type ConnectionCard,
   type Idea,
+  type Neighbourhood,
   type GuideBlock,
   type Level,
   type Summaries,
@@ -170,6 +171,36 @@ export async function explainConnection(
     cache: "no-store",
   });
   return response.ok ? ((await response.json()) as ConnectExplanation) : null;
+}
+
+/** An idea and its neighbours, for its page and local map (D-051); null if unknown. */
+export async function getIdea(ideaId: string): Promise<Neighbourhood | null> {
+  "use cache";
+  cacheLife("minutes");
+  return getJson(`/ideas/${encodeURIComponent(ideaId)}`);
+}
+
+/** The ideas this reader has explored. Per person, so never cached. */
+export async function getExplored(accessToken: string): Promise<Set<string>> {
+  const response = await fetch(`${API_URL}/me/explored`, {
+    headers: { Authorization: `Bearer ${accessToken}` },
+    cache: "no-store",
+  });
+  if (!response.ok) return new Set();
+  return new Set(((await response.json()) as { ids: string[] }).ids);
+}
+
+export async function postExplored(
+  accessToken: string,
+  nodeId: string,
+  how: "seen" | "read",
+): Promise<void> {
+  await fetch(`${API_URL}/me/explored`, {
+    method: "POST",
+    headers: { Authorization: `Bearer ${accessToken}`, "Content-Type": "application/json" },
+    body: JSON.stringify({ node_id: nodeId, how }),
+    cache: "no-store",
+  });
 }
 
 export type CompanionAnswer = { answerable: boolean; blocks: GuideBlock[] };

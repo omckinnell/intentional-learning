@@ -1,0 +1,70 @@
+"""Idea pages and the reader's explored ideas, for the local map (D-005, D-051)."""
+
+import pytest
+from fastapi.testclient import TestClient
+from sqlalchemy import select
+from sqlalchemy.orm import Session
+
+from api.auth import TokenVerifier
+from api.config import Settings
+from api.db.models import UserNodeState
+from api.deps import db_session
+from api.ingest.load import load_work
+from api.main import create_app
+from api.seed.paper_graph import seed_paper_graph
+from tests.test_auth import ISSUER, KEY, bearer, token
+from tests.test_ingest_load import SPECS, text_of
+
+READER = "6f9619ff-8b86-4011-b42d-00c04fc964ff"
+
+
+@pytest.fixture
+def client(session: Session) -> TestClient:
+    seed_paper_graph(session, Settings().content_dir / "paper-graph")
+    load_work(session, SPECS["hobbes_leviathan"], text_of("hobbes_leviathan"))
+    app = create_app(Settings())
+    app.state.token_verifier = TokenVerifier(issuer=ISSUER, signing_key=lambda _t: KEY.public_key())
+    app.dependency_overrides[db_session] = lambda: session
+    return TestClient(app)
+
+
+def test_an_idea_comes_with_every_published_connection(client: TestClient):
+    body = client.get("/ideas/stoicism").json()
+
+    assert body["idea"]["label"] == "Stoicism" and body["idea"]["readable"] is False
+    others = {
+        c["source"]["id"] if c["target"]["id"] == "stoicism" else c["target"]["id"]
+        for c in body["connections"]
+    }
+    assert {"epictetus_enchiridion", "cbt"} <= others
+    assert client.get("/ideas/hobbes_leviathan").json()["idea"]["readable"] is True
+
+
+def test_an_unknown_idea_is_404(client: TestClient):
+    assert client.get("/ideas/nope").status_code == 404
+
+
+def test_explored_ideas_are_private_to_a_signed_in_reader(client: TestClient):
+    assert client.get("/me/explored").status_code == 401
+    assert client.post("/me/explored", json={"node_id": "stoicism"}).status_code == 401
+
+
+def test_exploring_records_the_first_visit_only(client: TestClient, session: Session):
+    me = bearer(token(READER))
+
+    assert client.post("/me/explored", json={"node_id": "stoicism"}, headers=me).status_code == 204
+    first = session.scalars(select(UserNodeState)).one().seen_at
+    client.post("/me/explored", json={"node_id": "stoicism"}, headers=me)
+    client.post("/me/explored", json={"node_id": "hobbes_leviathan", "how": "read"}, headers=me)
+
+    session.expire_all()
+    assert (
+        session.scalars(select(UserNodeState).where(UserNodeState.node_id == "stoicism"))
+        .one()
+        .seen_at
+        == first
+    )
+    assert client.get("/me/explored", headers=me).json() == {
+        "ids": ["hobbes_leviathan", "stoicism"]
+    }
+    assert client.post("/me/explored", json={"node_id": "nope"}, headers=me).status_code == 404
