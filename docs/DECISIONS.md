@@ -870,6 +870,32 @@ No candidate was dropped for a non-verbatim quote or a missing passage.
 - Three steps is a judgment call; longer chains get tenuous. For now the graph is small, so some pairs honestly have no route.
 - The explanation isn't graded for faithfulness yet. A spot check of three live pairs found every claim on a card, and no influence overstated.
 
+## D-051 — Idea pages with a local map
+**Status:** Proposed · **Date:** 2026-11-04 · **Related:** D-003, D-005, D-023, D-049, D-050
+
+**Decision:**
+- **Every idea gets a page,** at `/idea/{id}`, with:
+  - its type, date and summary
+  - **Read it**, when it's a work we have
+  - a local map
+  - its connections listed under the map as "ways onward", each a connection card (D-049)
+- **The map is one step out only (D-005):** the idea at the centre, its neighbours around it.
+  - Tapping a neighbour moves to that idea's page, so the map recentres.
+  - Ideas the reader has explored are **solid** in the accent colour; the rest are **dashed**, the frontier (PRD: unexplored neighbours of explored ideas).
+  - The map is decorative for screen readers; the list of ways onward is the accessible version (DESIGN.md).
+- **Exploring is recorded privately and quietly.** For signed-in readers, opening an idea's page marks it seen, and opening a work in the reader marks it read. This goes in their personal overlay (`user_node_states`, D-003); only the first visit is kept. Signed-out readers see everything dashed, with a note that signing in tracks it.
+- **Links everywhere lead to idea pages:** idea names on connection cards now link there, including concepts and events, which had no page before. The guide's Connections tab links to "See it on the map", and an idea page links to "Connect it to something else".
+- **API:**
+  - `GET /ideas/{id}`: open.
+  - `GET` and `POST /me/explored`: signed in.
+- **Fix found while building:** the global link colour was unlayered CSS, so it beat Tailwind utilities. Button-styled links (`text-surface` on accent) had invisible text. It's now in `@layer base`.
+
+**Why:** This is the PRD's local graph view. Readers see where they've been and what's next to it, without the unreadable whole-graph tangle D-005 rules out.
+
+**Tradeoff:**
+- With a dozen or more neighbours, labels are shortened to fit a phone, so the full names are in the list below.
+- There's no two-steps-out view yet (an open design question in DESIGN.md).
+
 ---
 
 ## Template

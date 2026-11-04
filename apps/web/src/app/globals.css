@@ -31,10 +31,13 @@ body {
   font-family: var(--font-sans);
 }
 
-a {
-  color: var(--color-accent);
-}
+/* In the base layer so utilities such as text-surface on a button-styled link win. */
+@layer base {
+  a {
+    color: var(--color-accent);
+  }
 
-a:hover {
-  color: var(--color-accent-deep);
+  a:hover {
+    color: var(--color-accent-deep);
+  }
 }

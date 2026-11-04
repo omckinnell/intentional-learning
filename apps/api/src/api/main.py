@@ -11,7 +11,7 @@ from api import __version__
 from api.auth import make_verifier
 from api.config import Settings, get_settings
 from api.db.session import make_engine, make_sessionmaker
-from api.routes import companion, connect, connections, health, me, review, works
+from api.routes import companion, connect, connections, health, ideas, me, review, works
 
 
 def create_app(settings: Settings | None = None) -> FastAPI:
@@ -39,6 +39,7 @@ def create_app(settings: Settings | None = None) -> FastAPI:
     app.include_router(review.router)
     app.include_router(connections.router)
     app.include_router(connect.router)
+    app.include_router(ideas.router)
     return app
 
 
