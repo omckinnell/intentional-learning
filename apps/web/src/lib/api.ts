@@ -18,6 +18,7 @@ import {
   type Summaries,
 } from "@/lib/guide";
 import type { Decision, DecisionResult, ReviewQueue } from "@/lib/review";
+import type { OnboardingState } from "@/lib/starting-points";
 
 const API_URL = process.env.API_URL ?? "http://localhost:8000";
 
@@ -294,4 +295,30 @@ const RIGHTS_LABELS: Record<WorkDetail["rights"], string> = {
 
 export function rightsLabel(rights: WorkDetail["rights"]): string {
   return RIGHTS_LABELS[rights];
+}
+
+/** The reader's starting points, levels and avoid-list, or null if it can't be read. */
+export async function getOnboarding(accessToken: string): Promise<OnboardingState | null> {
+  try {
+    const response = await fetch(`${API_URL}/me/onboarding`, {
+      headers: { Authorization: `Bearer ${accessToken}` },
+      cache: "no-store",
+    });
+    return response.ok ? ((await response.json()) as OnboardingState) : null;
+  } catch {
+    return null; // the API is down; callers carry on without the answers
+  }
+}
+
+export async function putOnboarding(
+  accessToken: string,
+  answers: Omit<OnboardingState, "done">,
+): Promise<boolean> {
+  const response = await fetch(`${API_URL}/me/onboarding`, {
+    method: "PUT",
+    headers: { Authorization: `Bearer ${accessToken}`, "Content-Type": "application/json" },
+    body: JSON.stringify(answers),
+    cache: "no-store",
+  });
+  return response.ok;
 }

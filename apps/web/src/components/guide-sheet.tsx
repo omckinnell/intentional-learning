@@ -18,6 +18,8 @@ type GuideSheetProps = {
   refsOnPage: string[];
   /** null when sign-in isn't configured at all (local development). */
   signedIn: boolean | null;
+  /** The level the reader gave this work's starting point at onboarding, if any (D-052). */
+  accountLevel: Level | null;
 };
 
 const LEVEL_KEY = "guide-level";
@@ -52,23 +54,28 @@ export function GuideSheet({
   workTitle,
   refsOnPage,
   signedIn,
+  accountLevel,
 }: GuideSheetProps) {
   const dialog = useRef<HTMLDialogElement>(null);
   const [tab, setTab] = useState<"summary" | "ask" | "connections">("summary");
-  const [level, setLevel] = useState<Level>("beginner");
+  const [level, setLevel] = useState<Level>(accountLevel ?? "beginner");
   const refs = new Set(refsOnPage);
   const close = () => dialog.current?.close();
 
-  // The reader's level is remembered on this device only; it's a convenience, not an account setting.
+  // Signed-in readers start at the level they gave this starting point at onboarding (D-052);
+  // changing it here lasts while the page is open. Otherwise it's remembered on this device.
   const open = () => {
-    try {
-      const saved = localStorage.getItem(LEVEL_KEY);
-      if (saved && (LEVELS as string[]).includes(saved)) setLevel(saved as Level);
-    } catch {}
+    if (!accountLevel) {
+      try {
+        const saved = localStorage.getItem(LEVEL_KEY);
+        if (saved && (LEVELS as string[]).includes(saved)) setLevel(saved as Level);
+      } catch {}
+    }
     dialog.current?.showModal();
   };
   const chooseLevel = (next: Level) => {
     setLevel(next);
+    if (accountLevel) return;
     try {
       localStorage.setItem(LEVEL_KEY, next);
     } catch {}

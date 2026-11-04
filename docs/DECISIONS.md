@@ -896,6 +896,28 @@ No candidate was dropped for a non-verbatim quote or a missing passage.
 - With a dozen or more neighbours, labels are shortened to fit a phone, so the full names are in the list below.
 - There's no two-steps-out view yet (an open design question in DESIGN.md).
 
+## D-052 — Onboarding: starting points, a level for each, and an avoid-list
+**Status:** Proposed · **Date:** 2026-11-04 · **Related:** D-015, D-017, D-038, D-003, Q11
+
+**Decision:**
+- **Three short screens at `/welcome`,** as the PRD lists them. Only the first needs an answer:
+  1. **Where to start:** one or more of the five starting points, or "Not sure? Start with a mix" for all five.
+  2. **How much you've read,** for each chosen starting point: *New to it*, *Read some* or *Know it well* (beginner, intermediate, advanced). It defaults to New to it.
+  3. **Anywhere you'd rather not go:** the starting points you *didn't* pick, any of which you can tick to avoid. It's skipped when all five are chosen.
+- **The avoid-list means "never lead me there," not "hide it."** Suggestions and bridges (5c, 5e) will respect it. The library and reader don't: reading is always open. Not picking a starting point is different from avoiding it. Unpicked starting points are exactly where bridges should lead (PRD §14's discovery metric), so the screen says so.
+- **The level answers Q11: one per starting point.** It's the default level of the guide's summaries for works in that starting point. Changing it in the guide lasts while the page is open. Signed-out readers keep the old behaviour, remembered on the device.
+- **Signed-in only, since the answers are kept in the reader's overlay (D-003).** A reader who signs in for the first time lands on `/welcome`. Until they finish, Today shows "Choose where to start", and afterwards a quiet "Starting points" link lets them change it. Signed-out readers who open `/welcome` are asked to sign in, and told reading stays open.
+- **API:** `GET` and `PUT /me/onboarding`. Saving replaces every answer at once. It refuses a duplicate starting point, an empty choice, or avoiding a starting point you picked.
+
+**Why:**
+- The PRD's onboarding is three screens. Keeping two of them optional keeps a student's first visit to one tap plus "Next".
+- One level per starting point matches how students describe themselves ("I've read a lot of political theory, no economics").
+- Reusing the starting points as the avoid-list keeps it honest. It's a list the graph can actually act on, unlike free-text topics we have no tags for.
+
+**Tradeoff:**
+- The avoid-list is coarse: a whole starting point, not a topic like "graphic violence". Hiding single ideas can come later through the overlay's `hidden` flag.
+- Signed-out readers can't onboard. Their choices would have nowhere to live, and suggestions need an account anyway.
+
 ---
 
 ## Template
