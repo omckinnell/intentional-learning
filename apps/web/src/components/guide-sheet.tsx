@@ -3,8 +3,9 @@
 import Link from "next/link";
 import { startTransition, useActionState, useEffect, useRef, useState } from "react";
 
+import { ConnectionCards } from "@/components/connection-cards";
 import { GuideBlocks } from "@/components/guide-blocks";
-import { LEVELS, type Level, type Summaries } from "@/lib/guide";
+import { LEVELS, type ConnectionCard, type Level, type Summaries } from "@/lib/guide";
 import { askGuide, explainGuide, type AskOutcome, type Problem } from "@/lib/guide-actions";
 
 type GuideSheetProps = {
@@ -12,12 +13,16 @@ type GuideSheetProps = {
   partKey: string;
   partLabel: string | null;
   summaries: Summaries;
+  connections: ConnectionCard[];
+  workTitle: string;
   refsOnPage: string[];
   /** null when sign-in isn't configured at all (local development). */
   signedIn: boolean | null;
 };
 
 const LEVEL_KEY = "guide-level";
+
+const TAB_NAMES = { summary: "Summary", ask: "Ask", connections: "Connections" } as const;
 
 const LEVEL_NAMES: Record<Level, string> = {
   beginner: "New to this",
@@ -35,11 +40,21 @@ const PROBLEMS: Record<Problem, string> = {
 
 /**
  * The guide, as a sheet over the reader (D-008: a companion, never a destination). Summary is a
- * reviewed orientation to read before the part (D-038); Ask is cited Q&A (D-033).
+ * reviewed orientation to read before the part (D-038); Ask is cited Q&A (D-033); Connections
+ * are the work's published links in the graph (D-049).
  */
-export function GuideSheet({ workId, partKey, partLabel, summaries, refsOnPage, signedIn }: GuideSheetProps) {
+export function GuideSheet({
+  workId,
+  partKey,
+  partLabel,
+  summaries,
+  connections,
+  workTitle,
+  refsOnPage,
+  signedIn,
+}: GuideSheetProps) {
   const dialog = useRef<HTMLDialogElement>(null);
-  const [tab, setTab] = useState<"summary" | "ask">("summary");
+  const [tab, setTab] = useState<"summary" | "ask" | "connections">("summary");
   const [level, setLevel] = useState<Level>("beginner");
   const refs = new Set(refsOnPage);
   const close = () => dialog.current?.close();
@@ -117,7 +132,7 @@ export function GuideSheet({ workId, partKey, partLabel, summaries, refsOnPage, 
         <div className="flex flex-col gap-5 px-5 pt-4 pb-8">
           <div className="flex items-center justify-between gap-3">
             <div role="tablist" aria-label="Guide" className="flex gap-1 rounded-full bg-neutral-wash p-1">
-              {(["summary", "ask"] as const).map((t) => (
+              {(["summary", "ask", "connections"] as const).map((t) => (
                 <button
                   key={t}
                   type="button"
@@ -128,7 +143,7 @@ export function GuideSheet({ workId, partKey, partLabel, summaries, refsOnPage, 
                     tab === t ? "bg-surface text-ink shadow-sm" : "text-ink-muted"
                   }`}
                 >
-                  {t === "summary" ? "Summary" : "Ask"}
+                  {TAB_NAMES[t]}
                 </button>
               ))}
             </div>
@@ -137,7 +152,17 @@ export function GuideSheet({ workId, partKey, partLabel, summaries, refsOnPage, 
             </button>
           </div>
 
-          {tab === "summary" ? (
+          {tab === "connections" ? (
+            <section role="tabpanel" aria-label="Connections">
+              <ConnectionCards
+                cards={connections}
+                workId={workId}
+                workTitle={workTitle}
+                partLabel={partLabel}
+                onCite={close}
+              />
+            </section>
+          ) : tab === "summary" ? (
             <section role="tabpanel" aria-label="Summary" className="flex flex-col gap-4">
               {available.length === 0 ? (
                 <p className="text-[15px] text-ink-muted">

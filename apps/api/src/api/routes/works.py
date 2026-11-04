@@ -74,6 +74,14 @@ class PartLink(BaseModel):
     label: str | None
 
 
+class EvidenceLinkOut(BaseModel):
+    """Where a quoted passage is in the reader."""
+
+    work_id: str
+    part_key: str
+    ref: str
+
+
 class PartPage(BaseModel):
     work_id: str
     work_title: str
