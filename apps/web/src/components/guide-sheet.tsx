@@ -5,6 +5,7 @@ import { startTransition, useActionState, useEffect, useRef, useState } from "re
 
 import { ConnectionCards } from "@/components/connection-cards";
 import { GuideBlocks } from "@/components/guide-blocks";
+import { KeepHighlight, type KeepHighlightHandle } from "@/components/keep-highlight";
 import { LEVELS, type ConnectionCard, type Level, type Summaries } from "@/lib/guide";
 import { askGuide, explainGuide, type AskOutcome, type Problem } from "@/lib/guide-actions";
 
@@ -99,6 +100,7 @@ export function GuideSheet({
     document.addEventListener("selectionchange", onSelection);
     return () => document.removeEventListener("selectionchange", onSelection);
   }, []);
+  const keepDialog = useRef<KeepHighlightHandle>(null);
   const explain = () => {
     if (!highlight) return;
     setTab("ask");
@@ -114,14 +116,27 @@ export function GuideSheet({
   return (
     <>
       {highlight && (
-        <button
-          type="button"
-          onClick={explain}
-          className="fixed bottom-20 left-1/2 z-10 min-h-12 -translate-x-1/2 rounded-full bg-accent px-6 text-[15px] font-medium text-surface shadow-[0_2px_10px_rgba(30,34,38,0.18)]"
-        >
-          Explain this
-        </button>
+        <div className="fixed bottom-20 left-1/2 z-10 flex -translate-x-1/2 gap-2">
+          <button
+            type="button"
+            onClick={explain}
+            className="min-h-12 rounded-full bg-accent px-5 text-[15px] font-medium whitespace-nowrap text-surface shadow-[0_2px_10px_rgba(30,34,38,0.18)]"
+          >
+            Explain this
+          </button>
+          <button
+            type="button"
+            onClick={() => {
+              keepDialog.current?.open(highlight);
+              window.getSelection()?.removeAllRanges();
+            }}
+            className="min-h-12 rounded-full border border-rule-strong bg-surface px-5 text-[15px] font-medium whitespace-nowrap text-accent shadow-[0_2px_10px_rgba(30,34,38,0.12)]"
+          >
+            Keep this
+          </button>
+        </div>
       )}
+      <KeepHighlight ref={keepDialog} workId={workId} workTitle={workTitle} signedIn={signedIn} />
       <button
         type="button"
         onClick={open}

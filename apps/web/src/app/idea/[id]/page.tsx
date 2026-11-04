@@ -4,9 +4,10 @@ import { Suspense } from "react";
 
 import { BackLink } from "@/components/back-link";
 import { Card } from "@/components/connection-cards";
+import { KeepButton } from "@/components/keep-button";
 import { LocalMap } from "@/components/local-map";
 import { MarkExplored } from "@/components/mark-explored";
-import { getExplored, getIdea } from "@/lib/api";
+import { getCommonplace, getExplored, getIdea } from "@/lib/api";
 import { readerAccessToken } from "@/lib/supabase/token";
 
 type Props = PageProps<"/idea/[id]">;
@@ -29,7 +30,10 @@ async function Idea({ params }: Pick<Props, "params">) {
   if (!data) notFound();
   const { idea, connections } = data;
   const token = await readerAccessToken();
-  const explored = token ? await getExplored(token) : new Set<string>();
+  const [explored, book] = token
+    ? await Promise.all([getExplored(token), getCommonplace(token)])
+    : [new Set<string>(), null];
+  const kept = Boolean(book?.some((e) => e.idea?.id === idea.id));
 
   return (
     <>
@@ -41,14 +45,17 @@ async function Idea({ params }: Pick<Props, "params">) {
         </p>
         <h1 className="font-serif text-[26px] leading-tight font-semibold">{idea.label}</h1>
         <p className="text-[15px] leading-relaxed text-ink-soft">{idea.summary}</p>
-        {idea.readable && (
-          <Link
-            href={`/read/${idea.id}`}
-            className="mt-1 flex min-h-11 items-center self-start rounded-full bg-accent px-5 text-[15px] font-medium text-surface no-underline hover:text-surface"
-          >
-            Read it
-          </Link>
-        )}
+        <div className="mt-1 flex flex-wrap items-center gap-x-5 gap-y-1">
+          {idea.readable && (
+            <Link
+              href={`/read/${idea.id}`}
+              className="flex min-h-11 items-center rounded-full bg-accent px-5 text-[15px] font-medium text-surface no-underline hover:text-surface"
+            >
+              Read it
+            </Link>
+          )}
+          <KeepButton entry={{ kind: "idea", node_id: idea.id }} what={idea.label} saved={kept} />
+        </div>
       </header>
 
       {connections.length > 0 ? (

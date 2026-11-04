@@ -394,3 +394,67 @@ export async function getExplore(accessToken: string | null): Promise<Explore> {
   if (!response.ok) throw new Error(`API explore failed: ${response.status}`);
   return response.json() as Promise<Explore>;
 }
+
+/** Something kept in the commonplace book (D-055). */
+export type CommonplaceEntry = {
+  id: string;
+  kind: "passage" | "idea" | "note";
+  body: string | null;
+  created_at: string;
+  passage: {
+    work_id: string;
+    work_title: string;
+    ref: string;
+    part_key: string;
+    text: string;
+    highlight: string | null;
+    modern_spelling: boolean;
+  } | null;
+  idea: { id: string; label: string; type: string } | null;
+  connection: {
+    id: string;
+    source: { id: string; label: string; type: string };
+    verb: string;
+    target: { id: string; label: string; type: string };
+  } | null;
+};
+
+export type NewEntry =
+  | { kind: "passage"; work_id: string; ref: string; highlight?: string; body?: string }
+  | { kind: "idea"; node_id?: string; edge_id?: string; body?: string }
+  | { kind: "note"; body: string };
+
+export async function getCommonplace(accessToken: string): Promise<CommonplaceEntry[] | null> {
+  const response = await fetch(`${API_URL}/me/commonplace`, {
+    headers: { Authorization: `Bearer ${accessToken}` },
+    cache: "no-store",
+  });
+  return response.ok ? ((await response.json()) as CommonplaceEntry[]) : null;
+}
+
+export async function postCommonplace(accessToken: string, entry: NewEntry): Promise<boolean> {
+  const response = await fetch(`${API_URL}/me/commonplace`, {
+    method: "POST",
+    headers: { Authorization: `Bearer ${accessToken}`, "Content-Type": "application/json" },
+    body: JSON.stringify(entry),
+    cache: "no-store",
+  });
+  return response.ok;
+}
+
+/** Delete one entry, or with no id, the whole book. */
+export async function deleteCommonplace(accessToken: string, entryId?: string): Promise<boolean> {
+  const response = await fetch(`${API_URL}/me/commonplace${entryId ? `/${entryId}` : ""}`, {
+    method: "DELETE",
+    headers: { Authorization: `Bearer ${accessToken}` },
+    cache: "no-store",
+  });
+  return response.ok;
+}
+
+export async function exportCommonplace(accessToken: string): Promise<Response> {
+  return fetch(`${API_URL}/me/commonplace/export`, {
+    headers: { Authorization: `Bearer ${accessToken}` },
+    cache: "no-store",
+  });
+}

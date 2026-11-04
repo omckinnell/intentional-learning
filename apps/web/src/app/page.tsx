@@ -68,6 +68,9 @@ export default function TodayPage() {
         <Link href="/connect" className="flex min-h-11 items-center text-[14px] font-medium">
           Connect two ideas
         </Link>
+        <Link href="/commonplace" className="flex min-h-11 items-center text-[14px] font-medium">
+          Commonplace book
+        </Link>
       </div>
 
       <Suspense>
