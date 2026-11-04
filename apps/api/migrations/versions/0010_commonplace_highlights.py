@@ -20,9 +20,7 @@ def upgrade() -> None:
     op.add_column("commonplace_entries", sa.Column("highlight", sa.Text(), nullable=True))
     op.add_column(
         "commonplace_entries",
-        sa.Column(
-            "modern_spelling", sa.Boolean(), server_default=sa.text("false"), nullable=False
-        ),
+        sa.Column("modern_spelling", sa.Boolean(), server_default=sa.text("false"), nullable=False),
     )
 
 
