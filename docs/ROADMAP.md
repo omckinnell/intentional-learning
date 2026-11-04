@@ -140,7 +140,7 @@ Each PR builds on the one before: Today and Explore need the reader's starting p
 - [x] 5b Today with three doors + continue: the last part you opened, or a short first read from your starting point; Understand and Reflect say "Not open yet" until Phase 6 (D-053)
 - [x] 5c Explore suggestions with "why this": `/explore`, three from your frontier, a bridge first when there is one, then a visible end (D-054)
 - [x] 5d Commonplace book: keep highlighted words (checked against the source), ideas, connections and notes; export as Markdown; delete one or all (D-055). Open questions wait for Reflect; ideas to carry come with sessions
-- [ ] Threads and bridges
+- [x] 5e Threads and bridges: 13 written threads over curated connections, a bridge for every pair of starting points; `/threads`, `/thread/{id}`, and one featured bridge on Explore (D-056). Premises await the founder's read
 - [ ] Sessions: timer, focus mode, "one idea to carry", one suggested next step
 
 **Exit test:** the example journey in PRD §7 works end to end.

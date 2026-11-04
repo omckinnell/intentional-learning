@@ -3,6 +3,7 @@ import { Suspense } from "react";
 
 import { BackLink } from "@/components/back-link";
 import { REVIEW_LABELS } from "@/components/connection-cards";
+import { ThreadCard } from "@/components/thread-card";
 import { getExplore, type Explore } from "@/lib/api";
 import { STARTING_POINT_NAMES } from "@/lib/starting-points";
 import { readerAccessToken } from "@/lib/supabase/token";
@@ -46,6 +47,17 @@ async function Suggestions() {
       <p className="px-0.5 text-center text-[14px] leading-relaxed text-ink-muted">
         {endLine(explore, Boolean(token))}
       </p>
+      {explore.featured && (
+        <section aria-labelledby="featured" className="flex flex-col gap-2">
+          <h2 id="featured" className="text-[13px] font-medium tracking-[0.06em] text-ink-muted uppercase">
+            A bridge for you
+          </h2>
+          <ThreadCard thread={explore.featured} />
+          <Link href="/threads" className="flex min-h-11 items-center self-start text-[14px] font-medium">
+            All threads
+          </Link>
+        </section>
+      )}
       <Link
         href="/connect"
         className="flex items-center justify-between gap-3 border-t border-rule px-0.5 pt-4 text-ink no-underline hover:text-ink"

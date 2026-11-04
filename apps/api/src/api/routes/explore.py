@@ -14,7 +14,9 @@ from sqlalchemy import func, or_, select
 from sqlalchemy.orm import Session
 
 from api.auth import CurrentUserId
+from api.config import Settings
 from api.connections.suggest import LIMIT, Idea, Link, suggest
+from api.connections.threads import featured
 from api.db.models import (
     Edge,
     Node,
@@ -23,13 +25,15 @@ from api.db.models import (
     UserPreference,
     UserStartingPoint,
 )
-from api.deps import db_session
+from api.deps import app_settings, db_session
 from api.routes.connections import VERBS, Review, review_of
+from api.routes.threads import ThreadSummary, available, summary_of
 from api.routes.works import api_key
 
 router = APIRouter(tags=["explore"])
 
 SessionDep = Annotated[Session, Depends(db_session)]
+SettingsDep = Annotated[Settings, Depends(app_settings)]
 
 WORDS_PER_MINUTE = 230
 
@@ -67,6 +71,7 @@ class Suggestion(BaseModel):
 
 class Explore(BaseModel):
     suggestions: list[Suggestion]
+    featured: ThreadSummary | None  # one bridge into somewhere new (D-056)
     explored: int  # how many ideas the reader has explored
     exhausted: bool  # fewer than three left to suggest from here
 
@@ -99,6 +104,7 @@ def first_parts(session: Session, work_ids: list[str]) -> dict[str, tuple[str, i
 
 def explore_for(
     session: Session,
+    settings: Settings,
     *,
     explored: set[str],
     chosen: set[str],
@@ -158,19 +164,30 @@ def explore_for(
                 first_part_minutes=minutes,
             )
         )
+    threads, thread_nodes, _steps, thread_readable = available(session, settings)
+    bridge = featured(
+        threads,
+        {i: n.starting_point for i, n in thread_nodes.items()},
+        explored=explored,
+        chosen=chosen,
+        avoid=avoid,
+    )
     return Explore(
-        suggestions=suggestions, explored=len(explored), exhausted=len(suggestions) < LIMIT
+        suggestions=suggestions,
+        featured=summary_of(bridge, thread_nodes, thread_readable) if bridge else None,
+        explored=len(explored),
+        exhausted=len(suggestions) < LIMIT,
     )
 
 
 @router.get("/explore", response_model=Explore)
-def explore(session: SessionDep) -> Explore:
+def explore(session: SessionDep, settings: SettingsDep) -> Explore:
     """For signed-out readers: a way into each starting point."""
-    return explore_for(session, explored=set(), chosen=set(), avoid=set())
+    return explore_for(session, settings, explored=set(), chosen=set(), avoid=set())
 
 
 @router.get("/me/explore", response_model=Explore)
-def my_explore(user_id: CurrentUserId, session: SessionDep) -> Explore:
+def my_explore(user_id: CurrentUserId, session: SessionDep, settings: SettingsDep) -> Explore:
     user_uuid = uuid.UUID(str(user_id))
     states = session.execute(
         select(UserNodeState.node_id, UserNodeState.hidden).where(
@@ -190,6 +207,7 @@ def my_explore(user_id: CurrentUserId, session: SessionDep) -> Explore:
     preference = session.get(UserPreference, user_uuid)
     return explore_for(
         session,
+        settings,
         explored={node_id for node_id, hidden in states if not hidden},
         chosen=chosen,
         avoid=set(preference.avoid_topics) if preference else set(),

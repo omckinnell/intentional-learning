@@ -1004,6 +1004,37 @@ No candidate was dropped for a non-verbatim quote or a missing passage.
 - **"Revisit" prompts** are still an open design question.
 - **Notes can't be edited yet,** only deleted and rewritten.
 
+## D-056 — Threads and bridges: written routes over curated connections
+**Status:** Proposed · **Date:** 2026-11-04 · **Related:** D-021, D-049, D-052, D-054, PRD §6–8 and §10
+
+**Decision:**
+- **A thread is written by hand, but only its order is authored:** a title, a one-line premise, and 3–6 stops in `content/threads/threads.json`. Each step's "why it leads on" is the explanation of the published connection joining the two stops, so a thread can't claim anything the graph doesn't (PRD principle 6).
+- **Steps use curated connections only,** checked by a test. AI-reviewed connections (D-048) can be followed from any stop, but threads don't rest on them.
+- **A bridge is a thread whose first and last stops are in different starting points.** The first set is **13 threads**: **10 bridges, one for every pair of the five starting points** (PRD §8), plus 3 within one starting point. A test keeps every pair covered.
+- **A thread is one route among many (D-021).**
+  - Every stop shows its type and starting point, a **Read it** link if it's in the library, and **Other ways onward**, which goes to its idea page and map.
+  - Explored stops are marked solid, as on the map (D-051).
+  - The thread ends visibly.
+  - Each step's connection can be kept (D-055).
+- **Explore features one bridge for the reader ("A bridge for you"),** below the three suggestions (D-054). It:
+  - leads from a starting point they chose into one they didn't
+  - never touches an avoided starting point (D-052)
+  - isn't already fully explored
+  - is ranked: starts somewhere they've been first, then most left to see, then written order
+
+  "All threads" lists everything: bridges first, then the rest, with a visible end. Like the library, the list ignores the avoid-list, since only suggestions do.
+- **If a connection a thread uses is withdrawn, the thread is hidden** rather than shown with a gap.
+- **API:** `GET /threads` and `GET /threads/{id}`. Explore's response gains `featured`.
+
+**Why:**
+- Writing the order and borrowing the reviewed explanations keeps threads cheap (no model call) and trustworthy.
+- One bridge per pair of starting points is the PRD's floor for discovery between them.
+
+**Tradeoff:**
+- **Bridges are written, not computed.** The PRD's path-finding bridges, scored for relevance, novelty and difficulty, wait until the graph is big enough for written ones to run out. Today's 111 connections make 13 hand-picked routes better than generated ones.
+- **The premises are Claude's drafts,** checked against the connections, and need the founder's read (`content/threads/README.md`).
+- **"Branchable" means leaving at any stop** through the idea page. There are no forks inside a thread.
+
 ---
 
 ## Template

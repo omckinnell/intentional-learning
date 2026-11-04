@@ -1,0 +1,80 @@
+[
+  {
+    "id": "ideal_city_to_realist_prince",
+    "title": "From the ideal city to the realist prince",
+    "premise": "Plato asks what a just ruler should be; Machiavelli asks what a ruler who survives actually does.",
+    "stops": ["plato_republic", "machiavelli_prince", "political_realism"]
+  },
+  {
+    "id": "might_and_right",
+    "title": "Does might make right?",
+    "premise": "A claim Socrates argues against in the Republic, and one Athenian envoys put bluntly to the people of Melos.",
+    "stops": ["plato_republic", "might_makes_right", "melian_dialogue", "thucydides_history"]
+  },
+  {
+    "id": "stoic_calm_to_invisible_hand",
+    "title": "From Stoic calm to the invisible hand",
+    "premise": "How a former slave's lessons in self-command reached Adam Smith, and through him economics.",
+    "stops": ["epictetus_enchiridion", "stoicism", "smith_tms", "smith_wealth"]
+  },
+  {
+    "id": "happiness_and_revolution",
+    "title": "Is happiness the point of politics?",
+    "premise": "From Aristotle's flourishing to the utilitarians, who doubted the French Revolution's natural rights.",
+    "stops": ["plato_republic", "aristotle_ethics", "utilitarianism", "french_revolution"]
+  },
+  {
+    "id": "where_hobbes_learned_fear",
+    "title": "Where Hobbes learned his fear",
+    "premise": "Hobbes translated Thucydides before he wrote Leviathan. Follow the thread back to Melos.",
+    "stops": ["hobbes_leviathan", "thucydides_history", "melian_dialogue"]
+  },
+  {
+    "id": "rights_cross_the_atlantic",
+    "title": "Rights cross the Atlantic, and back",
+    "premise": "Locke's natural rights reach Philadelphia in 1776 and Paris in 1789, where Burke sees danger.",
+    "stops": ["locke_second_treatise", "declaration_independence", "french_revolution", "burke_reflections"]
+  },
+  {
+    "id": "who_owns_what_you_make",
+    "title": "Who owns what you make?",
+    "premise": "Locke says mixing your labour with something makes it yours. Ricardo makes labour the measure of value, and Marx turns that against capital.",
+    "stops": ["locke_second_treatise", "labour_theory_of_value", "ricardo_principles", "marx_capital"]
+  },
+  {
+    "id": "the_peace_that_failed",
+    "title": "The peace that failed",
+    "premise": "Keynes resigned from the British delegation at Versailles predicting disaster, then helped design the order after the next war.",
+    "stops": ["wwi", "treaty_versailles", "keynes_ecp", "keynes", "bretton_woods"]
+  },
+  {
+    "id": "war_in_the_mills",
+    "title": "A war felt in the mills",
+    "premise": "The Civil War cut off the South's cotton, and England's mill towns went hungry.",
+    "stops": ["gettysburg_address", "american_civil_war", "cotton_famine", "industrial_revolution"]
+  },
+  {
+    "id": "pins_to_factories",
+    "title": "From pin factories to Manchester",
+    "premise": "Smith explained the division of labour with a pin factory; Engels walked through the cities it built.",
+    "stops": ["smith_wealth", "division_of_labour", "industrial_revolution", "engels_condition"]
+  },
+  {
+    "id": "stoicism_then_and_now",
+    "title": "Stoicism, then and now",
+    "premise": "A former slave's lessons, an emperor's notebook, and the therapy rooms of today.",
+    "stops": ["epictetus_enchiridion", "marcus_meditations", "stoicism", "cbt"]
+  },
+  {
+    "id": "the_pamphlet_war",
+    "title": "The pamphlet war over 1789",
+    "premise": "Burke attacked the French Revolution; Paine and Wollstonecraft answered him.",
+    "stops": ["burke_reflections", "paine_rights_of_man", "french_revolution", "wollstonecraft_rights_of_woman"]
+  },
+  {
+    "id": "checks_and_balances",
+    "title": "Checks and balances",
+    "premise": "How dividing power became a design principle, and what Tocqueville feared it couldn't stop.",
+    "stops": ["locke_second_treatise", "separation_of_powers", "montesquieu_spirit", "federalist_papers", "tyranny_of_majority", "tocqueville_democracy"]
+  }
+]
