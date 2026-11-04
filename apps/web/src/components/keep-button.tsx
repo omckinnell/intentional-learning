@@ -10,12 +10,15 @@ import { keep, type KeepResult } from "@/lib/commonplace-actions";
 export function KeepButton({
   entry,
   what,
+  label = "Keep",
   saved = false,
   className = "",
 }: {
   entry: NewEntry;
   /** What's being kept, for screen readers: a page may have many Keep buttons. */
   what: string;
+  /** The button's words; "Keep" unless the context calls for another, like "Save for later". */
+  label?: string;
   saved?: boolean;
   className?: string;
 }) {
@@ -42,10 +45,10 @@ export function KeepButton({
       type="button"
       disabled={pending}
       onClick={() => start(async () => setResult(await keep(entry)))}
-      aria-label={pending || result === "error" ? undefined : `Keep ${what}`}
+      aria-label={pending || result === "error" ? undefined : `${label} ${what}`}
       className={`${base} text-accent`}
     >
-      {pending ? "Keeping…" : result === "error" ? "Couldn't keep that. Try again" : "Keep"}
+      {pending ? "Keeping…" : result === "error" ? "Couldn't keep that. Try again" : label}
     </button>
   );
 }

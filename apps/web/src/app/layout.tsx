@@ -1,5 +1,8 @@
 import type { Metadata } from "next";
 import { IBM_Plex_Sans, Literata } from "next/font/google";
+import { Suspense } from "react";
+import { SessionBar } from "@/components/session-bar";
+
 import "./globals.css";
 
 // next/font self-hosts these at build time, so readers' browsers never contact Google.
@@ -23,7 +26,13 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en" className={`${literata.variable} ${plexSans.variable} h-full antialiased`}>
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className="min-h-full flex flex-col">
+        {/* The bar reads the path, which is only known per request. */}
+        <Suspense fallback={null}>
+          <SessionBar />
+        </Suspense>
+        {children}
+      </body>
     </html>
   );
 }

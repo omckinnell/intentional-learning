@@ -3,7 +3,8 @@
 Three kinds of entry:
 - **passage:** a passage, or words highlighted in one, with an optional note. Highlights are
   checked against the text, so a saved quote is always the source's words (PRD principle 6);
-- **idea:** an idea or a connection from the graph, with an optional note;
+- **idea:** an idea or a connection from the graph, with an optional note; or, with neither,
+  an **idea to carry**: one sentence in the reader's words, written at the end of a session (5f);
 - **note:** the reader's own words alone.
 
 Everything here is private to the reader, can be exported as Markdown, and can be deleted one
@@ -169,8 +170,10 @@ def save(
                 entry.highlight, entry.modern_spelling = highlight, True
 
     elif body.kind == "idea":
-        if bool(body.node_id) == bool(body.edge_id):
-            raise unprocessable("Save an idea or a connection")
+        if body.node_id and body.edge_id:
+            raise unprocessable("Save an idea or a connection, not both")
+        if not (body.node_id or body.edge_id or note):
+            raise unprocessable("Save an idea, a connection, or an idea to carry")
         if body.node_id and session.get(Node, body.node_id) is None:
             raise HTTPException(status.HTTP_404_NOT_FOUND, "No such idea")
         edge = session.get(Edge, body.edge_id) if body.edge_id else None
@@ -182,7 +185,7 @@ def save(
         raise unprocessable("A note needs some words")
 
     user_uuid = ensure_user(session, user_id)
-    if body.kind == "idea":
+    if body.kind == "idea" and (entry.node_id or entry.edge_id):
         # Keeping the same idea twice adds nothing; return the one already kept.
         kept = session.scalars(
             select(CommonplaceEntry).where(
@@ -236,7 +239,8 @@ def as_markdown(entries: list[Entry]) -> str:
             c = e.connection
             lines += [f"**{c.source.label}** {c.verb} **{c.target.label}**", ""]
         if e.body:
-            lines += [e.body, ""]
+            carried = e.kind == "idea" and not (e.idea or e.connection)
+            lines += [f"**Idea to carry:** {e.body}" if carried else e.body, ""]
     return "\n".join(lines).rstrip() + "\n"
 
 

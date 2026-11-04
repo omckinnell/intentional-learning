@@ -119,6 +119,7 @@ export function GuideSheet({
         <div className="fixed bottom-20 left-1/2 z-10 flex -translate-x-1/2 gap-2">
           <button
             type="button"
+            data-focus-hide
             onClick={explain}
             className="min-h-12 rounded-full bg-accent px-5 text-[15px] font-medium whitespace-nowrap text-surface shadow-[0_2px_10px_rgba(30,34,38,0.18)]"
           >
@@ -139,6 +140,7 @@ export function GuideSheet({
       <KeepHighlight ref={keepDialog} workId={workId} workTitle={workTitle} signedIn={signedIn} />
       <button
         type="button"
+        data-focus-hide
         onClick={open}
         className="fixed bottom-5 left-1/2 z-10 min-h-12 -translate-x-1/2 rounded-full border border-rule-strong bg-surface px-6 text-[15px] font-medium text-accent shadow-[0_2px_10px_rgba(30,34,38,0.12)]"
       >
