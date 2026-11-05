@@ -50,7 +50,8 @@ export default function TodayPage() {
       <DoorCard
         title="Reflect"
         prompt="I want to slow down and think."
-        hint="Not open yet"
+        hint="One passage, one question"
+        href="/reflect"
         icon={
           <svg {...iconProps}>
             <path d="M19 14.5A7.5 7.5 0 0 1 9.5 5a7.5 7.5 0 1 0 9.5 9.5z" />

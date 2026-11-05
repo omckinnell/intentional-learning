@@ -1,6 +1,6 @@
 "use client";
 
-import { useActionState, useState, useTransition } from "react";
+import { startTransition, useActionState, useState, useTransition } from "react";
 
 import { keep, remove } from "@/lib/commonplace-actions";
 
@@ -15,7 +15,17 @@ export function NoteForm() {
     { ok: true, key: 0 },
   );
   return (
-    <form action={write} className="flex flex-col gap-2" key={state.key}>
+    <form
+      // Not a form action: React resets those after submitting, losing the words on failure.
+      // A kept note bumps the key instead, which clears the box.
+      onSubmit={(event) => {
+        event.preventDefault();
+        const form = new FormData(event.currentTarget);
+        startTransition(() => write(form));
+      }}
+      className="flex flex-col gap-2"
+      key={state.key}
+    >
       <label htmlFor="note" className="text-[13px] font-medium text-ink-muted">
         Write a note
       </label>

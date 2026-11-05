@@ -56,7 +56,8 @@ export default function PrivacyPage(props: PageProps<"/privacy">) {
       <Section title="How it shapes what you see">
         <p>
           Explore&apos;s suggestions come from what you&apos;ve explored, your starting points and
-          where you asked not to go, and every suggestion says why it&apos;s there. Your level sets
+          where you asked not to go, and every suggestion says why it&apos;s there. Reflect picks its
+          passage from what you&apos;ve kept or read, and says which. Your level sets
           how the guide&apos;s summaries are pitched. You can change both under{" "}
           <Link href="/welcome">Starting points</Link>.
         </p>

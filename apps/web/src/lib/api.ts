@@ -399,7 +399,7 @@ export async function getExplore(accessToken: string | null): Promise<Explore> {
 /** Something kept in the commonplace book (D-055). */
 export type CommonplaceEntry = {
   id: string;
-  kind: "passage" | "idea" | "note";
+  kind: "passage" | "idea" | "note" | "question";
   body: string | null;
   created_at: string;
   passage: {
@@ -418,10 +418,12 @@ export type CommonplaceEntry = {
     verb: string;
     target: { id: string; label: string; type: string };
   } | null;
+  question: string | null;
 };
 
 export type NewEntry =
   | { kind: "passage"; work_id: string; ref: string; highlight?: string; body?: string }
+  | { kind: "question"; edge_id: string; work_id?: string; ref?: string; highlight?: string; body?: string }
   | { kind: "idea"; node_id?: string; edge_id?: string; body?: string }
   | { kind: "note"; body: string };
 
@@ -523,4 +525,24 @@ export async function deleteAccount(accessToken: string): Promise<{ sign_in_remo
     cache: "no-store",
   });
   return response.ok ? ((await response.json()) as { sign_in_removed: boolean }) : null;
+}
+
+/** Reflect (D-059): today's passage and open question, or an idea the reader carried. */
+export type Reflection = {
+  kind: "passage" | "carried";
+  why: "carried" | "kept" | "read" | "today";
+  passage: { work_id: string; work_title: string; ref: string; part_key: string; excerpt: string } | null;
+  question: string | null;
+  connection: { id: string; source: string; verb: string; target: string } | null;
+  carried: string | null;
+  carried_at: string | null;
+  questions: string[];
+};
+
+export async function getReflection(accessToken: string | null): Promise<Reflection | null> {
+  const response = await fetch(`${API_URL}${accessToken ? "/me/reflect" : "/reflect"}`, {
+    headers: accessToken ? { Authorization: `Bearer ${accessToken}` } : {},
+    cache: "no-store",
+  });
+  return response.ok ? ((await response.json()) as Reflection) : null;
 }

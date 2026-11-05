@@ -5,7 +5,9 @@ Three kinds of entry:
   checked against the text, so a saved quote is always the source's words (PRD principle 6);
 - **idea:** an idea or a connection from the graph, with an optional note; or, with neither,
   an **idea to carry**: one sentence in the reader's words, written at the end of a session (5f);
-- **note:** the reader's own words alone.
+- **note:** the reader's own words alone;
+- **question:** an open question from a connection (D-021), usually with the passage it was
+  asked about and the reader's thoughts, kept from Reflect (6b).
 
 Everything here is private to the reader, can be exported as Markdown, and can be deleted one
 entry at a time or all at once.
@@ -39,12 +41,12 @@ MAX_NOTE_CHARS = 2000
 
 
 class EntryIn(BaseModel):
-    kind: Literal["passage", "idea", "note"]
+    kind: Literal["passage", "idea", "note", "question"]
     work_id: str | None = None  # passage: which work
     ref: str | None = None  # passage: which passage
     highlight: str | None = Field(None, max_length=MAX_HIGHLIGHT_CHARS)  # passage: words in it
     node_id: str | None = None  # idea: an idea
-    edge_id: str | None = None  # idea: or a connection
+    edge_id: str | None = None  # idea: or a connection; question: the one asking it
     body: str | None = Field(None, max_length=MAX_NOTE_CHARS)  # the reader's note
 
 
@@ -79,6 +81,7 @@ class Entry(BaseModel):
     passage: SavedPassage | None
     idea: SavedIdea | None
     connection: SavedConnection | None
+    question: str | None  # for a question entry: the connection's open question
 
 
 def unprocessable(detail: str) -> HTTPException:
@@ -90,7 +93,7 @@ def idea_of(node: Node) -> SavedIdea:
 
 
 def entry_out(session: Session, entry: CommonplaceEntry) -> Entry:
-    passage = connection = idea = None
+    passage = connection = idea = question = None
     if entry.passage_id is not None:
         p = session.get(Passage, entry.passage_id)
         passage = SavedPassage(
@@ -109,6 +112,8 @@ def entry_out(session: Session, entry: CommonplaceEntry) -> Entry:
         connection = SavedConnection(
             id=e.id, source=idea_of(e.source), verb=VERBS[e.type], target=idea_of(e.target)
         )
+        if entry.kind == "question":
+            question = e.open_question
     return Entry(
         id=entry.id,
         kind=entry.kind,
@@ -117,6 +122,7 @@ def entry_out(session: Session, entry: CommonplaceEntry) -> Entry:
         passage=passage,
         idea=idea,
         connection=connection,
+        question=question,
     )
 
 
@@ -148,7 +154,13 @@ def save(
     note = (body.body or "").strip() or None
     entry = CommonplaceEntry(kind=body.kind, body=note)
 
-    if body.kind == "passage":
+    if body.kind == "question":
+        edge = session.get(Edge, body.edge_id) if body.edge_id else None
+        if edge is None or edge.status != "published" or not edge.open_question:
+            raise unprocessable("A question entry needs a connection with an open question")
+        entry.edge_id = edge.id
+
+    if body.kind == "passage" or (body.kind == "question" and body.work_id):
         if not (body.work_id and body.ref):
             raise unprocessable("Say which passage")
         passage = session.scalars(
@@ -181,7 +193,7 @@ def save(
             raise HTTPException(status.HTTP_404_NOT_FOUND, "No such connection")
         entry.node_id, entry.edge_id = body.node_id, body.edge_id
 
-    elif note is None:
+    elif body.kind == "note" and note is None:
         raise unprocessable("A note needs some words")
 
     user_uuid = ensure_user(session, user_id)
@@ -235,7 +247,9 @@ def as_markdown(entries: list[Entry]) -> str:
             lines.append("")
         if e.idea:
             lines += [f"**{e.idea.label}** ({e.idea.type})", ""]
-        if e.connection:
+        if e.question:
+            lines += [f"**Open question:** {e.question}", ""]
+        elif e.connection:
             c = e.connection
             lines += [f"**{c.source.label}** {c.verb} **{c.target.label}**", ""]
         if e.body:
