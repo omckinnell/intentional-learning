@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { connection } from "next/server";
 import { Suspense } from "react";
 
 import { LocalMap } from "@/components/local-map";
@@ -31,6 +32,7 @@ export default function MapPage() {
 }
 
 async function MapView() {
+  await connection(); // the map comes from the API at request time, never at build
   const token = await readerAccessToken();
   const mine = token ? await getMyMap(token) : null;
   const centre = mine?.centre ?? DEFAULT_CENTRE;
