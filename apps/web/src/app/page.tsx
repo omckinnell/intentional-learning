@@ -39,7 +39,8 @@ export default function TodayPage() {
       <DoorCard
         title="Understand"
         prompt="I want to understand something happening in the world."
-        hint="Not open yet"
+        hint="Why are interest rates where they are?"
+        href="/understand"
         icon={
           <svg {...iconProps}>
             <circle cx="11" cy="11" r="6.5" />
