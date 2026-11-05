@@ -24,4 +24,4 @@ Each file is one maintained explainer (D-006, D-060), validated by `apps/api/src
 
 **Status:**
 - `interest_rates` was written by Claude on 2026-11-04 from primary sources, and awaits the founder's read.
-- Still to write (Q9, founder's choice): great-power war, gridlock, AI and work.
+- `great_power_war`, `gridlock` and `ai_and_work` were written by Claude on 2026-11-04 the same way, and await the founder's read.

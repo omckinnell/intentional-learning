@@ -1,0 +1,364 @@
+{
+  "id": "ai_and_work",
+  "title": "Will AI change work the way the Industrial Revolution did?",
+  "starting_point": "revolutions",
+  "as_of": "2026-11-04",
+  "summary": "Businesses are adopting AI quickly, but so far it has changed hiring more than it has cost jobs, and the clearest early effect is on young, entry-level workers. Economists disagree sharply on how big the change will be. History suggests the gains can take a generation to reach workers.",
+  "parts": [
+    {
+      "part": "what",
+      "claims": [
+        {
+          "text": "A New York Fed survey found 40 percent of service firms used AI in 2025, up from 25 percent in 2024, and 26 percent of manufacturers, up from 16 percent. Very few reported laying anyone off because of it.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Kartik B. Athreya, \"AI's Impact on Labor and Hiring\" (Liberty Street Economics)",
+              "publisher": "Federal Reserve Bank of New York",
+              "date": "2026-08-05",
+              "url": "https://libertystreeteconomics.newyorkfed.org/2026/08/ais-impact-on-labor-and-hiring/",
+              "category": "research"
+            }
+          ]
+        },
+        {
+          "text": "Early-career workers look most affected. In the most AI-exposed occupations, employment of 22- to 25-year-olds was 19 percent below where it would have been had it kept pace with less-exposed peers. There was no such gap for experienced workers.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Brynjolfsson, Chandar and Chen, \"Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of Artificial Intelligence\" (revised August 2026)",
+              "publisher": "Stanford Digital Economy Lab",
+              "date": "2026-08-12",
+              "url": "https://digitaleconomy.stanford.edu/publication/canaries-in-the-coal-mine-six-facts-about-the-recent-employment-effects-of-artificial-intelligence/",
+              "category": "research"
+            }
+          ]
+        },
+        {
+          "text": "Recent college graduates had an unemployment rate of 5.2 percent in the third quarter of 2026, against 4.1 percent for all workers in August.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "The Labor Market for Recent College Graduates",
+              "publisher": "Federal Reserve Bank of New York",
+              "date": "2026 Q3 data",
+              "url": "https://www.newyorkfed.org/research/college-labor-market",
+              "category": "research"
+            },
+            {
+              "title": "Vice Chair Jefferson, \"The U.S. Economy and Monetary Policy\" (University of Virginia)",
+              "publisher": "Federal Reserve",
+              "date": "2026-10-01",
+              "url": "https://www.federalreserve.gov/newsevents/speech/jefferson20261001a.htm",
+              "category": "primary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "why",
+      "claims": [
+        {
+          "text": "Generative AI can now do parts of many office jobs: drafting, coding, answering customers.",
+          "label": "interpretation",
+          "sources": [
+            {
+              "title": "Brynjolfsson, Li and Raymond, \"Generative AI at Work\" (NBER Working Paper 31161)",
+              "publisher": "National Bureau of Economic Research",
+              "date": "2023-11",
+              "url": "https://www.nber.org/papers/w31161",
+              "category": "research"
+            },
+            {
+              "title": "Brynjolfsson, Chandar and Chen, \"Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of Artificial Intelligence\" (revised August 2026)",
+              "publisher": "Stanford Digital Economy Lab",
+              "date": "2026-08-12",
+              "url": "https://digitaleconomy.stanford.edu/publication/canaries-in-the-coal-mine-six-facts-about-the-recent-employment-effects-of-artificial-intelligence/",
+              "category": "research"
+            }
+          ]
+        },
+        {
+          "text": "The Stanford researchers found declines where AI mainly substitutes for what workers do. Where it mainly helps them, employment was flat or rising.",
+          "label": "interpretation",
+          "sources": [
+            {
+              "title": "Brynjolfsson, Chandar and Chen, \"Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of Artificial Intelligence\" (revised August 2026)",
+              "publisher": "Stanford Digital Economy Lab",
+              "date": "2026-08-12",
+              "url": "https://digitaleconomy.stanford.edu/publication/canaries-in-the-coal-mine-six-facts-about-the-recent-employment-effects-of-artificial-intelligence/",
+              "category": "research"
+            }
+          ]
+        },
+        {
+          "text": "Firms are spending heavily. The Fed describes business investment as robust and productivity growth as strong, and Vice Chair Jefferson noted AI-related demand pushing up some prices.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "FOMC statement, 28 October 2026",
+              "publisher": "Federal Reserve",
+              "date": "2026-10-28",
+              "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+              "category": "primary"
+            },
+            {
+              "title": "Vice Chair Jefferson, \"The U.S. Economy and Monetary Policy\" (University of Virginia)",
+              "publisher": "Federal Reserve",
+              "date": "2026-10-01",
+              "url": "https://www.federalreserve.gov/newsevents/speech/jefferson20261001a.htm",
+              "category": "primary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "history",
+      "claims": [
+        {
+          "text": "In Britain's Industrial Revolution, output per worker grew for decades while real wages stagnated, roughly the first half of the nineteenth century. Profits rose instead. Only after about 1850 did wages rise in step with productivity. The economic historian Robert Allen calls this \"Engels' pause\".",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Robert C. Allen, \"Engels' pause: Technical change, capital accumulation, and inequality in the British industrial revolution\", Explorations in Economic History 46(4)",
+              "publisher": "Elsevier (via RePEc)",
+              "date": "2009",
+              "url": "https://econpapers.repec.org/RePEc:eee:exehis:v:46:y:2009:i:4:p:418-435",
+              "category": "research"
+            }
+          ]
+        },
+        {
+          "text": "Both optimists and pessimists draw on that history: machines raised living standards in the long run, but for a generation most of the gains went to owners.",
+          "label": "interpretation",
+          "sources": [
+            {
+              "title": "Robert C. Allen, \"Engels' pause: Technical change, capital accumulation, and inequality in the British industrial revolution\", Explorations in Economic History 46(4)",
+              "publisher": "Elsevier (via RePEc)",
+              "date": "2009",
+              "url": "https://econpapers.repec.org/RePEc:eee:exehis:v:46:y:2009:i:4:p:418-435",
+              "category": "research"
+            }
+          ]
+        }
+      ],
+      "library": [
+        {
+          "work_id": "plato_republic",
+          "ref": "2.79",
+          "why": "The idea that specialised work is better work, two thousand years before the factory."
+        },
+        {
+          "work_id": "locke_second_treatise",
+          "ref": "27",
+          "why": "Locke on why the work of your hands is yours: a question automation sharpens."
+        }
+      ]
+    },
+    {
+      "part": "principles",
+      "claims": [
+        {
+          "text": "Automation versus augmentation: technology can replace a worker's tasks, or make the worker more productive. Which one dominates shapes who gains.",
+          "label": "interpretation",
+          "sources": [
+            {
+              "title": "Brynjolfsson, Chandar and Chen, \"Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of Artificial Intelligence\" (revised August 2026)",
+              "publisher": "Stanford Digital Economy Lab",
+              "date": "2026-08-12",
+              "url": "https://digitaleconomy.stanford.edu/publication/canaries-in-the-coal-mine-six-facts-about-the-recent-employment-effects-of-artificial-intelligence/",
+              "category": "research"
+            },
+            {
+              "title": "Brynjolfsson, Li and Raymond, \"Generative AI at Work\" (NBER Working Paper 31161)",
+              "publisher": "National Bureau of Economic Research",
+              "date": "2023-11",
+              "url": "https://www.nber.org/papers/w31161",
+              "category": "research"
+            }
+          ]
+        },
+        {
+          "text": "Higher productivity raises what an economy can produce. Whether wages follow depends on who owns the machines and how gains are shared, as the 1800s showed.",
+          "label": "interpretation",
+          "sources": [
+            {
+              "title": "Robert C. Allen, \"Engels' pause: Technical change, capital accumulation, and inequality in the British industrial revolution\", Explorations in Economic History 46(4)",
+              "publisher": "Elsevier (via RePEc)",
+              "date": "2009",
+              "url": "https://econpapers.repec.org/RePEc:eee:exehis:v:46:y:2009:i:4:p:418-435",
+              "category": "research"
+            },
+            {
+              "title": "Daron Acemoglu, \"The Simple Macroeconomics of AI\" (NBER Working Paper 32487)",
+              "publisher": "National Bureau of Economic Research",
+              "date": "2024-05",
+              "url": "https://www.nber.org/papers/w32487",
+              "category": "research"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "experts",
+      "claims": [
+        {
+          "text": "Modest: Daron Acemoglu estimates AI will raise total factor productivity by no more than about 0.66 percent over ten years.",
+          "label": "disputed",
+          "sources": [
+            {
+              "title": "Daron Acemoglu, \"The Simple Macroeconomics of AI\" (NBER Working Paper 32487)",
+              "publisher": "National Bureau of Economic Research",
+              "date": "2024-05",
+              "url": "https://www.nber.org/papers/w32487",
+              "category": "research"
+            }
+          ]
+        },
+        {
+          "text": "Helpful to beginners: in one study of 5,179 customer-support agents, an AI assistant raised productivity 14 percent on average, and 34 percent for novices.",
+          "label": "disputed",
+          "sources": [
+            {
+              "title": "Brynjolfsson, Li and Raymond, \"Generative AI at Work\" (NBER Working Paper 31161)",
+              "publisher": "National Bureau of Economic Research",
+              "date": "2023-11",
+              "url": "https://www.nber.org/papers/w31161",
+              "category": "research"
+            }
+          ]
+        },
+        {
+          "text": "Not mainly AI, yet: New York Fed researchers estimate remote work explains about 64 percent of the rise in young graduates' unemployment between 2017–19 and 2022–24, because it makes training new hires harder. They allow that AI may matter more later.",
+          "label": "interpretation",
+          "sources": [
+            {
+              "title": "Emanuel, Harrington and Pallais, \"Remote Work Leaves Younger Workers Sidelined\" (Liberty Street Economics)",
+              "publisher": "Federal Reserve Bank of New York",
+              "date": "2026-06-01",
+              "url": "https://libertystreeteconomics.newyorkfed.org/2026/06/remote-work-leaves-younger-workers-sidelined/",
+              "category": "research"
+            }
+          ]
+        },
+        {
+          "text": "The Stanford authors call their own findings early and descriptive, not proof that AI caused the decline.",
+          "label": "interpretation",
+          "sources": [
+            {
+              "title": "Brynjolfsson, Chandar and Chen, \"Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of Artificial Intelligence\" (revised August 2026)",
+              "publisher": "Stanford Digital Economy Lab",
+              "date": "2026-08-12",
+              "url": "https://digitaleconomy.stanford.edu/publication/canaries-in-the-coal-mine-six-facts-about-the-recent-employment-effects-of-artificial-intelligence/",
+              "category": "research"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "consequences",
+      "claims": [
+        {
+          "text": "Firms say they mostly plan to retrain workers rather than replace them, but expect to cut hiring plans, especially for college-educated workers.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Kartik B. Athreya, \"AI's Impact on Labor and Hiring\" (Liberty Street Economics)",
+              "publisher": "Federal Reserve Bank of New York",
+              "date": "2026-08-05",
+              "url": "https://libertystreeteconomics.newyorkfed.org/2026/08/ais-impact-on-labor-and-hiring/",
+              "category": "research"
+            }
+          ]
+        },
+        {
+          "text": "If entry-level jobs shrink, fewer people get the early experience that builds expertise. Both the AI and the remote-work research point to the bottom rung.",
+          "label": "interpretation",
+          "sources": [
+            {
+              "title": "Brynjolfsson, Chandar and Chen, \"Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of Artificial Intelligence\" (revised August 2026)",
+              "publisher": "Stanford Digital Economy Lab",
+              "date": "2026-08-12",
+              "url": "https://digitaleconomy.stanford.edu/publication/canaries-in-the-coal-mine-six-facts-about-the-recent-employment-effects-of-artificial-intelligence/",
+              "category": "research"
+            },
+            {
+              "title": "Emanuel, Harrington and Pallais, \"Remote Work Leaves Younger Workers Sidelined\" (Liberty Street Economics)",
+              "publisher": "Federal Reserve Bank of New York",
+              "date": "2026-06-01",
+              "url": "https://libertystreeteconomics.newyorkfed.org/2026/06/remote-work-leaves-younger-workers-sidelined/",
+              "category": "research"
+            }
+          ]
+        },
+        {
+          "text": "Whether AI brings a new \"Engels' pause\", years of rising output with flat wages, or a faster sharing of gains, is unknown.",
+          "label": "speculation",
+          "sources": [
+            {
+              "title": "Robert C. Allen, \"Engels' pause: Technical change, capital accumulation, and inequality in the British industrial revolution\", Explorations in Economic History 46(4)",
+              "publisher": "Elsevier (via RePEc)",
+              "date": "2009",
+              "url": "https://econpapers.repec.org/RePEc:eee:exehis:v:46:y:2009:i:4:p:418-435",
+              "category": "research"
+            },
+            {
+              "title": "Daron Acemoglu, \"The Simple Macroeconomics of AI\" (NBER Working Paper 32487)",
+              "publisher": "National Bureau of Economic Research",
+              "date": "2024-05",
+              "url": "https://www.nber.org/papers/w32487",
+              "category": "research"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "sources",
+      "claims": [
+        {
+          "text": "The New York Fed updates its figures on recent graduates every quarter.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "The Labor Market for Recent College Graduates",
+              "publisher": "Federal Reserve Bank of New York",
+              "date": "2026 Q3 data",
+              "url": "https://www.newyorkfed.org/research/college-labor-market",
+              "category": "research"
+            }
+          ]
+        },
+        {
+          "text": "The Stanford study tracks early-career employment in AI-exposed jobs as new data arrives.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Brynjolfsson, Chandar and Chen, \"Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of Artificial Intelligence\" (revised August 2026)",
+              "publisher": "Stanford Digital Economy Lab",
+              "date": "2026-08-12",
+              "url": "https://digitaleconomy.stanford.edu/publication/canaries-in-the-coal-mine-six-facts-about-the-recent-employment-effects-of-artificial-intelligence/",
+              "category": "research"
+            }
+          ]
+        }
+      ],
+      "library": [
+        {
+          "work_id": "plato_republic",
+          "ref": "2.79",
+          "why": "Plato on one person, one job."
+        },
+        {
+          "work_id": "locke_second_treatise",
+          "ref": "27",
+          "why": "Locke on labour and property."
+        }
+      ]
+    }
+  ]
+}
