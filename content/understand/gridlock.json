@@ -1,0 +1,342 @@
+{
+  "id": "gridlock",
+  "title": "Why is it so hard to pass laws in the US?",
+  "starting_point": "politics",
+  "as_of": "2026-11-04",
+  "summary": "A law needs the House, the Senate and the President, and in the Senate usually 60 of 100 votes. When the parties are far apart, that much agreement is rare. Whether that's the system protecting itself or failing is the real argument.",
+  "parts": [
+    {
+      "part": "what",
+      "claims": [
+        {
+          "text": "By mid-October 2026 the current Congress had passed 121 laws since January 2025, the second fewest at that point of any Congress in 40 years. Only the previous Congress passed fewer.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "So far, the 119th Congress is among the least productive of the past 40 years",
+              "publisher": "Pew Research Center",
+              "date": "2026-10-15",
+              "url": "https://www.pewresearch.org/short-reads/2026/10/15/so-far-the-119th-congress-is-among-the-least-productive-of-the-past-40-years/",
+              "category": "research"
+            }
+          ]
+        },
+        {
+          "text": "In autumn 2025 the federal government shut down for 43 days, the longest shutdown on record, after Congress couldn't agree on funding. The dispute was over extending health-insurance tax credits.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Trump signs government funding bill, ending record 43-day shutdown",
+              "publisher": "PBS NewsHour",
+              "date": "2025-11-13",
+              "url": "https://www.pbs.org/newshour/politics/trump-signs-government-funding-bill-ending-record-43-day-shutdown",
+              "category": "journalism"
+            }
+          ]
+        },
+        {
+          "text": "Presidents also act without Congress: Donald Trump signed 225 executive orders in 2025.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Executive Orders: Donald J. Trump, 2025",
+              "publisher": "Federal Register (National Archives)",
+              "date": "2025",
+              "url": "https://www.federalregister.gov/presidential-documents/executive-orders/donald-trump/2025",
+              "category": "primary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "why",
+      "claims": [
+        {
+          "text": "A bill becomes law only if both the House and the Senate pass the same text and the President signs it, or two-thirds of each chamber override a veto.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "The Constitution of the United States, Article I, Section 7",
+              "publisher": "National Archives",
+              "date": "1787",
+              "url": "https://www.archives.gov/founding-docs/constitution-transcript",
+              "category": "primary"
+            }
+          ]
+        },
+        {
+          "text": "In the Senate, ending debate on most bills takes 60 of the 100 votes. Without them, a minority can block a vote: the filibuster.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "About Filibusters and Cloture",
+              "publisher": "U.S. Senate",
+              "date": "ongoing",
+              "url": "https://www.senate.gov/about/powers-procedures/filibusters-cloture.htm",
+              "category": "primary"
+            }
+          ]
+        },
+        {
+          "text": "The political scientist Sarah Binder finds that gridlock grows when the parties polarize and when the House and Senate disagree, whichever party holds power.",
+          "label": "interpretation",
+          "sources": [
+            {
+              "title": "Sarah A. Binder, \"Polarized We Govern?\"",
+              "publisher": "Brookings Institution",
+              "date": "2014-05-27",
+              "url": "https://www.brookings.edu/articles/polarized-we-govern/",
+              "category": "research"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "history",
+      "claims": [
+        {
+          "text": "The Constitution's authors built in friction on purpose. Federalist No. 51 argued that \"Ambition must be made to counteract ambition.\"",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "The Federalist No. 51",
+              "publisher": "Avalon Project, Yale Law School",
+              "date": "1788-02-08",
+              "url": "https://avalon.law.yale.edu/18th_century/fed51.asp",
+              "category": "primary"
+            }
+          ]
+        },
+        {
+          "text": "The 60-vote rule is not in the Constitution. The Senate first allowed a two-thirds vote to end debate in 1917, and lowered the bar to 60 votes in 1975.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "About Filibusters and Cloture",
+              "publisher": "U.S. Senate",
+              "date": "ongoing",
+              "url": "https://www.senate.gov/about/powers-procedures/filibusters-cloture.htm",
+              "category": "primary"
+            }
+          ]
+        },
+        {
+          "text": "Binder argues that today's frequent gridlock is an unintended consequence of that design, not what the framers aimed for. Others argue they intended it.",
+          "label": "disputed",
+          "sources": [
+            {
+              "title": "Sarah A. Binder, Stalemate: Causes and Consequences of Legislative Gridlock",
+              "publisher": "Brookings Institution Press",
+              "date": "2003",
+              "url": "https://www.brookings.edu/books/stalemate/",
+              "category": "research"
+            }
+          ]
+        }
+      ],
+      "library": [
+        {
+          "work_id": "locke_second_treatise",
+          "ref": "143",
+          "why": "Locke on why lawmakers shouldn't also hold the power to enforce the law."
+        },
+        {
+          "work_id": "hobbes_leviathan",
+          "ref": "29.12",
+          "why": "Hobbes's opposite view: \"Powers divided mutually destroy each other.\""
+        }
+      ]
+    },
+    {
+      "part": "principles",
+      "claims": [
+        {
+          "text": "Separation of powers: Locke argued it is too great a temptation for the same people to make the laws and also carry them out.",
+          "label": "interpretation",
+          "sources": [
+            {
+              "title": "John Locke, Second Treatise of Government, §143",
+              "publisher": "Project Gutenberg",
+              "date": "1689",
+              "url": "https://www.gutenberg.org/ebooks/7370",
+              "category": "primary"
+            }
+          ]
+        },
+        {
+          "text": "Hobbes argued the reverse: dividing a state's power is a step toward dissolving it.",
+          "label": "interpretation",
+          "sources": [
+            {
+              "title": "Thomas Hobbes, Leviathan, ch. XXIX",
+              "publisher": "Project Gutenberg",
+              "date": "1651",
+              "url": "https://www.gutenberg.org/ebooks/3207",
+              "category": "primary"
+            }
+          ]
+        },
+        {
+          "text": "Checks and balances trade speed for safety. It is hard to pass a bad law, and equally hard to pass a good one.",
+          "label": "interpretation",
+          "sources": [
+            {
+              "title": "The Federalist No. 51",
+              "publisher": "Avalon Project, Yale Law School",
+              "date": "1788-02-08",
+              "url": "https://avalon.law.yale.edu/18th_century/fed51.asp",
+              "category": "primary"
+            },
+            {
+              "title": "Sarah A. Binder, Stalemate: Causes and Consequences of Legislative Gridlock",
+              "publisher": "Brookings Institution Press",
+              "date": "2003",
+              "url": "https://www.brookings.edu/books/stalemate/",
+              "category": "research"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "experts",
+      "claims": [
+        {
+          "text": "One view: gridlock is the system working, forcing wide agreement before national law changes, as Federalist No. 51 intended.",
+          "label": "disputed",
+          "sources": [
+            {
+              "title": "The Federalist No. 51",
+              "publisher": "Avalon Project, Yale Law School",
+              "date": "1788-02-08",
+              "url": "https://avalon.law.yale.edu/18th_century/fed51.asp",
+              "category": "primary"
+            }
+          ]
+        },
+        {
+          "text": "Another: Binder found about three-quarters of the most prominent issues in Washington stuck in gridlock by the early 2010s, which she links mainly to polarization rather than the rules alone.",
+          "label": "disputed",
+          "sources": [
+            {
+              "title": "Sarah A. Binder, \"Polarized We Govern?\"",
+              "publisher": "Brookings Institution",
+              "date": "2014-05-27",
+              "url": "https://www.brookings.edu/articles/polarized-we-govern/",
+              "category": "research"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "consequences",
+      "claims": [
+        {
+          "text": "When Congress can't agree on spending, parts of the government close. The 2025 shutdown lasted 43 days.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Trump signs government funding bill, ending record 43-day shutdown",
+              "publisher": "PBS NewsHour",
+              "date": "2025-11-13",
+              "url": "https://www.pbs.org/newshour/politics/trump-signs-government-funding-bill-ending-record-43-day-shutdown",
+              "category": "journalism"
+            }
+          ]
+        },
+        {
+          "text": "When laws don't pass, presidents rely more on executive orders. Those can be undone by the next president: the Federal Register lists orders that revoke earlier ones.",
+          "label": "interpretation",
+          "sources": [
+            {
+              "title": "Executive Orders: Donald J. Trump, 2025",
+              "publisher": "Federal Register (National Archives)",
+              "date": "2025",
+              "url": "https://www.federalregister.gov/presidential-documents/executive-orders/donald-trump/2025",
+              "category": "primary"
+            }
+          ]
+        },
+        {
+          "text": "Whether polarization eases, or the Senate changes its rules, will decide whether the next Congress passes more. Neither is predictable now.",
+          "label": "speculation",
+          "sources": [
+            {
+              "title": "Sarah A. Binder, \"Polarized We Govern?\"",
+              "publisher": "Brookings Institution",
+              "date": "2014-05-27",
+              "url": "https://www.brookings.edu/articles/polarized-we-govern/",
+              "category": "research"
+            },
+            {
+              "title": "About Filibusters and Cloture",
+              "publisher": "U.S. Senate",
+              "date": "ongoing",
+              "url": "https://www.senate.gov/about/powers-procedures/filibusters-cloture.htm",
+              "category": "primary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "sources",
+      "claims": [
+        {
+          "text": "Federalist No. 51 is short and readable: the founders' own case for checks and balances.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "The Federalist No. 51",
+              "publisher": "Avalon Project, Yale Law School",
+              "date": "1788-02-08",
+              "url": "https://avalon.law.yale.edu/18th_century/fed51.asp",
+              "category": "primary"
+            }
+          ]
+        },
+        {
+          "text": "The Senate's own page explains the filibuster and cloture.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "About Filibusters and Cloture",
+              "publisher": "U.S. Senate",
+              "date": "ongoing",
+              "url": "https://www.senate.gov/about/powers-procedures/filibusters-cloture.htm",
+              "category": "primary"
+            }
+          ]
+        },
+        {
+          "text": "Pew's count shows how many laws each recent Congress passed.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "So far, the 119th Congress is among the least productive of the past 40 years",
+              "publisher": "Pew Research Center",
+              "date": "2026-10-15",
+              "url": "https://www.pewresearch.org/short-reads/2026/10/15/so-far-the-119th-congress-is-among-the-least-productive-of-the-past-40-years/",
+              "category": "research"
+            }
+          ]
+        }
+      ],
+      "library": [
+        {
+          "work_id": "locke_second_treatise",
+          "ref": "143",
+          "why": "Locke on separating the power to make laws from the power to enforce them."
+        },
+        {
+          "work_id": "hobbes_leviathan",
+          "ref": "29.12",
+          "why": "Hobbes on why a divided sovereign can't stand."
+        }
+      ]
+    }
+  ]
+}

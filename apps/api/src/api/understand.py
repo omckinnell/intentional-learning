@@ -14,6 +14,8 @@ from typing import Literal
 
 from pydantic import BaseModel, Field, HttpUrl
 
+from api.db.vocab import STARTING_POINTS
+
 PARTS = (
     ("what", "What happened?"),
     ("why", "Why did it happen?"),
@@ -68,10 +70,12 @@ class StandingQuestion(BaseModel):
 
 
 def load_questions(directory: Path) -> list[StandingQuestion]:
-    return [
+    """Every standing question, in the starting points' order (D-015)."""
+    questions = [
         StandingQuestion.model_validate(json.loads(path.read_text()))
         for path in sorted(directory.glob("*.json"))
     ]
+    return sorted(questions, key=lambda q: STARTING_POINTS.index(q.starting_point))
 
 
 def problems(question: StandingQuestion) -> list[str]:

@@ -1,0 +1,325 @@
+{
+  "id": "great_power_war",
+  "title": "Are rising and ruling powers doomed to fight?",
+  "starting_point": "war",
+  "as_of": "2026-11-04",
+  "summary": "The US and China are rivals, but in 2026 they have been talking: two state visits and a trade truce. Whether rivalry between a rising and a ruling power tends to end in war is one of the most argued questions in international politics, and it goes back to Thucydides.",
+  "parts": [
+    {
+      "part": "what",
+      "claims": [
+        {
+          "text": "Xi Jinping made a state visit to Washington in September 2026. The two governments agreed to lower tariffs on $30 billion of goods in each direction and to start a dialogue on advanced AI. The White House's summary doesn't mention Taiwan.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Fact Sheet: President Donald J. Trump Advances a Fair and Reciprocal Relationship with China While Hosting Historic State Visit",
+              "publisher": "The White House",
+              "date": "2026-09-25",
+              "url": "https://www.whitehouse.gov/fact-sheets/2026/09/fact-sheet-president-donald-j-trump-advances-a-fair-and-reciprocal-relationship-with-china-while-hosting-historic-state-visit/",
+              "category": "primary"
+            }
+          ]
+        },
+        {
+          "text": "That followed Donald Trump's state visit to Beijing in May 2026, and a trade truce agreed in South Korea in late October 2025 that suspended higher US tariffs until 10 November 2026.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Fact Sheet: President Donald J. Trump Secures Historic Deals with China",
+              "publisher": "The White House",
+              "date": "May 2026",
+              "url": "https://www.whitehouse.gov/fact-sheets/2026/05/fact-sheet-president-donald-j-trump-secures-historic-deals-with-china-delivering-for-american-workers-farmers-and-industry/",
+              "category": "primary"
+            },
+            {
+              "title": "Fact Sheet: President Donald J. Trump Strikes Deal on Economic and Trade Relations with China",
+              "publisher": "The White House",
+              "date": "2025-11-01",
+              "url": "https://www.whitehouse.gov/fact-sheets/2025/11/fact-sheet-president-donald-j-trump-strikes-deal-on-economic-and-trade-relations-with-china/",
+              "category": "primary"
+            }
+          ]
+        },
+        {
+          "text": "The military rivalry hasn't paused. The Pentagon estimated China had more than 600 operational nuclear warheads by mid-2024, and would pass 1,000 by 2030.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Report: Despite Corruption Problems, China Progresses Toward Modernization (on the 2024 China Military Power Report)",
+              "publisher": "U.S. Department of Defense",
+              "date": "2024-12-18",
+              "url": "https://www.war.gov/News/News-Stories/Article/Article/4011541/report-despite-corruption-problems-china-progresses-toward-modernization/",
+              "category": "primary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "why",
+      "claims": [
+        {
+          "text": "The worry has a name: the \"Thucydides Trap\", after the Athenian historian's verdict on his own war: \"The growth of the power of Athens, and the alarm which this inspired in Lacedaemon, made war inevitable.\"",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Thucydides, History of the Peloponnesian War, 1.23 (trans. Richard Crawley)",
+              "publisher": "Project Gutenberg",
+              "date": "c. 400 BCE",
+              "url": "https://www.gutenberg.org/ebooks/7142",
+              "category": "primary"
+            }
+          ]
+        },
+        {
+          "text": "Graham Allison of Harvard applied it to the US and China. His study found that in 12 of 16 cases over 500 years where a rising power threatened to displace a ruling one, the rivalry ended in war.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Thucydides's Trap Case File",
+              "publisher": "Belfer Center, Harvard Kennedy School",
+              "date": "ongoing",
+              "url": "https://www.belfercenter.org/thucydides-trap/case-file",
+              "category": "research"
+            }
+          ]
+        },
+        {
+          "text": "On this view, the danger comes less from what either side wants than from the shift in power itself, and the fear it creates.",
+          "label": "interpretation",
+          "sources": [
+            {
+              "title": "Thucydides's Trap Case File",
+              "publisher": "Belfer Center, Harvard Kennedy School",
+              "date": "ongoing",
+              "url": "https://www.belfercenter.org/thucydides-trap/case-file",
+              "category": "research"
+            },
+            {
+              "title": "Thucydides, History of the Peloponnesian War, 1.23 (trans. Richard Crawley)",
+              "publisher": "Project Gutenberg",
+              "date": "c. 400 BCE",
+              "url": "https://www.gutenberg.org/ebooks/7142",
+              "category": "primary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "history",
+      "claims": [
+        {
+          "text": "Four of Allison's sixteen rivalries ended without war, among them Britain and the United States around 1900, and the United States and the Soviet Union in the Cold War.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Thucydides's Trap Case File",
+              "publisher": "Belfer Center, Harvard Kennedy School",
+              "date": "ongoing",
+              "url": "https://www.belfercenter.org/thucydides-trap/case-file",
+              "category": "research"
+            }
+          ]
+        },
+        {
+          "text": "Thucydides separates this deep cause from the immediate quarrels each side gave for breaking the peace, and records both.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Thucydides, History of the Peloponnesian War, 1.23 (trans. Richard Crawley)",
+              "publisher": "Project Gutenberg",
+              "date": "c. 400 BCE",
+              "url": "https://www.gutenberg.org/ebooks/7142",
+              "category": "primary"
+            }
+          ]
+        }
+      ],
+      "library": [
+        {
+          "work_id": "thucydides_history",
+          "ref": "1.23",
+          "why": "The sentence the whole debate comes from."
+        }
+      ]
+    },
+    {
+      "part": "principles",
+      "claims": [
+        {
+          "text": "Power-transition thinking: a ruling power that fears being overtaken may act while it still can, and a rising power may press its advantage. Either can start a war neither wanted.",
+          "label": "interpretation",
+          "sources": [
+            {
+              "title": "Thucydides's Trap Case File",
+              "publisher": "Belfer Center, Harvard Kennedy School",
+              "date": "ongoing",
+              "url": "https://www.belfercenter.org/thucydides-trap/case-file",
+              "category": "research"
+            }
+          ]
+        },
+        {
+          "text": "Joseph Nye named the opposite danger the \"Kindleberger Trap\": a rising power too weak or unwilling to help keep order, as the economist Charles Kindleberger argued the US was in the 1930s.",
+          "label": "interpretation",
+          "sources": [
+            {
+              "title": "Joseph S. Nye Jr., \"The Kindleberger Trap\"",
+              "publisher": "Project Syndicate",
+              "date": "2017-01-09",
+              "url": "https://www.project-syndicate.org/commentary/trump-china-kindleberger-trap-by-joseph-s--nye-2017-01",
+              "category": "commentary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "experts",
+      "claims": [
+        {
+          "text": "Allison doesn't claim war is inevitable: four of his own sixteen rivalries avoided it. He presents the trap as a warning about what happens if neither side adjusts.",
+          "label": "interpretation",
+          "sources": [
+            {
+              "title": "Thucydides's Trap Case File",
+              "publisher": "Belfer Center, Harvard Kennedy School",
+              "date": "ongoing",
+              "url": "https://www.belfercenter.org/thucydides-trap/case-file",
+              "category": "research"
+            }
+          ]
+        },
+        {
+          "text": "Hal Brands and Michael Beckley argue the frame is wrong for China: it is a peaking power, not a rising one, and a power whose window is closing may act more aggressively to lock in gains, most dangerously over Taiwan.",
+          "label": "disputed",
+          "sources": [
+            {
+              "title": "Hal Brands and Michael Beckley, \"China Is a Declining Power—and That's the Problem\"",
+              "publisher": "Foreign Policy",
+              "date": "2021-09-24",
+              "url": "https://foreignpolicy.com/2021/09/24/china-great-power-united-states/",
+              "category": "commentary"
+            }
+          ]
+        },
+        {
+          "text": "Nye argues the bigger risk may be a China that seems too weak rather than too strong.",
+          "label": "disputed",
+          "sources": [
+            {
+              "title": "Joseph S. Nye Jr., \"The Kindleberger Trap\"",
+              "publisher": "Project Syndicate",
+              "date": "2017-01-09",
+              "url": "https://www.project-syndicate.org/commentary/trump-china-kindleberger-trap-by-joseph-s--nye-2017-01",
+              "category": "commentary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "consequences",
+      "claims": [
+        {
+          "text": "Taiwan is where analysts most often expect a clash. Its president said in October 2026 that a record defence budget, more than 3 percent of GDP for 2027, aims \"to deter war\".",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Taiwan president says defence spending boost aims to 'deter war'",
+              "publisher": "Al Jazeera",
+              "date": "2026-10-10",
+              "url": "https://www.aljazeera.com/news/2026/10/10/taiwan-president-says-defence-spending-boost-aims-to-deter-war",
+              "category": "journalism"
+            }
+          ]
+        },
+        {
+          "text": "The tariff truce's suspension of higher US tariffs runs out on 10 November 2026.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Fact Sheet: President Donald J. Trump Strikes Deal on Economic and Trade Relations with China",
+              "publisher": "The White House",
+              "date": "2025-11-01",
+              "url": "https://www.whitehouse.gov/fact-sheets/2025/11/fact-sheet-president-donald-j-trump-strikes-deal-on-economic-and-trade-relations-with-china/",
+              "category": "primary"
+            }
+          ]
+        },
+        {
+          "text": "Whether the summits mark a lasting thaw or a pause in a long rivalry is unknown. Supporters of each view cite the same 2026 meetings.",
+          "label": "speculation",
+          "sources": [
+            {
+              "title": "Fact Sheet: President Donald J. Trump Advances a Fair and Reciprocal Relationship with China While Hosting Historic State Visit",
+              "publisher": "The White House",
+              "date": "2026-09-25",
+              "url": "https://www.whitehouse.gov/fact-sheets/2026/09/fact-sheet-president-donald-j-trump-advances-a-fair-and-reciprocal-relationship-with-china-while-hosting-historic-state-visit/",
+              "category": "primary"
+            },
+            {
+              "title": "Hal Brands and Michael Beckley, \"China Is a Declining Power—and That's the Problem\"",
+              "publisher": "Foreign Policy",
+              "date": "2021-09-24",
+              "url": "https://foreignpolicy.com/2021/09/24/china-great-power-united-states/",
+              "category": "commentary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "sources",
+      "claims": [
+        {
+          "text": "Allison's case file lists all sixteen rivalries, so you can judge his choices yourself.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Thucydides's Trap Case File",
+              "publisher": "Belfer Center, Harvard Kennedy School",
+              "date": "ongoing",
+              "url": "https://www.belfercenter.org/thucydides-trap/case-file",
+              "category": "research"
+            }
+          ]
+        },
+        {
+          "text": "The White House fact sheets give the US government's own account of each summit.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Fact Sheet: President Donald J. Trump Advances a Fair and Reciprocal Relationship with China While Hosting Historic State Visit",
+              "publisher": "The White House",
+              "date": "2026-09-25",
+              "url": "https://www.whitehouse.gov/fact-sheets/2026/09/fact-sheet-president-donald-j-trump-advances-a-fair-and-reciprocal-relationship-with-china-while-hosting-historic-state-visit/",
+              "category": "primary"
+            },
+            {
+              "title": "Fact Sheet: President Donald J. Trump Strikes Deal on Economic and Trade Relations with China",
+              "publisher": "The White House",
+              "date": "2025-11-01",
+              "url": "https://www.whitehouse.gov/fact-sheets/2025/11/fact-sheet-president-donald-j-trump-strikes-deal-on-economic-and-trade-relations-with-china/",
+              "category": "primary"
+            }
+          ]
+        }
+      ],
+      "library": [
+        {
+          "work_id": "thucydides_history",
+          "ref": "1.23",
+          "why": "Thucydides on the war's \"real cause\"."
+        },
+        {
+          "work_id": "thucydides_history",
+          "ref": "5.126",
+          "why": "The Melian Dialogue: what Athenian power sounded like up close."
+        }
+      ]
+    }
+  ]
+}
