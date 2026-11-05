@@ -1252,6 +1252,41 @@ No candidate was dropped for a non-verbatim quote or a missing passage.
 - Region pull trades some accuracy (an idea's place reflects its starting point as well as its connections) for legibility.
 - Out-of-scope note in PRD §8 updated.
 
+## D-064 — Reading step by step, each step with a short guide's note
+**Status:** Proposed · **Date:** 2026-11-05 · **Related:** D-023, D-028, D-038, D-040, D-049, PRD principle 6
+
+**Decision:**
+- **Texts open step by step** (the founder's request). One step is a few passages, about 150–300 words:
+  - short passages are grouped (Plato's single lines of dialogue, for example), and a long one stands alone
+  - steps never cross a chapter or split a passage, so citations stay whole
+  - **Full text** switches to the continuous reader, and **Step by step** switches back
+- **Each step has a Guide's note** under the passages: one or two sentences, 35 words at most (the founder: "this small step by step analysis will be short").
+  - It says what's happening in the step and why it matters.
+  - It sits in a tinted box labelled "Guide's note · written by the guide (AI) from this step's passages", in the interface font, apart from the source in Literata (PRD principle 6).
+- **What comes next is always the reader's choice:**
+  - **Continue** goes to the next step. On a chapter's last step it becomes "Next: <chapter>".
+  - **Change topic** opens a sheet: skip ahead to the next chapter, follow one of this part's connections (up to four, each with its sentence), or go to Explore.
+  - **Back a step.** Nothing advances by itself.
+- **Links to a passage** (`#p-13.9`, from connection cards, the commonplace book and Understand) open the step that holds it.
+- The guide sheet, Explain this, Keep this, modern spelling and focus mode all work in step view as before.
+- **How notes are made:** written ahead and stored in `content/steps/<work>.json`, steps and notes together.
+  - Each step is **one small Haiku request**, with the step before it for continuity.
+  - A request for a whole part's notes was tried first. It came back with 1 note for 37 steps, then 11 for 9 and 10 for 9, so it was dropped.
+  - Notes over 60 words, or empty, are flagged and not shown.
+  - Works without notes are still read step by step.
+- **API:**
+  - `GET /works/{id}/parts/{key}/steps/{index}`: the step's passages and note
+  - `GET /works/{id}/parts/{key}/steps?ref=`: which step holds a passage
+
+**Why:**
+- The founder wants each passage to arrive on its own, with a little explanation, and the reader to move on deliberately. Short steps suit phones and short sessions (D-017).
+- Writing notes ahead keeps reading instant and the notes the same for everyone. The cost is about a cent per 100 steps with Haiku, roughly $1 for the whole library.
+
+**Tradeoff:**
+- **Notes aren't individually reviewed.** A sample should be graded with the faithfulness grader (D-036) before the whole library is generated.
+- **"Continue reading" on Today returns to the start of the chapter, not the step.** Positions are kept per part (D-053).
+- **Reading straight through takes more taps.** Full text is one tap away.
+
 ---
 
 ## Template

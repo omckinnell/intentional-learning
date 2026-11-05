@@ -623,3 +623,35 @@ export async function getGraph(): Promise<Graph | null> {
   cacheLife("minutes");
   return getJson<Graph>("/graph");
 }
+
+/** One step of a part (D-064): a few passages and the guide's short note on them. */
+export type StepPage = {
+  work_id: string;
+  work_title: string;
+  citation_scheme: string | null;
+  part: PartLink;
+  index: number;
+  total: number;
+  passages: Passage[];
+  note: string | null;
+  note_model: string | null;
+  previous_part: PartLink | null;
+  next_part: PartLink | null;
+  modern_spelling_available: boolean;
+};
+
+export async function getStep(workId: string, partKey: string, index: number): Promise<StepPage | null> {
+  "use cache";
+  cacheLife("minutes");
+  return getJson(
+    `/works/${encodeURIComponent(workId)}/parts/${encodeURIComponent(partKey)}/steps/${index}`,
+  );
+}
+
+/** Which step of a part holds a passage, so links to a passage open the right step. */
+export async function getStepAt(workId: string, partKey: string, ref: string): Promise<number | null> {
+  const found = await getJson<{ index: number }>(
+    `/works/${encodeURIComponent(workId)}/parts/${encodeURIComponent(partKey)}/steps?ref=${encodeURIComponent(ref)}`,
+  );
+  return found?.index ?? null;
+}
