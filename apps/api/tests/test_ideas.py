@@ -8,6 +8,7 @@ from sqlalchemy.orm import Session
 from api.auth import TokenVerifier
 from api.config import Settings
 from api.db.models import UserNodeState
+from api.db.vocab import STARTING_POINTS
 from api.deps import db_session
 from api.ingest.load import load_work
 from api.main import create_app
@@ -90,3 +91,18 @@ def test_the_map_centres_on_the_latest_idea_and_shows_the_frontier(
     frontier = {i["id"] for i in body["frontier"]}
     assert "thucydides_history" in frontier and "marcus_meditations" in frontier
     assert not frontier & {"stoicism", "hobbes_leviathan"}
+
+
+def test_the_whole_map_holds_every_published_idea_and_connection(client: TestClient):
+    body = client.get("/graph").json()
+    published = {e["id"] for e in body["edges"]}
+    assert published and all(e["review"] == "curated" for e in body["edges"])
+    ids = {n["id"] for n in body["nodes"]}
+    assert all(e["source"] in ids and e["target"] in ids for e in body["edges"])
+    assert all(0 <= n["x"] <= 1000 and 0 <= n["y"] <= 1000 for n in body["nodes"])
+    leviathan = next(n for n in body["nodes"] if n["id"] == "hobbes_leviathan")
+    assert leviathan["degree"] == sum(
+        "hobbes_leviathan" in (e["source"], e["target"]) for e in body["edges"]
+    )
+    assert [r["starting_point"] for r in body["regions"]] == list(STARTING_POINTS)
+    assert client.get("/graph").json() == body  # the same layout every visit

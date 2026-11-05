@@ -610,3 +610,16 @@ export async function getMyMap(accessToken: string): Promise<MyMap | null> {
     return null;
   }
 }
+
+/** The whole map (D-063): every idea with a published connection, as the API lays it out. */
+export type Graph = {
+  nodes: { id: string; label: string; type: string; starting_point: StartingPointId; x: number; y: number; degree: number }[];
+  edges: { id: string; source: string; target: string; review: ConnectionCard["review"] }[];
+  regions: { starting_point: StartingPointId; x: number; y: number; anchor: "start" | "middle" | "end" }[];
+};
+
+export async function getGraph(): Promise<Graph | null> {
+  "use cache";
+  cacheLife("minutes");
+  return getJson<Graph>("/graph");
+}

@@ -43,7 +43,7 @@ Every text pairing meets WCAG AA (4.5:1). Debated items use ochre, never red: di
 
 ## Navigation
 
-Four tabs: **Today · Library · Map · Commonplace**. The **Guide** is a button available everywhere and a sheet inside the reader, never a tab (D-008: the AI is a companion, not a destination). **Built (D-062):** bottom tabs on phones, a left rail on wide screens, hidden inside the reader, onboarding and sessions. The Map tab is the local map centred on your latest idea, with your explored ideas and the frontier listed beneath.
+Four tabs: **Today · Library · Map · Commonplace**. The **Guide** is a button available everywhere and a sheet inside the reader, never a tab (D-008: the AI is a companion, not a destination). **Built (D-062):** bottom tabs on phones, a left rail on wide screens, hidden inside the reader, onboarding and sessions. The Map tab is the local map centred on your latest idea, with your explored ideas and the frontier listed beneath. Its **Whole map** view (D-063) shows every idea and connection as one network grouped by starting point: zoom to read names, tap an idea to light up its connections.
 
 ## Screens
 
@@ -74,5 +74,4 @@ Library browse · Socratic mode · settings · dark mode · desktop layout.
 ## Open design questions
 
 - Does the reader's guide sheet (Summary · Ask · Connections) need a fourth view for your notes on the passage?
-- How should the map behave past one step out: tap to recentre, or a separate "zoom out" view?
 - Should "Revisit" prompts appear in the Commonplace book only, or occasionally on Today?
