@@ -7,7 +7,8 @@ import { Card } from "@/components/connection-cards";
 import { KeepButton } from "@/components/keep-button";
 import { LocalMap } from "@/components/local-map";
 import { MarkExplored } from "@/components/mark-explored";
-import { getCommonplace, getExplored, getIdea } from "@/lib/api";
+import { ThreadCard } from "@/components/thread-card";
+import { getCommonplace, getExplored, getIdea, getThreads } from "@/lib/api";
 import { readerAccessToken } from "@/lib/supabase/token";
 
 type Props = PageProps<"/idea/[id]">;
@@ -34,6 +35,8 @@ async function Idea({ params }: Pick<Props, "params">) {
     ? await Promise.all([getExplored(token), getCommonplace(token)])
     : [new Set<string>(), null];
   const kept = Boolean(book?.some((e) => e.idea?.id === idea.id));
+  // Every screen can lead into a thread (PRD §7): the ones that pass through this idea.
+  const threads = (await getThreads()).filter((t) => t.stops.some((s) => s.id === idea.id));
 
   return (
     <>
@@ -67,6 +70,17 @@ async function Idea({ params }: Pick<Props, "params">) {
               : "Sign in to see which of these you've explored."}{" "}
             Tap an idea to move the map there.
           </p>
+
+          {threads.length > 0 && (
+            <section className="flex flex-col gap-3">
+              <h2 className="text-[11px] font-semibold tracking-[0.06em] text-ink-muted uppercase">
+                {threads.length === 1 ? "A thread" : `${threads.length} threads`} through {idea.label}
+              </h2>
+              {threads.map((t) => (
+                <ThreadCard key={t.id} thread={t} />
+              ))}
+            </section>
+          )}
 
           <section className="flex flex-col gap-3">
             <h2 className="text-[11px] font-semibold tracking-[0.06em] text-ink-muted uppercase">

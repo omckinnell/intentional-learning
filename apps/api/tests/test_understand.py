@@ -3,9 +3,11 @@
 import pytest
 from fastapi.testclient import TestClient
 from pydantic import ValidationError
+from sqlalchemy import select
 from sqlalchemy.orm import Session
 
 from api.config import Settings
+from api.db.models import Node
 from api.deps import db_session
 from api.ingest.load import load_work
 from api.ingest.parse import parse_text
@@ -57,6 +59,7 @@ def minimal(**changes) -> dict:
         "title": "Q?",
         "starting_point": "money",
         "as_of": "2026-11-04",
+        "review_by": "2026-12-01",
         "summary": "s",
         "parts": parts,
         **changes,
@@ -75,6 +78,8 @@ def test_the_checks_catch_a_broken_explainer():
     uncited["parts"][0]["claims"][0]["sources"] = []
     with pytest.raises(ValidationError):
         StandingQuestion.model_validate(uncited)
+    stale = minimal(review_by="2026-11-04")
+    assert "review_by" in problems(StandingQuestion.model_validate(stale))[0]
     unlabelled = minimal()
     unlabelled["parts"][0]["claims"][0]["label"] = "probably"
     with pytest.raises(ValidationError):
@@ -99,4 +104,13 @@ def test_a_question_comes_with_headings_and_library_links(client: TestClient):
     links = [link for p in detail["parts"] for link in p["library"]]
     assert links and all(link["work_title"] for link in links)
     assert any(link["part_key"] == "6" for link in links)
+    assert [i["id"] for i in detail["ideas"]][:1] == ["federal_reserve"]
     assert client.get("/understand/nope").status_code == 404
+
+
+def test_every_related_idea_is_in_the_graph(session: Session):
+    seed_paper_graph(session, Settings().content_dir / "paper-graph")
+    known = set(session.scalars(select(Node.id)))
+    for q in QUESTIONS:
+        assert q.ideas, q.id  # every explainer leads into the graph (PRD §7)
+        assert set(q.ideas) <= known, (q.id, set(q.ideas) - known)

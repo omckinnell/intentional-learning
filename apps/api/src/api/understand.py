@@ -65,8 +65,12 @@ class StandingQuestion(BaseModel):
     title: str
     starting_point: Literal["philosophy", "politics", "war", "money", "revolutions"]
     as_of: date  # when the facts were last checked
+    review_by: date  # when the facts are due to be checked again; the page warns after this
     summary: str  # one or two sentences: the short answer, labelled as the guide's
     parts: list[Part]
+    # Ideas in the graph to follow it into (PRD §7: every screen leads on to connections
+    # and threads), as node ids.
+    ideas: list[str] = Field(default_factory=list)
 
 
 def load_questions(directory: Path) -> list[StandingQuestion]:
@@ -90,6 +94,8 @@ def problems(question: StandingQuestion) -> list[str]:
     sources = next((p for p in question.parts if p.part == "sources"), None)
     if sources and not (sources.claims or sources.library):
         found.append(f"{question.id}: no primary sources to read")
+    if question.review_by <= question.as_of:
+        found.append(f"{question.id}: review_by must come after as_of")
     experts = next((p for p in question.parts if p.part == "experts"), None)
     if experts and not any(c.label in ("disputed", "interpretation") for c in experts.claims):
         found.append(f"{question.id}: the experts part shows no disagreement or interpretation")

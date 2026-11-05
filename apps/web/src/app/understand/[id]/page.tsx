@@ -1,10 +1,12 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { connection } from "next/server";
 import { Suspense } from "react";
 
 import { BackLink } from "@/components/back-link";
 import { ClaimLabelChip } from "@/components/claim-label";
-import { getQuestion, type Claim } from "@/lib/api";
+import { ThreadCard } from "@/components/thread-card";
+import { getQuestion, getThreads, type Claim } from "@/lib/api";
 import { STARTING_POINT_NAMES } from "@/lib/starting-points";
 
 type Props = PageProps<"/understand/[id]">;
@@ -29,11 +31,18 @@ async function Question({ params }: Pick<Props, "params">) {
   const { id } = await params;
   const q = await getQuestion(id);
   if (!q) notFound();
-  const checked = new Date(`${q.as_of}T12:00:00Z`).toLocaleDateString("en-GB", {
-    day: "numeric",
-    month: "long",
-    year: "numeric",
-  });
+  await connection(); // "due for review" depends on today's date
+  const asDate = (iso: string) =>
+    new Date(`${iso}T12:00:00Z`).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
+  const checked = asDate(q.as_of);
+  const overdue = new Date().toISOString().slice(0, 10) > q.review_by;
+  const ideaIds = new Set(q.ideas.map((i) => i.id));
+  // The threads sharing most stops with this question's ideas, at most two.
+  const overlap = (t: { stops: { id: string }[] }) => t.stops.filter((s) => ideaIds.has(s.id)).length;
+  const threads = (await getThreads())
+    .filter((t) => overlap(t) > 0)
+    .sort((a, b) => overlap(b) - overlap(a))
+    .slice(0, 2);
 
   return (
     <>
@@ -42,6 +51,11 @@ async function Question({ params }: Pick<Props, "params">) {
           {STARTING_POINT_NAMES[q.starting_point]} · checked {checked}
         </p>
         <h1 className="font-serif text-[27px] leading-tight font-semibold">{q.title}</h1>
+        {overdue && (
+          <p role="note" className="rounded-[14px] bg-debated-wash px-4 py-3 text-[14px] leading-relaxed text-debated">
+            Due for a fresh check since {asDate(q.review_by)}. Some figures below may be out of date.
+          </p>
+        )}
         <div className="rounded-[14px] bg-accent-wash px-4 py-3">
           <p className="text-[12px] font-semibold text-accent-deep">In short · the guide&apos;s summary</p>
           <p className="text-[15px] leading-relaxed text-ink">{q.summary}</p>
@@ -82,6 +96,31 @@ async function Question({ params }: Pick<Props, "params">) {
           )}
         </section>
       ))}
+      {q.ideas.length > 0 && (
+        <section aria-labelledby="further" className="flex flex-col gap-3 border-t border-rule pt-5">
+          <h2 id="further" className="font-serif text-[19px] leading-snug font-semibold">
+            Follow it into the library
+          </h2>
+          <p className="text-[14px] leading-relaxed text-ink-muted">
+            Ideas behind this question, each with its connections and map.
+          </p>
+          <ul className="flex flex-wrap gap-2">
+            {q.ideas.map((idea) => (
+              <li key={idea.id}>
+                <Link
+                  href={`/idea/${idea.id}`}
+                  className="flex min-h-11 items-center rounded-2xl border border-rule-strong bg-surface px-4 py-2 text-[14px] leading-snug font-medium no-underline"
+                >
+                  {idea.label}
+                </Link>
+              </li>
+            ))}
+          </ul>
+          {threads.map((t) => (
+            <ThreadCard key={t.id} thread={t} />
+          ))}
+        </section>
+      )}
       <p className="border-t border-rule pt-4 text-center text-[14px] text-ink-muted">
         End of the explainer. <Link href="/understand">Other questions</Link>
       </p>

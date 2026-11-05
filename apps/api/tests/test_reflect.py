@@ -95,6 +95,7 @@ def test_reflect_shows_a_loaded_passage_and_its_open_question(client: TestClient
     assert body["kind"] == "passage"
     assert body["passage"]["work_id"] in ("hobbes_leviathan", "locke_second_treatise")
     assert body["question"].endswith("?") and body["connection"]["id"]
+    assert body["connection"]["source_id"] and body["connection"]["target_id"]
 
 
 def test_a_reflection_can_be_kept_with_its_question(client: TestClient, session: Session):

@@ -81,8 +81,10 @@ async function Today() {
         <p className="font-serif text-[22px] leading-snug font-semibold">{r.question}</p>
         {r.connection && (
           <p className="text-[13px] leading-relaxed text-ink-muted">
-            An open question from the connection &ldquo;{r.connection.source} {r.connection.verb}{" "}
-            {r.connection.target}&rdquo;. There&apos;s no single right answer.
+            An open question from the connection{" "}
+            <Link href={`/idea/${r.connection.source_id}`}>{r.connection.source}</Link> {r.connection.verb}{" "}
+            <Link href={`/idea/${r.connection.target_id}`}>{r.connection.target}</Link>. There&apos;s no
+            single right answer.
           </p>
         )}
       </div>

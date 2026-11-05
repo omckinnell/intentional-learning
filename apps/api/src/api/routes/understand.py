@@ -9,7 +9,7 @@ from sqlalchemy import select
 from sqlalchemy.orm import Session
 
 from api.config import Settings
-from api.db.models import Passage, Work
+from api.db.models import Node, Passage, Work
 from api.deps import app_settings, db_session
 from api.routes.works import api_key
 from api.understand import PARTS, Claim, StandingQuestion, load_questions
@@ -26,6 +26,7 @@ class QuestionSummary(BaseModel):
     title: str
     starting_point: str
     as_of: date
+    review_by: date
     summary: str
 
 
@@ -44,9 +45,16 @@ class PartOut(BaseModel):
     library: list[LibraryLinkOut]
 
 
+class RelatedIdea(BaseModel):
+    id: str
+    label: str
+    type: str
+
+
 class QuestionDetail(QuestionSummary):
     node_id: str | None
     parts: list[PartOut]
+    ideas: list[RelatedIdea]  # ways into the graph, in the order written
 
 
 def questions(settings: Settings) -> list[StandingQuestion]:
@@ -55,7 +63,12 @@ def questions(settings: Settings) -> list[StandingQuestion]:
 
 def summary_of(q: StandingQuestion) -> QuestionSummary:
     return QuestionSummary(
-        id=q.id, title=q.title, starting_point=q.starting_point, as_of=q.as_of, summary=q.summary
+        id=q.id,
+        title=q.title,
+        starting_point=q.starting_point,
+        as_of=q.as_of,
+        review_by=q.review_by,
+        summary=q.summary,
     )
 
 
@@ -92,9 +105,15 @@ def get_question(question_id: str, session: SessionDep, settings: SettingsDep) -
             why=item.why,
         )
 
+    nodes = {n.id: n for n in session.scalars(select(Node).where(Node.id.in_(q.ideas)))}
     return QuestionDetail(
         **summary_of(q).model_dump(),
         node_id=q.node_id,
+        ideas=[
+            RelatedIdea(id=n.id, label=n.label, type=n.type)
+            for n in (nodes.get(i) for i in q.ideas)
+            if n is not None
+        ],
         parts=[
             PartOut(
                 part=p.part,

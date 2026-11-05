@@ -36,6 +36,8 @@ class ReflectPassage(BaseModel):
 
 class ReflectConnection(BaseModel):
     id: str
+    source_id: str  # for links to the ideas' pages
+    target_id: str
     source: str
     verb: str
     target: str
@@ -85,7 +87,12 @@ def reflection_of(session: Session, choice: Choice) -> Reflection:
         ),
         question=edge.open_question,
         connection=ReflectConnection(
-            id=edge.id, source=edge.source.label, verb=VERBS[edge.type], target=edge.target.label
+            id=edge.id,
+            source_id=edge.source_id,
+            target_id=edge.target_id,
+            source=edge.source.label,
+            verb=VERBS[edge.type],
+            target=edge.target.label,
         ),
         carried=None,
         carried_at=None,
