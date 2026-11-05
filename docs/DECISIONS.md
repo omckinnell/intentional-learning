@@ -1125,6 +1125,47 @@ No candidate was dropped for a non-verbatim quote or a missing passage.
 - **The day is UTC,** so the prompt changes at UTC midnight, not the reader's.
 - **The prompts are Claude's choices,** awaiting the founder's read (`content/reflect/README.md`).
 
+## D-060 — Understand: seven-part explainers with every claim labelled and cited
+**Status:** Proposed · **Date:** 2026-11-04 · **Related:** D-006, D-015, PRD §7 and §12, Q9
+
+**Decision:**
+- **Four standing questions, the founder's choice (Q9):**
+  - Money: why interest rates are where they are
+  - War: whether rising and ruling powers are doomed to fight
+  - Politics: why US laws are so hard to pass
+  - Revolutions & Industry: whether AI will change work as the Industrial Revolution did
+
+  This PR builds the format and the **first, on interest rates**. The other three follow as content PRs.
+- **Each is a content file in `content/understand/`, checked in code (`api/understand.py`):**
+  - the seven parts in the PRD's order
+  - every claim with **one of four labels** (established fact, disputed, expert interpretation, speculation) and **at least one source** (title, publisher, date, https URL, category)
+  - an experts part that shows disagreement
+  - library links that point at real passages
+
+  This is the Phase 6 exit test ("every Understand claim is labelled and cited"), enforced rather than hoped for.
+- **The claims are the guide's words, and the page says so:**
+  - "In short · the guide's summary" sits in a tinted box.
+  - A note explains that each claim is written by the guide and checked against the sources under it.
+  - The **date facts were last checked** is shown at the top.
+  - Source and interpretation stay apart (PRD principle 6) through the labels and citations.
+- **Sources are primary public material wherever possible (D-006).** The interest-rates explainer cites the Fed (statements, minutes, speeches), BLS, EIA, CBO, the Department of Education and Federal Reserve History. Every figure was checked against the source itself, not a search summary. Two claims were corrected that way: "a few" officials, not "several"; and Beth Hammack is a Reserve Bank president, not a governor.
+- **Library links** take the reader from the explainer into texts we hold, e.g. Keynes in 1919 on inflation.
+- **Labels on the page:**
+  - fact: accent wash
+  - disputed: ochre (debated)
+  - interpretation: neutral wash
+  - speculation: dashed outline
+- **API:** `GET /understand` and `GET /understand/{id}`. Today's Understand door now opens it.
+
+**Why:**
+- The PRD's structure plus a label on every claim is what makes Understand trustworthy on contested, current topics.
+- Enforcing it in a test stops an explainer from quietly shipping an unsourced sentence.
+
+**Tradeoff:**
+- **Explainers go stale.** `as_of` is shown, but nothing yet reminds anyone to update them. A dated "review by" field and a check are worth adding before the beta.
+- **Writing one takes real research,** about 15 primary sources for interest rates, so content, not code, is Phase 6's long pole.
+- **Live figures are typed in, not fetched.** That's simpler and reviewable, but they're only as current as the last check.
+
 ---
 
 ## Template

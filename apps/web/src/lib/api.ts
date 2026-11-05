@@ -546,3 +546,42 @@ export async function getReflection(accessToken: string | null): Promise<Reflect
   });
   return response.ok ? ((await response.json()) as Reflection) : null;
 }
+
+/** Understand (D-060): standing questions, every claim labelled and cited. */
+export type ClaimLabel = "fact" | "disputed" | "interpretation" | "speculation";
+
+export type Claim = {
+  text: string;
+  label: ClaimLabel;
+  sources: { title: string; publisher: string; date: string; url: string; category: string }[];
+};
+
+export type QuestionSummary = {
+  id: string;
+  title: string;
+  starting_point: StartingPointId;
+  as_of: string;
+  summary: string;
+};
+
+export type QuestionDetail = QuestionSummary & {
+  node_id: string | null;
+  parts: {
+    part: string;
+    heading: string;
+    claims: Claim[];
+    library: { work_id: string; work_title: string; ref: string | null; part_key: string | null; why: string }[];
+  }[];
+};
+
+export async function getQuestions(): Promise<QuestionSummary[]> {
+  "use cache";
+  cacheLife("minutes");
+  return (await getJson<QuestionSummary[]>("/understand")) ?? [];
+}
+
+export async function getQuestion(questionId: string): Promise<QuestionDetail | null> {
+  "use cache";
+  cacheLife("minutes");
+  return getJson(`/understand/${encodeURIComponent(questionId)}`);
+}

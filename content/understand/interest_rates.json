@@ -1,0 +1,412 @@
+{
+  "id": "interest_rates",
+  "node_id": "rate_question",
+  "title": "Why are interest rates where they are?",
+  "starting_point": "money",
+  "as_of": "2026-11-04",
+  "summary": "The Fed raised its key rate in September 2026, to 3¾–4 percent, because inflation has climbed back to nearly 4 percent, driven mostly by an oil shock. The live question is whether to raise it again, or wait for energy prices to fade.",
+  "parts": [
+    {
+      "part": "what",
+      "claims": [
+        {
+          "text": "On 28 October 2026 the Federal Reserve held its target for short-term interest rates at 3¾ to 4 percent. Two of the twelve voters dissented, wanting another quarter-point rise.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "FOMC statement, 28 October 2026",
+              "publisher": "Federal Reserve",
+              "date": "2026-10-28",
+              "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+              "category": "primary"
+            }
+          ]
+        },
+        {
+          "text": "That level came from a quarter-point rise on 16 September 2026, approved 12–0.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "FOMC statement, 16 September 2026",
+              "publisher": "Federal Reserve",
+              "date": "2026-09-16",
+              "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm",
+              "category": "primary"
+            },
+            {
+              "title": "Minutes of the FOMC meeting, 15–16 September 2026",
+              "publisher": "Federal Reserve",
+              "date": "meeting of 15–16 September 2026",
+              "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20260916.htm",
+              "category": "primary"
+            }
+          ]
+        },
+        {
+          "text": "Consumer prices were 3.7 percent higher in September 2026 than a year earlier. Gasoline alone was up 34.2 percent.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Prices for gasoline increased 34.2 percent over the year ended September 2026",
+              "publisher": "U.S. Bureau of Labor Statistics",
+              "date": "2026-10-16",
+              "url": "https://www.bls.gov/opub/ted/2026/prices-for-gasoline-increased-34-2-percent-over-the-year-ended-september-2026.htm",
+              "category": "primary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "why",
+      "claims": [
+        {
+          "text": "Oil prices jumped after military action in the Middle East on 28 February 2026 and the de facto closure of the Strait of Hormuz. Brent crude went from $61 a barrel at the start of the year to $118 by the end of March.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Crude oil and petroleum product prices increased sharply in the first quarter of 2026",
+              "publisher": "U.S. Energy Information Administration",
+              "date": "2026-04-07",
+              "url": "https://www.eia.gov/todayinenergy/detail.php?id=67424",
+              "category": "primary"
+            }
+          ]
+        },
+        {
+          "text": "Fed Vice Chair Jefferson called energy prices the main driver of the recent rise in inflation, with core inflation milder.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Vice Chair Jefferson, \"The U.S. Economy and Monetary Policy\" (University of Virginia)",
+              "publisher": "Federal Reserve",
+              "date": "2026-10-01",
+              "url": "https://www.federalreserve.gov/newsevents/speech/jefferson20261001a.htm",
+              "category": "primary"
+            }
+          ]
+        },
+        {
+          "text": "The Fed's worry is less the oil shock itself than that it spreads: that businesses and households start expecting high inflation and set prices and wages accordingly. Many Fed officials said the longer energy stays expensive, the greater that risk.",
+          "label": "interpretation",
+          "sources": [
+            {
+              "title": "Minutes of the FOMC meeting, 15–16 September 2026",
+              "publisher": "Federal Reserve",
+              "date": "meeting of 15–16 September 2026",
+              "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20260916.htm",
+              "category": "primary"
+            },
+            {
+              "title": "Vice Chair Jefferson, \"The U.S. Economy and Monetary Policy\" (University of Virginia)",
+              "publisher": "Federal Reserve",
+              "date": "2026-10-01",
+              "url": "https://www.federalreserve.gov/newsevents/speech/jefferson20261001a.htm",
+              "category": "primary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "history",
+      "claims": [
+        {
+          "text": "In the 1970s, inflation fed on itself. It peaked near 15 percent in March 1980. Under Paul Volcker the Fed pushed interest rates sharply higher, and two recessions followed before inflation fell below 5 percent.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Michael Bryan, \"The Great Inflation\"",
+              "publisher": "Federal Reserve History",
+              "date": "2013",
+              "url": "https://www.federalreservehistory.org/essays/great-inflation",
+              "category": "secondary"
+            }
+          ]
+        },
+        {
+          "text": "That decade is why central bankers watch expectations so closely: once people expect high inflation, it is hard to stop. A few Fed officials noted in September that inflation has now been above 2 percent for more than five years.",
+          "label": "interpretation",
+          "sources": [
+            {
+              "title": "Minutes of the FOMC meeting, 15–16 September 2026",
+              "publisher": "Federal Reserve",
+              "date": "meeting of 15–16 September 2026",
+              "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20260916.htm",
+              "category": "primary"
+            },
+            {
+              "title": "Michael Bryan, \"The Great Inflation\"",
+              "publisher": "Federal Reserve History",
+              "date": "2013",
+              "url": "https://www.federalreservehistory.org/essays/great-inflation",
+              "category": "secondary"
+            }
+          ]
+        },
+        {
+          "text": "The opposite lesson comes from the 1930s, when the Fed is widely blamed for deepening the Great Depression. In 2002 Ben Bernanke, later Fed chair, told Milton Friedman: \"You're right, we did it. We're very sorry.\"",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Ben Bernanke, \"On Milton Friedman's Ninetieth Birthday\"",
+              "publisher": "Federal Reserve",
+              "date": "2002-11-08",
+              "url": "https://www.federalreserve.gov/boarddocs/speeches/2002/20021108/",
+              "category": "primary"
+            }
+          ]
+        },
+        {
+          "text": "Most recently, the Fed raised rates from near zero in 2022 to 5¼–5½ percent by July 2023 to bring down post-pandemic inflation.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "FOMC statement, 26 July 2023",
+              "publisher": "Federal Reserve",
+              "date": "2023-07-26",
+              "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20230726a.htm",
+              "category": "primary"
+            }
+          ]
+        }
+      ],
+      "library": [
+        {
+          "work_id": "keynes_ecp",
+          "ref": "6.13",
+          "why": "Keynes in 1919 on how inflation quietly redistributes wealth, \"secretly and unobserved\"."
+        }
+      ]
+    },
+    {
+      "part": "principles",
+      "claims": [
+        {
+          "text": "By law the Fed aims for maximum employment and stable prices, along with moderate long-term interest rates.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Federal Reserve Act, Section 2A: Monetary policy objectives",
+              "publisher": "Federal Reserve",
+              "date": "1977, as amended",
+              "url": "https://www.federalreserve.gov/aboutthefed/section2a.htm",
+              "category": "primary"
+            }
+          ]
+        },
+        {
+          "text": "It defines stable prices as inflation of 2 percent over the longer run.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Statement on Longer-Run Goals and Monetary Policy Strategy",
+              "publisher": "Federal Reserve",
+              "date": "first adopted January 2012",
+              "url": "https://www.federalreserve.gov/monetarypolicy/files/FOMC_LongerRunGoals.pdf",
+              "category": "primary"
+            },
+            {
+              "title": "FOMC statement, 28 October 2026",
+              "publisher": "Federal Reserve",
+              "date": "2026-10-28",
+              "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+              "category": "primary"
+            }
+          ]
+        },
+        {
+          "text": "Raising its short-term rate makes borrowing dearer across the economy, which slows spending and, with a lag, inflation. The cost is slower growth and possibly fewer jobs.",
+          "label": "interpretation",
+          "sources": [
+            {
+              "title": "Statement on Longer-Run Goals and Monetary Policy Strategy",
+              "publisher": "Federal Reserve",
+              "date": "first adopted January 2012",
+              "url": "https://www.federalreserve.gov/monetarypolicy/files/FOMC_LongerRunGoals.pdf",
+              "category": "primary"
+            },
+            {
+              "title": "Vice Chair Jefferson, \"The U.S. Economy and Monetary Policy\" (University of Virginia)",
+              "publisher": "Federal Reserve",
+              "date": "2026-10-01",
+              "url": "https://www.federalreserve.gov/newsevents/speech/jefferson20261001a.htm",
+              "category": "primary"
+            }
+          ]
+        },
+        {
+          "text": "The standard advice is to \"look through\" supply shocks like an oil spike, because higher rates can't reopen a shipping lane and the shock usually fades. That advice depends on people still expecting inflation to return to target.",
+          "label": "interpretation",
+          "sources": [
+            {
+              "title": "Tom Barkin, \"Navigating Supply Shocks\"",
+              "publisher": "Federal Reserve Bank of Richmond",
+              "date": "2026-05-21",
+              "url": "https://www.richmondfed.org/press_room/speeches/thomas_i_barkin/2026/barkin_speech_20260521",
+              "category": "primary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "experts",
+      "claims": [
+        {
+          "text": "For raising again: most Fed officials in September expected another increase would be appropriate by year end. Two voting members, Lisa Cook and Beth Hammack, wanted to raise rates in October rather than wait.",
+          "label": "disputed",
+          "sources": [
+            {
+              "title": "Minutes of the FOMC meeting, 15–16 September 2026",
+              "publisher": "Federal Reserve",
+              "date": "meeting of 15–16 September 2026",
+              "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20260916.htm",
+              "category": "primary"
+            },
+            {
+              "title": "FOMC statement, 28 October 2026",
+              "publisher": "Federal Reserve",
+              "date": "2026-10-28",
+              "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+              "category": "primary"
+            }
+          ]
+        },
+        {
+          "text": "Jefferson supported September's rise as a way to keep longer-term inflation expectations anchored, while expecting inflation to fall back toward 2 percent as energy shocks fade.",
+          "label": "interpretation",
+          "sources": [
+            {
+              "title": "Vice Chair Jefferson, \"The U.S. Economy and Monetary Policy\" (University of Virginia)",
+              "publisher": "Federal Reserve",
+              "date": "2026-10-01",
+              "url": "https://www.federalreserve.gov/newsevents/speech/jefferson20261001a.htm",
+              "category": "primary"
+            }
+          ]
+        },
+        {
+          "text": "For waiting: Richmond Fed President Barkin set out the case for riding out supply shocks, while asking whether so many shocks in a row risk loosening public confidence in the 2 percent goal.",
+          "label": "interpretation",
+          "sources": [
+            {
+              "title": "Tom Barkin, \"Navigating Supply Shocks\"",
+              "publisher": "Federal Reserve Bank of Richmond",
+              "date": "2026-05-21",
+              "url": "https://www.richmondfed.org/press_room/speeches/thomas_i_barkin/2026/barkin_speech_20260521",
+              "category": "primary"
+            }
+          ]
+        },
+        {
+          "text": "In September, several officials judged that rates were only mildly restrictive, or not restrictive at all, a view that supports further increases. A few pointed to a recent slowdown in core inflation, a sign that supports patience.",
+          "label": "disputed",
+          "sources": [
+            {
+              "title": "Minutes of the FOMC meeting, 15–16 September 2026",
+              "publisher": "Federal Reserve",
+              "date": "meeting of 15–16 September 2026",
+              "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20260916.htm",
+              "category": "primary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "consequences",
+      "claims": [
+        {
+          "text": "New federal student loans for undergraduates carry a fixed 6.52 percent rate for 2026–27, set from the yield on 10-year Treasury notes in May plus 2.05 points.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Interest Rates for Federal Direct Loans First Disbursed Between July 1, 2026 and June 30, 2027 (GENERAL-26-33)",
+              "publisher": "U.S. Department of Education, Federal Student Aid",
+              "date": "2026-06-04",
+              "url": "https://fsapartners.ed.gov/knowledge-center/library/electronic-announcements/2026-06-04/interest-rates-federal-direct-loans-first-disbursed-between-july-1-2026-and-june-30-2027",
+              "category": "primary"
+            }
+          ]
+        },
+        {
+          "text": "Higher rates raise the government's own borrowing costs. The Congressional Budget Office projected net interest of $1.0 trillion in 2026, rising to $2.1 trillion by 2036.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Director's Statement on the Budget and Economic Outlook for 2026 to 2036",
+              "publisher": "Congressional Budget Office",
+              "date": "2026-02-11",
+              "url": "https://www.cbo.gov/publication/62050",
+              "category": "primary"
+            }
+          ]
+        },
+        {
+          "text": "Whether the Fed raises again in December depends on the next inflation and jobs data. Its officials have said they will decide meeting by meeting.",
+          "label": "speculation",
+          "sources": [
+            {
+              "title": "Minutes of the FOMC meeting, 15–16 September 2026",
+              "publisher": "Federal Reserve",
+              "date": "meeting of 15–16 September 2026",
+              "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20260916.htm",
+              "category": "primary"
+            },
+            {
+              "title": "FOMC statement, 28 October 2026",
+              "publisher": "Federal Reserve",
+              "date": "2026-10-28",
+              "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+              "category": "primary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "sources",
+      "claims": [
+        {
+          "text": "Read the Fed's own words: the latest statement is a few paragraphs long.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "FOMC statement, 28 October 2026",
+              "publisher": "Federal Reserve",
+              "date": "2026-10-28",
+              "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+              "category": "primary"
+            }
+          ]
+        },
+        {
+          "text": "The minutes show the full range of views inside the committee.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Minutes of the FOMC meeting, 15–16 September 2026",
+              "publisher": "Federal Reserve",
+              "date": "meeting of 15–16 September 2026",
+              "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20260916.htm",
+              "category": "primary"
+            }
+          ]
+        }
+      ],
+      "library": [
+        {
+          "work_id": "keynes_ecp",
+          "ref": "6.13",
+          "why": "Keynes's warning about inflation after the First World War."
+        },
+        {
+          "work_id": "keynes_ecp",
+          "ref": null,
+          "why": "The whole book: what happens when a peace settlement ignores economics."
+        }
+      ]
+    }
+  ]
+}

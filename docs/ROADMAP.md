@@ -148,7 +148,7 @@ Each PR builds on the one before: Today and Explore need the reader's starting p
 **Status (2026-11-04):** all six PRs built (5a–5f). The journey works from Explore onwards: connection card → idea page → bridge → reader → highlight → keep → session end with an idea to carry. Its first steps (an Understand explainer) and last (Reflect resurfacing the idea) are Phase 6, so the full journey can only be tested end to end once Phase 6 lands.
 
 ## Phase 6 — Understand + Reflect
-- [ ] 3–5 standing questions with the 7-part structure and claim labels
+- [ ] 3–5 standing questions with the 7-part structure and claim labels: format, checks and pages built, plus the first (interest rates) (D-060). Still to write: great-power war, gridlock, AI and work (Q9)
 - [x] Reflect drawing from the user's reading and commonplace book: `/reflect`, one passage with a curated open question a day, from what you kept or read, and ideas to carry brought back (D-059)
 - [x] Privacy page, export and delete: `/privacy` in plain words, a full JSON export, account deletion (removing the Supabase sign-in needs its service-role key, set before the beta) (D-058)
 

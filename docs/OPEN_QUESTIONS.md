@@ -14,7 +14,6 @@ Unresolved questions that affect the design. When one is answered, record the an
 - **Q6 — Product name.** "Commonplace" is a candidate tied to D-007; not decided.
 - **Q7 — Accounts at launch.** Require sign-in, or allow anonymous reading with sign-in to save?
 - **Q8 — Reviewers beyond the founder.** Needed only if automation (D-016) stalls or volume grows.
-- **Q9 — Understand topics.** Which 3–5 standing questions? Ideally at least one per starting point.
 - **Q10 — Weekly email.** Include an optional weekly digest at all, or no outbound messages in v1?
 - **Q12 — Socratic pilot.** Which one or two threads should pilot Socratic mode?
 - **Q16 — Course-aware onboarding.** Ask "What are you studying this semester?" to seed interests? Useful for students, but risks pulling the product toward a study aid (see D-017).
@@ -23,6 +22,10 @@ Unresolved questions that affect the design. When one is answered, record the an
 - **Q18 — Sixth starting point.** Add Mind & Human Nature (Hume, William James) after the MVP?
 
 ## Resolved
+
+### Q9 — Understand topics · Resolved 2026-11-04
+**Answer:** Four. Interest rates (Money), great-power war and the "Thucydides Trap" (War), US legislative gridlock (Politics), and AI and work (Revolutions & Industry).
+**Outcome:** D-060.
 
 ### Q11 — Level model · Resolved 2026-11-04
 **Answer:** One level per starting point, chosen at onboarding (PRD §8 already said "level per starting point").
