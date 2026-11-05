@@ -1195,6 +1195,34 @@ No candidate was dropped for a non-verbatim quote or a missing passage.
 - The literal PRD journey stays unrun until the library covers the 1970s and the Keynes–Hayek debate. That's a content task for the run-up to the beta.
 - Nothing yet emails anyone when an explainer passes its review date. The notice on the page is the reminder.
 
+## D-062 — Four tabs, and the Map tab
+**Status:** Proposed · **Date:** 2026-11-05 · **Related:** D-005, D-008, D-051, D-053, PRD §9, DESIGN.md (Navigation)
+
+**Decision:**
+- **Four tabs: Today · Library · Map · Commonplace** (PRD §9).
+  - Bottom tabs on phones, with room for the iPhone home bar.
+  - A left rail from the `lg` breakpoint.
+  - The guide is never a tab (D-008).
+- **Each tab owns the screens reached from it,** and shows as current there:
+  - **Today:** Explore, Understand, Reflect, threads, Connect two ideas and sessions
+  - **Library:** the library and work pages
+  - **Map:** the map and idea pages
+  - **Commonplace:** the book
+- **The tabs step aside inside a text** (the reader is source-first and has its own Guide button), in onboarding and sign-in, at a session's start and end, and in the review tool. Focus mode hides them too.
+- **The Map tab (`/map`)** is the local map from the wireframe, one step out (D-005).
+  - It's centred on the idea the reader explored most recently.
+  - It says how many ideas they've explored and how many are one step away.
+  - It lists both: explored as solid chips, the frontier as dashed ones.
+  - Before any exploring, or signed out, it starts at *Leviathan*, as in the wireframe.
+  - API: `GET /me/map` returns the centre, the explored ideas and the frontier.
+- **Today loses its row of links** to the library, the commonplace book and Connect two ideas, now that the tabs and the Explore door reach them. What's left is closer to the PRD's "three doors + continue, nothing else": the doors, the continue card, "Start a reading session", and the account row. The tab pages' own "← Today" links are gone too.
+
+**Why:** Today was collecting links as features arrived (noted in 5f). Tabs give each part of the app a permanent home without adding anything to Today.
+
+**Tradeoff:**
+- Four tabs take 64px at the foot of every phone screen. That's why the reader, where screen space matters most, has none.
+- The map is still one step out. A wider view stays an open design question in DESIGN.md.
+
 ---
 
 ## Template

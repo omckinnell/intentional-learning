@@ -12,7 +12,7 @@ from sqlalchemy.orm import Session
 
 from api.accounts import ensure_user
 from api.auth import CurrentUserId
-from api.db.models import Node, Passage, User, UserNodeState, UserReadingPosition, Work
+from api.db.models import Edge, Node, Passage, User, UserNodeState, UserReadingPosition, Work
 from api.deps import db_session
 
 router = APIRouter(tags=["me"])
@@ -153,4 +153,56 @@ def continue_reading(
         part_key=position.part_key,
         part_label=label,
         starting_point=starting_point,
+    )
+
+
+class MapIdea(BaseModel):
+    id: str
+    label: str
+    type: str
+    starting_point: str
+
+
+class MyMap(BaseModel):
+    """The reader's map (D-062): where to centre it, what they've explored, and the frontier."""
+
+    centre: str | None  # the idea explored most recently; None before any exploring
+    explored: list[MapIdea]
+    frontier: list[MapIdea]  # unexplored ideas one published connection from an explored one
+
+
+@router.get("/me/map", response_model=MyMap)
+def my_map(user_id: CurrentUserId, session: Annotated[Session, Depends(db_session)]) -> MyMap:
+    last_visit = func.greatest(UserNodeState.seen_at, UserNodeState.read_at)
+    rows = session.execute(
+        select(UserNodeState.node_id, last_visit)
+        .where(
+            UserNodeState.user_id == uuid.UUID(str(user_id)),
+            or_(UserNodeState.seen_at.is_not(None), UserNodeState.read_at.is_not(None)),
+        )
+        .order_by(last_visit.desc(), UserNodeState.node_id)
+    ).all()
+    explored = [node_id for node_id, _ in rows]
+    seen = set(explored)
+    frontier: set[str] = set()
+    for source, target in session.execute(
+        select(Edge.source_id, Edge.target_id).where(Edge.status == "published")
+    ):
+        if source in seen and target not in seen:
+            frontier.add(target)
+        if target in seen and source not in seen:
+            frontier.add(source)
+    nodes = {n.id: n for n in session.scalars(select(Node).where(Node.id.in_(seen | frontier)))}
+
+    def ideas(ids) -> list[MapIdea]:
+        return sorted(
+            (
+                MapIdea(id=n.id, label=n.label, type=n.type, starting_point=n.starting_point)
+                for n in (nodes[i] for i in ids if i in nodes)
+            ),
+            key=lambda i: i.label,
+        )
+
+    return MyMap(
+        centre=explored[0] if explored else None, explored=ideas(seen), frontier=ideas(frontier)
     )

@@ -155,6 +155,12 @@ Each PR builds on the one before: Today and Explore need the reader's starting p
 **Exit test:** every Understand claim is labelled and cited. **Passed (2026-11-05):** enforced by `test_understand.py`; explainers also carry review-by dates and lead into the graph (D-061).
 
 ## Phase 7 — Private beta
+**Before inviting students:** the four tabs are done (D-062). Still to do:
+- the Supabase service-role key (D-058)
+- a sign-in email sender (Q21)
+- growing the library, including the 1970s and the Keynes–Hayek debate for the PRD journey (D-061)
+- re-checking faithfulness and the AI-reviewed connections (D-042, D-048)
+
 - [ ] Recruit 10–20 college students
 - [ ] Decide the payment model using per-user cost data (Q17, D-018)
 - [ ] Instrument the success metrics (PRD §14) — no time-on-app tracking as a goal

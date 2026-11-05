@@ -1,7 +1,6 @@
 import Link from "next/link";
 import { Suspense } from "react";
 
-import { BackLink } from "@/components/back-link";
 import { DeleteButton, NoteForm } from "@/components/commonplace-controls";
 import { getCommonplace, type CommonplaceEntry } from "@/lib/api";
 import { readerAccessToken } from "@/lib/supabase/token";
@@ -11,8 +10,7 @@ export const metadata = { title: "Commonplace book · Intentional Learning" };
 /** The commonplace book (D-007, D-055): everything the reader has kept, newest first. */
 export default function CommonplacePage() {
   return (
-    <main className="mx-auto flex w-full max-w-xl flex-1 flex-col gap-5 px-6 pt-5 pb-10">
-      <BackLink href="/">Today</BackLink>
+    <main className="mx-auto flex w-full max-w-xl flex-1 flex-col gap-5 px-6 pt-7 pb-10">
       <header className="flex flex-col gap-1">
         <h1 className="font-serif text-[28px] leading-tight font-semibold">Commonplace book</h1>
         <p className="text-[15px] leading-relaxed text-ink-muted">
