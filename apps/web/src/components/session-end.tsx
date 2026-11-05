@@ -138,7 +138,13 @@ function Carry() {
           Kept in your <Link href="/commonplace">commonplace book</Link>.
         </p>
       ) : (
-        <form action={submit} className="flex flex-col gap-2">
+        <form
+          // Not a form action: React resets those after submitting, losing the words on failure.
+          onSubmit={(event) => {
+            event.preventDefault();
+            submit(new FormData(event.currentTarget));
+          }}
+          className="flex flex-col gap-2">
           <label htmlFor="carry-text" className="text-[14px] text-ink-soft">
             Optional. In a sentence, what will you take away?
           </label>

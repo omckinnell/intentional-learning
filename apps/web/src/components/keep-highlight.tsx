@@ -81,7 +81,13 @@ export function KeepHighlight({
             Kept. <Link href="/commonplace">Open your commonplace book</Link>
           </p>
         ) : (
-          <form action={submit} className="flex flex-col gap-3">
+          <form
+          // Not a form action: React resets those after submitting, losing the words on failure.
+          onSubmit={(event) => {
+            event.preventDefault();
+            submit(new FormData(event.currentTarget));
+          }}
+          className="flex flex-col gap-3">
             <label className="flex flex-col gap-1.5 text-[13px] font-medium text-ink-muted">
               Your note (optional)
               <textarea

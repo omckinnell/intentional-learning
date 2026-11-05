@@ -149,7 +149,7 @@ Each PR builds on the one before: Today and Explore need the reader's starting p
 
 ## Phase 6 — Understand + Reflect
 - [ ] 3–5 standing questions with the 7-part structure and claim labels
-- [ ] Reflect drawing from the user's reading and commonplace book
+- [x] Reflect drawing from the user's reading and commonplace book: `/reflect`, one passage with a curated open question a day, from what you kept or read, and ideas to carry brought back (D-059)
 - [x] Privacy page, export and delete: `/privacy` in plain words, a full JSON export, account deletion (removing the Supabase sign-in needs its service-role key, set before the beta) (D-058)
 
 **Exit test:** every Understand claim is labelled and cited.

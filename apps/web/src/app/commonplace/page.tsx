@@ -65,7 +65,7 @@ async function Book() {
   );
 }
 
-const KIND_NAMES = { passage: "Passage", idea: "Idea", note: "Note" } as const;
+const KIND_NAMES = { passage: "Passage", idea: "Idea", note: "Note", question: "Open question" } as const;
 
 function EntryCard({ entry: e }: { entry: CommonplaceEntry }) {
   // An idea to carry (D-057) is an idea entry in the reader's words alone.
@@ -74,8 +74,10 @@ function EntryCard({ entry: e }: { entry: CommonplaceEntry }) {
   return (
     <article className="flex flex-col gap-2.5 rounded-[18px] border border-rule bg-surface px-[18px] pt-4 pb-2">
       <p className="text-[11px] font-semibold tracking-[0.06em] text-ink-muted uppercase">
-        {e.connection ? "Connection" : carried ? "Idea to carry" : KIND_NAMES[e.kind]} · {date}
+        {e.question ? KIND_NAMES.question : e.connection ? "Connection" : carried ? "Idea to carry" : KIND_NAMES[e.kind]} ·{" "}
+        {date}
       </p>
+      {e.question && <p className="font-serif text-[18px] leading-snug font-semibold">{e.question}</p>}
       {e.passage && (
         <blockquote className="border-l-2 border-accent pl-3 font-serif text-[16px] leading-[1.6]">
           {e.passage.highlight ?? e.passage.text}
@@ -92,7 +94,7 @@ function EntryCard({ entry: e }: { entry: CommonplaceEntry }) {
           <Link href={`/idea/${e.idea.id}`}>{e.idea.label}</Link>
         </p>
       )}
-      {e.connection && (
+      {e.connection && !e.question && (
         <p className="font-serif text-[16px] leading-snug">
           <Link href={`/idea/${e.connection.source.id}`}>{e.connection.source.label}</Link> {e.connection.verb}{" "}
           <Link href={`/idea/${e.connection.target.id}`}>{e.connection.target.label}</Link>
@@ -101,7 +103,7 @@ function EntryCard({ entry: e }: { entry: CommonplaceEntry }) {
       {e.body && (
         <div className="text-[15px] leading-relaxed">
           {(e.passage || e.idea || e.connection) && (
-            <p className="text-[12px] font-medium text-ink-muted">Your note</p>
+            <p className="text-[12px] font-medium text-ink-muted">{e.question ? "Your thoughts" : "Your note"}</p>
           )}
           <p className="whitespace-pre-line text-ink-soft">{e.body}</p>
         </div>

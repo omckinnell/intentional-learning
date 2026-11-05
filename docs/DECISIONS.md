@@ -1097,6 +1097,34 @@ No candidate was dropped for a non-verbatim quote or a missing passage.
 - **The service-role key is a powerful secret.** It can manage every account, so it lives only in the API's environment and is used for this one call. **Set it before the beta**, or every deletion leaves a manual task.
 - The export is JSON, for completeness over readability. The commonplace book's Markdown export (D-055) is the readable one.
 
+## D-059 — Reflect: one passage and one open question a day
+**Status:** Proposed · **Date:** 2026-11-04 · **Related:** D-021, D-055, D-057, DESIGN.md (Reflect), PRD §7
+
+**Decision:**
+- **`/reflect` shows one passage and one question on the dusk ground (DESIGN.md).** Today's Reflect door now opens it.
+- **The pairing is written by hand, the words aren't.** `content/reflect/prompts.json` pairs a passage with a curated connection's **open question** (D-021). The excerpt is verbatim, checked by a test. The page shows "…" where it starts or ends mid-sentence.
+  - The first 12 cover all five starting points: Hobbes, Locke, Plato, Thucydides (twice), Machiavelli, the Declaration, Burke, Gettysburg, Keynes, Epictetus and Marcus.
+- **Fixed for the day, drawn from the reader's own reading** (PRD: "preferably drawn from the user's own reading and commonplace book"):
+  - A prompt from a work they've **kept** a passage from, else one they've **read**, else any.
+  - The day and the reader pick which one, so it's the same all day and different most days. It's not a feed to refresh.
+  - The page says where it came from ("From something you kept").
+- **Ideas to carry come back** (the PRD §7 journey's last step). On alternate days, an idea to carry at least two days old (D-057) is shown in the reader's own words, with "Does it still hold for you?" and "What would change your mind about it?".
+- **Nothing is required (DESIGN.md):**
+  - **Write about it** keeps your thoughts in the commonplace book. A passage prompt is kept as an **open question** entry (question, passage, your thoughts), the commonplace kind D-007 always had. A carried idea is kept as a note.
+  - **Just sit with it** says "Take as long as you like. Nothing is saved."
+  - Leaving is always fine.
+- **API:** `GET /reflect` (open) and `GET /me/reflect`. The commonplace book accepts `question` entries.
+- **Fix found while building:** React resets a form after a form action, so when keeping failed (signed out, or a network error) the reader's words vanished. That affected Reflect, Keep this, the idea to carry and the book's note box. All now keep the words until they're saved.
+
+**Why:**
+- The curated open questions are written to have no single right answer, which is exactly what Reflect needs.
+- Pairing them with real passages keeps Reflect grounded in the sources at no AI cost.
+
+**Tradeoff:**
+- **Only 12 prompts for now.** Readers of an unlisted work (*Republic* books beyond I, say) fall back to any prompt. More can be added as content.
+- **The day is UTC,** so the prompt changes at UTC midnight, not the reader's.
+- **The prompts are Claude's choices,** awaiting the founder's read (`content/reflect/README.md`).
+
 ---
 
 ## Template
