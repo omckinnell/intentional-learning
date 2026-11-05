@@ -1,7 +1,7 @@
 # Roadmap
 
-**Last updated:** 2026-11-04
-**Current phase:** 6 — Understand + Reflect (Phase 1 student test still to run)
+**Last updated:** 2026-11-05
+**Current phase:** 7 — Private beta, preparing (Phase 1 student test still to run)
 
 Claude builds in small branches; the founder reviews before merge (D-019). Estimates assume founder review time keeps pace. Each phase has an exit test; don't start the next phase until it passes.
 
@@ -12,8 +12,8 @@ Claude builds in small branches; the founder reviews before merge (D-019). Estim
 | 2. Foundation | 2–3 | Done |
 | 3. Reader companion | 3 | Done, faithfulness below the bar by choice (D-042) |
 | 4. Connection engine v1 | 3–4 | Done, false-friend rejection below the bar by choice (D-048) |
-| 5. Core loop | 3 | Built; exit test waits for Phase 6's Understand and Reflect |
-| 6. Understand + Reflect | 2 | **In progress** |
+| 5. Core loop | 3 | Done; journey works with our content, literal PRD example needs new content (D-061) |
+| 6. Understand + Reflect | 2 | Done; exit test enforced by tests (D-060) |
 | 7. Private beta | 3–4 | Not started |
 | 8. Mobile decision | — | Not started |
 
@@ -145,14 +145,14 @@ Each PR builds on the one before: Today and Explore need the reader's starting p
 
 **Exit test:** the example journey in PRD §7 works end to end.
 
-**Status (2026-11-04):** all six PRs built (5a–5f). The journey works from Explore onwards: connection card → idea page → bridge → reader → highlight → keep → session end with an idea to carry. Its first steps (an Understand explainer) and last (Reflect resurfacing the idea) are Phase 6, so the full journey can only be tested end to end once Phase 6 lands.
+**Status (2026-11-05, D-061):** run. The journey works end to end with our content, after fixing three dead ends. The PRD's literal example needs a Volcker/1970s node and the Keynes–Hayek debate, a content task before the beta. Earlier note: all six PRs built (5a–5f). The journey works from Explore onwards: connection card → idea page → bridge → reader → highlight → keep → session end with an idea to carry. Its first steps (an Understand explainer) and last (Reflect resurfacing the idea) are Phase 6, so the full journey can only be tested end to end once Phase 6 lands.
 
 ## Phase 6 — Understand + Reflect
 - [x] 3–5 standing questions with the 7-part structure and claim labels: all four written (interest rates, great-power war, gridlock, AI and work), every claim labelled and cited, enforced by tests (D-060)
 - [x] Reflect drawing from the user's reading and commonplace book: `/reflect`, one passage with a curated open question a day, from what you kept or read, and ideas to carry brought back (D-059)
 - [x] Privacy page, export and delete: `/privacy` in plain words, a full JSON export, account deletion (removing the Supabase sign-in needs its service-role key, set before the beta) (D-058)
 
-**Exit test:** every Understand claim is labelled and cited.
+**Exit test:** every Understand claim is labelled and cited. **Passed (2026-11-05):** enforced by `test_understand.py`; explainers also carry review-by dates and lead into the graph (D-061).
 
 ## Phase 7 — Private beta
 - [ ] Recruit 10–20 college students

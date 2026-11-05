@@ -3,6 +3,7 @@
   "title": "Will AI change work the way the Industrial Revolution did?",
   "starting_point": "revolutions",
   "as_of": "2026-11-04",
+  "review_by": "2027-02-01",
   "summary": "Businesses are adopting AI quickly, but so far it has changed hiring more than it has cost jobs, and the clearest early effect is on young, entry-level workers. Economists disagree sharply on how big the change will be. History suggests the gains can take a generation to reach workers.",
   "parts": [
     {
@@ -360,5 +361,11 @@
         }
       ]
     }
+  ],
+  "ideas": [
+    "industrial_revolution",
+    "division_of_labour",
+    "engels_condition",
+    "smith_wealth"
   ]
 }

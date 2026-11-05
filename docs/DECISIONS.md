@@ -1166,6 +1166,35 @@ No candidate was dropped for a non-verbatim quote or a missing passage.
 - **Writing one takes real research,** about 15 primary sources for interest rates, so content, not code, is Phase 6's long pole.
 - **Live figures are typed in, not fetched.** That's simpler and reviewable, but they're only as current as the last check.
 
+## D-061 — Every screen leads on: what the Phase 5 exit test found
+**Status:** Proposed · **Date:** 2026-11-05 · **Related:** D-053–D-060, PRD §7 ("How they connect")
+
+**The test:** the PRD's example journey (Understand → connection → Explore an era → bridge → reader → highlight → companion → keep → session end → Reflect) and its rule that "every screen in every door can lead into the reader, a connection, a thread, or the commonplace book".
+
+**What it found:**
+- **The literal example can't be run.** It needs content we don't have: a Volcker/1970s node, the Keynes–Hayek debate, and a Hayek text, which is still in copyright.
+- **The same journey works with our content:**
+  1. Interest rates explainer
+  2. Keynes's *Economic Consequences* (an idea, and a passage in the reader)
+  3. "The peace that failed" bridge
+  4. Highlight → Explain or Keep
+  5. Session end with an idea to carry
+  6. Reflect bringing it back
+- **Three dead ends broke the rule, now fixed:**
+  - **Explainers** led only into the reader. Each now names its **ideas in the graph** ("Follow it into the library", idea chips to their pages and maps) and shows up to two **threads** through them, ranked by how many stops they share.
+  - **Idea pages** never mentioned threads. They now list the threads passing through the idea.
+  - **Reflect** named its connection in plain text. Both ideas are now links.
+- **Explainers carry a `review_by` date,** and must have related ideas, both checked by tests. After `review_by`, the page shows an ochre notice: "Due for a fresh check since … Some figures below may be out of date." The dates:
+  - interest rates: 10 December 2026, after the December Fed meeting
+  - great-power war and gridlock: 15 January 2027
+  - AI and work: 1 February 2027
+
+**Why:** "Read → Connect → Keep" only holds if no screen is a dead end. Staleness is the main risk for explainers about the present, so readers are told when one is overdue.
+
+**Tradeoff:**
+- The literal PRD journey stays unrun until the library covers the 1970s and the Keynes–Hayek debate. That's a content task for the run-up to the beta.
+- Nothing yet emails anyone when an explainer passes its review date. The notice on the page is the reminder.
+
 ---
 
 ## Template

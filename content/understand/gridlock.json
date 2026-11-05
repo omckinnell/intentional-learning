@@ -3,6 +3,7 @@
   "title": "Why is it so hard to pass laws in the US?",
   "starting_point": "politics",
   "as_of": "2026-11-04",
+  "review_by": "2027-01-15",
   "summary": "A law needs the House, the Senate and the President, and in the Senate usually 60 of 100 votes. When the parties are far apart, that much agreement is rare. Whether that's the system protecting itself or failing is the real argument.",
   "parts": [
     {
@@ -338,5 +339,11 @@
         }
       ]
     }
+  ],
+  "ideas": [
+    "separation_of_powers",
+    "federalist_papers",
+    "montesquieu_spirit",
+    "tyranny_of_majority"
   ]
 }

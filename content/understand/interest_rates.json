@@ -4,6 +4,7 @@
   "title": "Why are interest rates where they are?",
   "starting_point": "money",
   "as_of": "2026-11-04",
+  "review_by": "2026-12-10",
   "summary": "The Fed raised its key rate in September 2026, to 3¾–4 percent, because inflation has climbed back to nearly 4 percent, driven mostly by an oil shock. The live question is whether to raise it again, or wait for energy prices to fade.",
   "parts": [
     {
@@ -408,5 +409,10 @@
         }
       ]
     }
+  ],
+  "ideas": [
+    "federal_reserve",
+    "great_depression",
+    "keynes_ecp"
   ]
 }

@@ -3,6 +3,7 @@
   "title": "Are rising and ruling powers doomed to fight?",
   "starting_point": "war",
   "as_of": "2026-11-04",
+  "review_by": "2027-01-15",
   "summary": "The US and China are rivals, but in 2026 they have been talking: two state visits and a trade truce. Whether rivalry between a rising and a ruling power tends to end in war is one of the most argued questions in international politics, and it goes back to Thucydides.",
   "parts": [
     {
@@ -321,5 +322,11 @@
         }
       ]
     }
+  ],
+  "ideas": [
+    "thucydides_history",
+    "melian_dialogue",
+    "political_realism",
+    "hobbes_leviathan"
   ]
 }

@@ -533,7 +533,14 @@ export type Reflection = {
   why: "carried" | "kept" | "read" | "today";
   passage: { work_id: string; work_title: string; ref: string; part_key: string; excerpt: string } | null;
   question: string | null;
-  connection: { id: string; source: string; verb: string; target: string } | null;
+  connection: {
+    id: string;
+    source_id: string;
+    target_id: string;
+    source: string;
+    verb: string;
+    target: string;
+  } | null;
   carried: string | null;
   carried_at: string | null;
   questions: string[];
@@ -561,11 +568,13 @@ export type QuestionSummary = {
   title: string;
   starting_point: StartingPointId;
   as_of: string;
+  review_by: string;
   summary: string;
 };
 
 export type QuestionDetail = QuestionSummary & {
   node_id: string | null;
+  ideas: { id: string; label: string; type: string }[];
   parts: {
     part: string;
     heading: string;

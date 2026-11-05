@@ -20,7 +20,7 @@ Each file is one maintained explainer (D-006, D-060), validated by `apps/api/src
 - The **experts** part must show disagreement or interpretation, not only facts.
 - **Library links** (`library`) point into texts we hold, by work and passage.
 
-**Sources:** mainly public US government material (Fed, BLS, EIA, CBO, Education). Journalism is linked, never reproduced (D-006). Every figure must be checked against its source before it goes in; don't rely on a search summary. `as_of` is the date the facts were last checked, and the page shows it.
+**Sources:** mainly public US government material (Fed, BLS, EIA, CBO, Education). Journalism is linked, never reproduced (D-006). Every figure must be checked against its source before it goes in; don't rely on a search summary. `as_of` is the date the facts were last checked, and the page shows it. `review_by` is when they're due to be checked again: after it, the page warns readers. `ideas` lists graph nodes to follow it into (D-061).
 
 **Status:**
 - `interest_rates` was written by Claude on 2026-11-04 from primary sources, and awaits the founder's read.
