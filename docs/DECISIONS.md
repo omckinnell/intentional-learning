@@ -1223,6 +1223,35 @@ No candidate was dropped for a non-verbatim quote or a missing passage.
 - Four tabs take 64px at the foot of every phone screen. That's why the reader, where screen space matters most, has none.
 - The map is still one step out. A wider view stays an open design question in DESIGN.md.
 
+## D-063 — The whole map: every idea and connection as one network
+**Status:** Proposed · **Date:** 2026-11-05 · **Supersedes:** D-005's deferral of the whole-graph view · **Related:** D-049, D-051, D-062
+
+**Decision:**
+- **The Map tab has two views:** **Around you** (the local map, D-005 and D-062, still the default) and **Whole map**, at `/map?view=whole`. The founder asked for a view showing every connection, "looking like a vast network".
+- **What it shows:**
+  - every idea with a published connection, and every connection (60 and 111 today)
+  - bigger dots for better-connected ideas, explored ideas solid and the rest dashed
+  - AI-reviewed connections as dashed lines (D-049)
+- **The layout is the API's** (`GET /graph`, `connections/layout.py`), a force-directed layout written here with no graph library:
+  - Connected ideas pull together and all ideas push apart.
+  - Each idea is drawn gently toward its starting point's region, so the five starting points read as five neighbourhoods with bridges between them.
+  - Region names sit at the map's edge, on the side their ideas lie.
+  - A fixed seed and sorted input give the same layout every visit, cached until the graph changes.
+  - The ideal spacing was chosen by measuring crowding on the real graph: 0.8 left 2 of 60 ideas crowded, 0.55 left 16.
+- **To keep it readable, which is D-005's worry:**
+  - Three zoom levels, and the view stays centred when zooming. Scroll or drag to pan.
+  - Names appear as you zoom: hubs only when fully zoomed out, all of them when zoomed in. They stay the same size on screen.
+  - **Tapping an idea** lights up its connections, fades everything else, names only its neighbours, and shows a card with **Open**.
+  - Screen readers get "List every idea, by starting point" instead of the picture.
+  - The Map tab is wider on large screens.
+
+**Why:** At this size a network is readable when it's grouped by starting point and you can pick one idea out of it. It shows the shape of the library at a glance: where it's dense, and where the bridges run.
+
+**Tradeoff:**
+- **It won't scale untouched.** At the PRD's 200–300 concepts and 500–700 connections it will need clustering or filtering by starting point, and the layout loop is O(n²) per step: fine at 60 ideas, about 25 times slower at 300.
+- Region pull trades some accuracy (an idea's place reflects its starting point as well as its connections) for legibility.
+- Out-of-scope note in PRD §8 updated.
+
 ---
 
 ## Template

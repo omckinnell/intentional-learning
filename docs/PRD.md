@@ -1,7 +1,7 @@
 # Product Requirements Document
 
 **Status:** Draft v0.2 — Phase 0 (founder answers Q1–Q5 incorporated)
-**Last updated:** 2026-11-02
+**Last updated:** 2026-11-05
 **Working name:** _Undecided_ (see [OPEN_QUESTIONS.md](OPEN_QUESTIONS.md))
 
 Decisions referenced as `D-###` are recorded in [DECISIONS.md](DECISIONS.md).
@@ -139,7 +139,7 @@ Target size: ~50–70 works, 200–300 concepts, 500–700 reviewed connections,
 | 5 | AI companion | Levelled summaries, highlight-to-explain, cited Q&A |
 | 6 | Connection cards | Type, explanation, similarities/differences, evidence, status |
 | 7 | Connect two ideas | Graph-grounded explanation; honest "not directly connected" |
-| 8 | Local graph view | One node + neighbours; explored vs. frontier (D-005) |
+| 8 | Local graph view | One node + neighbours; explored vs. frontier (D-005). Plus a whole-network view on the Map tab (D-063) |
 | 9 | Threads and bridges | Branchable, short |
 | 10 | Commonplace book | Saved passages, notes, user connections, ideas to carry |
 | 11 | Sessions | Optional timer, focus mode, closing prompt, one suggested next step (never autoplays) |
@@ -157,7 +157,6 @@ Target size: ~50–70 works, 200–300 concepts, 500–700 reviewed connections,
 | Live news ingestion | Legal, accuracy and bias risk (D-006) |
 | Native mobile app | Responsive web first; Expo later (D-009) |
 | Social / community features | Pull toward engagement mechanics |
-| Full-graph map view | Unreadable at small and large scales alike; needs data (D-005) |
 | Audio, offline, other languages | Phase 6 |
 | Spaced-repetition scheduling | Start with simple "revisit" |
 | Push notifications | At most one optional weekly email |
