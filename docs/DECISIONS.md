@@ -1065,6 +1065,38 @@ No candidate was dropped for a non-verbatim quote or a missing passage.
 - "What you read" lists the latest part per work, not every part opened. Reading positions keep one per work (D-053).
 - Sessions leave no history, so a "time spent" metric would need one. That's deliberate for now.
 
+## D-058 — Your data: a plain-language page, a full export, and account deletion
+**Status:** Proposed · **Date:** 2026-11-04 · **Related:** D-003, D-018, D-026, D-029, D-055, D-057, PRD §13
+
+**Decision:**
+- **`/privacy` ("Your data") explains in plain words what we keep, what we don't, how it shapes what you see, and what goes to the AI provider.** It's linked from Today's account row, signed in or not.
+  - **Kept:**
+    - your sign-in email, held only by Supabase
+    - your starting points, levels and avoid-list
+    - ideas explored and the last chapter opened per work
+    - your commonplace book
+    - per request to the guide: when, which feature, tokens and cost
+  - **Not kept:** your questions and highlights to the guide (used for the answer, then dropped), reading sessions (on the device only, D-057), and time in the app.
+  - **Sent to Anthropic:** the question or highlighted words, plus the passages or connections they're about, with nothing that identifies the reader. The page links to Anthropic's privacy policy rather than restating it.
+  - **The page must stay true.** Any PR that changes what's stored changes the page too.
+- **Download all my data:** `GET /me/export` returns one JSON file of everything our database holds about the reader:
+  - account id and creation date
+  - starting points and avoid-list
+  - idea states and reading positions
+  - the commonplace book
+  - their own connections
+  - AI usage
+- **Delete my account,** after a deliberate second step: `DELETE /me` removes the user row, and with it the whole overlay (`ON DELETE CASCADE`). AI usage rows stay for cost totals but lose the link to the reader (D-018). Then the reader is signed out.
+- **Removing the sign-in email at Supabase needs its service-role key** (`API_SUPABASE_SERVICE_ROLE_KEY`, secret, optional). With it, deletion calls Supabase's admin API too. Without it, the reader is told their email "will be removed by hand".
+
+**Why:**
+- PRD §13 asks for export and delete "from day one", and a plain-language page.
+- Keeping no email in our own tables (D-026) means our deletion is complete. Only Supabase's copy needs the extra step.
+
+**Tradeoff:**
+- **The service-role key is a powerful secret.** It can manage every account, so it lives only in the API's environment and is used for this one call. **Set it before the beta**, or every deletion leaves a manual task.
+- The export is JSON, for completeness over readability. The commonplace book's Markdown export (D-055) is the readable one.
+
 ---
 
 ## Template

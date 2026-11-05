@@ -12,9 +12,14 @@ export async function AccountStatus() {
   const { data } = await supabase.auth.getClaims();
   if (!data?.claims) {
     return (
-      <Link href="/sign-in" className="flex min-h-11 items-center text-[14px] font-medium">
-        Sign in
-      </Link>
+      <span className="flex gap-x-6 text-[14px] font-medium">
+        <Link href="/sign-in" className="flex min-h-11 items-center">
+          Sign in
+        </Link>
+        <Link href="/privacy" className="flex min-h-11 items-center">
+          Your data
+        </Link>
+      </span>
     );
   }
 
@@ -44,6 +49,9 @@ export async function AccountStatus() {
               Starting points
             </Link>
           )}
+          <Link href="/privacy" className="flex min-h-11 items-center px-1 font-medium">
+            Your data
+          </Link>
           <form action="/auth/sign-out" method="post">
             <button type="submit" className="min-h-11 px-1 font-medium text-accent">
               Sign out

@@ -1,7 +1,7 @@
 # Roadmap
 
 **Last updated:** 2026-11-04
-**Current phase:** 5 — Core loop (Phase 1 student test still to run)
+**Current phase:** 6 — Understand + Reflect (Phase 1 student test still to run)
 
 Claude builds in small branches; the founder reviews before merge (D-019). Estimates assume founder review time keeps pace. Each phase has an exit test; don't start the next phase until it passes.
 
@@ -12,8 +12,8 @@ Claude builds in small branches; the founder reviews before merge (D-019). Estim
 | 2. Foundation | 2–3 | Done |
 | 3. Reader companion | 3 | Done, faithfulness below the bar by choice (D-042) |
 | 4. Connection engine v1 | 3–4 | Done, false-friend rejection below the bar by choice (D-048) |
-| 5. Core loop | 3 | **In progress** |
-| 6. Understand + Reflect | 2 | Not started |
+| 5. Core loop | 3 | Built; exit test waits for Phase 6's Understand and Reflect |
+| 6. Understand + Reflect | 2 | **In progress** |
 | 7. Private beta | 3–4 | Not started |
 | 8. Mobile decision | — | Not started |
 
@@ -150,7 +150,7 @@ Each PR builds on the one before: Today and Explore need the reader's starting p
 ## Phase 6 — Understand + Reflect
 - [ ] 3–5 standing questions with the 7-part structure and claim labels
 - [ ] Reflect drawing from the user's reading and commonplace book
-- [ ] Privacy page, export and delete
+- [x] Privacy page, export and delete: `/privacy` in plain words, a full JSON export, account deletion (removing the Supabase sign-in needs its service-role key, set before the beta) (D-058)
 
 **Exit test:** every Understand claim is labelled and cited.
 

@@ -29,6 +29,10 @@ class Settings(BaseSettings):
     # Claude API key, read from ANTHROPIC_API_KEY (the SDK's own name, so no API_ prefix).
     # SecretStr keeps it out of logs and error messages. Unset: the companion returns 503.
     anthropic_api_key: SecretStr | None = Field(default=None, validation_alias="ANTHROPIC_API_KEY")
+    # Supabase's service-role key, used only to delete a reader's sign-in when they delete their
+    # account (D-058). Secret. Unset: deleting an account removes everything in our database,
+    # but the sign-in email stays with Supabase until removed by hand.
+    supabase_service_role_key: SecretStr | None = None
     companion_model: str = "claude-haiku-5-5"  # D-035
     companion_effort: str = "medium"
     # The connection judge (D-044); offline, so it's tuned against its eval like the companion.

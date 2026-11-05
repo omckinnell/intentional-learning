@@ -506,3 +506,21 @@ export async function getSessionSummary(accessToken: string, since: string): Pro
   });
   return response.ok ? ((await response.json()) as SessionSummary) : null;
 }
+
+/** Everything we hold about the reader, as the API's JSON file (D-058). */
+export async function exportAccount(accessToken: string): Promise<Response> {
+  return fetch(`${API_URL}/me/export`, {
+    headers: { Authorization: `Bearer ${accessToken}` },
+    cache: "no-store",
+  });
+}
+
+/** Delete the reader's account; null if it failed. */
+export async function deleteAccount(accessToken: string): Promise<{ sign_in_removed: boolean } | null> {
+  const response = await fetch(`${API_URL}/me`, {
+    method: "DELETE",
+    headers: { Authorization: `Bearer ${accessToken}` },
+    cache: "no-store",
+  });
+  return response.ok ? ((await response.json()) as { sign_in_removed: boolean }) : null;
+}
