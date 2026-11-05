@@ -69,7 +69,7 @@ The reader is live in `apps/web` (`/read/...`), following the Reader wireframe's
 
 ## Not yet designed
 
-Library browse · Socratic mode · settings and privacy page · dark mode · desktop layout.
+Library browse · Socratic mode · settings · dark mode · desktop layout.
 
 ## Open design questions
 
