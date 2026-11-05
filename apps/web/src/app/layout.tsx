@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { IBM_Plex_Sans, Literata } from "next/font/google";
 import { Suspense } from "react";
+import { MainNav } from "@/components/main-nav";
 import { SessionBar } from "@/components/session-bar";
 
 import "./globals.css";
@@ -32,6 +33,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           <SessionBar />
         </Suspense>
         {children}
+        <Suspense fallback={null}>
+          <MainNav />
+        </Suspense>
       </body>
     </html>
   );

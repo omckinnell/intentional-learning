@@ -43,7 +43,7 @@ Every text pairing meets WCAG AA (4.5:1). Debated items use ochre, never red: di
 
 ## Navigation
 
-Four tabs: **Today · Library · Map · Commonplace**. The **Guide** is a button available everywhere and a sheet inside the reader, never a tab (D-008: the AI is a companion, not a destination).
+Four tabs: **Today · Library · Map · Commonplace**. The **Guide** is a button available everywhere and a sheet inside the reader, never a tab (D-008: the AI is a companion, not a destination). **Built (D-062):** bottom tabs on phones, a left rail on wide screens, hidden inside the reader, onboarding and sessions. The Map tab is the local map centred on your latest idea, with your explored ideas and the frontier listed beneath.
 
 ## Screens
 

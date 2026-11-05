@@ -594,3 +594,19 @@ export async function getQuestion(questionId: string): Promise<QuestionDetail | 
   cacheLife("minutes");
   return getJson(`/understand/${encodeURIComponent(questionId)}`);
 }
+
+/** The reader's map (D-062): where to centre it, what they've explored, and the frontier. */
+export type MapIdea = { id: string; label: string; type: string; starting_point: StartingPointId };
+export type MyMap = { centre: string | null; explored: MapIdea[]; frontier: MapIdea[] };
+
+export async function getMyMap(accessToken: string): Promise<MyMap | null> {
+  try {
+    const response = await fetch(`${API_URL}/me/map`, {
+      headers: { Authorization: `Bearer ${accessToken}` },
+      cache: "no-store",
+    });
+    return response.ok ? ((await response.json()) as MyMap) : null;
+  } catch {
+    return null;
+  }
+}

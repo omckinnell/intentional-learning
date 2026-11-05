@@ -2,15 +2,13 @@ import Link from "next/link";
 import { connection } from "next/server";
 import { Suspense } from "react";
 
-import { BackLink } from "@/components/back-link";
 import { getWorks } from "@/lib/api";
 
 export const metadata = { title: "Library · Intentional Learning" };
 
 export default function LibraryPage() {
   return (
-    <main className="mx-auto flex w-full max-w-md flex-1 flex-col gap-4 px-6 pt-5 pb-8">
-      <BackLink href="/">Today</BackLink>
+    <main className="mx-auto flex w-full max-w-md flex-1 flex-col gap-4 px-6 pt-7 pb-8">
       <h1 className="font-serif text-[30px] leading-tight font-semibold">Library</h1>
       <Suspense fallback={<p className="text-ink-muted">Loading the library…</p>}>
         <WorkList />

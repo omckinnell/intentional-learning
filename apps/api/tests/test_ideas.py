@@ -2,7 +2,7 @@
 
 import pytest
 from fastapi.testclient import TestClient
-from sqlalchemy import select
+from sqlalchemy import select, update
 from sqlalchemy.orm import Session
 
 from api.auth import TokenVerifier
@@ -68,3 +68,25 @@ def test_exploring_records_the_first_visit_only(client: TestClient, session: Ses
         "ids": ["hobbes_leviathan", "stoicism"]
     }
     assert client.post("/me/explored", json={"node_id": "nope"}, headers=me).status_code == 404
+
+
+def test_the_map_centres_on_the_latest_idea_and_shows_the_frontier(
+    client: TestClient, session: Session
+):
+    me = bearer(token(READER))
+    assert client.get("/me/map").status_code == 401
+    assert client.get("/me/map", headers=me).json() == {
+        "centre": None,
+        "explored": [],
+        "frontier": [],
+    }
+    client.post("/me/explored", json={"node_id": "stoicism"}, headers=me)
+    session.execute(update(UserNodeState).values(seen_at="2026-01-01T00:00:00Z"))
+    client.post("/me/explored", json={"node_id": "hobbes_leviathan"}, headers=me)
+
+    body = client.get("/me/map", headers=me).json()
+    assert body["centre"] == "hobbes_leviathan"
+    assert {i["id"] for i in body["explored"]} == {"stoicism", "hobbes_leviathan"}
+    frontier = {i["id"] for i in body["frontier"]}
+    assert "thucydides_history" in frontier and "marcus_meditations" in frontier
+    assert not frontier & {"stoicism", "hobbes_leviathan"}
