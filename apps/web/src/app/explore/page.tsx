@@ -120,15 +120,19 @@ function SuggestionCard({ suggestion: s }: { suggestion: Explore["suggestions"][
           </p>
         )}
       </div>
-      {s.idea.readable && s.first_part ? (
-        <Link href={`/read/${s.idea.id}/${s.first_part}`} className="flex min-h-11 items-center self-start text-[14px] font-medium">
-          Read the first part · about {s.first_part_minutes} min
+      <div className="flex flex-wrap items-center gap-x-5 gap-y-1">
+        <Link
+          href={`/learn/${s.idea.id}`}
+          className="flex min-h-11 items-center rounded-full bg-accent px-5 text-[14px] font-medium text-surface no-underline hover:text-surface"
+        >
+          Start learning
         </Link>
-      ) : (
-        <Link href={`/idea/${s.idea.id}`} className="flex min-h-11 items-center self-start text-[14px] font-medium">
-          See how it connects
-        </Link>
-      )}
+        {s.idea.readable && s.first_part && (
+          <Link href={`/read/${s.idea.id}/${s.first_part}`} className="flex min-h-11 items-center text-[14px] font-medium">
+            Read it · about {s.first_part_minutes} min
+          </Link>
+        )}
+      </div>
     </article>
   );
 }

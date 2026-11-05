@@ -20,7 +20,7 @@ const TABS = [
     name: "Today",
     // Explore, Understand, Reflect and their screens open from Today's doors.
     owns: (p: string) =>
-      p === "/" || /^\/(explore|understand|reflect|threads?|connect|session)(\/|$)/.test(p),
+      p === "/" || /^\/(explore|learn|understand|reflect|threads?|connect|session)(\/|$)/.test(p),
     icon: (
       <svg {...icon}>
         <circle cx="12" cy="12" r="4" />

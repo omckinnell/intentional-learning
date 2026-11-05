@@ -1277,6 +1277,11 @@ No candidate was dropped for a non-verbatim quote or a missing passage.
 - **API:**
   - `GET /works/{id}/parts/{key}/steps/{index}`: the step's passages and note
   - `GET /works/{id}/parts/{key}/steps?ref=`: which step holds a passage
+- **The same step-by-step flow in Understand and Explore** (the founder's main ask). Each has a toggle to see everything on one page, and the same **Change topic** sheet.
+  - **Understand:** an explainer opens one of its seven parts at a time ("Part 2 of 7"), with the summary on the first part. "Continue: <next part>" moves on. Change topic offers the ideas behind the question, threads through them, and the other questions.
+  - **Explore's Start learning** (`/learn/<idea>`): the idea first, then up to six of its connections one at a time. Each shows the connection, its evidence, "Why they connect" with its review label, and the connected idea. Continue stays on this topic. Change topic goes deeper (start learning from the connected idea), along a thread, or back to Explore.
+  - **Threads open stop by stop.** "Why this follows" (the connection into the stop) comes before each stop.
+- **Found while building: a citation is not a quotation.** A curated connection's `evidence` is a citation ("Leviathan ch. 17; Politics I.2"), but the connection cards had styled it like quoted text. Now only evidence from a passage we hold is shown as a quote, linked to the passage. A citation reads "Where to find it: …" in plain text (PRD principle 6).
 
 **Why:**
 - The founder wants each passage to arrive on its own, with a little explanation, and the reader to move on deliberately. Short steps suit phones and short sessions (D-017).

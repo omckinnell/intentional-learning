@@ -40,7 +40,13 @@ export function Card({
       </p>
       <p className="text-[12px] leading-relaxed text-ink-muted">{other.summary}</p>
       <p className="text-[14px] leading-[1.55]">{card.explanation}</p>
-      {card.evidence && (
+      {card.evidence && !link && (
+        // A citation, not a quotation: never styled as the source's words (PRD principle 6).
+        <p className="text-[12px] leading-relaxed text-ink-muted">
+          <span className="font-semibold">Where to find it:</span> {card.evidence}
+        </p>
+      )}
+      {card.evidence && link && (
         <p className="border-l-2 border-accent pl-3 font-serif text-[14px] leading-[1.55] text-ink-soft">
           {card.evidence}
           {link && (
