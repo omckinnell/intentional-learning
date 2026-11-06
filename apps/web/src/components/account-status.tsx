@@ -19,6 +19,9 @@ export async function AccountStatus() {
         <Link href="/privacy" className="flex min-h-11 items-center">
           Your data
         </Link>
+        <Link href="/settings" className="flex min-h-11 items-center">
+          Display
+        </Link>
       </span>
     );
   }
@@ -51,6 +54,9 @@ export async function AccountStatus() {
           )}
           <Link href="/privacy" className="flex min-h-11 items-center px-1 font-medium">
             Your data
+          </Link>
+          <Link href="/settings" className="flex min-h-11 items-center px-1 font-medium">
+            Display
           </Link>
           <form action="/auth/sign-out" method="post">
             <button type="submit" className="min-h-11 px-1 font-medium text-accent">

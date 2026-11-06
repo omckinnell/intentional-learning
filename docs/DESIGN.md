@@ -43,6 +43,8 @@ Every text pairing meets WCAG AA (4.5:1). Debated items use ochre, never red: di
 
 **Covers** (D-067): typographic book-cloth covers per starting point. The library is shelves (Reading now, then one row per starting point), and a thin progress bar sits under covers you've started.
 
+**Night mode and reading settings** (D-068): Auto, Paper or Night themes, four text sizes and two spacings, from the reader's **Aa** button or the Display page. They're applied before first paint.
+
 ## Navigation
 
 Four tabs: **Today · Library · Map · Commonplace**. The **Guide** is a button available everywhere and a sheet inside the reader, never a tab (D-008: the AI is a companion, not a destination). **Built (D-062):** bottom tabs on phones, a left rail on wide screens, hidden inside the reader, onboarding and sessions. The Map tab is the local map centred on your latest idea, with your explored ideas and the frontier listed beneath. Its **Whole map** view (D-063) shows every idea and connection as one network grouped by starting point: zoom to read names, tap an idea to light up its connections.
@@ -71,7 +73,7 @@ The reader is live in `apps/web` (`/read/...`), following the Reader wireframe's
 
 ## Not yet designed
 
-Library browse · Socratic mode · settings · dark mode · desktop layout.
+Library browse · Socratic mode · desktop layout.
 
 ## Open design questions
 
