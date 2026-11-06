@@ -6,6 +6,7 @@ import { Suspense } from "react";
 import { BackLink } from "@/components/back-link";
 import { ClaimLabelChip } from "@/components/claim-label";
 import { ThreadCard } from "@/components/thread-card";
+import { StepFrame } from "@/components/step-frame";
 import { TopicSheet } from "@/components/topic-sheet";
 import { getQuestion, getQuestions, getThreads, type Claim, type QuestionDetail, type ThreadSummary } from "@/lib/api";
 import { STARTING_POINT_NAMES } from "@/lib/starting-points";
@@ -100,11 +101,19 @@ async function Question({ params, searchParams }: Pick<Props, "params" | "search
         </>
       ) : (
         <>
-          <p className="-mb-3 text-[13px] text-ink-muted">
-            Part {index + 1} of {total}
-          </p>
-          <PartSection part={q.parts[index]} number={index + 1} />
-          {index === total - 1 && <Further q={q} threads={threads} />}
+          <StepFrame
+            index={index}
+            total={total}
+            nextHref={index < total - 1 ? `${here}?step=${index + 1}` : null}
+            backHref={index > 0 ? `${here}?step=${index - 1}&d=b` : null}
+            direction={query.d === "b" ? "back" : "next"}
+          >
+            <p className="-mb-3 text-[13px] text-ink-muted">
+              Part {index + 1} of {total}
+            </p>
+            <PartSection part={q.parts[index]} number={index + 1} />
+            {index === total - 1 && <Further q={q} threads={threads} />}
+          </StepFrame>
           <nav aria-label="Next" className="flex flex-col gap-3 border-t border-rule pt-5">
             {index < total - 1 ? (
               <Link
@@ -134,7 +143,7 @@ async function Question({ params, searchParams }: Pick<Props, "params" | "search
             />
             {index > 0 && (
               <Link
-                href={`${here}?step=${index - 1}`}
+                href={`${here}?step=${index - 1}&d=b`}
                 className="flex min-h-11 items-center justify-center text-[14px] text-ink-muted no-underline"
               >
                 Back a step

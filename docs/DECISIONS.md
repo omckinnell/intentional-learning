@@ -1293,6 +1293,25 @@ No candidate was dropped for a non-verbatim quote or a missing passage.
 - **Reading straight through takes more taps.** Full text is one tap away.
 - **Generated for the whole library on 2026-11-05:** 3,536 steps across 11 works, 1 flagged, $0.77 in total.
 
+## D-065 — Stories-style steps, and motion with a purpose
+**Status:** Proposed · **Date:** 2026-11-06 · **Related:** D-064, D-023, DESIGN.md (Always / never)
+
+**Decision:**
+- The founder asked to make the app more appealing to use, drawing on apps with strong user bases. The first change borrows from **Instagram and Blinkist stories**, and applies to every step-by-step view (D-064): the reader, Understand, Start learning and threads.
+  - **Segment bars** at the top show where you are: one bar per step, filled up to the current one. Above 16 steps it becomes a single continuous bar.
+  - **Swipe left** for the next step and **swipe right** to go back. On a keyboard, the **arrow keys** do the same. Android phones give a light vibration; iPhones don't support it.
+  - **A short slide in the direction travelled** (220 ms), like turning a page. Readers who ask their device for reduced motion get a plain fade.
+- **Selecting text isn't a swipe,** so highlighting to Explain or Keep still works. Nothing advances by itself: the buttons and swipes do the same things, and only when the reader acts.
+- **DESIGN.md's "never animation beyond a gentle fade" becomes "never decorative or attention-seeking animation".** Short transitions that show where you went are allowed.
+
+**Why:**
+- The gestures and progress bars are the most familiar way to move through short content on a phone.
+- Motion that matches direction makes the step flow feel physical rather than like page loads.
+
+**Tradeoff:**
+- Swipes need a touch screen. The buttons stay for everyone else, and for anyone who doesn't know to swipe.
+- A slide on every step costs a little speed. It's short, and it's skipped when the device asks for reduced motion.
+
 ---
 
 ## Template

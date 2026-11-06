@@ -8,6 +8,7 @@ import { GuideSheet } from "@/components/guide-sheet";
 import { PassageList } from "@/components/passage-list";
 import { RecordReading } from "@/components/record-reading";
 import { StepAnchor } from "@/components/step-anchor";
+import { StepFrame } from "@/components/step-frame";
 import {
   getConnections,
   getOnboarding,
@@ -46,7 +47,14 @@ async function Reader({ params, searchParams }: Pick<Props, "params" | "searchPa
   const query = await searchParams;
   if (query.view !== "full") {
     const step = Number(query.step ?? 0);
-    return <StepReader workId={workId} partKey={partKey} index={Number.isInteger(step) && step > 0 ? step : 0} />;
+    return (
+      <StepReader
+        workId={workId}
+        partKey={partKey}
+        index={Number.isInteger(step) && step > 0 ? step : 0}
+        back={query.d === "b"}
+      />
+    );
   }
   const from = Number(query.from ?? 0);
   const offset = Number.isInteger(from) && from > 0 ? from : 0;
@@ -172,7 +180,17 @@ async function Guide({ page }: { page: GuidePage }) {
  * One step (D-064): a few passages, the guide's short note on them, and the reader's choice of
  * what comes next: Continue, or Change topic. Nothing moves on by itself.
  */
-async function StepReader({ workId, partKey, index }: { workId: string; partKey: string; index: number }) {
+async function StepReader({
+  workId,
+  partKey,
+  index,
+  back,
+}: {
+  workId: string;
+  partKey: string;
+  index: number;
+  back: boolean;
+}) {
   const step = await getStep(workId, partKey, index);
   if (!step) notFound();
   const base = `/read/${step.work_id}`;
@@ -180,6 +198,8 @@ async function StepReader({ workId, partKey, index }: { workId: string; partKey:
   const title = step.part.label ?? step.work_title;
   const last = step.index === step.total - 1;
   const connections = await getConnections(step.work_id, step.part.key);
+  const nextHref = !last ? `${here}?step=${step.index + 1}` : step.next_part ? `${base}/${step.next_part.key}` : null;
+  const backHref = step.index > 0 ? `${here}?step=${step.index - 1}&d=b` : null;
 
   return (
     <>
@@ -190,6 +210,7 @@ async function StepReader({ workId, partKey, index }: { workId: string; partKey:
           Full text
         </Link>
       </div>
+      <StepFrame index={step.index} total={step.total} nextHref={nextHref} backHref={backHref} direction={back ? "back" : "next"}>
       <header className="flex flex-col gap-1">
         <h1
           className={`font-serif leading-snug font-semibold ${
@@ -214,6 +235,7 @@ async function StepReader({ workId, partKey, index }: { workId: string; partKey:
           <p className="mt-1 text-[11px] text-ink-muted">Written by the guide (AI) from this step&apos;s passages.</p>
         </aside>
       )}
+      </StepFrame>
 
       <Suspense fallback={null}>
         <Guide page={step} />
@@ -245,7 +267,7 @@ async function StepReader({ workId, partKey, index }: { workId: string; partKey:
         />
         {step.index > 0 && (
           <Link
-            href={`${here}?step=${step.index - 1}`}
+            href={`${here}?step=${step.index - 1}&d=b`}
             className="flex min-h-11 items-center justify-center text-[14px] text-ink-muted no-underline"
           >
             Back a step
