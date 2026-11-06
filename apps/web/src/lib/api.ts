@@ -8,6 +8,7 @@ import { cacheLife } from "next/cache";
 
 import {
   LEVELS,
+  type Claim,
   type ConnectExplanation,
   type ConnectResult,
   type ConnectionCard,
@@ -559,13 +560,7 @@ export async function getReflection(accessToken: string | null): Promise<Reflect
 }
 
 /** Understand (D-060): standing questions, every claim labelled and cited. */
-export type ClaimLabel = "fact" | "disputed" | "interpretation" | "speculation";
-
-export type Claim = {
-  text: string;
-  label: ClaimLabel;
-  sources: { title: string; publisher: string; date: string; url: string; category: string }[];
-};
+export type { Claim, ClaimLabel } from "@/lib/guide";
 
 export type QuestionSummary = {
   id: string;

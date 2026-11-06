@@ -1,0 +1,132 @@
+{
+  "id": "american_civil_war",
+  "as_of": "2026-11-06",
+  "review_by": "2027-11-06",
+  "parts": [
+    {
+      "part": "what",
+      "claims": [
+        {
+          "text": "A war between the United States (the Union) and the Southern slaveholding states that had seceded to form the Confederacy. It began when Confederate forces fired on Fort Sumter, South Carolina, on 12 April 1861, and its last major army surrendered at Appomattox Court House on 9 April 1865.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Civil War Facts",
+              "publisher": "American Battlefield Trust",
+              "date": "n.d.",
+              "url": "https://www.battlefields.org/learn/articles/civil-war-facts",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "story",
+      "claims": [
+        {
+          "text": "Secessionists said what was at stake. Mississippi's declaration of 1861 called its position \"thoroughly identified with the institution of slavery.\"",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "A Declaration of the Immediate Causes which Induce and Justify the Secession of the State of Mississippi",
+              "publisher": "The Avalon Project, Yale Law School",
+              "date": "1861",
+              "url": "https://avalon.law.yale.edu/19th_century/csa_missec.asp",
+              "category": "primary"
+            }
+          ]
+        },
+        {
+          "text": "The North had about 22 million people and the South about 9 million, 4 million of them enslaved. Union forces outnumbered Confederate roughly two to one.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Civil War Facts",
+              "publisher": "American Battlefield Trust",
+              "date": "n.d.",
+              "url": "https://www.battlefields.org/learn/articles/civil-war-facts",
+              "category": "secondary"
+            }
+          ]
+        },
+        {
+          "text": "Lincoln's Emancipation Proclamation of 1 January 1863 declared enslaved people in the rebelling states free. It didn't end slavery everywhere, but every Union advance after it widened the area of freedom.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "The Emancipation Proclamation",
+              "publisher": "U.S. National Archives",
+              "date": "n.d.",
+              "url": "https://www.archives.gov/exhibits/featured-documents/emancipation-proclamation",
+              "category": "primary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "mattered",
+      "claims": [
+        {
+          "text": "The 13th Amendment, ratified on 6 December 1865, abolished slavery in the United States.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "13th Amendment to the U.S. Constitution: Abolition of Slavery (1865)",
+              "publisher": "U.S. National Archives",
+              "date": "n.d.",
+              "url": "https://www.archives.gov/milestone-documents/13th-amendment",
+              "category": "primary"
+            }
+          ]
+        },
+        {
+          "text": "Its effects crossed the Atlantic. With American cotton cut off, by May 1862 some 58,000 Lancashire mill workers were entirely out of work.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "The Distress in the Manufacturing Districts (House of Commons debate)",
+              "publisher": "Hansard, UK Parliament",
+              "date": "1862-05-09",
+              "url": "https://api.parliament.uk/historic-hansard/commons/1862/may/09/the-distress-in-the-manufactur-ing",
+              "category": "primary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "debate",
+      "claims": [
+        {
+          "text": "How many died is still argued. The long-cited figure of about 620,000 soldiers comes from an 1889 study by two Union veterans. In 2011 the historian J. David Hacker used census data to estimate about 750,000.",
+          "label": "disputed",
+          "sources": [
+            {
+              "title": "Civil War Facts",
+              "publisher": "American Battlefield Trust",
+              "date": "n.d.",
+              "url": "https://www.battlefields.org/learn/articles/civil-war-facts",
+              "category": "secondary"
+            },
+            {
+              "title": "New analysis suggests Civil War took bigger toll than previously estimated",
+              "publisher": "Binghamton University, via EurekAlert!",
+              "date": "2011-09-21",
+              "url": "https://www.eurekalert.org/news-releases/905236",
+              "category": "research"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "library": [
+    {
+      "work_id": "gettysburg_address",
+      "ref": null,
+      "why": "Lincoln's address of November 1863, on what the war was for."
+    }
+  ]
+}

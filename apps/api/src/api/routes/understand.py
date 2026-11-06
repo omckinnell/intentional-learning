@@ -12,7 +12,7 @@ from api.config import Settings
 from api.db.models import Node, Passage, Work
 from api.deps import app_settings, db_session
 from api.routes.works import api_key
-from api.understand import PARTS, Claim, StandingQuestion, load_questions
+from api.understand import PARTS, Claim, LibraryLink, StandingQuestion, load_questions
 
 router = APIRouter(prefix="/understand", tags=["understand"])
 
@@ -61,6 +61,34 @@ def questions(settings: Settings) -> list[StandingQuestion]:
     return load_questions(settings.content_dir / "understand")
 
 
+def work_titles(session: Session) -> dict[str, str]:
+    return {w.node_id: w.title for w in session.scalars(select(Work))}
+
+
+def library_link(
+    session: Session, titles: dict[str, str], item: LibraryLink
+) -> LibraryLinkOut | None:
+    """A link into the reader, or None when the work or passage isn't loaded here: better
+    left out than linking nowhere. Shared with idea primers (D-069)."""
+    if item.work_id not in titles:
+        return None
+    part_key = None
+    if item.ref:
+        key = session.scalar(
+            select(Passage.part_key).where(Passage.work_id == item.work_id, Passage.ref == item.ref)
+        )
+        if key is None:
+            return None
+        part_key = api_key(key)
+    return LibraryLinkOut(
+        work_id=item.work_id,
+        work_title=titles[item.work_id],
+        ref=item.ref,
+        part_key=part_key,
+        why=item.why,
+    )
+
+
 def summary_of(q: StandingQuestion) -> QuestionSummary:
     return QuestionSummary(
         id=q.id,
@@ -82,29 +110,7 @@ def get_question(question_id: str, session: SessionDep, settings: SettingsDep) -
     q = next((q for q in questions(settings) if q.id == question_id), None)
     if q is None:
         raise HTTPException(status.HTTP_404_NOT_FOUND, f"No question {question_id!r}")
-    titles = {w.node_id: w.title for w in session.scalars(select(Work))}
-
-    def link(item) -> LibraryLinkOut | None:
-        if item.work_id not in titles:
-            return None  # not loaded here; leave it out rather than link nowhere
-        part_key = None
-        if item.ref:
-            key = session.scalar(
-                select(Passage.part_key).where(
-                    Passage.work_id == item.work_id, Passage.ref == item.ref
-                )
-            )
-            if key is None:
-                return None
-            part_key = api_key(key)
-        return LibraryLinkOut(
-            work_id=item.work_id,
-            work_title=titles[item.work_id],
-            ref=item.ref,
-            part_key=part_key,
-            why=item.why,
-        )
-
+    titles = work_titles(session)
     nodes = {n.id: n for n in session.scalars(select(Node).where(Node.id.in_(q.ideas)))}
     return QuestionDetail(
         **summary_of(q).model_dump(),
@@ -119,7 +125,7 @@ def get_question(question_id: str, session: SessionDep, settings: SettingsDep) -
                 part=p.part,
                 heading=HEADINGS[p.part],
                 claims=p.claims,
-                library=[out for item in p.library if (out := link(item))],
+                library=[out for item in p.library if (out := library_link(session, titles, item))],
             )
             for p in q.parts
         ],

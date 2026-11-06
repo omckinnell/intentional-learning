@@ -160,6 +160,7 @@ Each PR builds on the one before: Today and Explore need the reader's starting p
 - a sign-in email sender (Q21)
 - growing the library, including the 1970s and the Keynes–Hayek debate for the PRD journey (D-061)
 - re-checking faithfulness and the AI-reviewed connections (D-042, D-048)
+- idea primers for the rest of the map (D-069): 14 of 60 written (the events, the Industrial Revolution and Keynes); concepts and schools next, then works whose text we don't hold
 
 - [ ] Recruit 10–20 college students
 - [ ] Decide the payment model using per-user cost data (Q17, D-018)

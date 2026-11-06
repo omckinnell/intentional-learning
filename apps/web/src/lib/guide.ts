@@ -49,6 +49,23 @@ export type IdeaDetail = {
   date_label: string | null;
   starting_point: string;
   readable: boolean;
+  primer: Primer | null; // what the idea is, before what it connects to (D-069)
+};
+
+/** Understand (D-060) and idea primers (D-069): every claim labelled and cited. */
+export type ClaimLabel = "fact" | "disputed" | "interpretation" | "speculation";
+
+export type Claim = {
+  text: string;
+  label: ClaimLabel;
+  sources: { title: string; publisher: string; date: string; url: string; category: string }[];
+};
+
+/** An idea's primer (D-069): four short parts in the guide's words, every claim labelled and cited. */
+export type Primer = {
+  as_of: string;
+  parts: { part: "what" | "story" | "mattered" | "debate"; heading: string; claims: Claim[] }[];
+  library: { work_id: string; work_title: string; ref: string | null; part_key: string | null; why: string }[];
 };
 
 /** An idea with every published connection touching it: one step out (D-005). */

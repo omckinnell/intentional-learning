@@ -1388,6 +1388,29 @@ No candidate was dropped for a non-verbatim quote or a missing passage.
 - Settings don't follow a reader across devices.
 - Hand-picked colours (the covers' cloth, a few shadows) are tuned for both themes, but anything new must define both values.
 
+## D-069 — Idea primers: know it, then connect it
+**Status:** Proposed · **Date:** 2026-11-06 · **Related:** D-005, D-006, D-051, D-060, D-064
+
+**Decision:**
+- **Every idea page opens with what the idea is**, before its map and connections. The order is a short primer, then "In its own words, in the library" (links into texts we hold), then "How it connects".
+- **A primer has up to four short parts.** "In brief", then "What happened" ("Life and work" for a person), then "Why it mattered", then "Where people disagree". The last part appears only where there's real, sourced disagreement.
+- **A primer is at most 280 words.**
+- **The rules are Understand's (D-060):** the guide's words, every claim labelled and cited, and every claim checked against the source's own text. Files live in `content/primers/<node id>.json`, and tests enforce the shape, the labels, the citations, the word limit and the library links.
+- **Start learning walks through it** (D-064): each primer part is a step, then the connections one at a time. A map tap still lands on the overview page, which now offers **Learn it step by step**.
+- **Written ahead of time, never generated when a page opens.**
+- **The first 14 are written:** the 12 events, the Industrial Revolution and Keynes. Next come concepts and schools, then works whose text we don't hold.
+
+**Why:**
+- **The founder's test:** "connections don't matter if the user has no idea what they are connecting." Before this, the Civil War's page said nine words about the war and then showed its connections.
+- **Most ideas can't be read in the library.** About 50 of the 60 are events, concepts, schools or works we don't hold, so the summary line was all a reader got.
+- **Understand already works this way, and readers like it.**
+- **Why not live AI generation:** it would be faster to fill, but it can't be checked beforehand. That would trade source accuracy for coverage, which CLAUDE.md rules out.
+
+**Tradeoff:**
+- **Writing and checking takes time.** 14 primers drew on about 40 sources. Ideas without a primer still show only their summary until one is written.
+- **Fewer, verifiable sources.** Some good sources (Britannica, the 1914-1918-online encyclopedia, hansard.parliament.uk) block automated checking, so primers use sources a check can read. Examples are national archives, museums, the State Department's Office of the Historian, Federal Reserve History, university texts and the historic Hansard.
+- **Primers need rechecking.** Each has a `review_by` date a year out, mainly so links that move get caught.
+
 ---
 
 ## Template

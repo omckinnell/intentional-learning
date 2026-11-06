@@ -1,0 +1,127 @@
+{
+  "id": "treaty_versailles",
+  "as_of": "2026-11-06",
+  "review_by": "2027-11-06",
+  "parts": [
+    {
+      "part": "what",
+      "claims": [
+        {
+          "text": "The peace settlement with Germany that ended the First World War, drawn up at the Paris Peace Conference, which opened in January 1919.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "The Paris Peace Conference and the Treaty of Versailles",
+              "publisher": "Office of the Historian, U.S. Department of State",
+              "date": "n.d.",
+              "url": "https://history.state.gov/milestones/1914-1920/paris-peace",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "story",
+      "claims": [
+        {
+          "text": "Nearly thirty nations took part, but the \"Big Four\" (Britain, France, the United States and Italy) dominated. The defeated Central Powers and Bolshevik Russia were left out.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "The Paris Peace Conference and the Treaty of Versailles",
+              "publisher": "Office of the Historian, U.S. Department of State",
+              "date": "n.d.",
+              "url": "https://history.state.gov/milestones/1914-1920/paris-peace",
+              "category": "secondary"
+            }
+          ]
+        },
+        {
+          "text": "Germany gave up about 10 per cent of its prewar territory in Europe and all its overseas possessions, and its army and navy were limited in size.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "The Paris Peace Conference and the Treaty of Versailles",
+              "publisher": "Office of the Historian, U.S. Department of State",
+              "date": "n.d.",
+              "url": "https://history.state.gov/milestones/1914-1920/paris-peace",
+              "category": "secondary"
+            }
+          ]
+        },
+        {
+          "text": "Under Article 231 Germany accepted responsibility for the war and liability for reparations. In 1921 a commission set them at 132 billion gold marks, about $32 billion, on top of an initial $5 billion.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "The Paris Peace Conference and the Treaty of Versailles",
+              "publisher": "Office of the Historian, U.S. Department of State",
+              "date": "n.d.",
+              "url": "https://history.state.gov/milestones/1914-1920/paris-peace",
+              "category": "secondary"
+            }
+          ]
+        },
+        {
+          "text": "The treaty also set up the League of Nations, but the US Senate rejected it on 19 November 1919.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Senate Rejects the Treaty of Versailles",
+              "publisher": "United States Senate",
+              "date": "n.d.",
+              "url": "https://www.senate.gov/about/powers-procedures/treaties/senate-rejects-treaty-of-versailles.htm",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "mattered",
+      "claims": [
+        {
+          "text": "Germans grew to resent its harsh terms.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "The Paris Peace Conference and the Treaty of Versailles",
+              "publisher": "Office of the Historian, U.S. Department of State",
+              "date": "n.d.",
+              "url": "https://history.state.gov/milestones/1914-1920/paris-peace",
+              "category": "secondary"
+            }
+          ]
+        },
+        {
+          "text": "Keynes, the British Treasury's representative at the conference, resigned and wrote The Economic Consequences of the Peace (1919), arguing the reparations would leave Germany poor and politically unstable.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "The Economic Consequences of the Peace, Preface",
+              "publisher": "John Maynard Keynes (Project Gutenberg)",
+              "date": "1919",
+              "url": "https://www.gutenberg.org/ebooks/15776",
+              "category": "primary"
+            },
+            {
+              "title": "John Maynard Keynes",
+              "publisher": "The Concise Encyclopedia of Economics, Library of Economics and Liberty",
+              "date": "n.d.",
+              "url": "https://www.econlib.org/library/Enc/bios/Keynes.html",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "library": [
+    {
+      "work_id": "keynes_ecp",
+      "ref": "5.1",
+      "why": "Keynes's case against the reparations, in chapter V."
+    }
+  ]
+}

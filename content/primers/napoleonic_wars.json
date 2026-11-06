@@ -1,0 +1,114 @@
+{
+  "id": "napoleonic_wars",
+  "as_of": "2026-11-06",
+  "review_by": "2027-11-06",
+  "parts": [
+    {
+      "part": "what",
+      "claims": [
+        {
+          "text": "The wars of 1803 to 1815 between Napoleon's France and shifting coalitions of European powers.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "First World War",
+              "publisher": "National Army Museum",
+              "date": "n.d.",
+              "url": "https://www.nam.ac.uk/explore/first-world-war",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "story",
+      "claims": [
+        {
+          "text": "In 1805 Britain organised a coalition with Austria, Prussia and Russia, and Napoleon's Grande Armée answered with a run of victories, including Austerlitz on 2 December 1805.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Timeline: Consulate / 1st French Empire",
+              "publisher": "Fondation Napoléon",
+              "date": "n.d.",
+              "url": "https://www.napoleon.org/en/young-historians/napodoc/timeline-consulate1st-french-empire/",
+              "category": "secondary"
+            }
+          ]
+        },
+        {
+          "text": "By 1806 Napoleon was Emperor of the French and King of Italy, but Britain still controlled the seas and world trade.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Timeline: Consulate / 1st French Empire",
+              "publisher": "Fondation Napoléon",
+              "date": "n.d.",
+              "url": "https://www.napoleon.org/en/young-historians/napodoc/timeline-consulate1st-french-empire/",
+              "category": "secondary"
+            }
+          ]
+        },
+        {
+          "text": "His invasion of Russia in 1812 ended in disaster. Defeated at Leipzig in October 1813, he abdicated in April 1814 and was exiled to Elba.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Timeline: Consulate / 1st French Empire",
+              "publisher": "Fondation Napoléon",
+              "date": "n.d.",
+              "url": "https://www.napoleon.org/en/young-historians/napodoc/timeline-consulate1st-french-empire/",
+              "category": "secondary"
+            }
+          ]
+        },
+        {
+          "text": "He escaped in March 1815 and returned to power, but on 18 June was beaten at Waterloo by a coalition under Wellington and Blücher.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Battle of Waterloo",
+              "publisher": "National Army Museum",
+              "date": "n.d.",
+              "url": "https://www.nam.ac.uk/explore/battle-waterloo",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "mattered",
+      "claims": [
+        {
+          "text": "Waterloo ended French attempts to dominate Europe and destroyed Napoleon's imperial power for good.",
+          "label": "interpretation",
+          "sources": [
+            {
+              "title": "Battle of Waterloo",
+              "publisher": "National Army Museum",
+              "date": "n.d.",
+              "url": "https://www.nam.ac.uk/explore/battle-waterloo",
+              "category": "secondary"
+            }
+          ]
+        },
+        {
+          "text": "The order that followed lasted, in the National Army Museum's reading, until the First World War.",
+          "label": "interpretation",
+          "sources": [
+            {
+              "title": "First World War",
+              "publisher": "National Army Museum",
+              "date": "n.d.",
+              "url": "https://www.nam.ac.uk/explore/first-world-war",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "library": []
+}

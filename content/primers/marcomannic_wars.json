@@ -1,0 +1,94 @@
+{
+  "id": "marcomannic_wars",
+  "as_of": "2026-11-06",
+  "review_by": "2027-11-06",
+  "parts": [
+    {
+      "part": "what",
+      "claims": [
+        {
+          "text": "Rome's long wars on the Danube frontier under the emperor Marcus Aurelius, against peoples including the Marcomanni, Quadi and Iazyges. Cassius Dio says Marcus fought them almost all his life, from a base in Pannonia.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Roman History, Book LXXII",
+              "publisher": "Cassius Dio, trans. Earnest Cary (LacusCurtius, University of Chicago)",
+              "date": "c. 230 CE",
+              "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/72*.html",
+              "category": "primary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "story",
+      "claims": [
+        {
+          "text": "They came on top of a great plague. The Historia Augusta says the pestilence carried off thousands of civilians and soldiers, and that Marcus trained slaves and hired Germans to fill his ranks.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Historia Augusta: The Life of Marcus Aurelius",
+              "publisher": "trans. David Magie (LacusCurtius, University of Chicago)",
+              "date": "late antiquity",
+              "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Historia_Augusta/Marcus_Aurelius/2*.html",
+              "category": "primary"
+            }
+          ]
+        },
+        {
+          "text": "Rather than burden the provinces, he paid for the war by auctioning the palace furnishings in the Forum of Trajan.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Historia Augusta: The Life of Marcus Aurelius",
+              "publisher": "trans. David Magie (LacusCurtius, University of Chicago)",
+              "date": "late antiquity",
+              "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Historia_Augusta/Marcus_Aurelius/2*.html",
+              "category": "primary"
+            }
+          ]
+        },
+        {
+          "text": "The same source says he wanted to make new provinces of Marcomannia and Sarmatia, and would have but for Avidius Cassius's rebellion in the East.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Historia Augusta: The Life of Marcus Aurelius",
+              "publisher": "trans. David Magie (LacusCurtius, University of Chicago)",
+              "date": "late antiquity",
+              "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Historia_Augusta/Marcus_Aurelius/2*.html",
+              "category": "primary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "mattered",
+      "claims": [
+        {
+          "text": "Marcus wrote at least some of his Meditations on campaign: Book I ends with the note \"Among the Quadi at the Granua.\"",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Meditations, Book I",
+              "publisher": "Marcus Aurelius (Project Gutenberg)",
+              "date": "c. 170s CE",
+              "url": "https://www.gutenberg.org/ebooks/2680",
+              "category": "primary"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "library": [
+    {
+      "work_id": "marcus_meditations",
+      "ref": "1.17",
+      "why": "The end of Book I, written among the Quadi."
+    }
+  ]
+}

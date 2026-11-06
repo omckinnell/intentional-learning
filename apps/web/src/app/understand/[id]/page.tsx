@@ -4,11 +4,11 @@ import { connection } from "next/server";
 import { Suspense } from "react";
 
 import { BackLink } from "@/components/back-link";
-import { ClaimLabelChip } from "@/components/claim-label";
+import { ClaimItem } from "@/components/claim-item";
 import { ThreadCard } from "@/components/thread-card";
 import { StepFrame } from "@/components/step-frame";
 import { TopicSheet } from "@/components/topic-sheet";
-import { getQuestion, getQuestions, getThreads, type Claim, type QuestionDetail, type ThreadSummary } from "@/lib/api";
+import { getQuestion, getQuestions, getThreads, type QuestionDetail, type ThreadSummary } from "@/lib/api";
 import { STARTING_POINT_NAMES } from "@/lib/starting-points";
 
 type Props = PageProps<"/understand/[id]">;
@@ -215,25 +215,5 @@ function Further({ q, threads }: { q: QuestionDetail; threads: ThreadSummary[] }
         <ThreadCard key={t.id} thread={t} />
       ))}
     </section>
-  );
-}
-
-function ClaimItem({ claim }: { claim: Claim }) {
-  return (
-    <div className="flex flex-col gap-1">
-      <ClaimLabelChip label={claim.label} />
-      <p className="text-[15px] leading-relaxed">{claim.text}</p>
-      <p className="text-[12px] leading-relaxed text-ink-muted">
-        {claim.sources.map((s, i) => (
-          <span key={s.url}>
-            {i > 0 && " · "}
-            <a href={s.url} rel="noreferrer">
-              {s.title}
-            </a>{" "}
-            ({s.publisher}, {s.category} source)
-          </span>
-        ))}
-      </p>
-    </div>
   );
 }

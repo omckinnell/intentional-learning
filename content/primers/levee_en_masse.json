@@ -1,0 +1,75 @@
+{
+  "id": "levee_en_masse",
+  "as_of": "2026-11-06",
+  "review_by": "2027-11-06",
+  "parts": [
+    {
+      "part": "what",
+      "claims": [
+        {
+          "text": "A decree of 23 August 1793 that put every French citizen into \"permanent requisition\" for the war, until the enemy had been driven from the Republic's soil.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "The Levée en Masse, August 23, 1793",
+              "publisher": "Internet Modern History Sourcebook, Fordham University",
+              "date": "1793-08-23",
+              "url": "https://sourcebooks.fordham.edu/mod/1793levee.asp",
+              "category": "primary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "story",
+      "claims": [
+        {
+          "text": "It gave everyone a task: young men to fight, married men to forge arms and carry supplies, women to make tents and clothing and serve in hospitals, and children to turn old linen into lint.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "The Levée en Masse, August 23, 1793",
+              "publisher": "Internet Modern History Sourcebook, Fordham University",
+              "date": "1793-08-23",
+              "url": "https://sourcebooks.fordham.edu/mod/1793levee.asp",
+              "category": "primary"
+            }
+          ]
+        },
+        {
+          "text": "By early 1794 the armies raised by the draft had defeated the invaders and were beginning to occupy territory along France's northern and eastern borders.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "War, Terror, and Resistance to the Revolution",
+              "publisher": "Liberty, Equality, Fraternity: Exploring the French Revolution (George Mason University and CUNY)",
+              "date": "n.d.",
+              "url": "https://revolution.chnm.org/exhibits/show/liberty--equality--fraternity/war-terror-and-resistance",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "mattered",
+      "claims": [
+        {
+          "text": "The sourcebook's editors read it as the moment war became \"total\", involving the whole population and all the state's reserves.",
+          "label": "interpretation",
+          "sources": [
+            {
+              "title": "The Levée en Masse, August 23, 1793",
+              "publisher": "Internet Modern History Sourcebook, Fordham University",
+              "date": "1793-08-23",
+              "url": "https://sourcebooks.fordham.edu/mod/1793levee.asp",
+              "category": "primary"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "library": []
+}

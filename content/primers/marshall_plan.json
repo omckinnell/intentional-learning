@@ -1,0 +1,119 @@
+{
+  "id": "marshall_plan",
+  "as_of": "2026-11-06",
+  "review_by": "2027-11-06",
+  "parts": [
+    {
+      "part": "what",
+      "claims": [
+        {
+          "text": "The United States' programme to rebuild Western Europe after the Second World War, first called for by Secretary of State George C. Marshall in a speech at Harvard on 5 June 1947.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Marshall Plan, 1948",
+              "publisher": "Office of the Historian, U.S. Department of State",
+              "date": "n.d.",
+              "url": "https://history.state.gov/milestones/1945-1952/marshall-plan",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "story",
+      "claims": [
+        {
+          "text": "That summer sixteen European countries worked out the details and sent their plan to the State Department.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "The Marshall Plan",
+              "publisher": "George C. Marshall Foundation",
+              "date": "n.d.",
+              "url": "https://www.marshallfoundation.org/the-marshall-plan/",
+              "category": "secondary"
+            }
+          ]
+        },
+        {
+          "text": "Truman signed the Economic Cooperation Act on 3 April 1948, and over the next four years Congress appropriated $13.3 billion for European recovery.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Marshall Plan (1948)",
+              "publisher": "U.S. National Archives",
+              "date": "n.d.",
+              "url": "https://www.archives.gov/milestone-documents/marshall-plan",
+              "category": "primary"
+            }
+          ]
+        },
+        {
+          "text": "The Soviet Union and Eastern Europe could in principle have joined, but Soviet suspicion kept them out, so the aid went only to Western Europe.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Marshall Plan, 1948",
+              "publisher": "Office of the Historian, U.S. Department of State",
+              "date": "n.d.",
+              "url": "https://history.state.gov/milestones/1945-1952/marshall-plan",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "mattered",
+      "claims": [
+        {
+          "text": "Marshall became the only general ever awarded the Nobel Peace Prize, and the plan made foreign aid a lasting part of US policy.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Marshall Plan, 1948",
+              "publisher": "Office of the Historian, U.S. Department of State",
+              "date": "n.d.",
+              "url": "https://history.state.gov/milestones/1945-1952/marshall-plan",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "debate",
+      "claims": [
+        {
+          "text": "Economic historians debate how much it actually did for Europe's recovery.",
+          "label": "disputed",
+          "sources": [
+            {
+              "title": "Marshall Plan, 1948",
+              "publisher": "Office of the Historian, U.S. Department of State",
+              "date": "n.d.",
+              "url": "https://history.state.gov/milestones/1945-1952/marshall-plan",
+              "category": "secondary"
+            }
+          ]
+        },
+        {
+          "text": "J. Bradford De Long and Barry Eichengreen found the aid too small to have sped recovery much by itself, but argued that its conditions pushed Europe toward more market and fewer controls, setting the stage for rapid growth.",
+          "label": "interpretation",
+          "sources": [
+            {
+              "title": "The Marshall Plan: History's Most Successful Structural Adjustment Program (Working Paper 3899)",
+              "publisher": "National Bureau of Economic Research",
+              "date": "1991-11",
+              "url": "https://www.nber.org/papers/w3899",
+              "category": "research"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "library": []
+}

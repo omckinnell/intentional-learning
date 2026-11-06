@@ -1,0 +1,119 @@
+{
+  "id": "industrial_revolution",
+  "as_of": "2026-11-06",
+  "review_by": "2027-11-06",
+  "parts": [
+    {
+      "part": "what",
+      "claims": [
+        {
+          "text": "The shift, starting in eighteenth-century England, from hand work done at home to machine production in factories.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "The Industrial Revolution in England",
+              "publisher": "Lowell National Historical Park, U.S. National Park Service",
+              "date": "n.d.",
+              "url": "https://home.nps.gov/lowe/learn/photosmultimedia/industry.htm",
+              "category": "secondary"
+            }
+          ]
+        },
+        {
+          "text": "Between 1760 and 1860 it made England the workshop of the world and began a sustained rise in income per person, which spread to the rest of the Western world.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "The Industrial Revolution and the Standard of Living",
+              "publisher": "The Concise Encyclopedia of Economics, Library of Economics and Liberty",
+              "date": "n.d.",
+              "url": "https://www.econlib.org/library/Enc/IndustrialRevolutionandtheStandardofLiving.html",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "story",
+      "claims": [
+        {
+          "text": "Textiles led. John Kay's flying shuttle (1733) sped up weaving; James Hargreaves's spinning jenny (1767) let one spinner make several yarns at once; and Richard Arkwright's water frame, patented two years later, ushered in the modern factory.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "The Industrial Revolution in England",
+              "publisher": "Lowell National Historical Park, U.S. National Park Service",
+              "date": "n.d.",
+              "url": "https://home.nps.gov/lowe/learn/photosmultimedia/industry.htm",
+              "category": "secondary"
+            }
+          ]
+        },
+        {
+          "text": "The first mills stood on fast streams in the countryside for waterpower. After the 1780s, with steam, mills grew up in towns too.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "The Industrial Revolution in England",
+              "publisher": "Lowell National Historical Park, U.S. National Park Service",
+              "date": "n.d.",
+              "url": "https://home.nps.gov/lowe/learn/photosmultimedia/industry.htm",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "mattered",
+      "claims": [
+        {
+          "text": "Mill owners first relied on pauper labour and struggled to recruit. Workers who felt threatened by new machines sometimes smashed power looms and set fire to new factories.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "The Industrial Revolution in England",
+              "publisher": "Lowell National Historical Park, U.S. National Park Service",
+              "date": "n.d.",
+              "url": "https://home.nps.gov/lowe/learn/photosmultimedia/industry.htm",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "debate",
+      "claims": [
+        {
+          "text": "Whether it soon made working people better off is debated. Pessimists see no marked rise in living standards until the 1840s or 1850s; most optimists think they were rising by the 1810s or 1820s.",
+          "label": "disputed",
+          "sources": [
+            {
+              "title": "The Industrial Revolution and the Standard of Living",
+              "publisher": "The Concise Encyclopedia of Economics, Library of Economics and Liberty",
+              "date": "n.d.",
+              "url": "https://www.econlib.org/library/Enc/IndustrialRevolutionandtheStandardofLiving.html",
+              "category": "secondary"
+            }
+          ]
+        },
+        {
+          "text": "The argument is now about when, not whether: real incomes rose over the century after 1760, but slowly enough that early generations may have lost out.",
+          "label": "interpretation",
+          "sources": [
+            {
+              "title": "The Industrial Revolution and the Standard of Living",
+              "publisher": "The Concise Encyclopedia of Economics, Library of Economics and Liberty",
+              "date": "n.d.",
+              "url": "https://www.econlib.org/library/Enc/IndustrialRevolutionandtheStandardofLiving.html",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "library": []
+}
