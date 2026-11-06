@@ -18,6 +18,6 @@ These docs are the project's memory across sessions. Update them as part of the 
 - The first user is a ~20-year-old college student (D-017): phone-first, short sessions, and a companion that explains and cites but never drafts graded work.
 - Don't add dependencies, paid services or infrastructure without saying so and recording a decision.
 - Never blur source text and AI interpretation. Never trade source accuracy for a better-sounding explanation.
-- No engagement mechanics: infinite scroll, streaks, artificial urgency, engagement-ranked feeds.
+- Personal progress, milestones and streaks are welcome (D-066); comparison with other people is not: no leaderboards, public counts or social pressure. Still no infinite scroll, artificial urgency, push notifications, engagement-ranked feeds or guilt for a day off.
 - AI components may propose actions; only the user performs them.
 - Challenge assumptions and offer alternatives when something in the plan looks wrong.

@@ -57,7 +57,7 @@ What this means for the product:
 
 ## 5. Product principles
 
-1. **Intentional over endless.** No infinite scroll, no engagement-optimized feed, no artificial urgency, no compulsive reward loops.
+1. **Intentional over endless.** No infinite scroll, no engagement-optimized feed, no artificial urgency, no compulsive reward loops. Personal progress and milestones reward learning and exploring; nobody is ranked against anyone (D-066).
 2. **Connections over collections.** Help users build an interconnected understanding, not a pile of articles.
 3. **Discovery beyond existing interests** — through explained bridges, never irrelevant pushes.
 4. **Accessible without oversimplifying.** Preserve arguments, qualifications, competing interpretations and context.
@@ -103,7 +103,7 @@ What this means for the product:
 
 ### Reflect — "I want to slow down and think."
 - One passage and one question, preferably drawn from the user's own reading and commonplace book.
-- The user can write, save, or simply leave. Nothing is required; no streaks.
+- The user can write, save, or simply leave. Nothing is required.
 
 ### How they connect
 Every screen in every door can lead into the reader, a connection, a thread, or the commonplace book. Example journey:

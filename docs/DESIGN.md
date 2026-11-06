@@ -39,7 +39,7 @@ Every text pairing meets WCAG AA (4.5:1). Debated items use ochre, never red: di
 ### Always / never
 
 - **Always:** a visible end to every list · the reason behind every suggestion · touch targets of 44px or more · AA contrast · disagreement shown calmly.
-- **Never:** streaks or badges · red notification dots · infinite scroll · autoplaying next items · like counts · urgent colours · decorative or attention-seeking animation (short transitions that show where you went are fine, D-065).
+- **Never:** leaderboards or comparison with other people · guilt for a missed day · red notification dots · infinite scroll · autoplaying next items · like counts · urgent colours · decorative or attention-seeking animation (short transitions that show where you went are fine, D-065).
 
 ## Navigation
 

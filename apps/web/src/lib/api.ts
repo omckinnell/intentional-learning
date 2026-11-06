@@ -191,17 +191,21 @@ export async function getExplored(accessToken: string): Promise<Set<string>> {
   return new Set(((await response.json()) as { ids: string[] }).ids);
 }
 
+/** What exploring an idea did to the reader's map (D-066), or null if it couldn't be saved. */
+export type ExploredResult = { new: boolean; explored: number; total: number };
+
 export async function postExplored(
   accessToken: string,
   nodeId: string,
   how: "seen" | "read",
-): Promise<void> {
-  await fetch(`${API_URL}/me/explored`, {
+): Promise<ExploredResult | null> {
+  const response = await fetch(`${API_URL}/me/explored`, {
     method: "POST",
     headers: { Authorization: `Bearer ${accessToken}`, "Content-Type": "application/json" },
     body: JSON.stringify({ node_id: nodeId, how }),
     cache: "no-store",
   });
+  return response.ok ? ((await response.json()) as ExploredResult) : null;
 }
 
 export type CompanionAnswer = { answerable: boolean; blocks: GuideBlock[] };
@@ -654,4 +658,25 @@ export async function getStepAt(workId: string, partKey: string, ref: string): P
     `/works/${encodeURIComponent(workId)}/parts/${encodeURIComponent(partKey)}/steps?ref=${encodeURIComponent(ref)}`,
   );
   return found?.index ?? null;
+}
+
+/** Personal progress (D-066): your map, milestones and streak. Never compared with anyone. */
+export type Progress = {
+  explored: number;
+  total: number;
+  regions: { starting_point: StartingPointId; explored: number; total: number }[];
+  streak: { current: number; best: number; today: boolean };
+  milestones: { id: string; title: string; how: string; done: number; target: number; earned: boolean }[];
+};
+
+export async function getProgress(accessToken: string): Promise<Progress | null> {
+  try {
+    const response = await fetch(`${API_URL}/me/progress`, {
+      headers: { Authorization: `Bearer ${accessToken}` },
+      cache: "no-store",
+    });
+    return response.ok ? ((await response.json()) as Progress) : null;
+  } catch {
+    return null;
+  }
 }

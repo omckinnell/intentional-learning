@@ -53,7 +53,7 @@ def test_explored_ideas_are_private_to_a_signed_in_reader(client: TestClient):
 def test_exploring_records_the_first_visit_only(client: TestClient, session: Session):
     me = bearer(token(READER))
 
-    assert client.post("/me/explored", json={"node_id": "stoicism"}, headers=me).status_code == 204
+    assert client.post("/me/explored", json={"node_id": "stoicism"}, headers=me).status_code == 200
     first = session.scalars(select(UserNodeState)).one().seen_at
     client.post("/me/explored", json={"node_id": "stoicism"}, headers=me)
     client.post("/me/explored", json={"node_id": "hobbes_leviathan", "how": "read"}, headers=me)

@@ -21,7 +21,12 @@ export default function MapPage(props: PageProps<"/map">) {
   return (
     <main className="mx-auto flex w-full max-w-xl flex-1 flex-col gap-5 px-6 pt-7 pb-10 lg:max-w-3xl">
       <header className="flex flex-col gap-1">
-        <h1 className="font-serif text-[28px] leading-tight font-semibold">Your map</h1>
+        <div className="flex items-baseline justify-between gap-3">
+          <h1 className="font-serif text-[28px] leading-tight font-semibold">Your map</h1>
+          <Link href="/progress" className="flex min-h-11 items-center text-[14px] font-medium">
+            Your progress
+          </Link>
+        </div>
       </header>
       <Suspense fallback={<p className="text-ink-muted">Drawing your map…</p>}>
         <MapView searchParams={props.searchParams} />

@@ -310,6 +310,18 @@ class UserReadingPosition(Base):
     __table_args__ = (Index("ix_user_reading_positions_recent", "user_id", "updated_at"),)
 
 
+class UserActivityDay(Base):
+    """A day the reader read or explored something, for their personal streak (D-066). Only
+    the date is kept, never what or for how long."""
+
+    __tablename__ = "user_activity_days"
+
+    user_id: Mapped[uuid.UUID] = mapped_column(
+        ForeignKey("users.id", ondelete="CASCADE"), primary_key=True
+    )
+    day: Mapped[date] = mapped_column(Date, primary_key=True)
+
+
 class UserEdge(Base):
     """A connection the reader drew themselves. Private to them; never enters the shared graph."""
 

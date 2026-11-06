@@ -51,7 +51,7 @@ async function Journey({ params, searchParams }: Pick<Props, "params" | "searchP
 
   return (
     <>
-      <MarkExplored nodeId={idea.id} how="seen" />
+      <MarkExplored nodeId={idea.id} how="seen" label={idea.label} />
       <header className="flex flex-col gap-1">
         <p className="text-[11px] font-semibold tracking-[0.06em] text-ink-muted uppercase">
           {idea.type} · {STARTING_POINT_NAMES[idea.starting_point as StartingPointId] ?? idea.starting_point}

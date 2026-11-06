@@ -37,6 +37,7 @@ export default function PrivacyPage(props: PageProps<"/privacy">) {
             Which ideas you&apos;ve opened, and the chapter you last opened in each work.
           </Item>
           <Item name="Your commonplace book.">Everything you keep there, with your notes.</Item>
+          <Item name="The days you read.">Just the dates, for your reading run. Never what or for how long.</Item>
           <Item name="What the guide costs.">
             For each request to the guide: when, which feature, how much text it used and what that
             cost us. Not what you asked.
