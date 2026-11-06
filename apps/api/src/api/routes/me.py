@@ -14,6 +14,7 @@ from api.accounts import ensure_user
 from api.auth import CurrentUserId
 from api.db.models import Edge, Node, Passage, User, UserNodeState, UserReadingPosition, Work
 from api.deps import db_session
+from api.progress import map_ideas, record_activity
 
 router = APIRouter(tags=["me"])
 
@@ -55,17 +56,45 @@ def explored(user_id: CurrentUserId, session: Annotated[Session, Depends(db_sess
     return Explored(ids=sorted(ids))
 
 
-@router.post("/me/explored", status_code=status.HTTP_204_NO_CONTENT)
+class ExploredResult(BaseModel):
+    """For the "new on your map" moment (D-066)."""
+
+    new: bool  # the first time this reader has explored this idea
+    explored: int  # ideas on the map they've now explored
+    total: int  # ideas on the map
+
+
+@router.post("/me/explored", response_model=ExploredResult)
 def mark_explored(
     body: ExploredIn, user_id: CurrentUserId, session: Annotated[Session, Depends(db_session)]
-) -> None:
+) -> ExploredResult:
     """Record that the reader has explored an idea. Only for signed-in readers, and only kept
     in their own overlay (D-003); first visits are kept, later ones don't overwrite them."""
     if session.get(Node, body.node_id) is None:
         raise HTTPException(status.HTTP_404_NOT_FOUND, f"No idea {body.node_id!r}")
     user_uuid = ensure_user(session, user_id)
+    before = explored_ids(session, user_uuid)
     mark(session, user_uuid, body.node_id, body.how)
+    record_activity(session, user_uuid)
     session.commit()
+    points, _ = map_ideas(session)
+    after = before | {body.node_id}
+    return ExploredResult(
+        new=body.node_id not in before and body.node_id in points,
+        explored=len(after & points.keys()),
+        total=len(points),
+    )
+
+
+def explored_ids(session: Session, user_uuid: uuid.UUID) -> set[str]:
+    return set(
+        session.scalars(
+            select(UserNodeState.node_id).where(
+                UserNodeState.user_id == user_uuid,
+                or_(UserNodeState.seen_at.is_not(None), UserNodeState.read_at.is_not(None)),
+            )
+        )
+    )
 
 
 def mark(
@@ -123,6 +152,7 @@ def record_reading(
         )
     )
     mark(session, user_uuid, body.work_id, "read")
+    record_activity(session, user_uuid)
     session.commit()
 
 

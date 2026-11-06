@@ -71,6 +71,7 @@ def test_the_export_holds_everything_about_the_reader_only(client: TestClient, s
     assert data["reading_positions"][0]["part"] == "13"
     assert [e["body"] for e in data["commonplace_book"]] == ["Mine"]
     assert len(data["ai_usage"]) == 1 and data["ai_usage"][0]["output_tokens"] == 5
+    assert len(data["reading_days"]) == 1  # the day of the activity above (D-066)
     assert "email" not in response.text.lower().replace("sign-in email", "")
 
 

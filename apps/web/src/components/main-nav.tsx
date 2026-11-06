@@ -41,7 +41,7 @@ const TABS = [
   {
     href: "/map",
     name: "Map",
-    owns: (p: string) => p.startsWith("/map") || p.startsWith("/idea/"),
+    owns: (p: string) => p.startsWith("/map") || p.startsWith("/idea/") || p.startsWith("/progress"),
     icon: (
       <svg {...icon}>
         <circle cx="12" cy="12" r="3" />

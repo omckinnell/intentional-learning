@@ -20,6 +20,7 @@ from api.auth import CurrentUserId
 from api.db.models import (
     AiUsage,
     User,
+    UserActivityDay,
     UserEdge,
     UserNodeState,
     UserPreference,
@@ -75,6 +76,14 @@ def export_of(session: Session, user_uuid: uuid.UUID) -> dict:
         "commonplace_book": [
             entry_out(session, e).model_dump(mode="json")
             for e in reversed(entries_of(session, user_uuid))
+        ],
+        "reading_days": [
+            d.isoformat()
+            for d in session.scalars(
+                select(UserActivityDay.day)
+                .where(UserActivityDay.user_id == user_uuid)
+                .order_by(UserActivityDay.day)
+            )
         ],
         "your_connections": [
             {

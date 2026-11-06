@@ -1312,6 +1312,43 @@ No candidate was dropped for a non-verbatim quote or a missing passage.
 - Swipes need a touch screen. The buttons stay for everyone else, and for anyone who doesn't know to swipe.
 - A slide on every step costs a little speed. It's short, and it's skipped when the device asks for reduced motion.
 
+## D-066 — Personal progress: your map, milestones and a reading run, never compared
+**Status:** Proposed · **Date:** 2026-11-06 · **Supersedes:** "no streaks" in CLAUDE.md, PRD §5 and §7, DESIGN.md · **Related:** D-003, D-051, D-058, D-062, D-065
+
+**The founder's call:** asked whether streaks, XP and leaderboards should stay ruled out, the founder answered: "I like those ideas on a personal level but people shouldn't be compared to others". They also asked to "gamify the learning a little bit and add incentive to learning new things and expanding your map".
+
+**Decision:**
+- **Rewards are personal only.** Nothing is ranked against anyone, shared, or shown to others. There are no push notifications and no guilt.
+- **Your progress (`/progress`, under the Map tab)** shows:
+  - **your map lit up:** "14 of 60 ideas", with a ring and a bar for each starting point
+  - a **reading run** (streak)
+  - **milestones**
+- **"New on your map":** the first time you open an idea, a small note rises from the foot of the screen ("New on your map: Stoicism · 15 of 60"), then fades on its own. Tapping it opens your progress.
+- **Today** gets one line: "Your map: 14 of 60 ideas · 4-day run".
+- **The reading run never scolds:**
+  - It counts consecutive days with any reading, exploring or keeping.
+  - Until today is over, a run ending yesterday still counts, so the number never drops mid-day.
+  - A missed day reads "Start a new run today". Your best run is kept.
+- **Milestones** reward exploring widely. Each locked one says how to earn it, and shows how close you are:
+  - **First light**
+  - **Mapmaker / Cartographer / Atlas:** 10, 25 or 50 ideas
+  - **All five doors**
+  - **Bridge crosser:** both ends of a connection between two starting points
+  - **Thread walker**
+  - **Keeper:** 10 things kept
+  - **Second thoughts:** a reflection
+  - **A week of reading**
+- **Storage:** one new table, `user_activity_days` (migration 0011), holding only the date. It's on the Your data page, in the export, and deleted with the account (D-058).
+- **API:** `GET /me/progress`. `POST /me/explored` now says whether the idea was new, and the map's count.
+- **Principles updated in the same change:** CLAUDE.md, PRD §5 and §7 (Reflect), and DESIGN.md's Always / never list.
+
+**Why:** Game-like progress gives a reason to explore one more idea or cross into a new starting point, which is the PRD's discovery goal. Keeping it personal avoids the comparison and anxiety that leaderboards bring.
+
+**Tradeoff:**
+- **Days are counted by the server's calendar,** not the reader's time zone. Late-night readers far from the server may see a day split differently.
+- **Streaks can still pull at people.** Watch for it in the beta, and make the run easy to hide if students find it stressful.
+- **No XP points:** milestones and the map already measure what matters.
+
 ---
 
 ## Template

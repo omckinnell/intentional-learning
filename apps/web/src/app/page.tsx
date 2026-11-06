@@ -4,6 +4,7 @@ import { Suspense } from "react";
 import { AccountStatus } from "@/components/account-status";
 import { ContinueCard, ContinueCardSkeleton } from "@/components/continue-card";
 import { DoorCard } from "@/components/door-card";
+import { ProgressLine } from "@/components/progress-line";
 
 const iconProps = {
   width: 24,
@@ -62,6 +63,9 @@ export default function TodayPage() {
 
       <Suspense fallback={<ContinueCardSkeleton />}>
         <ContinueCard />
+      </Suspense>
+      <Suspense fallback={null}>
+        <ProgressLine />
       </Suspense>
       <div className="flex flex-wrap gap-x-6">
         <Link href="/session" className="flex min-h-11 items-center text-[14px] font-medium">

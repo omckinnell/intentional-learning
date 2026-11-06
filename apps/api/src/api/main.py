@@ -23,6 +23,7 @@ from api.routes import (
     ideas,
     me,
     onboarding,
+    progress,
     reflect,
     review,
     sessions,
@@ -67,6 +68,7 @@ def create_app(settings: Settings | None = None) -> FastAPI:
     app.include_router(sessions.router)
     app.include_router(account.router)
     app.include_router(reflect.router)
+    app.include_router(progress.router)
     app.include_router(understand.router)
     return app
 

@@ -40,7 +40,7 @@ async function Idea({ params }: Pick<Props, "params">) {
 
   return (
     <>
-      <MarkExplored nodeId={idea.id} how="seen" />
+      <MarkExplored nodeId={idea.id} how="seen" label={idea.label} />
       <header className="flex flex-col gap-1.5">
         <p className="text-[11px] font-semibold tracking-[0.06em] text-ink-muted uppercase">
           {idea.type}

@@ -29,6 +29,7 @@ from api.companion.verify import quote_is_verbatim
 from api.config import Settings
 from api.db.models import CommonplaceEntry, Edge, Node, Passage
 from api.deps import app_settings, db_session
+from api.progress import record_activity
 from api.routes.connections import VERBS
 from api.routes.works import api_key, spelling_dir
 from api.texts.spelling import spelling_list
@@ -211,6 +212,7 @@ def save(
             return entry_out(session, kept)
     entry.user_id = user_uuid
     session.add(entry)
+    record_activity(session, user_uuid)
     session.commit()
     session.refresh(entry)
     return entry_out(session, entry)
