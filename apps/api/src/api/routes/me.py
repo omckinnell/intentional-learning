@@ -236,3 +236,45 @@ def my_map(user_id: CurrentUserId, session: Annotated[Session, Depends(db_sessio
     return MyMap(
         centre=explored[0] if explored else None, explored=ideas(seen), frontier=ideas(frontier)
     )
+
+
+class WorkProgress(BaseModel):
+    """How far into a work the reader has got, for its cover (D-067)."""
+
+    work_id: str
+    part_key: str
+    part_index: int  # 0-based position of the part last opened
+    parts_total: int
+
+
+@router.get("/me/reading", response_model=list[WorkProgress])
+def reading_progress(
+    user_id: CurrentUserId, session: Annotated[Session, Depends(db_session)]
+) -> list[WorkProgress]:
+    """Every work the reader has opened, with the part they reached, latest first."""
+    positions = session.scalars(
+        select(UserReadingPosition)
+        .where(UserReadingPosition.user_id == uuid.UUID(str(user_id)))
+        .order_by(UserReadingPosition.updated_at.desc())
+    ).all()
+    out = []
+    for position in positions:
+        keys = list(
+            dict.fromkeys(
+                session.scalars(
+                    select(Passage.part_key)
+                    .where(Passage.work_id == position.work_id)
+                    .order_by(Passage.seq)
+                )
+            )
+        )
+        if position.part_key in keys:
+            out.append(
+                WorkProgress(
+                    work_id=position.work_id,
+                    part_key=position.part_key or "all",
+                    part_index=keys.index(position.part_key),
+                    parts_total=len(keys),
+                )
+            )
+    return out

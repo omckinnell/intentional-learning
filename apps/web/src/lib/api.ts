@@ -680,3 +680,18 @@ export async function getProgress(accessToken: string): Promise<Progress | null>
     return null;
   }
 }
+
+/** How far into each work the reader has got (D-067), latest first. */
+export type WorkProgress = { work_id: string; part_key: string; part_index: number; parts_total: number };
+
+export async function getReadingProgress(accessToken: string): Promise<WorkProgress[]> {
+  try {
+    const response = await fetch(`${API_URL}/me/reading`, {
+      headers: { Authorization: `Bearer ${accessToken}` },
+      cache: "no-store",
+    });
+    return response.ok ? ((await response.json()) as WorkProgress[]) : [];
+  } catch {
+    return [];
+  }
+}

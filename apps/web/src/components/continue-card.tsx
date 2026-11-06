@@ -1,6 +1,8 @@
 import Link from "next/link";
+import { connection } from "next/server";
 
-import { getContinue, getOnboarding } from "@/lib/api";
+import { CoverProgress, WorkCover, type CoverWork } from "@/components/work-cover";
+import { getContinue, getOnboarding, getReadingProgress, getWorks } from "@/lib/api";
 import { FIRST_READS, STARTING_POINT_NAMES, type StartingPointId } from "@/lib/starting-points";
 import { readerAccessToken } from "@/lib/supabase/token";
 
@@ -15,9 +17,19 @@ function shortPart(label: string | null): string | null {
  * Render inside <Suspense>: it reads cookies.
  */
 export async function ContinueCard() {
+  await connection(); // the works come from the API at request time, never at build
   const token = await readerAccessToken();
-  const last = token ? await getContinue(token) : null;
+  const [last, works, progress] = await Promise.all([
+    token ? getContinue(token) : null,
+    getWorks(),
+    token ? getReadingProgress(token) : [],
+  ]);
+  const cover = (workId: string): CoverWork | null => {
+    const work = works.find((w) => w.id === workId);
+    return work ? { ...work, starting_point: work.starting_point as StartingPointId } : null;
+  };
   if (last) {
+    const at = progress.find((p) => p.work_id === last.work_id);
     return (
       <CardLink
         kicker="Continue reading"
@@ -25,6 +37,8 @@ export async function ContinueCard() {
         title={last.work_title}
         part={shortPart(last.part_label)}
         startingPoint={last.starting_point}
+        cover={cover(last.work_id)}
+        progress={at ? { index: at.part_index, total: at.parts_total } : null}
       />
     );
   }
@@ -38,6 +52,8 @@ export async function ContinueCard() {
       title={first.work_title}
       part={first.part_label}
       startingPoint={startingPoint}
+      cover={cover(first.work_id)}
+      progress={null}
     />
   );
 }
@@ -52,25 +68,38 @@ function CardLink({
   title,
   part,
   startingPoint,
+  cover,
+  progress,
 }: {
   kicker: string;
   href: string;
   title: string;
   part: string | null;
   startingPoint: StartingPointId;
+  cover: CoverWork | null;
+  progress: { index: number; total: number } | null;
 }) {
   return (
     <Link
       href={href}
       className="mt-2 flex items-center justify-between gap-3 border-t border-rule px-0.5 pt-4 text-ink no-underline hover:text-ink"
     >
-      <span className="flex flex-col gap-0.5">
+      {cover && <WorkCover work={cover} size="sm" />}
+      <span className="flex min-w-0 flex-1 flex-col gap-0.5">
         <span className="text-xs font-medium tracking-[0.06em] text-ink-muted uppercase">{kicker}</span>
         <span className="font-serif text-[17px]">
           {title}
           {part ? `, ${part}` : ""}
         </span>
         <span className="text-[13px] text-ink-muted">{STARTING_POINT_NAMES[startingPoint]}</span>
+        {progress && (
+          <span className="mt-1 flex items-center gap-2 text-[12px] text-ink-muted">
+            <span className="w-24">
+              <CoverProgress index={progress.index} total={progress.total} />
+            </span>
+            Part {progress.index + 1} of {progress.total}
+          </span>
+        )}
       </span>
       <svg
         width="20"
