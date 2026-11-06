@@ -4,6 +4,7 @@ import { Suspense } from "react";
 
 import { BackLink } from "@/components/back-link";
 import { ChangeTopic } from "@/components/change-topic";
+import { DisplayButton } from "@/components/display-settings";
 import { GuideSheet } from "@/components/guide-sheet";
 import { PassageList } from "@/components/passage-list";
 import { RecordReading } from "@/components/record-reading";
@@ -71,9 +72,12 @@ async function Reader({ params, searchParams }: Pick<Props, "params" | "searchPa
     <>
       <div className="flex items-center justify-between gap-3">
         <BackLink href={base}>{page.work_title}</BackLink>
-        <Link href={`${base}/${page.part.key}`} className="flex min-h-11 items-center text-[14px] font-medium">
-          Step by step
-        </Link>
+        <span className="flex items-center gap-2">
+          <DisplayButton />
+          <Link href={`${base}/${page.part.key}`} className="flex min-h-11 items-center text-[14px] font-medium">
+            Step by step
+          </Link>
+        </span>
       </div>
       <header className="flex flex-col gap-1">
         <h1
@@ -206,9 +210,12 @@ async function StepReader({
       <StepAnchor workId={step.work_id} partKey={step.part.key} refs={step.passages.map((p) => p.ref)} />
       <div className="flex items-center justify-between gap-3">
         <BackLink href={base}>{step.work_title}</BackLink>
-        <Link href={`${here}?view=full`} className="flex min-h-11 items-center text-[14px] font-medium">
-          Full text
-        </Link>
+        <span className="flex items-center gap-2">
+          <DisplayButton />
+          <Link href={`${here}?view=full`} className="flex min-h-11 items-center text-[14px] font-medium">
+            Full text
+          </Link>
+        </span>
       </div>
       <StepFrame index={step.index} total={step.total} nextHref={nextHref} backHref={backHref} direction={back ? "back" : "next"}>
       <header className="flex flex-col gap-1">

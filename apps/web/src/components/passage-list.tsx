@@ -64,7 +64,7 @@ export function PassageList({ passages, partLabel, modernAvailable }: PassageLis
             )}
             {/* The citation sits inline before the text on phones and hangs in the left
                 margin from sm up, so the text column itself stays centred. */}
-            <div className="relative flex flex-col gap-3 font-serif text-[17px] leading-[1.6] sm:text-[18px] sm:leading-[1.65]">
+            <div className="reading-text relative flex flex-col gap-3 font-serif">
               {body.split("\n\n").map((paragraph, j) => (
                 <p key={j}>
                   {j === 0 && (

@@ -1370,6 +1370,24 @@ No candidate was dropped for a non-verbatim quote or a missing passage.
 - Covers are generated, not designed one by one, so they share a look. That's on purpose: it reads as a series.
 - Progress is by part, not by step, so a reader deep in a long chapter sees it only when they reach the next one.
 
+## D-068 — Night mode and reading settings
+**Status:** Proposed · **Date:** 2026-11-06 · **Related:** D-023, D-028, D-057, D-065
+
+**Decision:**
+- **Three themes:** **Auto** (follows the device, the default), **Paper** and **Night**.
+  - Night is the same Reading Room palette by lamplight: warm off-white ink on near-black paper, a softened blue accent, and the ochre kept for disagreement.
+  - Every pairing keeps WCAG AA: ink 13.9:1, muted ink 7.6:1, accent 8.4:1.
+  - Covers keep their cloth colours.
+- **Reading text gets four sizes** (90%, 100%, 115%, 130%) and **two line spacings** (normal, relaxed), as in Kindle and Apple Books. They apply to source text everywhere it's read, and the panel shows a preview line from Hobbes.
+- **Where to change them:** an **Aa** button in the reader (step and full views) opens a sheet, and a **Display** page (`/settings`) is linked from Today's account row, signed in or not.
+- **Settings are kept on the device** (browser storage), never on our servers. A small script in `<head>` applies them before the page draws, so night readers never see a flash of white.
+
+**Why:** Reading at night is common for students on phones. Comfortable text size and spacing matter for long primary sources, and they're expected in any reading app.
+
+**Tradeoff:**
+- Settings don't follow a reader across devices.
+- Hand-picked colours (the covers' cloth, a few shadows) are tuned for both themes, but anything new must define both values.
+
 ---
 
 ## Template
