@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { connection } from "next/server";
 
 import { CoverProgress, WorkCover, type CoverWork } from "@/components/work-cover";
 import { getContinue, getOnboarding, getReadingProgress, getWorks } from "@/lib/api";
@@ -16,6 +17,7 @@ function shortPart(label: string | null): string | null {
  * Render inside <Suspense>: it reads cookies.
  */
 export async function ContinueCard() {
+  await connection(); // the works come from the API at request time, never at build
   const token = await readerAccessToken();
   const [last, works, progress] = await Promise.all([
     token ? getContinue(token) : null,
