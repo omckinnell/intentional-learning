@@ -6,6 +6,7 @@ import { BackLink } from "@/components/back-link";
 import { REVIEW_LABELS } from "@/components/connection-cards";
 import { KeepButton } from "@/components/keep-button";
 import { threadKicker } from "@/components/thread-card";
+import { StepFrame } from "@/components/step-frame";
 import { TopicSheet } from "@/components/topic-sheet";
 import { getExplored, getThread, getThreads, type ThreadDetail } from "@/lib/api";
 import { STARTING_POINT_NAMES } from "@/lib/starting-points";
@@ -41,7 +42,7 @@ async function Thread({ params, searchParams }: Pick<Props, "params" | "searchPa
     const asked = Number(query.stop ?? 0);
     const index = Number.isInteger(asked) && asked > 0 && asked < thread.stops.length ? asked : 0;
     const others = (await getThreads()).filter((t) => t.id !== thread.id).slice(0, 3);
-    return <StopByStop thread={thread} index={index} explored={explored} others={others} />;
+    return <StopByStop thread={thread} index={index} explored={explored} others={others} back={query.d === "b"} />;
   }
 
   return (
@@ -153,11 +154,13 @@ function StopByStop({
   index,
   explored,
   others,
+  back,
 }: {
   thread: ThreadDetail;
   index: number;
   explored: Set<string>;
   others: { id: string; title: string; premise: string }[];
+  back: boolean;
 }) {
   const stop = thread.stops[index];
   const here = `/thread/${thread.id}`;
@@ -180,6 +183,13 @@ function StopByStop({
         </p>
       </header>
 
+      <StepFrame
+        index={index}
+        total={thread.stops.length}
+        nextHref={next ? `${here}?stop=${index + 1}` : null}
+        backHref={index > 0 ? `${here}?stop=${index - 1}&d=b` : null}
+        direction={back ? "back" : "next"}
+      >
       {into && (
         <div className="flex flex-col gap-2">
           <p className="text-[12px] font-semibold text-ink-muted">Why this follows</p>
@@ -207,6 +217,7 @@ function StopByStop({
       )}
 
       <StopCard stop={stop} index={index} explored={explored.has(stop.id)} />
+      </StepFrame>
 
       <nav aria-label="Next" className="flex flex-col gap-3 border-t border-rule pt-5">
         {next ? (
@@ -234,7 +245,7 @@ function StopByStop({
         />
         {index > 0 && (
           <Link
-            href={`${here}?stop=${index - 1}`}
+            href={`${here}?stop=${index - 1}&d=b`}
             className="flex min-h-11 items-center justify-center text-[14px] text-ink-muted no-underline"
           >
             Back a stop

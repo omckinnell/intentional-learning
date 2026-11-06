@@ -6,6 +6,7 @@ import { BackLink } from "@/components/back-link";
 import { REVIEW_LABELS } from "@/components/connection-cards";
 import { KeepButton } from "@/components/keep-button";
 import { MarkExplored } from "@/components/mark-explored";
+import { StepFrame } from "@/components/step-frame";
 import { TopicSheet } from "@/components/topic-sheet";
 import { getIdea, getThreads } from "@/lib/api";
 import { STARTING_POINT_NAMES, type StartingPointId } from "@/lib/starting-points";
@@ -38,7 +39,8 @@ async function Journey({ params, searchParams }: Pick<Props, "params" | "searchP
   const { idea } = data;
   const connections = data.connections.slice(0, MAX_STEPS);
   const total = connections.length + 1; // the idea itself, then each connection
-  const asked = Number((await searchParams).step ?? 0);
+  const query = await searchParams;
+  const asked = Number(query.step ?? 0);
   const index = Number.isInteger(asked) && asked > 0 && asked < total ? asked : 0;
   const here = `/learn/${idea.id}`;
   const threads = (await getThreads()).filter((t) => t.stops.some((s) => s.id === idea.id));
@@ -60,6 +62,13 @@ async function Journey({ params, searchParams }: Pick<Props, "params" | "searchP
         </p>
       </header>
 
+      <StepFrame
+        index={index}
+        total={total}
+        nextHref={nextOther ? `${here}?step=${index + 1}` : null}
+        backHref={index > 0 ? `${here}?step=${index - 1}&d=b` : null}
+        direction={query.d === "b" ? "back" : "next"}
+      >
       {index === 0 ? (
         <section className="flex flex-col gap-3">
           <p className="text-[17px] leading-relaxed text-ink">{idea.summary}</p>
@@ -126,6 +135,8 @@ async function Journey({ params, searchParams }: Pick<Props, "params" | "searchP
         )
       )}
 
+      </StepFrame>
+
       <nav aria-label="Next" className="flex flex-col gap-3 border-t border-rule pt-5">
         {nextOther ? (
           <Link
@@ -157,7 +168,7 @@ async function Journey({ params, searchParams }: Pick<Props, "params" | "searchP
         />
         {index > 0 && (
           <Link
-            href={`${here}?step=${index - 1}`}
+            href={`${here}?step=${index - 1}&d=b`}
             className="flex min-h-11 items-center justify-center text-[14px] text-ink-muted no-underline"
           >
             Back a step
