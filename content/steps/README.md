@@ -20,4 +20,4 @@ Each step is one small Haiku request: the step, plus the step before it for cont
 
 Works without a file are still read step by step, without notes.
 
-**Status (2026-11-05):** pilot on Epictetus' *Enchiridion* and Hobbes's *Leviathan*. The rest of the library waits for the founder's go-ahead.
+**Status (2026-11-05):** all 11 works generated, at the founder's go-ahead. That's 3,536 steps, 1 flagged, averaging about 41 words, for $0.77 in total including the pilot. A spot-check of four notes against their passages found them accurate. Still worth doing: grade a sample with the faithfulness grader (D-036).

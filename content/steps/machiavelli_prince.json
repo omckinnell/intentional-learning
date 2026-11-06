@@ -1,0 +1,1118 @@
+{
+ "work_id": "machiavelli_prince",
+ "model": "claude-haiku-5-5",
+ "generated_on": "2026-11-05",
+ "parts": {
+  "ded": [
+   {
+    "refs": [
+     "ded.1",
+     "ded.2",
+     "ded.3"
+    ],
+    "note": "Machiavelli opens by explaining that, as people bring princes costly gifts, he offers Lorenzo his own gift: a short book of hard-won knowledge about great men's actions, plainly written and without flattering ornament.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "ded.4",
+     "ded.5"
+    ],
+    "note": "Machiavelli argues that a humble writer may still discuss princes, comparing it to a painter who views mountains from the plain and plains from the heights. He then closes the dedication by hoping the prince will look down and notice his own hard fortune.",
+    "flags": []
+   }
+  ],
+  "1": [
+   {
+    "refs": [
+     "1.1",
+     "1.2",
+     "1.3",
+     "1.4"
+    ],
+    "note": "Machiavelli sorts all states into republics or principalities, then splits principalities into hereditary and new. He names Milan and Naples as examples of new ones, and says new states can be acquired by arms, luck or ability.",
+    "flags": []
+   }
+  ],
+  "2": [
+   {
+    "refs": [
+     "2.1",
+     "2.2",
+     "2.3"
+    ],
+    "note": "Machiavelli sets aside republics and argues that hereditary princes have an easier time holding power than new rulers. Long-established families keep their subjects' loyalty and avoid the need to offend, while a change of rule invites the next one.",
+    "flags": []
+   }
+  ],
+  "3": [
+   {
+    "refs": [
+     "3.1",
+     "3.2"
+    ],
+    "note": "Machiavelli starts with the difficulties of a new principality, especially one added to an existing state. People switch rulers hoping for gains, then are disappointed, and the new prince's burdens on them make enemies while his backers expect rewards he cannot give.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "3.3"
+    ],
+    "note": "Machiavelli uses Louis XII of France's quick loss of Milan to illustrate the problem: people who helped him take the city turned against him. Retaking a rebellious province is harder to undo, since the ruler can punish and secure it, so his second loss needed a much larger coalition.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "3.4",
+     "3.5"
+    ],
+    "note": "Machiavelli turns to why Milan fell to France a second time and what a conqueror needs to hold newly added lands. He argues that territories sharing a country and language with the ruling state are easier to keep, provided the old ruling family is destroyed and laws and taxes stay unchanged.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "3.6"
+    ],
+    "note": "When a conqueror takes lands with a different language, customs, or laws, Machiavelli argues that holding them is hard and that living there in person is among the best remedies. Residence lets the ruler spot and fix disorders early and keeps officials from plundering the subjects.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "3.7"
+    ],
+    "note": "Machiavelli recommends founding colonies in a few key places instead of keeping a large army there. He argues colonies are cheap, loyal, and harm few people, since those dispossessed are too poor and scattered to resist.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "3.8"
+    ],
+    "note": "Machiavelli contrasts keeping a standing garrison with sending colonies. A garrison is costly, since the state's income goes to paying it, and it angers the whole population, so Machiavelli judges it useless where colonies are useful.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "3.9"
+    ],
+    "note": "Machiavelli advises a prince who rules a mixed territory to back the weaker neighbouring states and check the stronger ones, so no powerful outsider can gain a foothold. He notes that rivals are usually invited in by discontented locals, as the Ætolians brought the Romans into Greece.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "3.10"
+    ],
+    "note": "Machiavelli uses Rome's dealings with Greece as proof that a ruler must act early against rising powers. Rome humbled Macedonia and Antiochus rather than waiting, since a danger caught early is easy to cure but a late one cannot be.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "3.11",
+     "3.12"
+    ],
+    "note": "Machiavelli now tests his Roman lesson on France, using Louis XII as the example. Louis entered Italy at Venice's urging, and quickly won over many Italian states, which made him far stronger than Venice had expected.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "3.13"
+    ],
+    "note": "Louis XII could have kept his many weak Italian allies by staying loyal to them, but instead helped Pope Alexander seize the Romagna. This strengthened the Church and forced Louis into further campaigns in Italy.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "3.14",
+     "3.15"
+    ],
+    "note": "Louis XII of France keeps making errors: he shares the kingdom of Naples with Spain, bringing in a rival, and then removes his own king there. Machiavelli argues that wanting to gain is natural, but dividing a prize you cannot hold alone is folly.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "3.16"
+    ],
+    "note": "Machiavelli lists the errors Louis XII of France made in Italy, including the sixth: helping to ruin Venice, which would have kept rivals away from Lombardy. Venice's strength was useful to France, so its destruction was a costly mistake.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "3.17",
+     "3.18"
+    ],
+    "note": "Machiavelli says King Louis lost Lombardy by giving up territory to avoid war, which only delayed the damage. He concludes that whoever helps another gain power is usually ruined, since that power is distrusted.",
+    "flags": []
+   }
+  ],
+  "4": [
+   {
+    "refs": [
+     "4.1",
+     "4.2"
+    ],
+    "note": "Machiavelli asks why Alexander's empire stayed under his successors after his death instead of breaking apart. He answers by distinguishing two kinds of states: those ruled by a prince through appointed servants, and those ruled alongside hereditary barons who have their own subjects.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "4.3"
+    ],
+    "note": "Machiavelli contrasts the Ottoman Turk's kingdom, where all officials are the sultan's servants, with France, where ancient lords hold their own subjects' loyalty. He concludes the Turk's realm is hard to attack but easy to hold once defeated.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "4.4",
+     "4.5"
+    ],
+    "note": "Machiavelli contrasts France, where barons can be bribed to open the way but later keep rebelling, with the Turkish-style state, and concludes Darius's realm resembled the Turk's, so Alexander's win held. Sanjaks are Ottoman provinces.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "4.6",
+     "4.7"
+    ],
+    "note": "Machiavelli says states like France cannot be held calmly, because many local lords keep their own loyalties. The Romans kept Spain, France and Greece insecure until old rulers' memory faded, so the difficulty of holding a state lies in its lack of uniformity, not the conqueror's skill.",
+    "flags": []
+   }
+  ],
+  "5": [
+   {
+    "refs": [
+     "5.1",
+     "5.2"
+    ],
+    "note": "Machiavelli lists three ways to hold a conquered city used to freedom: destroy it, live there yourself, or let it keep its laws under a friendly local oligarchy. He then argues, citing Sparta and Rome, that only destruction is reliably safe, since such cities never forget their liberty.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.3"
+    ],
+    "note": "Machiavelli contrasts cities used to a prince, which are slow to revolt once their ruling family is gone, with republics, which keep the memory of freedom and resist. For such republics he concludes that destroying them or residing there in person is safest.",
+    "flags": []
+   }
+  ],
+  "6": [
+   {
+    "refs": [
+     "6.1"
+    ],
+    "note": "Machiavelli explains why he cites the greatest rulers and states as examples: a wise new prince should imitate the most successful, aiming high so that even a shortfall still lands near the mark, like an archer aiming above his target.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "6.2",
+     "6.3"
+    ],
+    "note": "Machiavelli argues that a new prince keeps power more easily when he got it through his own ability rather than luck, and names Moses, Cyrus, Romulus and Theseus as examples. Opportunity mattered, but only because their talent could use it.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "6.4"
+    ],
+    "note": "Machiavelli argues that each founder needed a suitable situation, such as an oppressed people or a divided city, and that their ability let them recognise and use it. Opportunity, he says, is what their ability worked on.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "6.5"
+    ],
+    "note": "Machiavelli says that founders who win power by their own ability find it hard to gain but easy to keep. The main danger is that introducing a new order makes enemies of those who did well under the old one, while its supporters are only lukewarm.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "6.6",
+     "6.7"
+    ],
+    "note": "Machiavelli asks whether reformers can rely on themselves or must depend on others, and argues that those who can use force, like armed prophets, usually succeed, while unarmed ones fail. Savonarola is the example: his reforms collapsed once the people stopped believing in him.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "6.8"
+    ],
+    "note": "Machiavelli adds Hiero of Syracuse, who rose from private citizen to prince because the people chose him as captain. He won power through his own ability, and once in charge he replaced the old army with his own and made new alliances, so keeping power was easier than gaining it.",
+    "flags": []
+   }
+  ],
+  "7": [
+   {
+    "refs": [
+     "7.1"
+    ],
+    "note": "Machiavelli argues that rulers who rise to power by luck, through a patron's favour or money, stand on shaky ground. They have no troops of their own and little experience of command, so they struggle to keep what they were given.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "7.2",
+     "7.3"
+    ],
+    "note": "Machiavelli argues that a sudden rise to power is fragile unless the new ruler has the ability to build his own foundations quickly. He offers two recent cases: Francesco Sforza, who rose by skill and held Milan, and Cesare Borgia, who rose on his father's fortune and lost his state.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "7.4"
+    ],
+    "note": "Machiavelli argues that a new prince can lay foundations late, but at greater cost and risk. He says Cesare Borgia's steps to secure his power were sound, and that their failure was due to bad luck, so his conduct is worth studying.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "7.5"
+    ],
+    "note": "Cesare Borgia, son of Pope Alexander VI, faces obstacles to expanding his territory: rival powers, the Church's own lands, and doubtful allies. He resolves to stop relying on others' armies and luck, which sets up his turn to his own forces.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "7.6"
+    ],
+    "note": "Cesare Borgia now breaks the Orsini and Colonna factions in Rome by buying over their gentlemen and then luring the Orsini leaders into a trap at Senigallia. Machiavelli holds this up as a method worth copying, so the step is a model of how a new ruler secures power.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "7.7"
+    ],
+    "note": "Cesare Borgia, the duke, takes over the Romagna, a region of weak rulers and lawlessness. He appoints the cruel Ramiro d'Orco to restore order, then has Ramiro executed publicly to win the people's approval and distance himself from the harshness.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "7.8"
+    ],
+    "note": "Having secured his position in Romagna, the duke turns to France, which he expects will not support him, and seeks new alliances with it. He hopes to protect himself, but his plan depends on Alexander, the pope, staying alive.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "7.9"
+    ],
+    "note": "Cesare Borgia plans for the future, fearing that a new Pope would turn against him, and lays out four precautions. Three were achieved by the time Alexander died, and he was poised to conquer Tuscany before his fortunes faltered.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "7.10"
+    ],
+    "note": "Alexander dies after five years, leaving Cesare Borgia weakened by illness and facing hostile armies. Machiavelli argues his foundations were sound and that only his own sickness and the enemy armies undid him. Cesare's bad luck is the point.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "7.11"
+    ],
+    "note": "Machiavelli says he cannot fault the duke (Cesare Borgia), and he presents him as a model for anyone who rises to power through others' arms or luck. The duke's conduct is praised as the only sensible course for a lofty, ambitious ruler, and his failure is blamed on bad luck, not on his methods.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "7.12"
+    ],
+    "note": "Machiavelli faults Cesare Borgia for one mistake: backing Julius II as pope, though he had wronged several cardinals who would fear him. Borgia should have chosen a Spanish or Rouen candidate instead, and Machiavelli calls this error the cause of his ruin.",
+    "flags": []
+   }
+  ],
+  "8": [
+   {
+    "refs": [
+     "8.1"
+    ],
+    "note": "Machiavelli introduces two ways a private citizen can become prince, and says he will set aside the second for now. He will illustrate the first, which is gaining power by wicked or unlawful means, with two examples.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "8.2"
+    ],
+    "note": "Agathocles, a potter's son who rose to command in Syracuse, seizes power by having his soldiers kill the senate and the rich at a staged public assembly. He then survives defeats and forces Carthage to give up Sicily to him.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "8.3"
+    ],
+    "note": "Machiavelli argues that Agathocles rose by his own skill and courage, not by luck, but that his murders and betrayals mean his success earned power without earning true glory or a place among the greatest men.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "8.4"
+    ],
+    "note": "Oliverotto, a soldier raised by his uncle, rises under Vitellozzo and then plans to seize his home city of Fermo. He arranges a showy visit with a hundred horsemen, hiding his aim behind a request for honor, which sets up the betrayal.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "8.5"
+    ],
+    "note": "Oliverotto, a soldier raised by his uncle Giovanni Fogliani, lures Giovanni and the leading citizens of Fermo to a banquet and has them killed, then seizes power. He rules for a year before Cesare Borgia has him strangled, showing how a seizure of power by treachery can end.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "8.6"
+    ],
+    "note": "Machiavelli asks why Agathocles stayed safe despite his cruelties, and answers that cruelty is judged by how it is used: severities applied once, for security, and then eased, differ from those that multiply over time. The distinction is what separates a lasting ruler from one who falls.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "8.7",
+     "8.8"
+    ],
+    "note": "Machiavelli advises a usurper to inflict all necessary harsh acts at once, then win people over with gradual benefits. Repeated cruelty, he argues, keeps the ruler under constant threat and makes subjects distrust him.",
+    "flags": []
+   }
+  ],
+  "9": [
+   {
+    "refs": [
+     "9.1",
+     "9.2"
+    ],
+    "note": "Machiavelli describes a civil principality, where a leading citizen rules by fellow citizens' favour rather than by force. It arises from the clash between the people and the nobles, who each want different things. He argues a prince raised by the nobles has a harder hold than one raised by the people.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "9.3"
+    ],
+    "note": "Machiavelli argues that a prince is safer relying on the people than on the nobles. The people want only not to be oppressed, so they can be satisfied fairly, while the nobles want to dominate and can rise against him.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "9.4"
+    ],
+    "note": "Machiavelli sorts nobles into two kinds: those who tie their fortunes to the prince, who should be honoured, and those who hold back. Of the holding-back nobles, the timid can be used, while the ambitious are to be feared as enemies, since they will help ruin the prince in adversity.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "9.5"
+    ],
+    "note": "Machiavelli says a prince who rises with noble backing should win the people by protecting them, since people grow more loyal to someone who does them good after they expected harm. Without popular support, he has no security in hard times.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "9.6"
+    ],
+    "note": "Machiavelli argues that a prince who has the people's support can hold power even against powerful enemies, since the people will not abandon a resolute ruler. He rejects the proverb that building on the people is building on mud, which he says applies only to private citizens who rely on them.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "9.7"
+    ],
+    "note": "Machiavelli warns that a prince who rules through appointed magistrates is weaker, since those officials can undermine him in turbulent times, and citizens loyal in calm times may abandon him in crisis. He concludes that a prince should keep citizens needing both the state and him.",
+    "flags": []
+   }
+  ],
+  "10": [
+   {
+    "refs": [
+     "10.1"
+    ],
+    "note": "Machiavelli asks whether a ruler can stand alone by his own forces or must depend on others. A prince who can raise an army is self-sufficient; one who can only hide behind walls is not, and such a prince should fortify his town and avoid hatred from his people.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "10.2"
+    ],
+    "note": "Machiavelli offers the German free cities as an example of a well-fortified town. They own little land, yet they are secure because of walls, ditches, artillery, a year's stored supplies, and steady work and military training for the people.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "10.3"
+    ],
+    "note": "Machiavelli argues that a prince with a strong, well-supplied city who is not hated can resist a siege, since armies cannot stay in the field long. He then answers the objection that burned property will turn citizens against the prince, saying a bold prince can manage them with hope, fear and watchfulness.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "10.4"
+    ],
+    "note": "Machiavelli argues that when an enemy burns the countryside, the people's anger is at its height, and a prince who stands firm can turn their losses into loyalty, since men feel bound by favours they have done as much as by those they receive.",
+    "flags": []
+   }
+  ],
+  "11": [
+   {
+    "refs": [
+     "11.1"
+    ],
+    "note": "Machiavelli says ecclesiastical principalities (states ruled by the Church) are hard to win but easy to keep, since religious tradition sustains them whatever the prince does. He then declines to discuss them further, calling it presumptuous since God upholds them.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "11.2"
+    ],
+    "note": "Machiavelli now raises a question: how did the Church gain so much temporal power, when Italian rulers before Pope Alexander VI held worldly power in little regard, yet the Church could now drive out a French king and damage Venice. He says he will briefly recall the answer.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "11.3"
+    ],
+    "note": "Before the French invasion, Italy's powers kept each other in check, and the Pope was weak partly because the Roman Orsini and Colonna barons kept fighting under his eyes, while short papal reigns left no time to break them.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "11.4"
+    ],
+    "note": "Alexander VI, a pope who used money and armies to gain power, pursued his son Duke Valentino's conquests with French help. His aims favored his son, yet the Church gained the territory after the son fell.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "11.5"
+    ],
+    "note": "Machiavelli praises Pope Julius II for strengthening the Church's power, lands and money, and for keeping the rival Orsini and Colonna barons in check by denying them cardinals. He closes by hoping Pope Leo will carry this power further.",
+    "flags": []
+   }
+  ],
+  "12": [
+   {
+    "refs": [
+     "12.1",
+     "12.2"
+    ],
+    "note": "Machiavelli announces the next topic: how a ruler defends and attacks his state. He argues that good laws and good arms are the foundations of any state, and sets the laws aside to discuss arms.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "12.3"
+    ],
+    "note": "Machiavelli argues that mercenaries and auxiliaries (hired or borrowed troops) are useless and dangerous, since they are disloyal and fight only for pay. He blames Italy's ruin, and its princes, on relying on them, citing the French invasion of Charles VIII.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "12.4",
+     "12.5"
+    ],
+    "note": "Machiavelli argues that a mercenary captain is dangerous either way: if able, he will seek his own power; if not, he will ruin the state. He then contrasts this with citizen armies, which he says are safer and freer.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "12.6"
+    ],
+    "note": "Machiavelli gives two ancient cases of mercenaries turning on their employers. Carthage's hired soldiers rebelled after the First Punic War, and the Thebans gave Philip of Macedon command, after which he ended their liberty. Both support his warning against relying on hired troops.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "12.7"
+    ],
+    "note": "Machiavelli lists examples of hired commanders who turned on their employers: Sforza, who abandoned Queen Johanna of Naples, and Venice, which feared and killed its general Carmignuola. He argues that such captains are dangerous to the states that employ them.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "12.8"
+    ],
+    "note": "Machiavelli traces how Italy came to be ruled by mercenaries: the empire lost its hold, the Church and many cities gained power, and both the priests and the citizen republics, unused to arms, began hiring foreign soldiers.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "12.9"
+    ],
+    "note": "Machiavelli names the condottieri Alberigo, Braccio and Sforza as founders of the mercenary tradition, and says their methods (favouring cavalry, avoiding danger and fatigue) left Italy conquered and humiliated by foreign powers.",
+    "flags": []
+   }
+  ],
+  "13": [
+   {
+    "refs": [
+     "13.1",
+     "13.2"
+    ],
+    "note": "Machiavelli argues that auxiliaries, troops lent by an outside power, are dangerous to whoever calls them in: defeat ruins him and victory makes him their captive. He illustrates this with Pope Julius II, who relied on Spanish troops and was saved only by luck.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "13.3",
+     "13.4",
+     "13.5"
+    ],
+    "note": "Machiavelli gives two cautionary examples of relying on auxiliary troops: Florence's Pisa campaign and the Byzantine emperor's Turks. He concludes that auxiliaries are more dangerous than mercenaries, so a wise prince should use his own forces.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "13.6"
+    ],
+    "note": "Machiavelli uses Cesare Borgia as an example: he moved from French auxiliaries to mercenaries (Orsini and Vitelli), found them untrustworthy, destroyed them, and relied on his own troops, which raised his reputation.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "13.7",
+     "13.8"
+    ],
+    "note": "Machiavelli adds two more cases for his argument that rulers should fight with their own forces: Hiero of Syracuse, who had his mercenaries killed, and David, who refused Saul's armor. Hiero is a ruler from earlier in the chapter; the Syracusans were the people of Syracuse in Sicily.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "13.9"
+    ],
+    "note": "Machiavelli traces how France weakened itself: Charles VII built a national army, but his successor Louis XI dropped the infantry and relied on Swiss mercenaries. Machiavelli argues this made France dependent on foreign soldiers.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "13.10",
+     "13.11"
+    ],
+    "note": "Machiavelli argues that a ruler who fails to foresee the hidden dangers of borrowed armies is not truly wise, citing the Roman Empire's decline after it enlisted the Goths. He concludes that a state needs its own forces to be secure.",
+    "flags": []
+   }
+  ],
+  "14": [
+   {
+    "refs": [
+     "14.1"
+    ],
+    "note": "Machiavelli argues that a prince must make war and its discipline his only real study, since military skill both keeps a ruler in power and lets a private man rise to rule. Unarmed princes, he says, lose respect and cannot trust their soldiers.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "14.2"
+    ],
+    "note": "Machiavelli says a prince should keep his army drilled and practice by hunting, which toughens the body and teaches him the lay of the land. Knowing his own country's terrain lets him defend it and makes other regions easier to understand.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "14.3"
+    ],
+    "note": "Machiavelli offers Philopoemen, a Greek general, as a model: even in peacetime he rehearsed battle scenarios with friends while touring the countryside. The point is that constant practice leaves a prince ready for surprises in war.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "14.4"
+    ],
+    "note": "Machiavelli advises the prince to study histories of famous commanders, learning from their wins and losses and imitating a model like Alexander's imitation of Achilles. He also urges steady preparation in peacetime so the prince can withstand misfortune.",
+    "flags": []
+   }
+  ],
+  "15": [
+   {
+    "refs": [
+     "15.1"
+    ],
+    "note": "Machiavelli says he will write about how a prince should treat subjects and friends, and that he will describe real conduct rather than ideal imagined states. He argues that a ruler who ignores how people actually behave will be ruined.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "15.2"
+    ],
+    "note": "Machiavelli argues a prince must sometimes do wrong to keep his state, since many traits look like virtues or vices but can ruin or preserve a ruler. He notes that a few words, like \"miserly,\" carry different senses in Italian.",
+    "flags": []
+   }
+  ],
+  "16": [
+   {
+    "refs": [
+     "16.1"
+    ],
+    "note": "Machiavelli argues that a prince's reputation for generosity is a trap: to keep up lavish giving he must heavily tax his people, which turns them against him and leaves him poor and exposed when trouble comes.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "16.2",
+     "16.3"
+    ],
+    "note": "Machiavelli argues that a prince should not fear a reputation for meanness, since thrift keeps his revenues sound and avoids taxing subjects. He backs this with examples of Pope Julius II and the King of Spain, who achieved great things through frugality rather than generosity.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "16.4"
+    ],
+    "note": "Machiavelli answers an objection that Caesar and other liberal rulers rose to power through generosity. He argues that liberality is dangerous for a ruler who spends his own or his subjects' money, but useful when spending what belongs to others, such as plunder.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "16.5"
+    ],
+    "note": "Machiavelli argues that liberality drains a prince's resources, pushing him toward either poverty and contempt or greed and hatred. Since hatred is the worse danger, a reputation for meanness, which brings only mild reproach, is the safer choice.",
+    "flags": []
+   }
+  ],
+  "17": [
+   {
+    "refs": [
+     "17.1"
+    ],
+    "note": "Machiavelli argues that a prince should want to seem merciful, but should not fear the label of cruelty if a few harsh acts keep his subjects united. He claims this is kinder overall than letting disorder spread, since disorder harms the whole people.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "17.2",
+     "17.3",
+     "17.4",
+     "17.5",
+     "17.6"
+    ],
+    "note": "A new prince cannot escape a reputation for cruelty, since new states are dangerous. Machiavelli asks whether to be loved or feared, and argues fear is safer, since men's love breaks whenever it suits them.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "17.7"
+    ],
+    "note": "Machiavelli advises that a prince should be feared but not hated, chiefly by avoiding seizure of citizens' property and women, since men forget a father's death faster than loss of wealth. He adds that cruelty may be necessary to keep an army united.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "17.8"
+    ],
+    "note": "Machiavelli uses Hannibal as proof that cruelty can keep a mixed army loyal, and Scipio as the contrast: his leniency let his soldiers rebel. Hannibal's cruelty is the cause he identifies, though writers praise his other deeds.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "17.9"
+    ],
+    "note": "Machiavelli concludes that a prince should rely on what he controls: men love by their own choice but fear by the prince's command, so the prince should aim above all to avoid being hated rather than try to be loved.",
+    "flags": []
+   }
+  ],
+  "18": [
+   {
+    "refs": [
+     "18.1"
+    ],
+    "note": "Machiavelli argues that a prince must sometimes act like a beast, using the fox's cunning and the lion's force, and so need not always keep his word. The centaur Chiron is a figure from myth who stands for a teacher half beast, half man.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "18.2",
+     "18.3",
+     "18.4",
+     "18.5"
+    ],
+    "note": "Machiavelli argues a prince must master disguise, since people are easily deceived, and he cites Pope Alexander VI as a master deceiver. His key point is that appearing virtuous matters more than actually being virtuous.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "18.6",
+     "18.7"
+    ],
+    "note": "A prince, especially a new one, may be forced to break faith, so he should keep a mind ready to shift and should above all appear virtuous. People judge by appearances, since most only see the prince and few know him, and they judge by results.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "18.8",
+     "18.9"
+    ],
+    "note": "Machiavelli argues that people judge a prince by appearances and outcomes, so a successful ruler's means look honest and win praise. He adds an example of a contemporary prince who preaches peace and faith while acting against both.",
+    "flags": []
+   }
+  ],
+  "19": [
+   {
+    "refs": [
+     "19.1",
+     "19.2",
+     "19.3"
+    ],
+    "note": "Machiavelli lists the qualities that make a prince hated or despised. Taking property or honor from subjects breeds hatred, while seeming fickle, weak or indecisive invites contempt; a prince should avoid both.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "19.4"
+    ],
+    "note": "A prince who appears admirable and respected is hard to conspire against, so he needs to guard against two dangers: rebellion from his own subjects and attack from foreign powers. Strong arms and good allies protect him from outside.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "19.5"
+    ],
+    "note": "Machiavelli argues that a prince's best protection against plots by his own subjects is to avoid being hated or despised. Conspirators expect the people to welcome their act, and a malcontent who is approached may betray the plot for reward.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "19.6",
+     "19.7"
+    ],
+    "note": "Machiavelli argues that a prince's popularity makes conspiracy almost hopeless, since conspirators face the people's anger even after success. He illustrates this with the Bentivogli of Bologna, whose murdered prince's family was avenged by the people.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "19.8",
+     "19.9"
+    ],
+    "note": "Machiavelli advises that a prince should fear conspiracies only when the people are hostile, and should keep both nobles and people content. He uses France as an example, where a parliament acts as an arbiter so the king is not blamed for favouring either side.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "19.10",
+     "19.11"
+    ],
+    "note": "Machiavelli anticipates an objection: some Roman emperors who were noble and admirable still lost power or were killed by conspirators. He says he will test his view against these cases and names the emperors from Marcus Aurelius to Maximinus he will examine.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "19.12"
+    ],
+    "note": "Machiavelli argues that Roman emperors faced a third pressure beyond nobles and people: their soldiers, whose greed and cruelty made pleasing everyone hard. Emperors without strong standing often favored the soldiers, since they could not avoid being hated by someone.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "19.13",
+     "19.14"
+    ],
+    "note": "Marcus, a hereditary ruler who won respect, died honoured, while Pertinax, chosen against the soldiers' wishes and strict with them, was quickly overthrown. Machiavelli concludes that good conduct can also breed hatred, so a prince may be forced into harm.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "19.15",
+     "19.16"
+    ],
+    "note": "Alexander is praised for mildness but is still despised for seeming weak and being ruled by his mother, so the army kills him. Machiavelli then contrasts cruel rulers, who mostly came to bad ends, with Severus, whose valour let him keep both soldiers and people in check.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "19.17"
+    ],
+    "note": "Severus wins power by marching on Rome under a pretext, then deceives his rival Albinus with false promises of shared rule before turning on him. Machiavelli uses this as the example of a prince who combines the lion's force with the fox's cunning.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "19.18"
+    ],
+    "note": "Severus's son Antoninus is praised for soldierly virtues but is hated for his cruelties, and is then killed by a centurion whose brother he had insulted. Machiavelli uses this to show that a ruler must not give his own guards cause for revenge.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "19.19"
+    ],
+    "note": "Machiavelli turns to Commodus, who inherited the empire from his father Marcus and could easily have kept it. Instead he indulged the soldiers and robbed the people, lowered his dignity by fighting as a gladiator, and was therefore hated and despised, which led to his murder.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "19.20"
+    ],
+    "note": "Maximinus is hated and despised for a humble birth, a long absence from Rome, and harsh cruelties by his officials. His own army finally turns on him after a failed siege, once they see how many oppose him.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "19.21"
+    ],
+    "note": "Machiavelli dismisses three more emperors as hopeless, then concludes that modern rulers must now please the people rather than soldiers, since the people are more powerful. The Turk and Soldan (sultans) are exceptions.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "19.22"
+    ],
+    "note": "Machiavelli sets aside the Turk and the Sultan (the Soldan) as exceptions: their rule rests on soldiers, so they must keep soldiers favorable rather than the people. He then notes the Sultan's state is like the papacy, an elected rather than hereditary office.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "19.23"
+    ],
+    "note": "Machiavelli argues that the emperors who met unhappy ends failed because they were hated or despised, and that the successful ones acted differently. A new prince should copy Severus in founding a state and Marcus in keeping one, not copy either wholesale.",
+    "flags": []
+   }
+  ],
+  "20": [
+   {
+    "refs": [
+     "20.1"
+    ],
+    "note": "Machiavelli lists common tactics princes use to hold power, such as disarming subjects, stirring factions, building or destroying fortresses, and winning over distrusted people. He admits no verdict on them is possible without knowing each state's particulars, so he will discuss them only in general terms.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "20.2"
+    ],
+    "note": "Machiavelli argues that a new prince should arm his subjects rather than disarm them, since disarming signals distrust and breeds hatred and leaves him relying on mercenaries. The exception is a conquered province, where the men of the new state should be disarmed except loyal supporters.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "20.3"
+    ],
+    "note": "Machiavelli rejects an old method of ruling subject towns by fostering factions and quarrels among them, arguing it is weak and fails in war. He cites the Venetians, whose strategy collapsed after their defeat at Vaila.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "20.4"
+    ],
+    "note": "Machiavelli argues that princes grow great by overcoming difficulties, so fortune often sets up enemies for a new prince to defeat. He adds that some think a wise prince should even stir up hostility on purpose so that defeating it raises his fame.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "20.5"
+    ],
+    "note": "Machiavelli argues that a new prince often gains more loyalty from men who once distrusted him than from those who trusted him, since the former must work to erase their bad impression. Those who backed him only out of discontent with the old rule will be hard to keep satisfied.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "20.6"
+    ],
+    "note": "Machiavelli weighs whether fortresses help a ruler: they can resist attack, but he argues they are useful only depending on whether the danger comes from the people or from foreign powers, and that hatred by the people undermines them.",
+    "flags": []
+   }
+  ],
+  "21": [
+   {
+    "refs": [
+     "21.1"
+    ],
+    "note": "Machiavelli uses Ferdinand of Aragon as an example of a ruler who gained fame through bold undertakings. Ferdinand's wars, begun against Granada and carried on under religious pretext, kept his subjects occupied and gave them no time to resist his growing power.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "21.2",
+     "21.3"
+    ],
+    "note": "Machiavelli argues that a prince gains respect by taking clear sides and by rewarding or punishing conspicuously, since a neutral ruler gets no gratitude from the winner and no shelter from the loser. Open alliance is presented as safer than staying out of a conflict.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "21.4"
+    ],
+    "note": "Machiavelli uses a Roman envoy's speech to the Achaeans to argue that neutrality is dangerous and that a prince should openly take a side. Whoever wins owes the ally a debt, and whoever loses may still shelter them.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "21.5"
+    ],
+    "note": "Machiavelli says that when the fighting powers are both untrustworthy, a prince should still ally with one side, since the winner will be in his debt. He warns against allying with a stronger power unless forced, because that leaves the prince at its mercy.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "21.6",
+     "21.7"
+    ],
+    "note": "Machiavelli argues that no government can be perfectly safe, so a prince must choose the lesser of troubles. He then urges rewarding skilled people and letting citizens trade and farm without fear of seizure or excessive taxes.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "21.8"
+    ],
+    "note": "The prince should keep the people content with festivals and shows, and win favor with the city's guilds and societies through courtesy and generosity. He must do this without giving up the dignity of his rank.",
+    "flags": []
+   }
+  ],
+  "22": [
+   {
+    "refs": [
+     "22.1",
+     "22.2"
+    ],
+    "note": "Machiavelli argues that a prince's judgment shows in the servants he chooses: capable, loyal servants reflect well on him. He uses Pandolfo Petrucci and his servant Venafro to show that even a prince who cannot originate ideas can still judge others.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "22.3",
+     "22.4"
+    ],
+    "note": "Machiavelli gives a test for judging a servant: one who puts his own profit above the prince's interests cannot be trusted. He then describes how a prince keeps servants loyal, by rewarding them while ensuring they never feel they can stand alone.",
+    "flags": []
+   }
+  ],
+  "23": [
+   {
+    "refs": [
+     "23.1",
+     "23.2"
+    ],
+    "note": "Machiavelli warns that courts are full of flatterers, and that a prince who welcomes open truth-telling from everyone loses respect. His answer is to pick wise advisers, ask them only about what he asks, then decide and hold firm.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "23.3",
+     "23.4"
+    ],
+    "note": "Machiavelli offers Maximilian as a modern example of the opposite error: an emperor who kept his plans secret, consulted no one, and so was undone by his own changeable, easily swayed decisions. Maximilian was the Holy Roman Emperor.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "23.5",
+     "23.6"
+    ],
+    "note": "Machiavelli argues that a prince's good advice can only come from his own wisdom, since a foolish prince cannot judge advisers and multiple advisers will pursue their own interests. Thus good counsel reflects the prince's wisdom, not the reverse.",
+    "flags": []
+   }
+  ],
+  "24": [
+   {
+    "refs": [
+     "24.1"
+    ],
+    "note": "Machiavelli argues that a new prince who acts wisely can look more secure than a hereditary one, because people judge new rulers by present conduct and feel their achievements more strongly. Losing a state once inherited is therefore a greater disgrace.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "24.2",
+     "24.3"
+    ],
+    "note": "Machiavelli argues that Italian rulers who lost their states failed in arms or lost the people or nobles; a state with an army in the field is hard to lose. Philip of Macedon shows this: despite a small territory, he kept his kingdom by winning popular and noble support.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "24.4"
+    ],
+    "note": "Machiavelli blames the lost Italian princes for their own complacency, not bad luck: they prepared nothing in peacetime and then fled, hoping for a return. He argues that help which does not depend on the prince's own strength is unreliable.",
+    "flags": []
+   }
+  ],
+  "25": [
+   {
+    "refs": [
+     "25.1"
+    ],
+    "note": "Machiavelli opens by describing the view that fortune and God control human affairs, so effort is useless, and says he is partly inclined to accept it. He still holds that fortune controls about half of our actions, leaving the rest to us.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "25.2",
+     "25.3"
+    ],
+    "note": "Machiavelli compares fortune to a flooding river that sweeps everything away unless people build barriers in fair weather. He applies this to Italy, which he calls open and undefended, so invasions could overrun it.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "25.4"
+    ],
+    "note": "Machiavelli says a prince's success depends on whether his methods fit the spirit of the times, not on his character, since different methods can succeed and similar ones can fail. Fortune's role is again the background.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "25.5"
+    ],
+    "note": "Machiavelli argues that a cautious, patient ruler succeeds only while times favor his method. When circumstances shift, he usually fails because he cannot change his habits, though adapting would have kept his fortune intact.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "25.6"
+    ],
+    "note": "Julius II acts boldly and at once against Bologna, without waiting for allies. His haste leaves Spain and Venice hesitating and pulls France along, which Machiavelli offers as proof that a bold move can beat patient caution.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "25.7",
+     "25.8"
+    ],
+    "note": "Machiavelli argues that Julius's boldness worked because his temperament suited the times, and that fortune rewards the bold and punishes the overly cautious. He compares fortune to a woman who favors young, daring men, a conclusion he reaches as the chapter closes.",
+    "flags": []
+   }
+  ],
+  "26": [
+   {
+    "refs": [
+     "26.1",
+     "26.2"
+    ],
+    "note": "Machiavelli argues that the present moment is the best yet for a new prince to act, because Italy's suffering is the kind that calls out a great leader. He compares Italy to Israel, Persia and Athens, peoples whose hardship revealed their heroes.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "26.3",
+     "26.4"
+    ],
+    "note": "Machiavelli says Italy has been waiting for a leader after an earlier figure failed, and that the Medici family could lead her liberation from foreign rule. He argues their chances are no worse than those of past great men.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "26.5",
+     "26.6"
+    ],
+    "note": "Machiavelli argues that Italy's cause is just and its willingness high, so the Medici prince can succeed with God's favour and his own effort. He also blames past failures on the old order and urges new laws, which would bring honour.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "26.7",
+     "26.8"
+    ],
+    "note": "Machiavelli blames Italy's military failures on weak leaders, not on its soldiers, who he says are strong as individuals. He concludes that the prince should raise his own Italian army to defend against foreign forces.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "26.9"
+    ],
+    "note": "Machiavelli argues that Spanish and Swiss infantry each have a weakness: Spaniards fail against cavalry, Swiss against close infantry combat. A new kind of infantry, built to avoid both weaknesses, could beat them, and he presents this as a way for a new prince to gain reputation.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "26.10",
+     "26.11",
+     "26.12",
+     "26.13"
+    ],
+    "note": "Machiavelli urges the prince's house to free Italy from foreign armies, which Italians hate. He closes by quoting the poet Petrarch: ancient Roman courage is not dead in Italians.",
+    "flags": []
+   }
+  ]
+ }
+}

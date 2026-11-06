@@ -1291,6 +1291,7 @@ No candidate was dropped for a non-verbatim quote or a missing passage.
 - **Notes aren't individually reviewed.** A sample should be graded with the faithfulness grader (D-036) before the whole library is generated.
 - **"Continue reading" on Today returns to the start of the chapter, not the step.** Positions are kept per part (D-053).
 - **Reading straight through takes more taps.** Full text is one tap away.
+- **Generated for the whole library on 2026-11-05:** 3,536 steps across 11 works, 1 flagged, $0.77 in total.
 
 ---
 

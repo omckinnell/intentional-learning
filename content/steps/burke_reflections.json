@@ -1,0 +1,2544 @@
+{
+ "work_id": "burke_reflections",
+ "model": "claude-haiku-5-5",
+ "generated_on": "2026-11-05",
+ "parts": {
+  "": [
+   {
+    "refs": [
+     "1",
+     "2"
+    ],
+    "note": "Burke opens with a letter to a friend who asked for his views on the French Revolution, downplaying his own importance. He explains he is writing only to this friend, not for any group, and says he is glad France may gain liberty but doubts several of its recent actions.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "3",
+     "4"
+    ],
+    "note": "Burke, writing to a French correspondent, disowns any link to two London clubs that publicly endorsed the French Revolution. He then says he will explain what he knows of them, after first stating he has never belonged to either.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5"
+    ],
+    "note": "Burke mocks the Constitutional Society as a London club that spread cheap books, possibly dull ones, to France. He dismisses its influence, saying no sensible man praises its publications and few count its proceedings as important.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "6"
+    ],
+    "note": "Burke mocks the Revolution Society, a small English club, for being singled out by the French National Assembly for praise and for acting as its English agent. He says he had never heard of the club before, and that it had only ever met to hear a sermon and dine on the 1688 anniversary.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "7",
+     "8"
+    ],
+    "note": "Burke says the club's older activities seem harmless, though he suspects hidden influence behind its new members. He then explains why he, as a private citizen, will not correspond formally with a foreign government without his own government's permission.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "9"
+    ],
+    "note": "Burke objects that the society's address was signed in a vague, unofficial way that made a few private people seem like an authorized body speaking for England. He calls this a probable deception, since the signers' identities and standing are hidden.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "10"
+    ],
+    "note": "Burke argues that praising liberty in the abstract tells us nothing; a political thing is good or harmful only in its circumstances. He mocks congratulating France on freedom by comparing it to celebrating a madman or criminal who escapes confinement, alluding to Don Quixote's freeing of the galley prisoners.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "11"
+    ],
+    "note": "Burke says that seeing liberty in action shows only a strong force at work, so judgment should wait until its early excitement settles. He argues that liberty is power when men act in bodies, so its uses must be watched before praising it.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "12"
+    ],
+    "note": "Burke says the Revolution Society's publication, with a sermon by Dr. Price and letters from French nobles, worried him because it urged England to copy the French National Assembly. He now judges the French course clearly enough to speak out.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "13"
+    ],
+    "note": "Burke, writing to a French correspondent, explains that his letter has grown beyond the Revolution Society's proceedings into a wider reflection on the French Revolution. He describes it as astonishing, absurd, and violent at once, provoking mixed feelings of contempt, anger, laughter, and horror.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "14",
+     "15",
+     "16"
+    ],
+    "note": "Some observers saw the French Revolution not as chaos but as a principled, moral triumph of freedom. Burke then turns to Richard Price's sermon of 4 November 1789, which he treats as the source of a Revolution Society address to the National Assembly.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "17"
+    ],
+    "note": "Burke now attacks Richard Price's sermon, which he sees as a public statement by a man tied to radical writers and political thinkers. He says these allies treat Price as an oracle because his views match their aims. \"Philippizes\" means favours the French cause, from Demosthenes' speeches against Philip of Macedon.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "18"
+    ],
+    "note": "Burke attacks Richard Price's sermon by comparing it to 1640s clergy who preached violent revolution, such as Hugh Peters. He argues that preachers mixing politics into the pulpit serve neither religion nor civil liberty.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "19"
+    ],
+    "note": "Burke mocks Dr. Price's call for wealthy lay preachers to found new dissenting congregations, arguing Price cares only that they oppose the established church, not what they teach. The tone is satirical, so read the sarcasm as Burke's own view.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "20"
+    ],
+    "note": "Burke now turns to Dr. Price's claim that King George III is almost the only lawful king in the world, because he owes his crown to the people's choice. Burke says this doctrine threatens the British Constitution, since it makes the king's title depend on popular election.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "21"
+    ],
+    "note": "Burke argues that the preacher's doctrine that only kings chosen by the people are lawful, applied consistently, would brand the British king unlawful too, since he holds his crown by inheritance, not election. He suspects the preacher hopes the principle will spread unnoticed.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "22"
+    ],
+    "note": "Burke argues that the Revolution Society's claim that kings owe their crowns to popular choice fails: if 'choice' only means some early kings were chosen, it is no different from inheritance, and the British king reigns by fixed succession law, not by that society's vote.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "23",
+     "24",
+     "25"
+    ],
+    "note": "Burke argues the Revolution Society's claim that the people have a right to choose their rulers is the basis of their whole argument, and he treats it as a direct, deliberate statement rather than a loose remark. He begins listing the rights they claim.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "26",
+     "27",
+     "28"
+    ],
+    "note": "Burke rejects the claim that the people hold a right to frame their own government, calling it a new doctrine that the English people never accepted. He points to the 1689 Declaration of Right, which contains no such right.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "29",
+     "30"
+    ],
+    "note": "Burke now turns to the Declaration of Right of 1689, which he calls the foundation of the constitution, pointing out that it binds the rights of subjects together with a settled line of succession. He notes that the later Act of Settlement did the same, not granting any right of choice.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "31"
+    ],
+    "note": "Burke argues that William's accession in 1688 was a one-time exception to hereditary succession, not a precedent for choosing kings. He notes Parliament first wanted to crown William's wife Mary, and calls the choice a necessity rather than a free election.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "32"
+    ],
+    "note": "Burke notes that the 1689 Declaration of Right, though it departed from strict hereditary order to install William, downplays that departure. It borrows the wording of earlier acts that affirm inherited succession, presenting the settlement as continuous with it.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "33"
+    ],
+    "note": "Parliament, in William's Declaration, avoids admitting it chose the king and instead presents the change as a lucky escape. It stresses instead inherited right and the importance of a fixed, certain succession, following older statutes closely.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "34"
+    ],
+    "note": "The Parliament reasons that any doubtful succession would look like an election, which would threaten national peace, so it binds the nation by a solemn oath to the hereditary line. Burke uses this oath to reject the idea that people may choose their rulers.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "35"
+    ],
+    "note": "Burke argues that the 1689 settlement did not give Englishmen a right to elect their kings; if they had such a right, the act made them renounce it for all future generations. He rejects the Revolution Society's Whig reading, appealing to the framers of the Declaration of Right.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "36"
+    ],
+    "note": "Burke argues that even when Parliament was free to change the succession, it lacked moral authority to abolish the monarchy or its own role. Constitutional limits bind even sovereign powers, since the succession rests on the state's original compact.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "37"
+    ],
+    "note": "Burke argues that a fixed hereditary succession can coexist with a limited power to change it in an emergency. Even then, he says, the change should touch only the faulty part and avoid remaking the whole political order from scratch.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "38"
+    ],
+    "note": "Burke argues that a state needs some means of change to preserve itself, and that England's Restoration and Revolution changed only the broken part while keeping the old structure. The Revolution altered the line of succession but kept hereditary descent, which he takes as proof that the principle was held inviolable.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "39",
+     "40",
+     "41"
+    ],
+    "note": "Burke notes English inheritance law was amended long before 1688, over whether heirs by head or by branch succeeded, yet hereditary succession survived each change. Hereditary descent, he argues, remains the Constitution's enduring principle.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "42"
+    ],
+    "note": "Burke argues that the 1688 Revolution, which the Society for Revolutions celebrates, cannot be treated as a break from hereditary succession. If elective kingship were the only lawful kind, earlier kings and their laws would be invalid, so the theory's consequences are absurd.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "43"
+    ],
+    "note": "Burke now turns to the Act of Settlement, which fixed the Hanoverian succession by inheritance rather than popular choice. He argues that Parliament chose a foreign princess deliberately, to keep future rulers' title out of the people's hands.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "44"
+    ],
+    "note": "Burke argues that the Act of Settlement chose Princess Sophia as an heir by descent, linking the Protestant succession to James I's line to keep the crown hereditary. He claims this shows Britain did not treat the Revolution as license to choose kings freely.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "45"
+    ],
+    "note": "Burke says that, although the point seemed settled, a seditious doctrine is now openly preached that British monarchy may be chosen at will, so he wants to restate the older principles of British law. He addresses his French friend and British readers alike, comparing these ideas to smuggled counterfeit goods.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "46"
+    ],
+    "note": "Burke says the English do not copy untested foreign fashions or return to discarded ones. He presents hereditary succession to the crown as a right and a guarantee that the rest of the Constitution will last.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "47"
+    ],
+    "note": "Burke says his opponents set up a straw man: they attack an extreme doctrine of divine, indefeasible hereditary right that few now hold. He argues that a foolish defence of monarchy does not make the moderate case for inherited succession wrong.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "48",
+     "49"
+    ],
+    "note": "Burke now turns to the Revolution Society's claim to remove rulers for misconduct. He argues that the 1688 settlement's careful wording shows the framers' deliberate caution, aiming to prevent future revolutions rather than invite them.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "50"
+    ],
+    "note": "Burke argues that the 1688 leaders did not remove James II for vague 'misconduct' but for a deliberate, illegal plan to subvert the Church, State and laws. They then built safeguards (ministerial accountability, frequent Parliaments, impeachment) instead of reserving a right to depose rulers.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "51"
+    ],
+    "note": "Burke mocks Richard Price's sermon, which urged the king to see himself as the servant of his people. Burke argues the title is no compliment and would not improve king or nation, pointing to the papacy's humble-sounding titles, the \"Servant of Servants\" and the \"Fisherman.\"",
+    "flags": []
+   },
+   {
+    "refs": [
+     "52",
+     "53"
+    ],
+    "note": "Burke argues that Price's idea of kings as mere servants of the people is a dangerous notion, since it supports removing kings for misconduct. He contends that under the British Constitution the king is not a servant who can be dismissed at will, but the sovereign, owed legal obedience.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "54",
+     "55"
+    ],
+    "note": "Burke argues that the British Constitution makes the king answerable to no court or body, unlike a servant, and rejects the Revolution Society's claim that he is the public's responsible first servant. He adds that the Revolution's framers wanted security, not civil disorder.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "56"
+    ],
+    "note": "Burke argues that removing a king is usually impossible without force, so it is a matter of war and circumstance rather than law. He says it should be a last resort, decided by the wise, and only after severe abuse and a bleak outlook.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "57",
+     "58"
+    ],
+    "note": "Burke argues that the claimed right to form a government for ourselves has no support in the Revolution of 1688, whose aim was to preserve ancient laws and the inherited constitution. He points readers to the historical records rather than to the preachers' sermons.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "59"
+    ],
+    "note": "Burke notes that Magna Carta, our oldest reform, is traced by Coke and Blackstone back to older law rather than presented as something new. He argues that even where these lawyers err, the habit of seeking ancient precedent is what the error shows.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "60"
+    ],
+    "note": "Burke notes that the Petition of Right (1628) claimed English liberties as an inherited patrimony, not as abstract \"rights of men.\" He argues the framers knew those theories but chose inheritance because it gave firmer, safer protection against disorder.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "61"
+    ],
+    "note": "Burke notes that the Declaration of Right of 1689 avoids any abstract claim to self-government. Instead it asserts the old, inherited liberties of the English, seeking to protect religion, laws, and rights already possessed.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "62"
+    ],
+    "note": "Burke argues that English liberties have always been claimed as an inheritance from ancestors, not as a general right derived from abstract principle. He presents this inherited character as what gives the constitution its unity: crown, peerage and Commons all rest on inheritance.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "63"
+    ],
+    "note": "Burke argues that inheritance suits a constitution better than abstract novelty: it preserves what has been won while still allowing improvement. He presents this as following nature, and compares the nation to a family bound together across generations.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "64"
+    ],
+    "note": "Burke argues that treating English liberties as an inherited family estate, rather than a fresh invention, gives them dignity and steadiness. He contrasts this with the new, self-made status of recent acquirers and with clever theorists, whom he dismisses.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "65",
+     "66"
+    ],
+    "note": "Burke tells the French that they could have repaired their old constitution rather than starting anew, since its varied orders and conflicting interests would have checked hasty reform. He presents this as the stronger path to lasting liberty.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "67"
+    ],
+    "note": "Burke argues the French should have built on their inherited constitution and past, instead of starting over and despising their history. He says this would have made their liberty both lasting and respectable, and he calls their course a mistake.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "68"
+    ],
+    "note": "Burke argues that the French Revolution's bold theories have brought France only disasters, such as poverty and crime, and that its leaders gave up religion and sound morals while claiming equality. He calls the spread of vice among all classes a 'new principle of equality.'",
+    "flags": []
+   },
+   {
+    "refs": [
+     "69"
+    ],
+    "note": "Burke argues that France's leaders have discredited moderate, trusting advice to rulers, so kings now see such counsel as a route to their own overthrow. He points to the Parliament of Paris's naive assurances to the king as an example of this failure.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "70"
+    ],
+    "note": "Burke lists the disasters he says the French revolutionaries brought on themselves: collapsed law and trade, a plundered church, and a currency of worthless paper assignats replacing gold and silver. He presents these as the price of their revolt.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "71"
+    ],
+    "note": "Burke argues the ruin of France was not forced by a bloody civil war but was the result of reckless, unopposed power in a time of peace. The passage sets up his claim that the revolutionaries faced little resistance and acted from a sense of safety.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "72",
+     "73"
+    ],
+    "note": "Burke argues that the National Assembly's wrongs cannot be explained by its official title, since a body's authority does not make its members wise or virtuous. He says its real composition, not its formal constitution, is what matters most.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "74"
+    ],
+    "note": "Burke says the French Third Estate's elected members had little practical experience of government, so whatever the talented few intended, the assembly's mass will shape its direction. Leaders must follow their weaker followers, and followers end up serving the leaders' worst aims.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "75",
+     "76"
+    ],
+    "note": "Burke argues that an assembly steers wisely only if its members are respectable and experienced, and then notes the Third Estate's doubled size at the Estates-General, which let it dominate once the three orders met as one.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "77"
+    ],
+    "note": "Burke is surprised that most of the Third Estate's deputies were lawyers, and mostly minor provincial ones rather than senior magistrates or leading advocates. He says this composition made the disorder he predicted easy to foresee.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "78"
+    ],
+    "note": "Burke argues that how much a profession is respected shapes how its members see themselves. In France, only the highest lawyers were esteemed, while the lower ranks, the ones Burke says filled the Assembly, were held in little regard.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "79"
+    ],
+    "note": "Burke argues that power given to lawyers of low standing will go to their heads, and that they will serve their own interests rather than the state. He treats this as predictable, not accidental, because such men thrive on disputes and upheavals.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "80",
+     "81"
+    ],
+    "note": "Burke argues that the third estate's members, mostly country clowns, traders, lawyers and doctors, lacked the standing to check the lawyers who led the Assembly, and that the landed gentry was missing. Lawyers, he says, could sway such men easily.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "82"
+    ],
+    "note": "Burke argues that a legislature dominated by lawyers, as the French Third Estate was, would be dangerous, and he contrasts it with the British Commons, which draws on many kinds of distinction. He holds that professional training alone does not prepare men to govern a state.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "83"
+    ],
+    "note": "Burke argues that the British House of Commons is bound by laws, the Lords, and the Crown, while the French National Assembly, having abolished the old orders, faces no such limits and can remake the whole constitution at will.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "84",
+     "85"
+    ],
+    "note": "Burke applies the proverb 'Fools rush in where angels fear to tread' to the French National Assembly, which he says holds unlimited power for undefined purposes. He argues that men unfit for such power are the worst evil that could befall public affairs.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "86"
+    ],
+    "note": "Burke turns to the clergy's representatives in the Estates-General, arguing that their election also ignored property and fitness. He says many were poor country curates whose inexperience and envy made them likely to join the attack on church and other wealth.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "87"
+    ],
+    "note": "Burke argues that nobles who help strip their own order of its privileges are driven by vanity and self-interest, not principle. He claims that loyalty to one's own social group is the starting point for wider public feeling, so betraying it is a serious failing.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "88"
+    ],
+    "note": "Burke recalls English civil-war figures, such as the Earl of Holland, who owed their rank to royal favour yet helped overthrow the crown. He argues that such men, once checks on their greed are removed, grow reckless because only a settled order limits their ambition.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "89"
+    ],
+    "note": "Burke argues that revolutionaries who pursue ambition without a clear aim, using petty means, lower the dignity of the state, and he asks whether France shows this. He contrasts them with past revolutionaries who had long-term aims for their country.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "90"
+    ],
+    "note": "Burke quotes a poet's flattering verse praising Cromwell, whose rise is compared to the sun outshining night's lights. The point is that earlier revolutionaries, however ambitious, were praised for raising their nation's dignity, unlike the low figures he has just criticized.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "91"
+    ],
+    "note": "Burke argues that the revolutionary upstarts, though violent, at least carried real energy and talent, unlike the present regime, which he says has sapped France's sense of honor. He holds that leveling only inverts the natural order.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "92"
+    ],
+    "note": "Burke mocks the French Chancellor's claim that all occupations are honorable. He argues that calling any job honorable implies a ranking, and that letting tradesmen rule would be against nature, not a blow against prejudice.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "93"
+    ],
+    "note": "Burke clarifies that he does not want power limited to birth or titles; he says only virtue and wisdom qualify a person to govern, from any rank. He insists that advancement to office should be earned through a test, not granted by lot, rotation, or easy access.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "94"
+    ],
+    "note": "Burke argues that a fair political representation must reflect property as well as ability, and that large accumulated wealth must be given weight so it is protected from envy and plunder. Spreading property thinly leaves it weaker, which he thinks invites seizure by the many.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "95"
+    ],
+    "note": "Burke argues that inherited property protects society and rewards virtue, and that families with hereditary wealth and rank are natural holders of public power. He defends the British House of Peers and the landed Commons as a stabilizing ballast.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "96"
+    ],
+    "note": "Burke answers the claim that the majority of France's twenty-four million should rule by counting heads, saying numbers alone do not make a good government. He then predicts that the eighty-three republican municipalities will resist domination by Paris, which he argues will break the country apart.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "97",
+     "98"
+    ],
+    "note": "Burke turns from France's condition to the Revolution Society, quoting Dr. Price's claim that the present moment favors exertions for liberty. Burke suggests Price's hopes may point to a wider political scheme that Burke cannot judge.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "99"
+    ],
+    "note": "Burke mocks Richard Price, a preacher, for hinting at a hidden political scheme, and suggests his audience understood the hint better than Burke does. The sarcasm is aimed at the Revolution Society's wider agenda.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "100"
+    ],
+    "note": "Burke says he once believed England was already free, and now asks what liberty the French example is meant to serve. He lists alarming changes a reformer might want, such as abolishing the monarchy, the Lords, and the Church, and suggests these match France's precedents.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "101"
+    ],
+    "note": "Burke reports that the Revolution Society, following French leaders, calls Britain unfree because its representation is unequal and corrupt. Dr. Price treats this as the nation's basic grievance and says reform will come only after a crisis or shame.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "102"
+    ],
+    "note": "Burke rejects the radicals' claim that Britain's House of Commons is an inadequate representation, arguing its practical workings serve the nation well. He mocks those who call it a mere shadow or nuisance, since they seem to want upheaval.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "103"
+    ],
+    "note": "Burke argues that if the revolutionists are right that the Commons is not truly representative, then the Lords, the crown, and even the 1688 Revolution that legitimized the current government lose their legitimacy too, which is his reductio of their principle.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "104"
+    ],
+    "note": "Burke describes radical reformers who want to destroy either Church or State, and he notes they would accept the calamities this would bring. He quotes one writer who welcomes a political upheaval if it ends the Church-State alliance, showing Burke's alarm at such indifference.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "105"
+    ],
+    "note": "Burke says these reformers, having judged their own Church and State illegitimate, dismiss precedent, old laws and long experience in favor of abstract \"rights of men\" that allow no compromise. He treats their claims as a challenge to any established government, however beneficent.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "106",
+     "107"
+    ],
+    "note": "Burke compares the theorists of the rights of man to winds that Aeolus, keeper of the winds in Virgil, should keep locked in their prison. He warns that if they escape they will destroy the whole world, not just France.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "108"
+    ],
+    "note": "Burke separates the rights men have in civil society, such as justice, property and protection, from political power, which he says is not an original right but must be settled by agreement. Equal rights do not mean equal shares of the common wealth.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "109"
+    ],
+    "note": "Burke argues that because civil society is created by agreement, the agreement sets its limits, so no one can claim rights that contradict it. He uses the rule that no one may judge his own cause to show people give up their natural right to govern and defend themselves.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "110"
+    ],
+    "note": "Burke argues that government exists to meet human needs, including the need to restrain passions, so natural rights alone cannot settle what government should do. Liberties and restraints vary with circumstance, so they cannot be fixed by abstract principle.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "111"
+    ],
+    "note": "Burke argues that once people accept any limits on their natural liberty, government becomes a practical matter of convenience and skill, not of abstract rights. He compares this to medicine and farming: the real question is how to provide for needs, so experience beats metaphysics.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "112"
+    ],
+    "note": "Burke argues that governing a state is learned only through long practical experience, not reasoned out in advance from abstract principles. So reformers should be very cautious before tearing down or rebuilding an institution that has worked well for generations.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "113"
+    ],
+    "note": "Burke argues that abstract rights, once applied to real life, bend like light through water, so they cannot be applied in simple form. Because human nature and social affairs are complex, he judges simple constitutional designs to be defective.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "114",
+     "115"
+    ],
+    "note": "Burke argues that the so-called rights claimed by abstract theorists are extreme and only metaphysically true, while real political rights are moderate advantages found through balancing and compromise. He also says a people's right is not the same as its power, and rejects the idea that an action is justified merely because it is possible.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "116",
+     "117"
+    ],
+    "note": "Burke objects to annual sermons that keep celebrating resistance and revolution, arguing that constant talk of rebellion weakens a society. He uses a medical comparison: a cure meant for rare emergencies should not be taken as daily food.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "118"
+    ],
+    "note": "Burke argues that habitually invoking revolution and tyrannicide wears down the spirit needed for great occasions, and that such theorists often turn into timeservers. He also says they tend to dismiss ordinary, moderate reform as too small.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "119"
+    ],
+    "note": "Burke turns from English radicals to France, where such men now hold power in a revolution. He argues that their extreme theories harden the heart and dull natural sympathy, even where no violent action is needed.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "120"
+    ],
+    "note": "Burke turns to the sermon given at the Old Jewry, a London dissenting chapel, and argues that its political part praises violence and spectacle as the price of revolution. The preacher is then shown celebrating France in extravagant, rapturous terms.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "121"
+    ],
+    "note": "The preacher, Richard Price, rejoices at the French Revolution, praising spreading knowledge, a new understanding of rights, and the French people's demand for liberty, and a king yielding to his subjects. Burke quotes this to show his enthusiasm.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "122"
+    ],
+    "note": "Burke argues Dr. Price overrates his own age's enlightenment, citing Hugh Peters, a 17th-century preacher who celebrated King Charles's trial with the same triumphant language. The comparison is meant to show that such 'discoveries' are old claims.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "123"
+    ],
+    "note": "Burke mocks the Revolution Society, which, after Dr. Price's sermon, moved from the church to the London Tavern and passed a congratulatory address to the French National Assembly. He is treating their self-satisfied 'enlightenment' as a repeat of Peters' 1648 triumph.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "124"
+    ],
+    "note": "Burke attacks Dr. Price, a preacher, for quoting the Nunc dimittis, a hymn of peaceful release, to celebrate the October 1789 march of the French royal family to Paris. He calls the scene a barbaric triumph over captives, like American Indian raids.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "125"
+    ],
+    "note": "Burke says the march of captured royals through Paris was not France's triumph but a shameful act, and that the National Assembly is too powerless to punish it. He argues that praising the Assembly for tolerating it is a corrupt choice.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "126"
+    ],
+    "note": "Burke argues the National Assembly votes under coercion, not free deliberation: surrounded by an armed crowd and violent clubs that decide measures before debate. Catiline and Cethegus, Roman conspirators, are cited as examples of extreme radicalism.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "127"
+    ],
+    "note": "Burke describes the National Assembly as a performance under mob pressure: spectators in the galleries heckle and direct the deliberations, so the body looks more like a theatre than a legislature. He argues it can only tear down, never build. The Latin tag means it had neither the look nor the dignity of a senate.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "128"
+    ],
+    "note": "Burke addresses the Assembly's own members, arguing they must inwardly despise the mob-driven proceedings and their humiliating treatment of the captive king, Louis XVI.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "129"
+    ],
+    "note": "Burke mocks the National Assembly's New Year address to the captive king, which praised the future benefits of events that had murdered his servants and humiliated him. He says even a Newgate chaplain or the Paris hangman would not offer such a consolation.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "130"
+    ],
+    "note": "Burke says the flattering words to the humiliated king are like a sleeping draught laced with insults: they keep his pain awake rather than soothing it. The point is that the consolation is cruel, not kind. Newgate is London's prison.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "131"
+    ],
+    "note": "Burke describes the October 1789 attack at Versailles: assassins break into the queen's chamber after a guard is killed, and she escapes nearly naked. He argues History will record such events regardless of whether the king forgets them.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "132"
+    ],
+    "note": "Burke describes the royal family's forced march from Versailles to Paris after the October 1789 attacks, with two bodyguards beheaded and their heads carried on spears in the procession. He presents this as the start of the king's captivity, which he treats as a grim turning point.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "133"
+    ],
+    "note": "Burke rhetorically asks whether the forced march of the French royal family to Paris deserves religious celebration. He mocks Richard Price, the English preacher of the Old Jewry who had praised the Revolution, by sarcastically comparing that praise to the Christian nativity.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "134"
+    ],
+    "note": "Burke sarcastically explains the admirers' excessive joy at the Revolution, then mocks them because the murders of the king, queen, and bishops they called for had not yet happened.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "135"
+    ],
+    "note": "Burke says that even if the mob's violence against the royal family did not go as far as some hoped, such treatment of any people is shocking to him. He adds that the queen's rank, sex and beauty, and her children's youth, make him pity them rather than rejoice.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "136",
+     "137"
+    ],
+    "note": "Burke reports what he has heard of the royal family's conduct during the October 1789 march on Versailles: the king grieving for his people and guards, the queen bearing her captivity with dignity. He presents their suffering as a mark of virtue.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "138"
+    ],
+    "note": "Burke recalls seeing Marie Antoinette, then Dauphiness, at Versailles years earlier and admires her grace. He laments that the age of chivalry, which once protected her, has been replaced by calculating, rational men.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "139"
+    ],
+    "note": "Burke argues that the mixed code of opinion and sentiment inherited from ancient chivalry shaped modern Europe, softening kings' pride and power through social manners and esteem rather than force. He presents its loss as a serious danger.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "140",
+     "141"
+    ],
+    "note": "Burke now warns that the new revolutionary reasoning would strip away the inherited respect and sentiment that softened power. He mocks the idea that kings, queens and fathers deserve special regard, and treats their murder as mere homicide.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "142"
+    ],
+    "note": "Burke argues that a political philosophy based only on reason and fear of punishment cannot win people's love for their laws or country. Institutions need affection and good manners alongside law, since a country must be lovely for people to love it.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "143",
+     "144"
+    ],
+    "note": "Burke argues that power survives the collapse of old manners and opinions, but by harsher means: preventive murder and confiscation, with kings becoming tyrants while subjects turn rebels. He also says that losing ancient rules leaves society without a compass.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "145"
+    ],
+    "note": "Burke argues that European civilization rested on two sources, the gentleman's honor and religion, and that people often forget the causes behind the institutions they inherit. He suggests that attacking those supports also endangers learning, which the nobility and clergy had long protected.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "146"
+    ],
+    "note": "Burke argues that trade, manufacture and the arts, which economists treat as the chief goods, also depend on the older spirit of nobility and religion. He warns that losing those principles could leave a nation without commerce, learning or honor.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "147",
+     "148"
+    ],
+    "note": "Burke argues that the new French Assembly's crude, brutal manners threaten to spread, since England's own refined manners were shaped by France. He defends his long attention to the October 1789 events as the start of a moral revolution.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "149",
+     "150"
+    ],
+    "note": "Burke explains why he reacts so differently from Dr. Price to the fall of the French king: such scenes naturally stir sorrow at human fragility, and through those feelings, he says, reason is taught. He adds that feeling pity for a stage tragedy while cheering real suffering would show a warped mind.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "151"
+    ],
+    "note": "Burke argues that a theatre audience would reject the cold tally of crimes against benefits that Dr. Price's sermon celebrates. He claims such reasoning justifies any crime, because public benefit becomes a pretext and cruelty its real end.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "152"
+    ],
+    "note": "Burke argues that Dr. Price and the Paris crowd wrongly condemn Louis XVI merely for being an arbitrary monarch by birth, since his reign was largely a series of concessions to his people. Burke says that misfortune is not crime, and that Louis does not deserve such cruel mockery.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "153"
+    ],
+    "note": "Burke says that even if the French king and queen had plotted to massacre the Assembly, their public captivity would be justified only if punished with dignity, not with a triumphal parade. He cites tyrants like Nero and Charles the Twelfth of Sweden to show that real justice is solemn and restrained.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "154"
+    ],
+    "note": "Burke argues that if the king had really been a tyrant, the Assembly would be wrong to trust him with any office afterward. Since they do trust him, he concludes the charges against the king and queen are unfounded.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "155"
+    ],
+    "note": "Burke rejects rumors about the French king and queen, mocking the French for arresting or ridiculing English critics. He jokes that Lord George Gordon, jailed for inciting anti-Catholic riots, is a bitter ironic exchange of prisoners.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "156"
+    ],
+    "note": "Burke, writing to a French correspondent, disowns the London societies that celebrated the French Revolution and claims they do not speak for ordinary English people. He argues that noisy minority groups are mistaken for the nation as a whole.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "157"
+    ],
+    "note": "Burke says that almost no ordinary Englishman shares the Revolution Society's celebration of France, and that the English remain loyal to old institutions. He argues that a captured French king would be treated with honor, not triumph, and that English feelings of reverence and duty are natural rather than false.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "158"
+    ],
+    "note": "Burke argues that Englishmen keep their inherited prejudices, and that these prejudices carry hidden reason and make virtue habitual. He contrasts this with trusting each person's own reason alone, which he thinks is weaker.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "159"
+    ],
+    "note": "Burke contrasts the 'enlightened' literary men and politicians with the prejudice-minded traditionalist just described: they distrust old institutions merely for being old, trust only their own reason, and treat government as changeable as fashion.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "160",
+     "161"
+    ],
+    "note": "Burke says the new French statesmen's ideas differ from English practice, and denies that France's changes follow English example. He warns that English radicals who imitate France would bring about their own ruin, comparing them to earlier English resistance to papal and philosophers' authority.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "162"
+    ],
+    "note": "Burke says that because the French Revolution is being offered as a model for England, the English can no longer treat French affairs as none of their business. He calls the revolution either a cure or a poison, and says England must guard against it either way.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "163"
+    ],
+    "note": "Burke hears that a self-styled 'philosophic' group is credited with driving the French Revolution, and asks whether these are atheists. He answers that England had such freethinkers, but they were unconnected individuals, never a political faction, and English reform rests on religion and plain good sense.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "164"
+    ],
+    "note": "Burke says the English value religion as the foundation of society and would never let atheism reform the church. He presents Protestantism as chosen out of conviction rather than indifference, contrasting England with the French revolutionaries.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "165",
+     "166"
+    ],
+    "note": "Burke argues that humans are naturally religious, so abandoning Christianity would leave a void that some worse superstition would fill. He therefore insists that France offer a replacement before England gives up its own faith.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "167",
+     "168"
+    ],
+    "note": "Burke declares that Britain will keep its established church, monarchy, aristocracy and democracy rather than attack them as radical thinkers do. He says he will examine each one, and he defends studying other constitutions as the Romans did.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "169",
+     "170"
+    ],
+    "note": "Burke begins his defence of the Church establishment, calling it the first of the nation's prejudices but one grounded in reason. He argues that religion consecrates the state so that rulers see their office as sacred and aim at lasting honour rather than short-term gain.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "171",
+     "172"
+    ],
+    "note": "Burke argues that rulers need a religious mmind-set to govern well, and that free citizens, who hold some share of power, especially need a state religion to make them feel accountable to God for how they use it.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "173"
+    ],
+    "note": "Burke argues that those who hold collective sovereignty need the sense of accountability to God even more than single rulers do. He claims democracies feel less accountable, since people judge their own acts favorably and cannot easily be punished, which is why the people themselves must not treat their will as the standard of right.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "174"
+    ],
+    "note": "Burke argues that a people who are free of selfish will, and who see their power as bound by eternal moral law, will choose officeholders carefully, treating appointment as a sacred duty and picking people of real virtue and wisdom.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "175",
+     "176"
+    ],
+    "note": "Burke argues that people who believe God rejects evil will resist any magistrate's drift toward arrogant domination. He adds that society is an inheritance held in trust, so each generation must not destroy the structure it received, or the chain linking generations breaks.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "177"
+    ],
+    "note": "Burke argues that if society constantly overturns its laws and institutions, the accumulated learning of jurisprudence, education and manners would be lost, and the commonwealth would eventually collapse into scattered individuals.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "178"
+    ],
+    "note": "Burke argues that people should treat the state with reverence and caution, not tear it down to reform it. He compares radical reformers to children who chop up an aged father and boil him in a magic kettle hoping to make him young again.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "179"
+    ],
+    "note": "Burke argues that the state is not a mere commercial partnership that people may dissolve whenever they like, but a sacred bond linking the living, the dead and the unborn. Only overwhelming necessity, not preference, can justify breaking it.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "180"
+    ],
+    "note": "Burke says his fellow learned and reflecting Englishmen share his view that the state is a sacred, divinely ordained partnership, and that public ceremony and wealth honor it. He grounds this in shared human nature rather than in any single authority.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "181",
+     "182",
+     "183"
+    ],
+    "note": "Burke, speaking as a friend to a French correspondent, says the English do not seek to be unusual; they hold that a national church is not merely lawful but essential, and treat it as the foundation of the constitution, inseparable from the state.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "184"
+    ],
+    "note": "Burke explains how English education, largely run by clergy and extending into travel abroad with tutors who are often clergymen, binds the gentry to the Church. He presents this connection as a deliberate way of attaching leading men to the Church.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "185"
+    ],
+    "note": "Burke defends England's old, church-run schooling against reform, arguing it has been gradually improved rather than replaced. He credits its continuity, not novelty, for the country's share in later learning.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "186"
+    ],
+    "note": "Burke explains why England keeps its Church funded by its own fixed property rather than by individual donations or the Treasury. Such funding would make the clergy dependent on the crown or on politicians, which the English fear as a threat to liberty and public peace.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "187"
+    ],
+    "note": "Burke argues the English Church's property should be treated as part of private property, held secure rather than owned by the state, which only guards and regulates it. The Euripus is a narrow strait known for its unpredictable tides, used here for the volatile swings of markets.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "188"
+    ],
+    "note": "Burke argues that English leaders of rank must sincerely hold religion, since pretending to believe while showing contempt would undermine their authority over the common people. He adds that religious instruction matters most for the powerful, who face greater temptations and whose faults do more harm.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "189"
+    ],
+    "note": "Burke argues that the wealthy and powerful need religion as much as the poor, since they suffer personal grief and also a restless boredom that money cannot cure. Their wants are endless and their pleasures are too easily bought to satisfy them.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "190"
+    ],
+    "note": "Burke argues that England's clergy must be respected and well placed among the wealthy and powerful, so that religion stays central to national life. He defends the Church's high rank and wealth, while admitting its revenues are not always spent on charity.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "191",
+     "192"
+    ],
+    "note": "Burke argues that once Church estates are legally property, their size cannot be questioned without treating property itself as a crime. He mocks reformers who urge clergy to return to ancient poverty while living lavishly themselves.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "193",
+     "194"
+    ],
+    "note": "Burke says British Commons will not seize Church or poor-relief estates in emergencies, and that British leaders condemn the French Assembly's confiscation of Church property. He presents this as a warning to Britain, not a mere boast.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "195"
+    ],
+    "note": "Burke argues that seizing the property of whole groups of people who were never accused or tried is tyranny, and he describes the clergy, once secure in their landed wealth, being cast into poverty and contempt. The passage makes the moral case against the French confiscation of Church lands.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "196"
+    ],
+    "note": "Burke argues that stripping the clergy and nobility of their land and forcing them onto charity is a cruel punishment, worse than death for many. He adds that the alms come from the atheists who seized their property, which he says is an extra insult.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "197"
+    ],
+    "note": "Burke now rejects the revolutionaries' claim that seizing church property is a lawful judgment rather than theft. He argues that calling clergy 'fictitious persons' does not excuse harming real people who relied on those lawful incomes.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "198"
+    ],
+    "note": "Burke dismisses the legal argument that the Church's property is a fiction of the state as a cover for force, saying tyranny's arguments are worthless and that only the power of the confiscators protects them. He ends by urging readers to speak plainly against the French revolutionaries.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "199"
+    ],
+    "note": "Burke argues that the revolutionaries first justified seizing property by appealing to the king's debts to public creditors. He replies that the state can pledge only public revenue, never citizens' private property, so that excuse fails.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "200"
+    ],
+    "note": "Burke argues the National Assembly honors debts to state creditors but refuses pensions owed to former royal servants, even though pensions were earned services. He calls this inconsistent treatment of public faith.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "201",
+     "202"
+    ],
+    "note": "Burke notes the Assembly honors the old king's debts and treaties while rejecting his pensions and grants, calling this inconsistent. He argues the royal power to borrow against the revenue was the most dangerous prerogative, so its favored status is hard to explain.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "203"
+    ],
+    "note": "Burke argues that France's huge public debt created a powerful moneyed interest, and explains that old French laws on land had kept landed and monied wealth apart, unlike in England. The point is that land and money were hard to exchange, so the two kinds of owners were less united.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "204"
+    ],
+    "note": "Burke describes how the moneyed class in France was resented by the common people and by the old landed nobility, whose pride and wealth-based rivalries fed hostility. Wealthy commoners then turned that resentment against the nobility through the crown and the Church.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "205",
+     "206"
+    ],
+    "note": "Burke argues the new moneyed interest held the most effective power in the rivalry with the old landed nobility, since it was eager for change. He also introduces the political men of letters, who tied themselves to that wealth and were drawn to innovation after losing court patronage.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "207"
+    ],
+    "note": "Burke describes the 'literary cabal' of French philosophes as a zealous, organized campaign against Christianity, pursued through control of literary reputation and public opinion. He argues their intolerance could threaten property, liberty and life.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "208"
+    ],
+    "note": "The philosophers, having failed to win fair persecution-free influence, turn to intrigue: they correspond with foreign princes, including the King of Prussia, hoping to bring about change by royal power or popular upheaval alike. They also court wealthy financiers and gain control of channels of opinion.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "209",
+     "210"
+    ],
+    "note": "Burke argues that writers allied with the moneyed interest stirred up popular anger against the Church and nobility while sparing financial wealth. This alliance, he says, explains why church lands were seized to pay recent debts of the discredited government.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "211"
+    ],
+    "note": "Burke argues that if public debts cannot be covered by the state's own property, the loss should fall on the lenders or those who misled them, not on uninvolved third parties. He claims the new revolutionary order reverses this, making bystanders pay while the lenders are spared.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "212"
+    ],
+    "note": "Burke asks what the clergy had to do with the public debts, since their estates answered only for their own debt. He argues the Assembly, while confiscating clergy property, recognized the clergy's legal right to incur that debt, which he calls inconsistent.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "213"
+    ],
+    "note": "Burke asks why only the clergy's estates are seized to pay the national debt, when ministers, financiers and wealthy nobles who helped create that debt escape confiscation. He argues the penalty is selectively applied, and he calls the proscriptions shocking.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "214"
+    ],
+    "note": "Burke compares the French confiscation of church and noble lands to the Roman proscriptions under dictators like Sulla. He argues the Roman tyrants at least acted out of inflamed passion and fear of revenge, which the French confiscators lack.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "215"
+    ],
+    "note": "Burke contrasts the Roman confiscators with the French revolutionaries, arguing that the French seized church and noble property without even the pretense of legal or moral justification. He notes that Henry VIII at least went through formal inquiries before taking abbey lands.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "216",
+     "217",
+     "218"
+    ],
+    "note": "Burke says tyrants at least felt shame and sought justice's cover, unlike the revolutionaries, whom he thinks shed that restraint. He closes by quoting Dryden's verse on Henry VIII, where poverty and the wealth of others is the only real crime.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "219"
+    ],
+    "note": "Burke asks whether France's finances were so ruined that seizing church and private property was the only option, or whether fair taxation across all orders could have fixed them. He points to Necker's budget as evidence bearing on that question.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "220"
+    ],
+    "note": "Burke relies on Necker, France's finance minister, whose 1789 budget claimed the deficit could be closed through savings without new taxes. If so, Burke implies, plundering property was not needed to save the state.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "221",
+     "222"
+    ],
+    "note": "Burke argues that if Necker's report was false, the Assembly is to blame for trusting and keeping him; if it was accurate, no need existed for a seizure of property. He adds that the clergy had pledged to give up their special privileges before the States met.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "223"
+    ],
+    "note": "Burke argues that even if the French deficit was only the 2.2 million pounds first reported, that sum could not justify seizing five million pounds of church property. A smaller levy would have been unjust but not ruinous, so it would not have served the confiscators' real aim.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "224"
+    ],
+    "note": "Burke corrects the belief that the privileged clergy and nobility paid nothing before the Revolution. He shows both bodies paid substantial direct and indirect taxes, though not equally with each other or with the commons.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "225"
+    ],
+    "note": "Burke argues the Assembly rejected the clergy's offer of a large contribution because it wanted to destroy the Church, not to raise money. Confiscation was meant to create a new landed interest tied to the new republic.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "226"
+    ],
+    "note": "The Assembly finds that selling all the confiscated land at once would crash its value, so it turns to exchanging Church lands for stock and then to a paper currency backed by future land sales, mainly to pay the Paris bank of discount.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "227"
+    ],
+    "note": "The Assembly now depends on Church property as its only financial resource, so Burke argues it forced everyone into sharing the seizure by making its new paper money compulsory in all payments. He stresses this because he sees the policy as central to everything else the Assembly did.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "228"
+    ],
+    "note": "Burke describes the abolition of the French Parliaments, the old independent courts, which he sees as a way to cut the crown off from public justice. Their former officers are to be compensated in the new, depreciating paper currency, which he calls a severe attack on credit and property.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "229"
+    ],
+    "note": "Burke argues that the Church lands, despite being described as for sale, will in effect be handed to buyers who pay only a small part up front and owe the rest over twelve years. Those buyers, he predicts, will squeeze the peasants who work the land.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "230"
+    ],
+    "note": "Burke accuses the Revolution's supporters of calling anyone who opposes their violent reforms a defender of absolute monarchy. He argues a balanced, law-based mixed constitution is a third option they ignore.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "231"
+    ],
+    "note": "Burke says he will not condemn any form of government in the abstract, but calls France's current ruling power a disguised oligarchy and argues, following the ancients, that pure democracy is no more legitimate than absolute monarchy. He adds that majority rule can oppress minorities more cruelly than a single ruler.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "232",
+     "233"
+    ],
+    "note": "Burke turns to monarchy, citing Bolingbroke's view that a monarchy can more easily take on republican features than the reverse. Burke agrees, and urges judging institutions fairly, weighing their good and evil as one would judge a person.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "234"
+    ],
+    "note": "Burke grants that the old French monarchy was full of abuses, but argues the real question is whether it deserved reform or total destruction. He notes that in 1789 French districts asked only for reform, not abolition.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "235"
+    ],
+    "note": "Burke answers critics who describe pre-revolutionary France as a ruined despotism like Persia or Turkey. He says the facts do not support that picture and argues the monarchy had real checks, so it was a despotism in appearance more than in reality.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "236"
+    ],
+    "note": "Burke argues that a country's population is a reliable sign of how well it is governed, and that France's population in the 1780s, by several estimates, was large and still growing. He uses Necker's figures and Price's higher estimate, discounting the latter.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "237",
+     "238"
+    ],
+    "note": "Burke argues that France's population figures are high in the fertile regions and that the old government did not hinder this growth, perhaps even allowed it. He is cautious about crediting the government, since nature and popular habits likely mattered more.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "239"
+    ],
+    "note": "Burke now compares France's wealth with England's, arguing that England is richer and that its form of government helps explain this. He also cites Necker's 1785 book, which describes France's finances as far from a country suffering a government that needs total revolution.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "240"
+    ],
+    "note": "Burke relies on Necker's figures: the official mint records are beyond doubt, while his estimate of the coin in circulation in 1785 is less certain but plausible. Necker even expected France's money supply to keep growing, which undercuts the picture of a ruinous state.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "241"
+    ],
+    "note": "Burke argues that France's vast wealth, cities, works, arts and learning could not have arisen under a merely destructive government. He concludes its faults deserved reform, not total destruction.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "242"
+    ],
+    "note": "Burke argues that the deposed French monarchy was not hostile to reform: it worked for improvement and corrected abuses, and its faults were more of levity and poor judgment than of neglect. He says its critics overstate its excesses when compared with earlier reigns.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "243"
+    ],
+    "note": "Burke doubts the new French regime can match the old one's population and wealth, expecting long recovery from the Revolution. He cites rival population estimates and reports of emigration, mocking Dr. Price's optimism about France.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "244"
+    ],
+    "note": "Burke describes France after the Revolution as impoverished: coin has vanished, Paris's population and employment have fallen, and beggary is spreading. He argues that such misery undermines any claim that the new regime delivers real liberty.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "245"
+    ],
+    "note": "Burke argues that the revolutionaries' portrayal of France's nobility and clergy as monstrous harms the nation's reputation and justifies harsh treatment. He then says that only if the nobles were truly like brutal robber barons, such as the Orsini and Mamelukes, might violence seem excusable.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "246"
+    ],
+    "note": "Burke asks whether the nobles who met at Versailles in 1789 deserved the cruel fate they later suffered, pointing to their own instructions favoring liberty and reform. He argues the later conflict was over the kind of government France should have, not a rejection of the old monarchy.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "247"
+    ],
+    "note": "Burke mocks Parisian admirers of Henry IV, arguing they praise a king who would have jailed them, and that they dethroned his descendant Louis XVI, who was as well-meaning. Henry is shown as firm and politic, mild only where it served his power.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "248",
+     "249"
+    ],
+    "note": "Burke argues that French admirers of Henry IV, who praised the nobility as he did, cannot also call that nobility degenerate. He describes from his own observation a nobility of high spirit, honor, and good breeding.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "250"
+    ],
+    "note": "Burke describes how the French nobility treated those below them: kindly and familiarly, with no abuse of tenants or farmers that he knows of. He adds that the nobles held little power in cities or the countryside, and that the hated tax system was run by others, not by them.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "251"
+    ],
+    "note": "Burke concedes that the French nobility had real faults, though he has just denied they oppressed the people. He blames their imitation of English manners, their long dissolute lives, their taste for radical philosophy, and their snobbish exclusion of wealthy commoners.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "252"
+    ],
+    "note": "Burke says the French nobility's exclusion of wealthy commoners and the military's closed ranks helped cause their downfall, but that a shared assembly would have corrected such opinions and their moral faults. He treats the separation as a fixable error of opinion.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "253"
+    ],
+    "note": "Burke argues that the public outcry against the French nobility is artificial, and that privileges rooted in long custom are not in themselves shocking. He prefers reform to abolition, and says the nobility did not deserve to be degraded.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "254"
+    ],
+    "note": "Burke says his inquiry found the French clergy not much worse than the nobility, and he distrusts accusations made by people who stand to profit from punishing them. He argues the clergy's faults could have been corrected by reform rather than confiscation and persecution.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "255"
+    ],
+    "note": "Burke argues that the revolutionaries cannot find real faults in the current clergy, so they dig up past clerical crimes to justify punishing today's clergy. He calls this unjust, since it blames living men for the acts of their predecessors.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "256",
+     "257"
+    ],
+    "note": "Burke argues that a corporate body, such as a church or a nation, should not be punished for its members' past wrongs, and compares this to holding modern Frenchmen liable for old English and French wars. He adds that history can be misused to stir up present hatreds.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "258"
+    ],
+    "note": "Burke quotes a line of verse describing how public disorders disturb private life and make living unpleasant, continuing his point that history mostly records the miseries caused by human vices. The quotation comes from Milton's Samson Agonistes.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "259"
+    ],
+    "note": "Burke argues that the vices behind public evils, like tyranny and sedition, persist across ages while their names and pretexts change. Reformers who attack only old names and forms, he warns, merely feed the same vices under new labels.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "260"
+    ],
+    "note": "Burke compares the Paris theatre staging the St. Bartholomew's massacre to the old Guise faction's killings of Protestants, arguing that it stirred hatred of the clergy. The point is that the revolutionaries are reviving the same savage passions under a new pretext.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "261"
+    ],
+    "note": "Burke argues that the Cardinal of Lorraine and the Paris revolutionaries are morally alike, both murderers, and that future generations should condemn both kinds of violence and not retaliate against religion or philosophy for their abusers.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "262"
+    ],
+    "note": "Burke allows that clergy have ordinary faults like zeal and self-interest, and admits these would lessen outrage at tyrants' harsh punishment. He will bear such failings, since refusing would itself be intolerance.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "263"
+    ],
+    "note": "Burke begins asking whether the French clergy really were as vicious as recent publications portray them. He lists a string of accusations, such as greed, persecution and political meddling, and questions each one, implying that the portrait is exaggerated.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "264",
+     "265"
+    ],
+    "note": "Burke argues that the faults once charged to churchmen belonged to earlier clergy in religious wars, and that the present French clergy, who have moderated, deserve praise rather than blame for those old crimes. Burke's point is that the clergy should not be judged by the past.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "266"
+    ],
+    "note": "Burke recounts his late-1780s visit to France, reporting that he found the clergy of all kinds to be moderate, decorous, learned, and well-mannered. He offers personal acquaintances, including the late Abbé Morangis, as evidence for this favourable view.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "267"
+    ],
+    "note": "Burke turns from describing the French clergy to praising those he knew personally, whose fortunes have been confiscated during the Revolution. He presents his praise as a duty of justice and gratitude, owed while they suffer popular hostility.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "268"
+    ],
+    "note": "Burke grants that French bishops were a mixed group, with few notably vicious, and argues the Assembly's reforms, which pay them poorly and let electors choose clergy regardless of doctrine or character, will drive out men of sobriety and learning.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "269"
+    ],
+    "note": "Burke argues the new church arrangements are a first step toward abolishing Christianity altogether, pointing to radical thinkers who prefer a secular 'civic education' based on enlightened self-interest. The claim is his own accusation about their intentions.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "270"
+    ],
+    "note": "Burke hopes English supporters of the French reforms will not seize Church property or adopt popular election of bishops and parish clergy. He argues elections would corrupt the clergy more widely than the current patronage system, which also has abuses.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "271"
+    ],
+    "note": "Burke attacks those who stripped the French clergy and mocks English bigots who would excuse this because the clergy were Catholic. He quotes Bishop Burnet's account of French men of talent being drawn to Catholicism after losing faith, then argues that French atheism later destroyed the same people.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "272"
+    ],
+    "note": "Burke contrasts England's Reformation leaders, who were sincere and pious even when they opposed Catholics, with the French revolutionary churchmen who plundered the clergy. He argues the reformers would have rejected such men as fellow believers.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "273"
+    ],
+    "note": "Burke argues that tolerance born of indifference is no real virtue, and that English tolerators respect justice because they value the shared religious principle. He insists that French reformers who plunder and proscribe cannot claim English fellowship until they make restitution.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "274"
+    ],
+    "note": "Burke argues that the French Assembly's seizure of church lands is part of a wider assault on property itself, since it rejects prescription and forces paper money on the country. He warns that this principle, not the choice of victims, is the real danger.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "275"
+    ],
+    "note": "Burke compares the French revolutionaries to the sixteenth-century Anabaptists of Münster, whose attacks on property alarmed Europe, and argues that such fanaticism is especially dangerous. He then claims French atheistic propaganda is spreading abroad, including to England.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "276"
+    ],
+    "note": "Burke says his main fear is not the seizure of English Church property itself, but that England might come to treat confiscation as a state remedy for debt, with one class of citizens preying on another. He warns that a discontented moneyed interest and revolutionary upheaval make this danger real.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "277",
+     "278"
+    ],
+    "note": "Burke answers the argument that seizing French Church property was sound national policy, insisting that policy cannot be separated from justice. He then describes how such a seizure would unjustly upend people who had built their lives around the old law.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "279"
+    ],
+    "note": "Burke argues that if the French confiscation is unjust, its claimed public benefit should be at least as clear, and that reforming existing institutions differs from abolishing them after they have taken deep root. He insists that a good reformer should improve what exists rather than destroy it.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "280"
+    ],
+    "note": "Burke argues that monastic institutions were a ready source of public power, with their revenues and dedicated people, that a skilled statesman could have used for public good. He ties this to a claim that the French revolutionaries, lacking such skill, wasted that power by selling it off.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "281"
+    ],
+    "note": "Burke concedes that monastic institutions rest on superstition, then argues that superstition, though a flaw, can still serve public good and is less harmful than the revolutionaries' destructive zeal. He frames the choice as between two extremes, not as praise for superstition.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "282",
+     "283"
+    ],
+    "note": "Burke now sets aside the claimed public benefit of selling church lands and considers the sale only as a transfer of property. He argues that landed income, though spent by people who do not work, drives productive labor, and that the state's real concern is that this income return to productive use without harming morals.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "284"
+    ],
+    "note": "Burke argues that before confiscating church property, a legislator should be sure the new buyers would spend and work better than the clergy and monks they replace. He then defends monks' idleness as no worse than other idle spending.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "285"
+    ],
+    "note": "Burke argues that the church's landed wealth is not clearly worse spent than the luxuries of private owners. He asks whether libraries, art, monuments and religious buildings, which would be funded by the expelled clergy's estates, are a worse use of the land's surplus than fashionable pleasures.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "286",
+     "287"
+    ],
+    "note": "Burke asks why the Revolution should seize church and monastery estates when their spending on art, learning and charity is no worse than the luxuries of private wealth. He adds that corporate bodies can be reformed by the state more easily than private citizens, a point he treats as important for any reform.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "288"
+    ],
+    "note": "Burke asks why church estates held by bishops, canons and abbots should be seized, arguing their duty-bound, non-hereditary tenure is not clearly worse than ordinary inheritance. He also notes these estates change hands often and that some land should be open to acquisition by means other than money.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "289",
+     "290"
+    ],
+    "note": "Burke ends this section of his letter, apologizing for its length and explaining that he will limit himself to remarks on the National Assembly's new institutions, saving his comparison with the British constitution for later.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "291",
+     "292"
+    ],
+    "note": "Burke judges the National Assembly as a voluntary group that seized power, not a lawful body: it has no constitutional authority and has departed from its instructions from the people.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "293"
+    ],
+    "note": "Burke argues that the French Assembly's power lacks the legitimacy that time, necessity, or lawful origin would give a new government. Since it came from a self-declared revolution, people may judge its origins and actions more freely than they would an established authority.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "294"
+    ],
+    "note": "Burke says the Assembly gained and kept power by old, familiar tactics of usurpers, yet handled public reforms with untested theories it would never trust with private affairs. He suggests this shows where its real concern lies.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "295"
+    ],
+    "note": "Burke says the Assembly's reforms are approached with bold confidence rather than the careful doubt that good intentions would show. He compares their experiments to quack medicine, and says their grand claims invite us to test whether they have any real foundation.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "296"
+    ],
+    "note": "Burke grants that the Assembly's leaders are talented, especially as speakers and writers, but argues that eloquence is not wisdom. He says their constitution avoids difficulties rather than facing them, which he holds makes it weak and insecure.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "297"
+    ],
+    "note": "Burke argues that the French Assembly begins reform by destroying old institutions, which is easy and needs little skill, and then builds replacements by simply reversing what it tore down, avoiding the real difficulties of construction.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "298"
+    ],
+    "note": "Burke argues that reform which keeps the useful parts of an old system is harder than destroying it, and that it must proceed slowly, testing each step, with patience and the input of many minds across generations.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "299"
+    ],
+    "note": "Burke says the true test of wisdom is steady reform guided by an established principle, while the French leaders' bold haste shows weakness. He blames their habit of fault-finding and their taking Rousseau's and Cato's paradoxes as guides for state action.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "300"
+    ],
+    "note": "Burke turns to test the revolutionary Assembly's work: he asks whether its plans show the exceptional wisdom needed to rebuild a state from scratch. He announces a review of the legislature, executive, judiciary, army, and finances.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "301"
+    ],
+    "note": "Burke says the French Assembly's plan for its legislature is where its boldest claim to wisdom should show. He points readers to the Assembly's September 1789 journals, and says he will judge the plan's spirit, fitness and consistency.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "302"
+    ],
+    "note": "Burke argues that old institutions should be judged by their results, since their odd features were shaped by experience, while a new theoretical constitution must show on its face that each part works. The British constitution is his example.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "303",
+     "304"
+    ],
+    "note": "Burke mocks the French revolutionaries for redrawing France as a grid of exact squares, ignoring the old boundaries that custom had shaped. He says the plan takes surveying skill rather than political wisdom, and that its local problems are unavoidable.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "305"
+    ],
+    "note": "The French planners find that dividing representation by square measurement is unreliable, since land varies in fertility, population and wealth. They keep it anyway as one of three bases, giving it a third share without any calculation to justify that figure.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "306"
+    ],
+    "note": "Burke turns to population as a basis for representation and argues the French system contradicts its own equality principle: voters in the primary assemblies must pay a small tax, which excludes the poorest men whose equal natural rights most need protection.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "307"
+    ],
+    "note": "Burke traces the layers of election under the new French system: primary voters choose Commune deputies, who choose Department deputies, who choose National Assembly members. Each layer adds a property qualification, which Burke says cannot secure independence and only denies men their rights.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "308",
+     "309"
+    ],
+    "note": "Burke shows the French scheme abandoning its own equal-rights premise: the third tier of representation is tied to tax payments, and the Committee of Constitution admits this clashes with equality among citizens, which it tries to get around by applying the tax test only to districts.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "310"
+    ],
+    "note": "The Committee argues that tax-based inequality is harmless if applied only between regions, not between individuals. Burke replies that the equality of citizens is hurt either way, since a voter's weight still depends on how many members his district elects.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "311"
+    ],
+    "note": "Burke argues that the French Assembly's plan gives extra voting weight to districts rather than to the rich themselves, so it does not actually protect wealthy individuals. He suggests the reverse arrangement would serve them better.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "312"
+    ],
+    "note": "Burke works through an example: a rich man in a district outvoted by poorer neighbors gains no real protection when that district sends more representatives. He argues the extra seats only give more posts for ambitious people to chase at the rich man's expense.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "313"
+    ],
+    "note": "Burke argues that giving the rich extra representative weight in France's provinces would not protect the weak from the strong, and that disputes between provinces could be fiercer and closer to war than disputes between individuals.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "314"
+    ],
+    "note": "Burke argues that representation weighted by tax payments is unfair, because the taxes a city pays often come from consumers and landowners living elsewhere, so wealth shown in one place does not reflect where it truly comes from.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "315",
+     "316"
+    ],
+    "note": "Burke argues the Assembly has not yet decided how direct taxes will be levied and apportioned, so its constitution is unsettled and depends on taxation. He then notes that its three bases of representation clash, producing unequal results when combined.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "317",
+     "318",
+     "319"
+    ],
+    "note": "Burke works through an example: one canton with a large seaport or factory town gets ten deputies, while two ordinary cantons together get only six, so the population principle distorts the territorial vote Burke has just described.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "320"
+    ],
+    "note": "Burke now argues that the same commune is unfair on contributions: a wealthy trading town pays more per head, so its voters carry about one third more weight in tax terms, yet it gets fewer deputies, here 10 against 16 for equal contribution.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "321",
+     "322",
+     "323"
+    ],
+    "note": "Burke runs the same arithmetic again, showing that a canton paying less to the commune gets more voices than one paying more. He calls the scheme unjust and says its three bases of representation contradict each other.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "324",
+     "325"
+    ],
+    "note": "Burke says the French scheme is logically tidy but ignores human matters: it refers to nothing moral or political, only to abstract figures. He adds that he will treat the Constitution only as a system of elections leading to the National Assembly.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "326"
+    ],
+    "note": "Burke argues the scheme would split France into independent local republics linked only by a national assembly of their delegates. He claims this is an unusual choice: such loose federations usually arise from necessity, not deliberate choice.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "327"
+    ],
+    "note": "Burke says the new French leaders treat France like a conquered land, copying the harshest conquerors: they erase old religion, laws, and ranks and divide the country into pieces. He compares this to Rome's 'freeing' of Greece, which broke the bonds between its cities.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "328"
+    ],
+    "note": "Burke argues the new French local units, built by mixing up old districts, will leave members strangers to one another and to their offices. He likens them to Roman military colonies, and says the new state is born already showing the signs of decay, which he treats as a sign of its doomed future.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "329"
+    ],
+    "note": "Burke argues that ancient lawmakers sorted citizens by their real differences in habits, property and occupation, while the French revisers treated all men alike, like abstract counters. He mocks their abstract theory as too thin for the practical work of government.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "330"
+    ],
+    "note": "Burke says the revolutionaries flattened all the existing social orders, even those the monarchy had kept, so no classes remain to check power. Without them, he warns, a restored monarchy could become completely arbitrary, which he calls a desperate gamble.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "331"
+    ],
+    "note": "The revolutionaries openly say that the disorder of their reforms is deliberate, hoping it will deter any future ruler from undoing the new constitution. Burke mocks this as a hope that a returning despot will be restrained by memories of the chaos.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "332"
+    ],
+    "note": "Burke recommends Calonne's book on France's new constitution and finances, saying he will not judge the minister's disputes or schemes, and points to a leader's admission that the plan could end in a mere confederacy.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "333"
+    ],
+    "note": "Burke argues that France's decision to split the country into separate republics causes its representation problems, since no standing government stands above the districts to hold them together. He contrasts this with Britain, where the Crown and Lords guard the unity of the whole.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "334"
+    ],
+    "note": "Burke argues that the French system of several stages of election cuts the link between voters and their deputy, so the deputy is an ambassador of a state rather than a representative of the people. He concludes the voters barely choose the Assembly at all.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "335"
+    ],
+    "note": "Burke argues that the French electors can neither judge a representative's fitness nor hold him accountable, since he is removed from them by several stages of election. He adds that the rule barring former members for two years makes members unable to build experience.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "336",
+     "337"
+    ],
+    "note": "Burke argues that the new French electoral system makes representatives unaccountable, since electors cannot judge them and later electors may differ. He then turns to what he sees as the real bonds holding France's new republics together: confiscation with paper money, Paris's power, and the army.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "338"
+    ],
+    "note": "Burke argues that the confiscated church lands and the forced paper currency tied to them will not hold the new French republics together. If the paper fails, it breaks them further apart; if it succeeds, the binding force disappears with its circulation.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "339"
+    ],
+    "note": "Burke argues that the paper currency, backed by confiscated property and forced into use in place of coin, would hand real power to the few who manage it, creating an oligarchy in each French republic. The point is that money control, not the stated aims of the scheme, is what concentrates authority.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "340"
+    ],
+    "note": "Burke argues that the Bank's influence in England is small compared with the French system, where paper money is tied to confiscated land. Speculation then spreads into land itself, making a large share of French property uncertain in value. The Latin phrase at the end comes from Virgil and means 'around the shores'.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "341"
+    ],
+    "note": "Burke mocks the new buyers of confiscated Church land, arguing that money-dealers will buy it only for profit and will soon abandon farming as too hard and unprofitable. He ridicules the claim that they will improve agriculture.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "342",
+     "343"
+    ],
+    "note": "Burke mocks the new moneylenders, quoting Horace's usurer Alphius, who gives up farming for lending money. He argues these dealers will soon return to finance, since they would rather manage money than work the land.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "344"
+    ],
+    "note": "Burke argues that the revolutionary legislators have built the new French state on speculation and gambling, making money so unstable that ordinary work, saving and planning become pointless. He calls this a worse epidemic than earlier financial bubbles.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "345"
+    ],
+    "note": "Burke argues that the paper-money scheme makes everyone play a game most cannot understand, so the ignorant country people are cheated by those who run it. He predicts resentment and violence in the countryside, recalling recent Paris killings.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "346"
+    ],
+    "note": "Burke argues that the new French system gives real power over property to moneyed men in the towns, while country gentlemen and peasants, scattered and unable to organize, are shut out of influence. Towns, he says, can combine easily, which makes them the natural masters.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "347",
+     "348"
+    ],
+    "note": "Burke predicts that, if the new French constitution lasts, power will fall to town speculators and money-men, an 'oligarchy' that will destroy the crown, Church, nobility and people alike. He also regrets that some well-meaning aristocrats lent their names to this cause.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "349",
+     "350"
+    ],
+    "note": "Burke now argues that the second bond holding the new French republic together is Paris's dominance over the provinces, which he links to paper money and confiscation. He claims the Assembly's splitting of regional commands was meant to keep the provinces too weak to resist the city.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "351"
+    ],
+    "note": "Burke argues that the new uniform districts, which strip away local loyalties, leave citizens with no real attachment to anything, so Paris holds the country together only briefly. He treats familiar regional and family ties as the training ground for loyalty to the nation.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "352"
+    ],
+    "note": "Burke now turns to the National Assembly, which he describes as holding unlimited power with no outside check, no fixed laws, and no settled procedure. He argues each successor Assembly will likely be more radical than the last, so it cannot be expected to stay calm.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "353"
+    ],
+    "note": "Burke faults the new French constitution for having no senate or similar upper council between the legislative assembly and the executive. He argues that a republic needs such a middle body to give steadiness and consistency to government, and that kings usually have one.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "354"
+    ],
+    "note": "Burke now turns to the executive: the French constitution makes the king a mere channel for passing information to the Assembly, with no real deliberative power. Burke argues that even as a channel he would hold little influence, since reports could reach the Assembly by other routes.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "355"
+    ],
+    "note": "Burke argues that the new French constitution strips the king of any real role in justice: he appoints no judges, prosecutes no cases, and only enforces sentences, making him a kind of chief jailer and executioner. Burke calls this degrading to royalty.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "356"
+    ],
+    "note": "Burke argues that the king, under the new constitution, would be a mere agent of the National Assembly, with no honors, rewards, or veto to command loyal service, so his role is reduced to enforcing harsh decrees, even against his own supporters.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "357"
+    ],
+    "note": "Burke argues that a king who is forced to carry out orders from people he hates and fears cannot make those orders work well. He illustrates this with past kings who tolerated disliked ministers only for their own interests, and he suggests the National Assembly's chosen executive would be no better bound to it.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "358"
+    ],
+    "note": "Burke argues that a king stripped of power and stuck in a humiliating position cannot be effective: he has no motive for glory, and his ministers are mere targets. Being responsible only makes ministers careful, not zealous, and foreign states will not take such a king seriously.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "359"
+    ],
+    "note": "Burke argues that the king's position is so weakened that even the education of his heir, the dauphin, would be warped by resentment, making the executive powerless and unstable under the new constitution. He concludes the executive lacks any real vigor or fit with the supreme power.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "360"
+    ],
+    "note": "Burke mocks the French constitution-makers for keeping a costly, useless royal executive they could not avoid, then argues they should at least have given the king the power over war and peace, with controls. He says the alternative is foreign powers meddling in France's Assembly.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "361"
+    ],
+    "note": "Burke says the French ministers, now trapped between the king and the Assembly with no real power, are about to resign. He argues their position has been humiliating and unworkable, and he ends by pointing to Necker, the former finance minister, as a figure who now presides over ruin.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "362"
+    ],
+    "note": "Burke says he could say much more about the odd structure of the new French executive, but stops because the subject is too long to pursue. The passage is a transition that closes his discussion of the ministers.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "363"
+    ],
+    "note": "Burke turns to the French parliaments, the old judicial bodies the National Assembly abolished. He argues they were independent: they held office for life, could resist royal authority, and protected laws and property, so their loss matters.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "364"
+    ],
+    "note": "Burke argues that a democracy needs an independent judiciary even more than the old monarchy did. He says the elected, temporary local judges the Assembly created would be biased against the rich, strangers and losing parties, and that secret ballots cannot prevent this.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "365"
+    ],
+    "note": "Burke argues that the old French parliaments, if kept, would have checked a democracy as the Areopagus checked Athens, and he defends their honesty by noting that both the monarchy and the revolutionaries failed to prove corruption against them.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "366",
+     "367"
+    ],
+    "note": "Burke argues that the old parliaments should have kept their power to register and remonstrate against the National Assembly's decrees, so that ad hoc decrees stay consistent with general law. He warns that Athens' democracy decayed this way, then calls giving that power to the king absurd.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "368"
+    ],
+    "note": "Burke argues the new French courts are reduced to obeying shifting orders from the National Assembly, with no settled law to rely on. He points to the Châtelet court, whose judges sit under guard and may fear for their lives.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "369",
+     "370"
+    ],
+    "note": "Burke argues the new Assembly promises simple laws, which would leave judges wide discretion, and that administrative bodies are exempted from the new courts. He claims this exemption lets them escape the law, which the Assembly itself controls.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "371"
+    ],
+    "note": "Burke describes the planned top court, which will judge crimes against the Assembly, and warns it could become a tool of tyranny. He recalls the English high court of the Cromwell era as a comparison. He says the court's fairness depends on keeping its cases away from the Assembly's control and out of Paris.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "372"
+    ],
+    "note": "Burke turns from the courts to the French army, asking what principle governs its discipline and whom it will obey. He treats the army as a third pillar of the new republic and says the Assembly's position is dangerous, with sarcasm.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "373",
+     "374"
+    ],
+    "note": "Burke now introduces M. de La Tour du Pin, the French minister of war, whose official report on the French army he treats as an authoritative and sympathetic account of the army under the new National Assembly. Burke suggests it may show whether Britain should copy French military policy.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "375"
+    ],
+    "note": "The French war minister, La Tour du Pin, reports to the National Assembly that the army is falling into disorder, with whole regiments defying laws, the king, and their oaths. He is distressed that the offenders are soldiers he has long known as loyal.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "376"
+    ],
+    "note": "A letter from the French War Minister to the National Assembly reports that army regiments are defying discipline, humiliating their officers, and even killing commandants. The writer is alarmed that soldiers who were once loyal are now in open revolt, which Burke uses to show the disorder spreading from the Revolution.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "377",
+     "378",
+     "379"
+    ],
+    "note": "Burke, quoting a French minister, argues that an army acting on its own resolutions, rather than as a tool of government, will turn any government into a \"military democracy\" that eventually destroys its makers. He notes that even the best regiments seem to lack discipline rather than just mutiny.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "380"
+    ],
+    "note": "Burke argues the army's disloyalty is no surprise, because the Assembly's own doctrines of equality, its abolition of noble titles, and its tolerated murders of royal governors taught soldiers to disobey. He adds that the king's orders carry no weight with the troops.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "381"
+    ],
+    "note": "Burke mocks the Assembly's response to the army's disobedience: instead of harsh punishments, it merely passes more decrees and oaths. He implies the oaths are weak because the Assembly has undermined religion, which he sees as their real sanction.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "382"
+    ],
+    "note": "Burke mocks the French king's remedy for mutinous soldiers: ordering regiments to join local clubs and civic feasts. He argues this would make them better citizens but worse soldiers, less obedient to their officers and less fit to be mere instruments of discipline.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "383"
+    ],
+    "note": "Burke weighs the king's plan to have soldiers mix with local revolutionary clubs, citing the war minister's report that municipalities keep usurping military authority over the troops. The point is that such fraternity is unlikely to make the army more obedient.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "384"
+    ],
+    "note": "Burke mocks the war minister's hopes for the army and navy, which he says are controlled by local municipal clubs and sailors who defy orders. He scorns the young reformers who dismiss experience and says he would refuse to be made young again.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "385"
+    ],
+    "note": "Burke argues that each part of the new French system exposes the failure of the others: the army and the municipalities cannot be fixed separately, and any attempt to control one makes the other worse. The passage ends with the Assembly trying to tame military power by tying it to the municipalities.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "386"
+    ],
+    "note": "Burke argues that letting soldiers join local clubs and municipal groups would pull them toward the most desperate factions and weaken their loyalty to officers, bringing bloodshed. He says the disorder is built into the plan itself, not a passing problem.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "387"
+    ],
+    "note": "Burke argues that the new system of officer appointments splits loyalty: officers must court both the king and the Assembly, which breeds faction. He concludes that a king with no real power over the army is a figurehead the soldiers will neither fear nor obey.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "388"
+    ],
+    "note": "Burke argues that a short-term, lawyer-dominated Assembly cannot command an army's obedience, so discipline will fall to a popular general. That general would then control the king, the Assembly, and the whole republic.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "389"
+    ],
+    "note": "Burke argues the Assembly gained its power over the army by teaching soldiers they hold the rights of man and citizen, so they now feel entitled to choose their own officers. He calls this the destruction of military obedience.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "390"
+    ],
+    "note": "Burke argues that the revolutionary Assembly has undermined the habits of obedience that hold the army together, so it can now only keep order by force. He points to colonial revolts, rent refusals, and mob seizures, which the Assembly answers with troops, while its own principles are used to justify those very actions.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "391"
+    ],
+    "note": "Burke says the revolutionary leaders denounce feudal tyranny but offer little relief, leaving many rents and dues in place. He argues that most landed property traces back to feudal conquest, so the people's grievances reach into the whole system of land ownership.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "392"
+    ],
+    "note": "Burke describes how French peasants, if their claims to land fail under legal and historical tests, appeal to the 'rights of men': land belongs to whoever works it, and old landlord agreements were made under force. Burke is showing how revolutionary doctrine could justify seizing property.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "393"
+    ],
+    "note": "The peasants reply to the Assembly's authority: they say it abolished noble titles but kept their rents, and they ask why it now uses troops to enforce payment to the landlords it had degraded. Burke's point is the charge of hypocrisy against the revolutionaries.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "394"
+    ],
+    "note": "Burke argues the Assembly's leaders would have abolished peasants' rents too, were it not for their own interest: they had just seized land by confiscation and wanted it to stay a saleable market. Property is protected only where it suits the rulers, he concludes.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "395"
+    ],
+    "note": "Burke argues that the Assembly has given municipalities no principle binding them to obey, so when Lyons refuses taxes the Assembly can only answer with troops. He calls this a weak tool, since an army taught disobedience will not stay loyal.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "396"
+    ],
+    "note": "Burke argues that the new municipal militia, though simple and wholly under local district control, is incoherent once it is set against the crown, the Assembly, the courts, and the national army. He predicts it will end in national disaster.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "397",
+     "398"
+    ],
+    "note": "Burke ends his criticism of the new French army and turns to the new government's finances. He says he will now discuss how the legislators handled public revenue, meaning taxation and state income.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "399"
+    ],
+    "note": "Burke argues that the French Assembly's handling of state revenue is the real test of its skill, since revenue sustains all state power. He will judge them only by the plain duties of an ordinary finance minister.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "400",
+     "401"
+    ],
+    "note": "Burke sets out the basic duties of a finance minister: secure enough revenue, tax fairly, spend economically, and keep credit sound. He then reports that the Assembly's revenue had fallen by about a third, a poor result on that test.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "402"
+    ],
+    "note": "Burke mocks the National Assembly's financiers: if their revenue collapse is the result of great ability, it is ability of an unusually destructive kind. The closing Latin tag, from Cicero, asks how so great a state was lost so quickly.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "403"
+    ],
+    "note": "The Assembly publicly condemns the old salt tax as unfair, yet keeps collecting it until a replacement is found. Its failure to devise one leads the salt provinces to refuse payment, and other districts soon follow by withholding their own taxes.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "404"
+    ],
+    "note": "The Assembly tries to raise money by asking citizens to give a fourth of their income voluntarily, and Burke argues this fails: the honest and generous carry the burden while the selfish escape. Now they are turning to force.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "405"
+    ],
+    "note": "Burke mocks the revolutionary Assembly's fundraising by 'patriotic donations' and melted-down church and royal treasures, comparing them to desperate tricks of the old regime. He argues such stopgaps cannot be repeated and hide the loss of lasting revenue. Necker is the finance minister.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "406"
+    ],
+    "note": "Burke argues that the French revolutionary government's new tax schemes cannot be judged yet, and that its treasury holds only paper, which signals weakness rather than wealth. He contrasts this with England, where paper money is backed by real cash and is not forced on creditors.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "407"
+    ],
+    "note": "Burke argues that the new French Assembly has not really saved money, since its own bodies, the municipalities, the armies, police and courts, and its pensions cost more than the old regime's spending. Burke is mocking the claim that the revolutionaries are economical.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "408"
+    ],
+    "note": "Burke argues the new French government cannot raise money on credit, since lenders abroad will not trust a regime that forces creditors to accept its own paper money. The passage is a sharp ridicule of revolutionary finance, with \"assignats\" (paper currency) cited as rags.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "409"
+    ],
+    "note": "Burke mocks the French revolutionary financiers, who answer every fiscal problem by issuing more assignats, paper currency backed by seized Church property. He compares their faith in this remedy to alchemy, and he notes that experience of its failure never deters them.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "410"
+    ],
+    "note": "Burke argues that the French assembly's plan to seize Church lands and fund the state with them was reckless, since it endangered the state's settled revenue, which was the basis of public credit. He says that if the plan's authors wanted it to work, they had to make the new assignat bank genuinely trustworthy.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "411"
+    ],
+    "note": "Burke argues that the National Assembly's land-bank, backed by confiscated Church property, was handled carelessly, when any sound lender would first state clearly what the land was worth and what debts it carried. He sets out the careful steps a sensible owner would take before offering the land as security.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "412"
+    ],
+    "note": "Burke argues the Assembly needed a clear, open statement of the Church property being sold, since land-banks have a poor record. He notes their April 1790 pledge to budget for Church costs first, so the sale would be fair to the public.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "413"
+    ],
+    "note": "Burke argues the National Assembly promised to show that Church lands were free of debts and their value stated, yet never did so, while already issuing paper money. He mocks this as a bold financial move that ignored its own pledge.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "414"
+    ],
+    "note": "Burke says a French committee report now shows the Church lands seized by the revolutionary government fall short of the costs of religious establishments they took on, by about two million pounds a year plus debt. He uses this to argue that confiscation did not enrich the state.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "415"
+    ],
+    "note": "The Assembly takes on more costs from its seizure of offices and estates, including compensation for disbanded judges and an annual payment on early paper currency, so the Church lands look less profitable. Burke suggests the managers of those lands were never properly costed.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "416"
+    ],
+    "note": "Burke argues that the French Assembly hides its debts behind a vague promise that confiscated Church lands will cover every deficiency, and that this fails to show any real surplus. He mocks the Assembly's praise from a Scottish club and contrasts it with the scorn of practical financiers.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "417"
+    ],
+    "note": "Burke describes how the Assembly's paper money lost value and was accepted by tax collectors at a loss, forcing minister Necker to buy gold and silver. The Assembly ignored his request for payment in coin and declared paper equal to metal, which Burke mocks as false.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "418"
+    ],
+    "note": "Burke mocks French revolutionary leaders for comparing their paper money, the assignats, to John Law's famous 1720 Mississippi scheme. He argues Law's fraud was grander and aimed at real commerce, while the assignats are a cruder deception backed by force.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "419",
+     "420"
+    ],
+    "note": "Burke mocks the Assembly's plan to coin church bells into money, calling it alchemy, then dismisses its financial tricks as old fraud. He argues the leaders claim credit for relief the people won themselves, against the Assembly's orders.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "421"
+    ],
+    "note": "Burke mocks Bailly, Paris's mayor, who praised residents for enduring hardship, then shows the city's money had run out after revolutionary spending. He argues Paris, like ancient Rome, is kept by the provinces.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "422"
+    ],
+    "note": "Burke argues that telling the people they are relieved by the ruin of public finances is a false comfort. He holds that prosperity depends on good order, productive labor and respect for property, and that undermining these harms the poor most.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "423"
+    ],
+    "note": "Burke criticizes financiers who treat state revenue as mere banking and investment schemes. He argues such devices work only when built on stable public order, and cannot repair the damage done by undermining that order and property.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "424"
+    ],
+    "note": "Burke argues that the French revolutionary leaders hide their lack of wisdom behind the word Liberty, and that real free government needs careful balancing, not just popular slogans. He also explains how leaders chasing popularity end up unable to moderate.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "425",
+     "426"
+    ],
+    "note": "Burke concedes that the Assembly may have done some good, but argues that its reforms could have been made without the revolution's violence, since most were already offered by the king or in the instructions to the estates. He calls its improvements superficial and its errors fundamental.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "427"
+    ],
+    "note": "Burke urges his countrymen to admire Britain's constitution as a model for neighbors rather than copy French reforms, arguing that Britain's happiness comes from its whole inherited structure and that change should preserve what exists.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "428",
+     "429"
+    ],
+    "note": "Burke addresses a young Frenchman, admitting his views will probably not change his mind but may matter later, then presents his credentials: long experience, impartiality, and a record of opposing tyranny rather than serving power.",
+    "flags": []
+   }
+  ]
+ }
+}
