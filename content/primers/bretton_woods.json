@@ -1,0 +1,108 @@
+{
+  "id": "bretton_woods",
+  "as_of": "2026-11-06",
+  "review_by": "2027-11-06",
+  "parts": [
+    {
+      "part": "what",
+      "claims": [
+        {
+          "text": "A conference of delegates from 44 nations at Bretton Woods, New Hampshire, in July 1944, which set rules for the postwar world economy and created the International Monetary Fund and the World Bank.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Bretton Woods-GATT, 1941–1947",
+              "publisher": "Office of the Historian, U.S. Department of State",
+              "date": "n.d.",
+              "url": "https://history.state.gov/milestones/1937-1945/bretton-woods",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "story",
+      "claims": [
+        {
+          "text": "Its planners had drawn a lesson from the 1930s: tariffs, competitive devaluations and trading blocs had destabilised the world without helping anyone's economy.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Bretton Woods-GATT, 1941–1947",
+              "publisher": "Office of the Historian, U.S. Department of State",
+              "date": "n.d.",
+              "url": "https://history.state.gov/milestones/1937-1945/bretton-woods",
+              "category": "secondary"
+            }
+          ]
+        },
+        {
+          "text": "Harry Dexter White of the US Treasury and Keynes, advising the British Treasury, each drafted a plan. Both wanted fixed exchange rates but differed in significant ways, and it took meetings from 1942 to 1944 to agree.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Bretton Woods-GATT, 1941–1947",
+              "publisher": "Office of the Historian, U.S. Department of State",
+              "date": "n.d.",
+              "url": "https://history.state.gov/milestones/1937-1945/bretton-woods",
+              "category": "secondary"
+            }
+          ]
+        },
+        {
+          "text": "Currencies were fixed to the dollar, adjustable only within a 1 per cent band, and the dollar was fixed to gold at $35 an ounce.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Creation of the Bretton Woods System",
+              "publisher": "Federal Reserve History",
+              "date": "n.d.",
+              "url": "https://www.federalreservehistory.org/essays/bretton-woods-created",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "mattered",
+      "claims": [
+        {
+          "text": "The IMF oversaw the fixed rates and lent to countries with short-term payment deficits; the World Bank financed postwar rebuilding and development.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Bretton Woods-GATT, 1941–1947",
+              "publisher": "Office of the Historian, U.S. Department of State",
+              "date": "n.d.",
+              "url": "https://history.state.gov/milestones/1937-1945/bretton-woods",
+              "category": "secondary"
+            }
+          ]
+        },
+        {
+          "text": "The system lasted almost three decades, until President Nixon suspended the dollar's convertibility into gold in August 1971. By 1973 floating exchange rates had become the norm.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Bretton Woods-GATT, 1941–1947",
+              "publisher": "Office of the Historian, U.S. Department of State",
+              "date": "n.d.",
+              "url": "https://history.state.gov/milestones/1937-1945/bretton-woods",
+              "category": "secondary"
+            },
+            {
+              "title": "Nixon Ends Convertibility of US Dollars to Gold and Announces Wage/Price Controls",
+              "publisher": "Federal Reserve History",
+              "date": "n.d.",
+              "url": "https://www.federalreservehistory.org/essays/gold-convertibility-ends",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "library": []
+}

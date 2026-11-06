@@ -1,0 +1,125 @@
+{
+  "id": "french_revolution",
+  "as_of": "2026-11-06",
+  "review_by": "2027-11-06",
+  "parts": [
+    {
+      "part": "what",
+      "claims": [
+        {
+          "text": "It began with quarrels from 1787 to 1789 over the French monarchy's money troubles. At first almost no one could imagine France without a king, yet within a few years the monarchy was gone.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Monarchy Falls",
+              "publisher": "Liberty, Equality, Fraternity: Exploring the French Revolution (George Mason University and CUNY)",
+              "date": "n.d.",
+              "url": "https://revolution.chnm.org/exhibits/show/liberty--equality--fraternity/monarchy-falls",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "story",
+      "claims": [
+        {
+          "text": "On 26 August 1789 the National Assembly approved the Declaration of the Rights of Man and of the Citizen, whose first article says men are born and remain free and equal in rights.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Declaration of the Rights of Man",
+              "publisher": "The Avalon Project, Yale Law School",
+              "date": "1789-08-26",
+              "url": "https://avalon.law.yale.edu/18th_century/rightsof.asp",
+              "category": "primary"
+            }
+          ]
+        },
+        {
+          "text": "Louis XVI was deposed in August 1792, and the following year revolutionaries executed him and Marie Antoinette.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Monarchy Falls",
+              "publisher": "Liberty, Equality, Fraternity: Exploring the French Revolution (George Mason University and CUNY)",
+              "date": "n.d.",
+              "url": "https://revolution.chnm.org/exhibits/show/liberty--equality--fraternity/monarchy-falls",
+              "category": "secondary"
+            }
+          ]
+        },
+        {
+          "text": "From September 1793 to July 1794 the revolutionary government of the Terror crushed its enemies at home, while armies raised by a mass draft had driven out foreign invaders by early 1794.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "War, Terror, and Resistance to the Revolution",
+              "publisher": "Liberty, Equality, Fraternity: Exploring the French Revolution (George Mason University and CUNY)",
+              "date": "n.d.",
+              "url": "https://revolution.chnm.org/exhibits/show/liberty--equality--fraternity/war-terror-and-resistance",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "mattered",
+      "claims": [
+        {
+          "text": "Its ideas of rights, of the nation and of revolution itself shaped the politics that followed, for liberals, nationalists and socialists alike.",
+          "label": "interpretation",
+          "sources": [
+            {
+              "title": "Legacies of the Revolution",
+              "publisher": "Liberty, Equality, Fraternity: Exploring the French Revolution (George Mason University and CUNY)",
+              "date": "n.d.",
+              "url": "https://revolution.chnm.org/exhibits/show/liberty--equality--fraternity/legacies-of-the-revolution",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "debate",
+      "claims": [
+        {
+          "text": "People disagreed from the start. Burke attacked it and Paine defended it. Later socialists, Marx among them, thought it hadn't gone far enough, while right-wing critics such as Charles Maurras saw its legacy as almost wholly negative.",
+          "label": "interpretation",
+          "sources": [
+            {
+              "title": "Legacies of the Revolution",
+              "publisher": "Liberty, Equality, Fraternity: Exploring the French Revolution (George Mason University and CUNY)",
+              "date": "n.d.",
+              "url": "https://revolution.chnm.org/exhibits/show/liberty--equality--fraternity/legacies-of-the-revolution",
+              "category": "secondary"
+            }
+          ]
+        },
+        {
+          "text": "Scholars still argue why it turned so violently radical and then let an authoritarian ruler seize power.",
+          "label": "disputed",
+          "sources": [
+            {
+              "title": "Legacies of the Revolution",
+              "publisher": "Liberty, Equality, Fraternity: Exploring the French Revolution (George Mason University and CUNY)",
+              "date": "n.d.",
+              "url": "https://revolution.chnm.org/exhibits/show/liberty--equality--fraternity/legacies-of-the-revolution",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "library": [
+    {
+      "work_id": "burke_reflections",
+      "ref": null,
+      "why": "Burke's attack on the Revolution, written in 1790 while it was under way."
+    }
+  ]
+}

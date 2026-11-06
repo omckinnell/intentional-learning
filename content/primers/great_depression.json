@@ -1,0 +1,126 @@
+{
+  "id": "great_depression",
+  "as_of": "2026-11-06",
+  "review_by": "2027-11-06",
+  "parts": [
+    {
+      "part": "what",
+      "claims": [
+        {
+          "text": "The longest and deepest downturn in the history of the United States and the modern industrial economy. It began in 1929, spread around the globe, and lasted until the Second World War.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "The Great Depression",
+              "publisher": "Federal Reserve History",
+              "date": "2013-11-22",
+              "url": "https://www.federalreservehistory.org/essays/great-depression",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "story",
+      "claims": [
+        {
+          "text": "A stock market crash in 1929 was followed by banking panics in 1930 and 1931, and national and international financial crises through 1933.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "The Great Depression",
+              "publisher": "Federal Reserve History",
+              "date": "2013-11-22",
+              "url": "https://www.federalreservehistory.org/essays/great-depression",
+              "category": "secondary"
+            }
+          ]
+        },
+        {
+          "text": "From autumn 1930 to winter 1933 the US money supply fell by nearly 30 per cent. Prices fell with it, which raised debt burdens and pushed banks, firms and families into bankruptcy.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "The Great Depression",
+              "publisher": "Federal Reserve History",
+              "date": "2013-11-22",
+              "url": "https://www.federalreservehistory.org/essays/great-depression",
+              "category": "secondary"
+            }
+          ]
+        },
+        {
+          "text": "It hit bottom in March 1933, when the banking system collapsed and President Roosevelt declared a national bank holiday. Recovery was interrupted by a second recession in 1937.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "The Great Depression",
+              "publisher": "Federal Reserve History",
+              "date": "2013-11-22",
+              "url": "https://www.federalreservehistory.org/essays/great-depression",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "mattered",
+      "claims": [
+        {
+          "text": "Governments' answers, such as high tariffs and competitive devaluations, destabilised the world economy without helping. That lesson shaped the Bretton Woods conference of 1944.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Bretton Woods-GATT, 1941–1947",
+              "publisher": "Office of the Historian, U.S. Department of State",
+              "date": "n.d.",
+              "url": "https://history.state.gov/milestones/1937-1945/bretton-woods",
+              "category": "secondary"
+            }
+          ]
+        },
+        {
+          "text": "It changed economics too: Keynes's General Theory (1936) came out of his search for the causes of long mass unemployment.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "John Maynard Keynes",
+              "publisher": "The Concise Encyclopedia of Economics, Library of Economics and Liberty",
+              "date": "n.d.",
+              "url": "https://www.econlib.org/library/Enc/bios/Keynes.html",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "debate",
+      "claims": [
+        {
+          "text": "Its causes were debated for decades, and a consensus emerged only gradually: that the Federal Reserve's mistakes contributed to it. In 2002 Ben Bernanke, then a Fed governor, told Milton Friedman and Anna Schwartz, who had argued this: \"You're right, we did it.\"",
+          "label": "interpretation",
+          "sources": [
+            {
+              "title": "The Great Depression",
+              "publisher": "Federal Reserve History",
+              "date": "2013-11-22",
+              "url": "https://www.federalreservehistory.org/essays/great-depression",
+              "category": "secondary"
+            },
+            {
+              "title": "Remarks by Governor Ben S. Bernanke: On Milton Friedman's Ninetieth Birthday",
+              "publisher": "Board of Governors of the Federal Reserve System",
+              "date": "2002-11-08",
+              "url": "https://www.federalreserve.gov/BOARDDOCS/SPEECHES/2002/20021108/",
+              "category": "primary"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "library": []
+}

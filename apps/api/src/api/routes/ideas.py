@@ -1,5 +1,6 @@
 """An idea and its neighbours, for the local map (D-005, D-051), and the whole map (D-063)."""
 
+from datetime import date
 from functools import lru_cache
 from typing import Annotated
 
@@ -8,13 +9,31 @@ from pydantic import BaseModel
 from sqlalchemy import or_, select
 from sqlalchemy.orm import Session
 
+from api.config import Settings
 from api.connections.layout import layout, region_labels
 from api.db.models import Edge, Node, Passage
 from api.db.vocab import STARTING_POINTS
-from api.deps import db_session
+from api.deps import app_settings, db_session
+from api.primers import headings_for, load_primer
 from api.routes.connections import ConnectionCard, build_cards, review_of
+from api.routes.understand import LibraryLinkOut, library_link, work_titles
+from api.understand import Claim
 
 router = APIRouter(tags=["ideas"])
+
+
+class PrimerPartOut(BaseModel):
+    part: str
+    heading: str
+    claims: list[Claim]
+
+
+class PrimerOut(BaseModel):
+    """What the idea is, before what it connects to (D-069): the guide's words, cited."""
+
+    as_of: date
+    parts: list[PrimerPartOut]
+    library: list[LibraryLinkOut]
 
 
 class IdeaDetail(BaseModel):
@@ -25,6 +44,7 @@ class IdeaDetail(BaseModel):
     date_label: str | None
     starting_point: str
     readable: bool  # a work with text in the reader
+    primer: PrimerOut | None = None  # only for ideas that have one written
 
 
 class Neighbourhood(BaseModel):
@@ -33,7 +53,11 @@ class Neighbourhood(BaseModel):
 
 
 @router.get("/ideas/{idea_id}", response_model=Neighbourhood)
-def neighbourhood(idea_id: str, session: Annotated[Session, Depends(db_session)]) -> Neighbourhood:
+def neighbourhood(
+    idea_id: str,
+    session: Annotated[Session, Depends(db_session)],
+    settings: Annotated[Settings, Depends(app_settings)],
+) -> Neighbourhood:
     node = session.get(Node, idea_id)
     if node is None:
         raise HTTPException(status.HTTP_404_NOT_FOUND, f"No idea {idea_id!r}")
@@ -59,8 +83,25 @@ def neighbourhood(idea_id: str, session: Annotated[Session, Depends(db_session)]
             date_label=node.date_label,
             starting_point=node.starting_point,
             readable=readable is not None,
+            primer=primer_of(session, settings, node),
         ),
         connections=sorted(cards, key=rank),
+    )
+
+
+def primer_of(session: Session, settings: Settings, node: Node) -> PrimerOut | None:
+    primer = load_primer(settings.content_dir / "primers", node.id)
+    if primer is None:
+        return None
+    headings = headings_for(node.type)
+    titles = work_titles(session)
+    return PrimerOut(
+        as_of=primer.as_of,
+        parts=[
+            PrimerPartOut(part=p.part, heading=headings[p.part], claims=p.claims)
+            for p in primer.parts
+        ],
+        library=[out for item in primer.library if (out := library_link(session, titles, item))],
     )
 
 

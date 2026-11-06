@@ -9,6 +9,11 @@ Unresolved questions that affect the design. When one is answered, record the an
 **Affects:** citations in the reader, the paper graph's evidence links, student trust.
 **Answer:** _pending_
 
+### Q22 — Should works we can read also get primers?
+Primers (D-069) start with ideas a reader can't open in the library. A work like *Leviathan* has its text and AI step notes, but no short "who wrote it, when, and why it mattered" before the reader starts. Write primers for readable works too, or let the text speak first?
+**Affects:** how a first-time reader meets a hard primary source; the writing and checking time for the next batch of primers.
+**Answer:** _pending_
+
 ## Secondary — can wait
 
 - **Q6 — Product name.** "Commonplace" is a candidate tied to D-007; not decided.

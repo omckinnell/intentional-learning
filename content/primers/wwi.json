@@ -1,0 +1,159 @@
+{
+  "id": "wwi",
+  "as_of": "2026-11-06",
+  "review_by": "2027-11-06",
+  "parts": [
+    {
+      "part": "what",
+      "claims": [
+        {
+          "text": "A war from 1914 to 1918 in which more than 30 nations declared war: the Allies, including Serbia, Russia, France, Britain, Italy and the United States, against the Central Powers of Germany, Austria-Hungary, Bulgaria and the Ottoman Empire.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "5 Facts You Need To Know About The First World War",
+              "publisher": "Imperial War Museums",
+              "date": "n.d.",
+              "url": "https://www.iwm.org.uk/history/first-world-war/key-facts",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "story",
+      "claims": [
+        {
+          "text": "On 28 June 1914 Archduke Franz Ferdinand, heir to the Austro-Hungarian throne, was assassinated in Sarajevo. In the crisis that followed, Europe's leaders turned a local conflict into a general war.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "How the World Went to War in 1914",
+              "publisher": "Imperial War Museums",
+              "date": "n.d.",
+              "url": "https://www.iwm.org.uk/history/how-the-world-went-to-war-in-1914",
+              "category": "secondary"
+            }
+          ]
+        },
+        {
+          "text": "Germany's plan to beat France first sent its armies through neutral Belgium. By the end of 1914 trenches ran from Switzerland to the North Sea, and in 1916 the Battle of the Somme lasted 140 days with more than a million casualties.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "How the World Went to War in 1914",
+              "publisher": "Imperial War Museums",
+              "date": "n.d.",
+              "url": "https://www.iwm.org.uk/history/how-the-world-went-to-war-in-1914",
+              "category": "secondary"
+            },
+            {
+              "title": "The United States and the First World War",
+              "publisher": "World War I Memorial, U.S. National Park Service",
+              "date": "n.d.",
+              "url": "https://www.nps.gov/wwim/wwioverview.htm",
+              "category": "secondary"
+            }
+          ]
+        },
+        {
+          "text": "The United States entered in April 1917, Russia withdrew after its revolution, and an Allied offensive ended the war in 1918.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "U.S. Entry into World War I, 1917",
+              "publisher": "Office of the Historian, U.S. Department of State",
+              "date": "n.d.",
+              "url": "https://history.state.gov/milestones/1914-1920/wwi",
+              "category": "secondary"
+            },
+            {
+              "title": "First World War",
+              "publisher": "National Army Museum",
+              "date": "n.d.",
+              "url": "https://www.nam.ac.uk/explore/first-world-war",
+              "category": "secondary"
+            },
+            {
+              "title": "The United States and the First World War",
+              "publisher": "World War I Memorial, U.S. National Park Service",
+              "date": "n.d.",
+              "url": "https://www.nps.gov/wwim/wwioverview.htm",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "mattered",
+      "claims": [
+        {
+          "text": "It left an estimated 16 million soldiers and civilians dead.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "5 Facts You Need To Know About The First World War",
+              "publisher": "Imperial War Museums",
+              "date": "n.d.",
+              "url": "https://www.iwm.org.uk/history/first-world-war/key-facts",
+              "category": "secondary"
+            }
+          ]
+        },
+        {
+          "text": "It broke up four empires, the Austro-Hungarian, German, Ottoman and Russian, and was a key factor in the outbreak of the Second World War.",
+          "label": "interpretation",
+          "sources": [
+            {
+              "title": "First World War",
+              "publisher": "National Army Museum",
+              "date": "n.d.",
+              "url": "https://www.nam.ac.uk/explore/first-world-war",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "debate",
+      "claims": [
+        {
+          "text": "Who was to blame is still argued. In 1961 the historian Fritz Fischer argued that Germany bore the main responsibility, which caused a storm in Germany.",
+          "label": "disputed",
+          "sources": [
+            {
+              "title": "St Antony's in the 1960s",
+              "publisher": "St Antony's College, University of Oxford",
+              "date": "n.d.",
+              "url": "https://www.sant.ox.ac.uk/anniversary/1960s/",
+              "category": "commentary"
+            }
+          ]
+        },
+        {
+          "text": "Christopher Clark's The Sleepwalkers, published on the eve of the centenary, took a revisionist line on \"war guilt\" and became a bestseller in Germany.",
+          "label": "interpretation",
+          "sources": [
+            {
+              "title": "Fischerites, Revisionists and Brexiteers: The 1914 debate revisited",
+              "publisher": "Sidney Sussex College, University of Cambridge",
+              "date": "2017-02-20",
+              "url": "https://www.sid.cam.ac.uk/about-sidney/news/fischerites-revisionists-and-brexiteers-1914-debate-revisited",
+              "category": "commentary"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "library": [
+    {
+      "work_id": "keynes_ecp",
+      "ref": "2.1",
+      "why": "Keynes on the Europe that went to war, written in 1919."
+    }
+  ]
+}

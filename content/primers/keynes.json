@@ -1,0 +1,112 @@
+{
+  "id": "keynes",
+  "as_of": "2026-11-06",
+  "review_by": "2027-11-06",
+  "parts": [
+    {
+      "part": "what",
+      "claims": [
+        {
+          "text": "John Maynard Keynes (1883–1946) was a British economist, born in Cambridge and educated at King's College, Cambridge.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "John Maynard Keynes",
+              "publisher": "The Concise Encyclopedia of Economics, Library of Economics and Liberty",
+              "date": "n.d.",
+              "url": "https://www.econlib.org/library/Enc/bios/Keynes.html",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "story",
+      "claims": [
+        {
+          "text": "He worked at the Treasury during the First World War and was its official representative at the Paris Peace Conference until 7 June 1919, when he resigned over the draft peace terms.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "The Economic Consequences of the Peace, Preface",
+              "publisher": "John Maynard Keynes (Project Gutenberg)",
+              "date": "1919",
+              "url": "https://www.gutenberg.org/ebooks/15776",
+              "category": "primary"
+            }
+          ]
+        },
+        {
+          "text": "His Economic Consequences of the Peace (1919) argued the reparations would leave Germany poor and unstable, and made him famous.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "John Maynard Keynes",
+              "publisher": "The Concise Encyclopedia of Economics, Library of Economics and Liberty",
+              "date": "n.d.",
+              "url": "https://www.econlib.org/library/Enc/bios/Keynes.html",
+              "category": "secondary"
+            }
+          ]
+        },
+        {
+          "text": "With British unemployment reaching 20 per cent between the wars, he wrote The General Theory (1936), which argued for government spending, even deficits, to keep people in work in a downturn. At Bretton Woods in 1944 he was one of the architects of the postwar fixed exchange rates.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "John Maynard Keynes",
+              "publisher": "The Concise Encyclopedia of Economics, Library of Economics and Liberty",
+              "date": "n.d.",
+              "url": "https://www.econlib.org/library/Enc/bios/Keynes.html",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "mattered",
+      "claims": [
+        {
+          "text": "The General Theory changed how economists think, above all by treating aggregate demand as the sum of consumption, investment and government spending.",
+          "label": "interpretation",
+          "sources": [
+            {
+              "title": "John Maynard Keynes",
+              "publisher": "The Concise Encyclopedia of Economics, Library of Economics and Liberty",
+              "date": "n.d.",
+              "url": "https://www.econlib.org/library/Enc/bios/Keynes.html",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "debate",
+      "claims": [
+        {
+          "text": "Economists still argue about what he thought caused high unemployment, and today's Keynesian economics owes much to later economists such as John Hicks and Paul Samuelson.",
+          "label": "disputed",
+          "sources": [
+            {
+              "title": "John Maynard Keynes",
+              "publisher": "The Concise Encyclopedia of Economics, Library of Economics and Liberty",
+              "date": "n.d.",
+              "url": "https://www.econlib.org/library/Enc/bios/Keynes.html",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "library": [
+    {
+      "work_id": "keynes_ecp",
+      "ref": "preface.1",
+      "why": "Keynes's own account of why he resigned from the peace conference."
+    }
+  ]
+}

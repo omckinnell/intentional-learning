@@ -6,6 +6,7 @@ import { BackLink } from "@/components/back-link";
 import { REVIEW_LABELS } from "@/components/connection-cards";
 import { KeepButton } from "@/components/keep-button";
 import { MarkExplored } from "@/components/mark-explored";
+import { checkedOn, PrimerLibrary, PrimerPart } from "@/components/primer";
 import { StepFrame } from "@/components/step-frame";
 import { TopicSheet } from "@/components/topic-sheet";
 import { getIdea, getThreads } from "@/lib/api";
@@ -18,7 +19,8 @@ const MAX_STEPS = 6;
 
 /**
  * Start learning (D-064): one idea, then its connections one at a time, each with the passage
- * that evidences it and why the two connect. Continue stays on this topic; Change topic goes
+ * that evidences it and why the two connect. Where the idea has a primer (D-069), its parts come
+ * first, one per step, so the reader knows what it is before what it connects to. Continue stays on this topic; Change topic goes
  * deeper into the connected idea, along a thread, or back to Explore.
  */
 export default function LearnPage(props: Props) {
@@ -38,16 +40,20 @@ async function Journey({ params, searchParams }: Pick<Props, "params" | "searchP
   if (!data) notFound();
   const { idea } = data;
   const connections = data.connections.slice(0, MAX_STEPS);
-  const total = connections.length + 1; // the idea itself, then each connection
+  const primerParts = idea.primer?.parts ?? [];
+  // Steps about the idea itself: its primer's parts, or just its summary when it has none.
+  const intro = Math.max(primerParts.length, 1);
+  const total = intro + connections.length;
   const query = await searchParams;
   const asked = Number(query.step ?? 0);
   const index = Number.isInteger(asked) && asked > 0 && asked < total ? asked : 0;
   const here = `/learn/${idea.id}`;
   const threads = (await getThreads()).filter((t) => t.stops.some((s) => s.id === idea.id));
-  const card = index > 0 ? connections[index - 1] : null;
+  const card = index >= intro ? connections[index - intro] : null;
   const other = card ? (card.source.id === idea.id ? card.target : card.source) : null;
-  const nextCard = index < connections.length ? connections[index] : null;
+  const nextCard = index + 1 >= intro ? (connections[index + 1 - intro] ?? null) : null;
   const nextOther = nextCard ? (nextCard.source.id === idea.id ? nextCard.target : nextCard.source) : null;
+  const nextLabel = index + 1 < intro ? primerParts[index + 1].heading : nextOther?.label;
 
   return (
     <>
@@ -58,26 +64,42 @@ async function Journey({ params, searchParams }: Pick<Props, "params" | "searchP
         </p>
         <h1 className="font-serif text-[26px] leading-tight font-semibold">{idea.label}</h1>
         <p className="text-[13px] text-ink-muted">
-          {index === 0 ? "Start" : `Connection ${index} of ${connections.length}`}
+          {index === 0
+            ? "Start"
+            : index < intro
+              ? `About it · ${index + 1} of ${intro}`
+              : `Connection ${index - intro + 1} of ${connections.length}`}
         </p>
       </header>
 
       <StepFrame
         index={index}
         total={total}
-        nextHref={nextOther ? `${here}?step=${index + 1}` : null}
+        nextHref={nextLabel ? `${here}?step=${index + 1}` : null}
         backHref={index > 0 ? `${here}?step=${index - 1}&d=b` : null}
         direction={query.d === "b" ? "back" : "next"}
       >
-      {index === 0 ? (
-        <section className="flex flex-col gap-3">
-          <p className="text-[17px] leading-relaxed text-ink">{idea.summary}</p>
-          <p className="text-[14px] leading-relaxed text-ink-muted">
-            {connections.length > 0
-              ? `Next: ${connections.length} ${connections.length === 1 ? "connection" : "connections"}, one at a time, each with the passage behind it.`
-              : "It has no published connections yet."}
-          </p>
-          {idea.readable && (
+      {index < intro ? (
+        <section className="flex flex-col gap-4">
+          {index === 0 && <p className="text-[17px] leading-relaxed text-ink">{idea.summary}</p>}
+          {index === 0 && idea.primer && (
+            <p className="text-[13px] leading-relaxed text-ink-muted">
+              The guide&apos;s words, each claim labelled and checked against the sources under it, last on{" "}
+              {checkedOn(idea.primer)}.
+            </p>
+          )}
+          {primerParts[index] && <PrimerPart part={primerParts[index]} />}
+          {index === intro - 1 && (
+            <>
+              {idea.primer && <PrimerLibrary primer={idea.primer} />}
+              <p className="text-[14px] leading-relaxed text-ink-muted">
+                {connections.length > 0
+                  ? `Next: ${connections.length} ${connections.length === 1 ? "connection" : "connections"}, one at a time, each with the passage behind it.`
+                  : "It has no published connections yet."}
+              </p>
+            </>
+          )}
+          {index === 0 && idea.readable && (
             <Link href={`/read/${idea.id}`} className="flex min-h-11 items-center self-start text-[15px] font-medium">
               Read it step by step
             </Link>
@@ -138,12 +160,12 @@ async function Journey({ params, searchParams }: Pick<Props, "params" | "searchP
       </StepFrame>
 
       <nav aria-label="Next" className="flex flex-col gap-3 border-t border-rule pt-5">
-        {nextOther ? (
+        {nextLabel ? (
           <Link
             href={`${here}?step=${index + 1}`}
             className="flex min-h-12 flex-col items-center justify-center rounded-full bg-accent px-5 text-center text-[15px] font-medium text-surface no-underline hover:text-surface"
           >
-            {index === 0 ? "Start" : "Continue"}: {nextOther.label}
+            {index === intro - 1 ? "Start" : "Continue"}: {nextLabel}
           </Link>
         ) : (
           <p className="text-center text-[14px] text-ink-muted">

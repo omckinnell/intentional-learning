@@ -7,13 +7,18 @@ import { Card } from "@/components/connection-cards";
 import { KeepButton } from "@/components/keep-button";
 import { LocalMap } from "@/components/local-map";
 import { MarkExplored } from "@/components/mark-explored";
+import { PrimerSection } from "@/components/primer";
 import { ThreadCard } from "@/components/thread-card";
 import { getCommonplace, getExplored, getIdea, getThreads } from "@/lib/api";
 import { readerAccessToken } from "@/lib/supabase/token";
 
 type Props = PageProps<"/idea/[id]">;
 
-/** An idea's page: its local map, one step out (D-005), and every way onward as a card (D-051). */
+/**
+ * An idea's page: what it is first, from its primer where one is written (D-069), then its local
+ * map, one step out (D-005), and every way onward as a card (D-051). Connections only mean
+ * something once the reader knows both ends.
+ */
 export default function IdeaPage(props: Props) {
   return (
     <main className="mx-auto flex w-full max-w-xl flex-1 flex-col gap-5 px-7 pt-5 pb-10">
@@ -57,12 +62,27 @@ async function Idea({ params }: Pick<Props, "params">) {
               Read it
             </Link>
           )}
+          {idea.primer && !idea.readable && (
+            <Link
+              href={`/learn/${idea.id}`}
+              className="flex min-h-11 items-center rounded-full bg-accent px-5 text-[15px] font-medium text-surface no-underline hover:text-surface"
+            >
+              Learn it step by step
+            </Link>
+          )}
           <KeepButton entry={{ kind: "idea", node_id: idea.id }} what={idea.label} saved={kept} />
         </div>
       </header>
 
+      {idea.primer && <PrimerSection primer={idea.primer} />}
+
       {connections.length > 0 ? (
         <>
+          {idea.primer && (
+            <h2 className="-mb-2 border-t border-rule pt-5 font-serif text-[19px] leading-snug font-semibold">
+              How it connects
+            </h2>
+          )}
           <LocalMap ideaId={idea.id} ideaLabel={idea.label} connections={connections} explored={explored} />
           <p className="-mt-2 text-[12px] leading-relaxed text-ink-muted">
             {token

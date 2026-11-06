@@ -1,0 +1,75 @@
+{
+  "id": "cotton_famine",
+  "as_of": "2026-11-06",
+  "review_by": "2027-11-06",
+  "parts": [
+    {
+      "part": "what",
+      "claims": [
+        {
+          "text": "The collapse of work in the cotton mills of north-west England during the American Civil War, when supplies of American cotton dried up.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "The Distress in the Manufacturing Districts (House of Commons debate)",
+              "publisher": "Hansard, UK Parliament",
+              "date": "1862-05-09",
+              "url": "https://api.parliament.uk/historic-hansard/commons/1862/may/09/the-distress-in-the-manufactur-ing",
+              "category": "primary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "story",
+      "claims": [
+        {
+          "text": "By May 1862 Liverpool held 120,830 bales of American cotton, against 679,730 a year earlier.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "The Distress in the Manufacturing Districts (House of Commons debate)",
+              "publisher": "Hansard, UK Parliament",
+              "date": "1862-05-09",
+              "url": "https://api.parliament.uk/historic-hansard/commons/1862/may/09/the-distress-in-the-manufactur-ing",
+              "category": "primary"
+            }
+          ]
+        },
+        {
+          "text": "That month an MP told the House of Commons that, by the last reliable return, 58,000 Lancashire mill workers were entirely out of work, and many more were on short time.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "The Distress in the Manufacturing Districts (House of Commons debate)",
+              "publisher": "Hansard, UK Parliament",
+              "date": "1862-05-09",
+              "url": "https://api.parliament.uk/historic-hansard/commons/1862/may/09/the-distress-in-the-manufactur-ing",
+              "category": "primary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "mattered",
+      "claims": [
+        {
+          "text": "At the new year of 1863 workingmen in Manchester sent Lincoln an address supporting the Union. He replied on 19 January that he deplored their sufferings and called their stand an instance of \"sublime Christian heroism.\"",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Abraham Lincoln to the Workingmen of Manchester, England, January 19, 1863",
+              "publisher": "House Divided, Dickinson College",
+              "date": "1863-01-19",
+              "url": "https://hd.housedivided.dickinson.edu/node/40495",
+              "category": "primary"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "library": []
+}
