@@ -21,6 +21,15 @@
   --color-neutral-wash: #ede9df;
   --color-dusk: #efebe2;
 
+  /* Book-cloth colours for covers, one per starting point (D-067). Cream lettering on each
+     clears 7:1. Used only on covers, so the accent stays the one interface colour. */
+  --color-cloth-philosophy: #2e4a58;
+  --color-cloth-politics: #6b2e2e;
+  --color-cloth-war: #4a5233;
+  --color-cloth-money: #6e521c;
+  --color-cloth-revolutions: #33365e;
+  --color-cream: #f6f3ec;
+
   --font-serif: var(--font-literata), Georgia, serif;
   --font-sans: var(--font-plex-sans), system-ui, sans-serif;
 }

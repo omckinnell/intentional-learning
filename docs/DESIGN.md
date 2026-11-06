@@ -41,6 +41,8 @@ Every text pairing meets WCAG AA (4.5:1). Debated items use ochre, never red: di
 - **Always:** a visible end to every list · the reason behind every suggestion · touch targets of 44px or more · AA contrast · disagreement shown calmly.
 - **Never:** leaderboards or comparison with other people · guilt for a missed day · red notification dots · infinite scroll · autoplaying next items · like counts · urgent colours · decorative or attention-seeking animation (short transitions that show where you went are fine, D-065).
 
+**Covers** (D-067): typographic book-cloth covers per starting point. The library is shelves (Reading now, then one row per starting point), and a thin progress bar sits under covers you've started.
+
 ## Navigation
 
 Four tabs: **Today · Library · Map · Commonplace**. The **Guide** is a button available everywhere and a sheet inside the reader, never a tab (D-008: the AI is a companion, not a destination). **Built (D-062):** bottom tabs on phones, a left rail on wide screens, hidden inside the reader, onboarding and sessions. The Map tab is the local map centred on your latest idea, with your explored ideas and the frontier listed beneath. Its **Whole map** view (D-063) shows every idea and connection as one network grouped by starting point: zoom to read names, tap an idea to light up its connections.

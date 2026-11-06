@@ -1349,6 +1349,27 @@ No candidate was dropped for a non-verbatim quote or a missing passage.
 - **Streaks can still pull at people.** Watch for it in the beta, and make the run easy to hide if students find it stressful.
 - **No XP points:** milestones and the map already measure what matters.
 
+## D-067 — Covers and a library of shelves
+**Status:** Proposed · **Date:** 2026-11-06 · **Related:** D-023, D-062, D-066
+
+**Decision:**
+- **Every work gets a typographic cover:**
+  - book cloth in its starting point's colour: slate, oxblood, olive, ochre or indigo
+  - cream lettering (author, title, date), a fine inset border, and a darker spine edge
+  - no images, so there's nothing to license
+  - the five cloth colours appear only on covers, so the accent stays the single interface colour, and cream on each clears 7:1 contrast
+- **The library becomes shelves,** as in Apple Books and Spotify:
+  - "Reading now" first, then one row per starting point, swiped sideways
+  - a thin bar under each cover you've started shows how far you've got
+- **Covers appear on work pages,** and **Today's continue card** shows the cover with "Part 3 of 49" and a progress bar.
+- **API:** `GET /me/reading` gives each work the reader has opened, with the part reached and how many parts there are.
+
+**Why:** Covers make the library feel like a place to browse rather than a list. Progress under a cover shows how far you've come, with no pressure.
+
+**Tradeoff:**
+- Covers are generated, not designed one by one, so they share a look. That's on purpose: it reads as a series.
+- Progress is by part, not by step, so a reader deep in a long chapter sees it only when they reach the next one.
+
 ---
 
 ## Template

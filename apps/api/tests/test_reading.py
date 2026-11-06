@@ -79,3 +79,13 @@ def test_opening_a_part_reads_the_work(client: TestClient, session: Session):
 )
 def test_unknown_parts_are_refused(client: TestClient, body: dict):
     assert client.post("/me/reading", json=body, headers=bearer(token(READER))).status_code == 404
+
+
+def test_progress_through_each_work_for_its_cover(client: TestClient):
+    me = bearer(token(READER))
+    assert client.get("/me/reading").status_code == 401
+    assert client.get("/me/reading", headers=me).json() == []
+    client.post("/me/reading", json={"work_id": "hobbes_leviathan", "part_key": "13"}, headers=me)
+    [hobbes] = client.get("/me/reading", headers=me).json()
+    assert hobbes["work_id"] == "hobbes_leviathan" and hobbes["part_key"] == "13"
+    assert 0 < hobbes["part_index"] < hobbes["parts_total"]

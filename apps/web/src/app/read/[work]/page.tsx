@@ -4,6 +4,8 @@ import { Suspense } from "react";
 
 import { BackLink } from "@/components/back-link";
 import { Chip } from "@/components/chip";
+import { WorkCover } from "@/components/work-cover";
+import type { StartingPointId } from "@/lib/starting-points";
 import { getWork, rightsLabel } from "@/lib/api";
 
 export default function WorkPage(props: PageProps<"/read/[work]">) {
@@ -25,7 +27,10 @@ async function WorkOverview({ params }: { params: PageProps<"/read/[work]">["par
   return (
     <>
       <header className="flex flex-col gap-3">
-        <h1 className="font-serif text-[30px] leading-tight font-semibold">{work.title}</h1>
+        <div className="flex items-end gap-4">
+          <WorkCover work={{ ...work, starting_point: work.starting_point as StartingPointId }} size="lg" />
+          <h1 className="font-serif text-[26px] leading-tight font-semibold">{work.title}</h1>
+        </div>
         <div className="flex flex-wrap gap-2">
           <Chip>Primary source</Chip>
           {work.author && (
