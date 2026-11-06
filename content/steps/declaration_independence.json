@@ -1,0 +1,90 @@
+{
+ "work_id": "declaration_independence",
+ "model": "claude-haiku-5-5",
+ "generated_on": "2026-11-05",
+ "parts": {
+  "": [
+   {
+    "refs": [
+     "1",
+     "2"
+    ],
+    "note": "The opening of the Declaration announces that the thirteen colonies are dissolving their political ties to Britain and taking a separate place among nations. It says they will explain their reasons, which the rest of the document provides.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "3"
+    ],
+    "note": "The passage states the Declaration's core political argument: that rights are God-given, governments exist to protect them, and people may overthrow a government that becomes tyrannical. It then accuses King George III of a long pattern of abuses aimed at absolute rule.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9"
+    ],
+    "note": "The step lists the first charges against King George III: he withheld assent to laws, forced legislatures to meet in inconvenient places, dissolved elected assemblies, and left them unelected. Each accusation supports the claim that he aimed at absolute tyranny.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "10",
+     "11",
+     "12",
+     "13",
+     "14",
+     "15",
+     "16"
+    ],
+    "note": "The grievances continue with charges that the king hindered settlement and blocked the courts, made judges depend on him, sent swarms of officials, kept standing armies in peacetime, and placed the military above civilian authority.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "17",
+     "18",
+     "19",
+     "20",
+     "21",
+     "22",
+     "23",
+     "24",
+     "25"
+    ],
+    "note": "This step lists further acts the colonists accuse the King of, each beginning 'For': quartering troops, shielding soldiers from murder trials, cutting trade, taxing without consent, and suspending colonial legislatures. Each grievance is set against colonial self-government and legal rights.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "26",
+     "27",
+     "28",
+     "29",
+     "30"
+    ],
+    "note": "The grievances continue with charges that the king has made war on the colonies: raiding their coasts and towns, bringing in foreign mercenaries, forcing captured colonists to fight their own people, and stirring up internal revolt and attacks from Native American groups on the frontier.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "31",
+     "32"
+    ],
+    "note": "The colonists say they petitioned the King repeatedly and were answered only with more injury, so they call him unfit to rule a free people. They then turn to Britain's people, whom they had warned and appealed to, and conclude that separation is now necessary.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "33"
+    ],
+    "note": "The delegates formally declare the colonies free and independent, release them from allegiance to the British Crown, and dissolve all political ties with Great Britain. They end by pledging their lives, fortunes, and sacred honor to one another.",
+    "flags": []
+   }
+  ]
+ }
+}

@@ -17,6 +17,8 @@ from api.companion.answer import Block
 from api.config import Settings
 from api.db.models import LevelledSummary, Node, Passage, Work
 from api.deps import app_settings, db_session
+from api.steps.chunk import chunk
+from api.steps.store import load as load_steps
 from api.texts.spelling import spelling_list
 
 router = APIRouter(prefix="/works", tags=["works"])
@@ -271,4 +273,109 @@ def part_summary(
         levels_available=[lvl for lvl in ("beginner", "intermediate", "advanced") if lvl in rows],
         model=row.model,
         generated_on=row.generated_on,
+    )
+
+
+class StepPage(BaseModel):
+    """One step of a part (D-064): a few passages, and the guide's short note on them."""
+
+    work_id: str
+    work_title: str
+    citation_scheme: str | None
+    part: PartLink
+    index: int  # 0-based
+    total: int  # steps in this part
+    passages: list[PassageOut]
+    note: str | None  # the guide's words; None if not written yet or held back by its checks
+    note_model: str | None
+    previous_part: PartLink | None
+    next_part: PartLink | None
+    modern_spelling_available: bool
+
+
+def part_steps(
+    session: Session, settings: Settings, work_id: str, part_key: str
+) -> tuple[list[list[str]], list[str | None], str | None]:
+    """The part's steps as lists of refs, each step's note, and the model that wrote them.
+    Stored steps are used when the work has them; otherwise the part is cut live, unnoted."""
+    stored = load_steps(settings.content_dir / "steps", work_id)
+    if stored and db_key(part_key) in stored.parts:
+        steps = stored.parts[db_key(part_key)]
+        return [s.refs for s in steps], [s.shown for s in steps], stored.model
+    rows = session.execute(
+        select(Passage.ref, Passage.body)
+        .where(Passage.work_id == work_id, Passage.part_key == db_key(part_key))
+        .order_by(Passage.seq)
+    ).all()
+    groups = chunk([(r, b) for r, b in rows])
+    return groups, [None] * len(groups), None
+
+
+class StepAt(BaseModel):
+    index: int
+
+
+@router.get("/{work_id}/parts/{part_key}/steps", response_model=StepAt)
+def step_at(
+    work_id: str,
+    part_key: str,
+    session: SessionDep,
+    settings: SettingsDep,
+    ref: Annotated[str, Query(description="a passage's citation")],
+) -> StepAt:
+    """Which step holds a passage, so links to a passage open the right step."""
+    get_work(session, work_id)
+    groups, _, _ = part_steps(session, settings, work_id, part_key)
+    index = next((i for i, refs in enumerate(groups) if ref in refs), None)
+    if index is None:
+        raise HTTPException(status_code=404, detail=f"No passage {ref!r} in this part")
+    return StepAt(index=index)
+
+
+@router.get("/{work_id}/parts/{part_key}/steps/{index}", response_model=StepPage)
+def step_page(
+    work_id: str, part_key: str, index: int, session: SessionDep, settings: SettingsDep
+) -> StepPage:
+    work, _ = get_work(session, work_id)
+    parts = parts_of(session, work_id)
+    at = next((i for i, p in enumerate(parts) if p.key == part_key), None)
+    if at is None:
+        raise HTTPException(status_code=404, detail=f"No part {part_key!r} in {work_id!r}")
+    groups, notes, model = part_steps(session, settings, work_id, part_key)
+    if not 0 <= index < len(groups):
+        raise HTTPException(status_code=404, detail=f"No step {index} in this part")
+    refs = groups[index]
+    rows = {
+        p.ref: p
+        for p in session.scalars(
+            select(Passage).where(Passage.work_id == work_id, Passage.ref.in_(refs))
+        )
+    }
+    spelling = spelling_list(spelling_dir(settings), work_id)
+
+    def link(i: int) -> PartLink | None:
+        return PartLink(key=parts[i].key, label=parts[i].label) if 0 <= i < len(parts) else None
+
+    return StepPage(
+        work_id=work_id,
+        work_title=work.title,
+        citation_scheme=work.citation_scheme,
+        part=PartLink(key=parts[at].key, label=parts[at].label),
+        index=index,
+        total=len(groups),
+        passages=[
+            PassageOut(
+                ref=p.ref,
+                seq=p.seq,
+                section=p.section,
+                body=p.body,
+                modern_body=spelling.modernize(p.body) if spelling else None,
+            )
+            for p in (rows[r] for r in refs if r in rows)
+        ],
+        note=notes[index],
+        note_model=model if notes[index] else None,
+        previous_part=link(at - 1),
+        next_part=link(at + 1),
+        modern_spelling_available=spelling is not None,
     )

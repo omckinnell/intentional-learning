@@ -6,7 +6,8 @@ import { BackLink } from "@/components/back-link";
 import { REVIEW_LABELS } from "@/components/connection-cards";
 import { KeepButton } from "@/components/keep-button";
 import { threadKicker } from "@/components/thread-card";
-import { getExplored, getThread, type ThreadDetail } from "@/lib/api";
+import { TopicSheet } from "@/components/topic-sheet";
+import { getExplored, getThread, getThreads, type ThreadDetail } from "@/lib/api";
 import { STARTING_POINT_NAMES } from "@/lib/starting-points";
 import { readerAccessToken } from "@/lib/supabase/token";
 
@@ -21,23 +22,37 @@ export default function ThreadPage(props: Props) {
     <main className="mx-auto flex w-full max-w-md flex-1 flex-col gap-5 px-6 pt-5 pb-10">
       <BackLink href="/threads">Threads</BackLink>
       <Suspense fallback={<p className="text-ink-muted">Opening the thread…</p>}>
-        <Thread params={props.params} />
+        <Thread params={props.params} searchParams={props.searchParams} />
       </Suspense>
     </main>
   );
 }
 
-async function Thread({ params }: Pick<Props, "params">) {
+/** Stop by stop is how a thread opens (D-064); "Whole thread" shows every stop at once. */
+async function Thread({ params, searchParams }: Pick<Props, "params" | "searchParams">) {
   const { id } = await params;
+  const query = await searchParams;
   const thread = await getThread(id);
   if (!thread) notFound();
   const token = await readerAccessToken();
   const explored = token ? await getExplored(token) : new Set<string>();
 
+  if (query.view !== "full") {
+    const asked = Number(query.stop ?? 0);
+    const index = Number.isInteger(asked) && asked > 0 && asked < thread.stops.length ? asked : 0;
+    const others = (await getThreads()).filter((t) => t.id !== thread.id).slice(0, 3);
+    return <StopByStop thread={thread} index={index} explored={explored} others={others} />;
+  }
+
   return (
     <>
       <header className="flex flex-col gap-1.5">
-        <p className="text-[11px] font-semibold tracking-[0.06em] text-ink-muted uppercase">{threadKicker(thread)}</p>
+        <div className="flex items-start justify-between gap-3">
+          <p className="pt-1 text-[11px] font-semibold tracking-[0.06em] text-ink-muted uppercase">{threadKicker(thread)}</p>
+          <Link href={`/thread/${thread.id}`} className="flex min-h-11 flex-none items-center text-[14px] font-medium">
+            Stop by stop
+          </Link>
+        </div>
         <h1 className="font-serif text-[26px] leading-tight font-semibold">{thread.title}</h1>
         <p className="text-[15px] leading-relaxed text-ink-soft">{thread.premise}</p>
         <p className="text-[13px] leading-relaxed text-ink-muted">
@@ -129,5 +144,103 @@ function StepLink({ step }: { step: ThreadDetail["steps"][number] }) {
         />
       </div>
     </div>
+  );
+}
+
+/** One stop at a time (D-064): why this stop follows the last, the stop itself, then the choice. */
+function StopByStop({
+  thread,
+  index,
+  explored,
+  others,
+}: {
+  thread: ThreadDetail;
+  index: number;
+  explored: Set<string>;
+  others: { id: string; title: string; premise: string }[];
+}) {
+  const stop = thread.stops[index];
+  const here = `/thread/${thread.id}`;
+  const next = thread.stops[index + 1];
+  const into = index > 0 ? thread.steps[index - 1] : null;
+
+  return (
+    <>
+      <header className="flex flex-col gap-1.5">
+        <div className="flex items-start justify-between gap-3">
+          <p className="pt-1 text-[11px] font-semibold tracking-[0.06em] text-ink-muted uppercase">{threadKicker(thread)}</p>
+          <Link href={`${here}?view=full`} className="flex min-h-11 flex-none items-center text-[14px] font-medium">
+            Whole thread
+          </Link>
+        </div>
+        <h1 className="font-serif text-[24px] leading-tight font-semibold">{thread.title}</h1>
+        {index === 0 && <p className="text-[15px] leading-relaxed text-ink-soft">{thread.premise}</p>}
+        <p className="text-[13px] text-ink-muted">
+          Stop {index + 1} of {thread.stops.length}
+        </p>
+      </header>
+
+      {into && (
+        <div className="flex flex-col gap-2">
+          <p className="text-[12px] font-semibold text-ink-muted">Why this follows</p>
+          {into.evidence &&
+            (into.evidence_link ? (
+              <blockquote className="border-l-2 border-accent pl-3 font-serif text-[15px] leading-[1.6] text-ink-soft">
+                {into.evidence}
+              </blockquote>
+            ) : (
+              // A citation, not a quotation: never styled as the source's words.
+              <p className="text-[13px] leading-relaxed text-ink-muted">
+                <span className="font-semibold">Where to find it:</span> {into.evidence}
+              </p>
+            ))}
+          <aside className="rounded-[14px] bg-accent-wash px-4 py-3">
+            <p className="text-[14px] leading-relaxed">
+              <span className="font-medium">
+                {into.source.label} {into.verb} {into.target.label}.
+              </span>{" "}
+              {into.explanation}
+            </p>
+            <p className="mt-1 text-[11px] tracking-[0.04em] text-ink-muted uppercase">{REVIEW_LABELS[into.review]}</p>
+          </aside>
+        </div>
+      )}
+
+      <StopCard stop={stop} index={index} explored={explored.has(stop.id)} />
+
+      <nav aria-label="Next" className="flex flex-col gap-3 border-t border-rule pt-5">
+        {next ? (
+          <Link
+            href={`${here}?stop=${index + 1}`}
+            className="flex min-h-12 flex-col items-center justify-center rounded-full bg-accent px-5 text-center text-[15px] font-medium text-surface no-underline hover:text-surface"
+          >
+            Continue: {next.label}
+          </Link>
+        ) : (
+          <p className="text-center text-[14px] text-ink-muted">End of the thread.</p>
+        )}
+        <TopicSheet
+          groups={[
+            {
+              title: "Leave the thread here",
+              choices: [{ href: `/learn/${stop.id}`, label: stop.label, detail: "Start learning from this stop" }],
+            },
+            {
+              title: "Another thread",
+              choices: others.map((t) => ({ href: `/thread/${t.id}`, label: t.title, detail: t.premise })),
+            },
+          ]}
+          footer={{ href: "/explore", label: "Back to Explore's suggestions" }}
+        />
+        {index > 0 && (
+          <Link
+            href={`${here}?stop=${index - 1}`}
+            className="flex min-h-11 items-center justify-center text-[14px] text-ink-muted no-underline"
+          >
+            Back a stop
+          </Link>
+        )}
+      </nav>
+    </>
   );
 }

@@ -1,0 +1,16 @@
+{
+ "work_id": "gettysburg_address",
+ "model": "claude-haiku-5-5",
+ "generated_on": "2026-11-05",
+ "parts": {
+  "": [
+   {
+    "refs": [
+     "1"
+    ],
+    "note": "Lincoln dedicates the Gettysburg battlefield cemetery, arguing the dead have already made the ground sacred and that the living must finish their cause. \"Four score\" means eighty, so the opening points back to the nation's founding.",
+    "flags": []
+   }
+  ]
+ }
+}

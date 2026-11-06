@@ -1,0 +1,1778 @@
+{
+ "work_id": "marcus_meditations",
+ "model": "claude-haiku-5-5",
+ "generated_on": "2026-11-05",
+ "parts": {
+  "1": [
+   {
+    "refs": [
+     "1.1",
+     "1.2",
+     "1.3",
+     "1.4",
+     "1.5"
+    ],
+    "note": "Marcus credits his grandfather, parents and teachers with the virtues and habits they taught him, from simple living to avoiding chariot-race rivalries at the Circus, showing how others shaped his character.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "1.6",
+     "1.7"
+    ],
+    "note": "Marcus lists what he learned from Diognetus and Rusticus: avoiding trifles and superstition, and turning to philosophy. Rusticus also steered him away from showy rhetoric and gave him the teachings of Epictetus, a Stoic teacher.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "1.8",
+     "1.9"
+    ],
+    "note": "Marcus lists qualities he learned from Apollonius and Sextus: steadiness of purpose, calm under grief and illness, and a modest, fatherly, even-tempered manner. He presents them as examples of how a philosopher should live and treat others.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "1.10",
+     "1.11",
+     "1.12",
+     "1.13"
+    ],
+    "note": "Marcus lists lessons from several teachers and friends: Alexander the grammarian taught him to correct others gently by modelling the right word, Fronto showed him the vices of tyrants, and Catulus taught him to care for friends and speak well of teachers.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "1.14"
+    ],
+    "note": "Marcus thanks his adoptive brother Severus for lessons in loving kin, truth and justice, and for ideals of equal law and free speech. The passage also names Thrasea, Helvidius, Cato, Dion and Brutus, Roman figures who resisted tyranny, whom Severus led Marcus to study.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "1.15"
+    ],
+    "note": "Marcus lists qualities he learned from Maximus, a teacher, including self-control, cheerfulness, and steadiness of character. The sketch shows the sort of man Marcus admired, portrayed as calm, honest, and fair toward everyone.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "1.16"
+    ],
+    "note": "Marcus lists the qualities he admired in his father: calm steadiness, fairness, modest living, and self-control. He presents these as a model of character, and the passage ends by contrasting his father's restraint with the excess of ordinary people.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "1.17"
+    ],
+    "note": "Marcus lists the blessings he credits to the gods: good family, teachers and friends, avoiding temptation, and a clear sense of living according to nature. The passage ends with a note placing him among the Quadi at the Granua, a campaign location.",
+    "flags": []
+   }
+  ],
+  "2": [
+   {
+    "refs": [
+     "2.1"
+    ],
+    "note": "Marcus begins his day by rehearsing how to face difficult people: he argues that wrongdoers act from ignorance, are kin to him in reason, and so should not anger or injure him. Those ideas are the basis for his later advice on patience and cooperation.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "2.2",
+     "2.3"
+    ],
+    "note": "Marcus tells himself to set aside his books and see himself as mere flesh, breath, and a ruling mind, and to accept whatever comes as part of the providence of the whole universe. The aim is a calm, grateful acceptance of death and fate.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "2.4",
+     "2.5"
+    ],
+    "note": "Aurelius urges himself to stop postponing the work of self-discipline, since time is limited and cannot be recovered. He says that living each act as if it were the last, with simple dignity and reason, is enough to bring a calm life.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "2.6",
+     "2.7",
+     "2.8"
+    ],
+    "note": "Marcus scolds himself for wronging his own soul by placing its worth in other people's opinions and by drifting between distractions without aim. He concludes that unhappiness comes from failing to watch one's own mind, not from ignorance of others.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "2.9",
+     "2.10"
+    ],
+    "note": "Marcus urges keeping in mind the whole of nature and one's place as a part of it, then cites Theophrastus, who ranked wrongs done from desire as worse than those done from anger. The argument rests on the idea that pleasure-driven wrongdoing reflects a weaker, self-initiated lapse.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "2.11"
+    ],
+    "note": "Marcus argues that death and other ordinary hardships cannot harm a person's character, so they are not evils, and that gods who care for people would not allow real evil to befall the good. He reasons from the claim that only what makes us worse is truly bad.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "2.12"
+    ],
+    "note": "Marcus urges the reader to see how quickly bodies and fame vanish, and how pleasure, pain and reputation seem worthless when looked at plainly. He also argues that death is simply a natural process, not something to fear.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "2.13"
+    ],
+    "note": "Marcus says the wretched man chases outside knowledge, such as guessing at others' thoughts, when he should attend to the inner daemon (guiding reason) and keep it pure. He also asks us to treat others with kinship and pity, since they err through ignorance.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "2.14"
+    ],
+    "note": "Marcus argues that long and short lives lose the same thing, since only the present is ever held and no one can lose what they do not have. He says this to calm worry about how long life will last.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "2.15",
+     "2.16"
+    ],
+    "note": "Marcus lists five ways the soul harms itself: by resenting what happens, turning on others in anger, yielding to pleasure or pain, acting insincerely, and acting thoughtlessly without aim. The common thread is that each breaks from reason and from nature's order. Monimus is a Cynic philosopher, and the 'abscess' image means a festering growth.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "2.17"
+    ],
+    "note": "Marcus lists the harsh facts of human life, then says philosophy alone can guide a person through them: keeping one's inner reason free, acting purposefully and honestly, and accepting death as a natural change. The closing claim that nothing natural is evil is his main reason for calm.",
+    "flags": []
+   }
+  ],
+  "3": [
+   {
+    "refs": [
+     "3.1"
+    ],
+    "note": "Marcus argues we should hurry to live well, because our daily shrinking lifespan is not the only danger: if we live long, our reasoning may decline into old age before the body does. Clear thinking, he says, fails first.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "3.2"
+    ],
+    "note": "Marcus argues that things that come about naturally as byproducts, like split bread, ripe figs, and wrinkled age, can still be beautiful. Only someone who truly understands nature will see this beauty.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "3.3"
+    ],
+    "note": "Marcus lists famous thinkers and conquerors who died despite their achievements, including Hippocrates, Alexander, Heraclitus and Socrates. He concludes that death is a voyage's end, so one should leave life calmly, whether it leads to gods or to nothingness.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "3.4"
+    ],
+    "note": "Marcus urges us to stop fretting over what other people think or do, and to keep our attention on our own inner reasoning and conduct. He describes the good person as one whose thoughts could be spoken openly, and who judges others' praise by whether they live by nature.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "3.5"
+    ],
+    "note": "Marcus lists the qualities of a disciplined, public-minded mind: work willingly, speak and think plainly, and stand on one's own without needing others' approval or help. The image of the inner guardian \"ready to go\" at any moment stresses readiness for death.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "3.6"
+    ],
+    "note": "Marcus argues that if you find nothing better than your own rational mind, living by justice and reason, you should hold to it and not let praise, power, or pleasure pull you away. He ends by asking whether 'useful' means useful to reason or only to the animal in us.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "3.7"
+    ],
+    "note": "Marcus lists things a person should never count as profitable, such as breaking a promise, losing self-respect, or hypocrisy, and says the person who puts reason first will not fear death. The daemon is the inner rational guiding spirit.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "3.8",
+     "3.9",
+     "3.10"
+    ],
+    "note": "Marcus describes an ideal inner mind free of corruption, then urges the reader to honor the faculty of judgment and focus on the present. He closes by stressing how brief life, place and fame are.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "3.11"
+    ],
+    "note": "Marcus advises defining a presented thing in its bare substance and proper name, then placing it within the whole universe and human life. He ends by saying a man should view others as kin and treat them with fairness and goodwill.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "3.12",
+     "3.13"
+    ],
+    "note": "Marcus says that if you do your present work with reason, calm and honesty, expecting nothing and fearing nothing, you will live happily, and no one can stop you. He adds that human duties and divine things should always be kept in mind together.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "3.14",
+     "3.15"
+    ],
+    "note": "Marcus urges himself to stop drifting and to focus on his own inner life now, since he may not have time for his planned reading later. He ends by saying that seeing what ought to be done is a different kind of seeing from ordinary sight.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "3.16"
+    ],
+    "note": "Marcus divides human nature into body, soul, and intelligence, and argues that the first two are shared with animals and bad men, so the good man's distinctive mark is the intelligence, which accepts what happens calmly and acts justly. Phalaris and Nero were cruel tyrants.",
+    "flags": []
+   }
+  ],
+  "4": [
+   {
+    "refs": [
+     "4.1",
+     "4.2"
+    ],
+    "note": "Marcus describes the governing reason within a person, when it is in harmony with nature, as adapting to whatever happens and turning obstacles into material for itself, like a strong fire consuming fuel. He closes by saying every act needs a purpose and sound method.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "4.3"
+    ],
+    "note": "Marcus argues that the mind can find peace by withdrawing into itself, rather than seeking quiet in country houses or by the sea. He then lists worries (other people, fate, pain, fame) and answers each with short reflections, closing with the point that externals do not touch the soul.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "4.4"
+    ],
+    "note": "Marcus builds a chain of 'if this is so' steps: shared reason implies shared law, citizenship, and a world that is one state. He then argues that our reason must come from a source, as our bodily parts do.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "4.5",
+     "4.6",
+     "4.7"
+    ],
+    "note": "Marcus argues that death, like birth, is a natural process of composition and decomposition, so it is nothing shameful. He adds that harm is removed when we drop the complaint that we have been harmed.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "4.8",
+     "4.9",
+     "4.10",
+     "4.11"
+    ],
+    "note": "Marcus argues that what does not make a person morally worse cannot really harm their life, and that everything happens justly, so one should judge things as they truly are rather than as a wrongdoer wants one to see them.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "4.12",
+     "4.13",
+     "4.14",
+     "4.15"
+    ],
+    "note": "Marcus gives two working rules: act only on what reason advises for people, and change your mind only when shown a fair reason such as justice or the common good, not for pleasure or fame. The passage then turns to reason, death as return to the whole, and the frankincense image.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "4.16",
+     "4.17",
+     "4.18",
+     "4.19"
+    ],
+    "note": "Marcus urges living well now, since death is near and fame is worthless to the dead and fleeting for the living. He uses Agathon, a Greek playwright, to suggest keeping to your own straight path rather than watching others.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "4.20"
+    ],
+    "note": "Marcus argues that a thing's beauty lies in itself and does not depend on praise or blame. He gives examples like an emerald, gold, and a flower, asking whether being praised makes them better or unpraised makes them worse.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "4.21"
+    ],
+    "note": "Marcus asks how the air could hold souls forever, and answers by comparing it to the earth, which absorbs buried bodies as they decay and turn into other elements. He then asks what the real question is: whether matter or the formal cause should be examined.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "4.22",
+     "4.23",
+     "4.24"
+    ],
+    "note": "Marcus urges steadiness and acceptance of the universe's order, calling everything that happens fitting, and then argues that tranquillity comes from cutting out unnecessary acts and thoughts. He reworks a philosopher's advice to do few things, which he thinks should be stated as doing only what is necessary.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "4.25",
+     "4.26",
+     "4.27"
+    ],
+    "note": "Marcus urges the reader to test whether the life of a good man, content with his lot and just conduct, suits him, and to treat wrongdoing as harm done to the wrongdoer himself. He then asks whether order can exist in a person while the whole universe lacks it.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "4.28",
+     "4.29",
+     "4.30"
+    ],
+    "note": "Marcus lists insulting labels for a bad character, then argues that a person who cuts himself off from shared reason is cut off from the universe and from other people. He ends with a jab at philosophers who claim self-sufficiency while lacking food or books.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "4.31",
+     "4.32"
+    ],
+    "note": "Marcus urges accepting one's own modest craft and not seeking to be a tyrant or slave to others. He then points to past emperors like Vespasian and Trajan, whose busy lives are now gone, to show that worldly ambitions fade and that attention should match each matter's real worth.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "4.33"
+    ],
+    "note": "Marcus notes that even famous Romans such as Camillus, Scipio and Cato, and the emperors Augustus and Hadrian, are fading from memory, so lasting fame is worthless. He concludes that serious effort should go to just thoughts, social acts, honesty, and accepting what happens.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "4.34",
+     "4.35",
+     "4.36",
+     "4.37"
+    ],
+    "note": "Marcus urges acceptance of fate and of constant change, noting that everything is short-lived and that all things give rise to what comes next. He then turns to his own unfinished state, saying he is not yet free of worry or wholly devoted to justice.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "4.38",
+     "4.39"
+    ],
+    "note": "Marcus tells himself to look at what people in general, even wise ones, pursue or avoid, and argues that evil lies not in outside events or the body but in our own judgment about them. Something that befalls both good and bad people alike cannot be good or bad in itself.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "4.40",
+     "4.41",
+     "4.42",
+     "4.43",
+     "4.44"
+    ],
+    "note": "Marcus urges the reader to see the universe as one living whole, with everything linked. He then says change is not in itself evil, time flows like a river, and illness, death and betrayal are as familiar as seasonal fruit.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "4.45",
+     "4.46"
+    ],
+    "note": "Marcus argues that events follow one another in a rational, connected order rather than at random. He then offers reminders: Heraclitus's cycle of elements changing into one another, and that we should not live as if half-asleep or merely copy what we were taught.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "4.47",
+     "4.48"
+    ],
+    "note": "Marcus argues that dying tomorrow differs little from dying in many years, and he lists dead physicians, astrologers, philosophers, heroes and tyrants to show how brief and worthless human life is. He ends by urging a calm, natural acceptance of death, like a ripe olive falling from the tree.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "4.49"
+    ],
+    "note": "Marcus uses the image of a rock that stays firm against breaking waves to argue that a hardship is not a misfortune if one remains calm and free from pain. He claims that bearing a setback well is the real good fortune, whatever happens to a person.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "4.50",
+     "4.51"
+    ],
+    "note": "Marcus urges contempt for death by noting that long-lived people end up in the grave just like those who died young, so a longer life gains little. He then says to follow nature and sound reason, the 'short way.'",
+    "flags": []
+   }
+  ],
+  "5": [
+   {
+    "refs": [
+     "5.1"
+    ],
+    "note": "Marcus argues against morning reluctance to rise: a person is made for active work, like the plants, birds, and ants. He pushes back on rest and pleasure, saying we overindulge in eating but hold back from our real duties.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.2",
+     "5.3",
+     "5.4"
+    ],
+    "note": "Marcus tells himself to ignore others' blame and keep doing what is good and natural, since his path follows nature. He ends by reflecting on mortality, accepting death as a return of his body to the earth and air that sustained him.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.5"
+    ],
+    "note": "Marcus answers an imagined objection that he lacks quick wit by pointing to virtues fully within our control, such as sincerity, endurance and contentment. He argues that failing to practise these is a matter of choice, not nature, and that slowness of mind should be worked on rather than enjoyed.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.6"
+    ],
+    "note": "Marcus describes three kinds of people after doing a kindness: one claims credit, one privately keeps score, and one, like a vine or a bee, simply moves on. He asks whether a good person must be the third kind, and says yes, though an objector argues that awareness of social acts matters.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.7"
+    ],
+    "note": "Marcus quotes an Athenian prayer for rain on the farmland and says that if people pray at all, they should pray simply like this. He implies that prayers should be plain and unfussy, not elaborate requests.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.8"
+    ],
+    "note": "Marcus compares a physician's prescriptions, such as exercise or cold baths, to the universe's ordering of events. Just as a patient accepts unpleasant treatment for health, we should accept what happens, since each event fits the whole, and resisting it damages that whole.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.9"
+    ],
+    "note": "Marcus advises that falling short of his principles should not cause despair; one should simply return to them, without treating philosophy as a harsh master. He compares this to gentle remedies for sore eyes, and argues that wisdom is itself the most agreeable thing.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.10"
+    ],
+    "note": "Marcus says the world and its objects are obscure, fleeting and worthless, and people are hard to bear, so nothing seems worth prizing. He concludes we should wait calmly for death, resting on two principles: nature's order and our own inner reason.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.11",
+     "5.12"
+    ],
+    "note": "Marcus asks what kind of soul he is currently cultivating, then argues that people's view of good things shows in how they react to a comic writer's joke about wealth. He questions whether wealth and status deserve to be valued as good.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.13",
+     "5.14"
+    ],
+    "note": "Marcus argues that a person is made of matter and form, which never vanish, so each part of him returns to the universe and is reused forever. He then says reason and philosophy are self-sufficient and act by their own right road, which is why right acts are called katorthoseis.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.15"
+    ],
+    "note": "Marcus argues that things not required by human nature, such as external possessions, cannot be part of human good. So a person who gives them up or bears their loss patiently becomes better, not worse.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.16"
+    ],
+    "note": "Marcus says the mind takes its colour from the thoughts we habitually hold, so he advises filling it with helpful ones: a person can live well anywhere, even in a palace. He then argues that each thing exists for its proper end, and that for reasoning beings that end is society.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.17",
+     "5.18",
+     "5.19",
+     "5.20"
+    ],
+    "note": "Marcus argues that the mind alone decides how external events affect it: nothing can harm the soul except through its own judgments. He adds that other people, even obstructive ones, are to be treated like indifferent things such as weather or wild animals, since the mind can turn any obstacle into material for action.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.21",
+     "5.22",
+     "5.23"
+    ],
+    "note": "Marcus urges reverence for the best part of the universe and of oneself, which he says both govern all things. He then advises that harm to the citizen matters only if it harms the state, and that people should be corrected rather than resented. Finally, he stresses how quickly all things pass.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.24",
+     "5.25",
+     "5.26"
+    ],
+    "note": "Marcus asks the reader to measure themselves against the whole universe and its time, then to accept that others' wrongs are their own affair. He ends by urging the mind to keep bodily pleasure and pain from being judged good or bad.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.27",
+     "5.28"
+    ],
+    "note": "Marcus says that living with the gods means keeping your inner reason content with what is assigned to you. He then turns to anger at others' faults, urging you to correct them through reason rather than rage.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.29",
+     "5.30"
+    ],
+    "note": "Marcus argues that a person can stay free and do what is natural to a rational, social being even when others try to push them out of life, comparing it to leaving a smoky house. He then claims the universe's reason is social, arranging things so the lesser serve the greater.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.31",
+     "5.32"
+    ],
+    "note": "Marcus asks the reader to review how he has treated gods, family, teachers, friends, and slaves, and to count what he has endured. The second part turns to the wise soul, which understands the whole of the universe's order.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.33"
+    ],
+    "note": "Marcus argues that fame and worldly prizes are fleeting and empty, so the reader should find no reason to cling to life. He concludes that one should simply live justly, honor the gods, and accept what lies beyond one's control.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.34",
+     "5.35",
+     "5.36"
+    ],
+    "note": "Marcus argues that a good life comes from acting rightly and being just, a quality shared by gods and humans alike, and that losses in indifferent matters are not real damage. He uses the old man's top and the lost fortune to show that outward goods do not make a person fortunate.",
+    "flags": []
+   }
+  ],
+  "6": [
+   {
+    "refs": [
+     "6.1",
+     "6.2",
+     "6.3",
+     "6.4"
+    ],
+    "note": "Marcus opens Book VI by arguing that the universe is governed by a reason with no malice, so everything in it is made well. He then urges indifference to bodily comfort, praise, and even death, saying one should simply do one's duty, and that everything changes.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "6.5",
+     "6.6",
+     "6.7",
+     "6.8",
+     "6.9"
+    ],
+    "note": "Marcus describes the governing reason as self-aware and self-directing, and says the best revenge is refusing to become like a wrongdoer. He also holds that everything happens in line with the universe's single nature, a theme he returns to often.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "6.10",
+     "6.11",
+     "6.12"
+    ],
+    "note": "Marcus weighs two views of the universe: either it is chaos, in which case caring about anything is pointless, or it is ordered and guided by providence, in which case he can trust it. He then advises returning quickly to one's inner calm, and to philosophy, after being disturbed.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "6.13"
+    ],
+    "note": "Marcus urges us to strip appealing things of their flattering descriptions and see them plainly, such as meat as dead animal and fine wine as grape juice. He warns that outward show most easily misleads reason when we feel most sure our pursuits are worthwhile.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "6.14"
+    ],
+    "note": "Marcus ranks what people admire by how much life each thing has, from stones and trees up to rational souls. He argues the truly valuable person is one who values a universal, socially minded reason, not skill or wealth.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "6.15"
+    ],
+    "note": "Marcus argues that everything in the world is constantly passing away, so the life of each person is fleeting and not worth clinging to. He compares a human life to a sparrow already out of sight and to a single breath drawn in and given back.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "6.16"
+    ],
+    "note": "Marcus argues that bodily functions, applause and fame are not worth valuing, and that the only real worth lies in acting according to one's own rational nature. He ties this to the idea that valuing lesser things breeds envy, anxiety and resentment toward the gods.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "6.17",
+     "6.18",
+     "6.19",
+     "6.20"
+    ],
+    "note": "Marcus contrasts virtue's quiet, unseen progress with the vanity of wanting praise from strangers in later times. He also says difficulties are not impossible for a person, and that wrongs in daily life can be avoided without anger, like a wrestling opponent sidestepped.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "6.21",
+     "6.22",
+     "6.23"
+    ],
+    "note": "Marcus says he will gladly change his views if shown he is wrong, since truth harms no one. He then sets out how to treat things without reason versus fellow humans, who have reason and should be treated socially.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "6.24",
+     "6.25",
+     "6.26"
+    ],
+    "note": "Marcus says Alexander the Great and his stable groom end up in the same condition at death, either absorbed into the universe's seminal principles or scattered as atoms. He then compares life's duties to spelling a name: finish each part calmly, even when others get angry.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "6.27",
+     "6.28",
+     "6.29"
+    ],
+    "note": "Aurelius argues that getting angry at people who do wrong is pointless, since they act for what they think is good, so one should teach them calmly. He then describes death as the end of sensation and desire, and says the soul should not give way before the body does.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "6.30"
+    ],
+    "note": "Marcus urges himself not to become corrupted by power like a Caesar, and to keep the simple, good qualities philosophy taught him. He holds up his adoptive father Antoninus as a model, listing his virtues so Marcus can imitate them.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "6.31",
+     "6.32",
+     "6.33"
+    ],
+    "note": "Marcus tells himself to wake from troubling dreams and see his surroundings clearly. He argues that the body is indifferent to things, and that only the mind's own actions are in its power, so labor is not evil when it fits human nature.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "6.34",
+     "6.35",
+     "6.36"
+    ],
+    "note": "Aurelius argues that pleasure gained by wrongdoers proves nothing, and that people should respect universal reason as craftsmen respect their trade's principles. He then shrinks human places and time to small points in the universe and says even harmful things come from the same source.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "6.37",
+     "6.38",
+     "6.39",
+     "6.40"
+    ],
+    "note": "Marcus argues that all things in the universe are interconnected and of one kind, so seeing the present shows the whole. He compares natural things to made tools, which have a maker outside them, whereas nature's makers dwell within what they make.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "6.41",
+     "6.42"
+    ],
+    "note": "Marcus argues that if we count only what we control as good or bad, we will not blame gods or other people for misfortune. He adds that everyone, even critics, unknowingly serves the universe's common purpose, so the reader should choose to be a useful co-worker.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "6.43",
+     "6.44"
+    ],
+    "note": "Marcus argues that whether the gods plan for him or not, he has reason to accept events calmly and to act for what suits his rational, social nature. He treats the community, Rome and the wider world, as his true city.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "6.45",
+     "6.46",
+     "6.47"
+    ],
+    "note": "Marcus argues that what benefits one person benefits others, and that the world is the same wearisome sameness. He then tells himself that all famous people, from philosophers to generals, are dead, so fame and time matter little. The only thing worth much is living justly and kindly.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "6.48",
+     "6.49",
+     "6.50"
+    ],
+    "note": "Marcus tells himself to take pleasure in the virtues of people around him, such as industry, modesty and generosity, and to accept his limited lifespan as he accepts his limited wealth. He also advises pursuing justice by persuasion or force, accepting obstacles calmly.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "6.51",
+     "6.52",
+     "6.53",
+     "6.54",
+     "6.55",
+     "6.56"
+    ],
+    "note": "Marcus contrasts those who seek good in fame or pleasure with the person of understanding, who finds good in their own acts. He then offers short maxims: judgments are up to us, and what harms the swarm harms the bee, plus a reminder of mortality.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "6.57",
+     "6.58",
+     "6.59"
+    ],
+    "note": "Marcus compares anger to a sick person's distorted perception, suggesting that a false opinion can disturb us as strongly as jaundice or rabies. He then turns to the idea that nothing can stop us living by our own nature and reason, and to how quickly time erases people and their fame.",
+    "flags": []
+   }
+  ],
+  "7": [
+   {
+    "refs": [
+     "7.1",
+     "7.2"
+    ],
+    "note": "Marcus argues that bad events are familiar, since history and daily life repeat the same things, so nothing is truly new. He adds that our calm depends on how we judge what happens, so we can recover ourselves by looking at things again as we did before.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "7.3",
+     "7.4",
+     "7.5"
+    ],
+    "note": "Marcus compares human busyness to trivial spectacles and animal activity, urging calm and good humor, since a person's worth matches the worth of what they pursue. He then asks whether one's own abilities suffice for a task and what to do if they do not.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "7.6",
+     "7.7",
+     "7.8",
+     "7.9"
+    ],
+    "note": "Marcus moves from the fleeting nature of fame, to accepting help as a soldier would, to the claim that everything is interconnected in one universe ruled by one reason. The point is that the fleeting and the connected belong to the same view of things.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "7.10",
+     "7.11",
+     "7.12",
+     "7.13"
+    ],
+    "note": "Marcus says everything fades quickly: matter returns to the whole, causes return to universal reason, and memory is soon lost. He then argues that rational beings are like connected body parts, and that real love for others means feeling yourself a member of that whole, not merely a part.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "7.14",
+     "7.15",
+     "7.16"
+    ],
+    "note": "Marcus argues that outside events can hurt only the body, and the mind is harmed only if it judges those events to be evil. He reaches this by comparing the mind to gold or an emerald, which keeps its nature whatever is said or done to it.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "7.17",
+     "7.18",
+     "7.19"
+    ],
+    "note": "Marcus tells imagination to leave, since happiness is a good thing that imagination disturbs. He then argues that change is natural and necessary, and that all things, even famous philosophers, are carried away by time.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "7.20",
+     "7.21",
+     "7.22",
+     "7.23"
+    ],
+    "note": "Marcus moves from the fear of change to the duty to bear with wrongdoers, then to the image of nature remolding matter, so that nothing made is permanent. He argues that breaking apart is no harm, just as being put together was none.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "7.24",
+     "7.25",
+     "7.26"
+    ],
+    "note": "Marcus argues that a habitual scowl is unnatural and wears away one's good looks, and that anger is contrary to reason. He adds that nature constantly changes all things, and that when wronged, one should consider the wrongdoer's view of good and evil and pardon him.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "7.27",
+     "7.28",
+     "7.29"
+    ],
+    "note": "Aurelius urges valuing what you already have over what you lack, and finding calm by acting justly and turning inward. He also advises focusing on the present and letting another's wrong end where it happened.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "7.30",
+     "7.31",
+     "7.32",
+     "7.33",
+     "7.34"
+    ],
+    "note": "Marcus runs through short reflections on attention, the duty to love others, death as either extinction or change, endurance of pain, and the fading of fame. The common thread is that a calm mind can face each of these without fear.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "7.35",
+     "7.36",
+     "7.37",
+     "7.38",
+     "7.39",
+     "7.40",
+     "7.41"
+    ],
+    "note": "Marcus gathers short sayings from Plato, Antisthenes and others on how a wise person views death and human life. The point is that a mind seeing the whole of time and existence would not count ordinary human life as great, so death need not be feared as an evil.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "7.42",
+     "7.43",
+     "7.44",
+     "7.45",
+     "7.46"
+    ],
+    "note": "Marcus quotes Plato's Socrates, who says a good man should judge his conduct by whether it is just, not by the risk of death. Staying at one's post, even at danger, is the right course, and worrying about survival is treated as beside the point.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "7.47",
+     "7.48",
+     "7.49"
+    ],
+    "note": "Marcus urges the reader to picture earthly life from a great height, seeing the stars, human affairs, and history as one repeating pattern. He argues that forty years of observing life shows as much as ten thousand years would.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "7.50",
+     "7.51",
+     "7.52",
+     "7.53"
+    ],
+    "note": "Marcus contrasts what returns to earth with what returns to heaven, then says magic cannot escape death, so we should bear what comes without complaint. Skill at wrestling matters less than sociability and modesty.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "7.54",
+     "7.55"
+    ],
+    "note": "Marcus tells himself to accept his present situation, act justly, and examine his thoughts closely, rather than judging others. He then names three features of a rational nature: sociability, control over bodily impulses, and freedom from error.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "7.56",
+     "7.57",
+     "7.58"
+    ],
+    "note": "Marcus tells himself to imagine his life already over and to live the remaining time according to nature, accepting whatever happens. He points to past people who fretted over events and are now gone, urging him to focus on acting well himself.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "7.59",
+     "7.60",
+     "7.61",
+     "7.62",
+     "7.63"
+    ],
+    "note": "Aurelius tells himself to look inward for good, to keep his body and bearing composed, and to judge others by their motives. Since people err involuntarily, he argues, one should respond to wrongdoers with gentleness rather than anger.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "7.64",
+     "7.65"
+    ],
+    "note": "Marcus advises that pain does not dishonor the mind, and recalls Epicurus: pain has limits and grows worse mainly through our imagination. He also notes that drowsiness, heat, and lack of appetite are often mistaken for pain.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "7.66"
+    ],
+    "note": "Marcus asks whether Telauges, an obscure figure, might have had better character than Socrates, since Socrates' famous acts alone do not prove it. The real test, he says, is the quality of Socrates' soul: whether he stayed just and calm in the face of others' faults.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "7.67",
+     "7.68"
+    ],
+    "note": "Marcus says a person can be inwardly free and good even if unrecognized and mistreated, and that little is needed for a happy life. He stresses that the mind can stay calm and judge things rightly whatever others think or do.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "7.69",
+     "7.70",
+     "7.71",
+     "7.72",
+     "7.73"
+    ],
+    "note": "Marcus argues that moral excellence means living each day as if it were your last, steady and sincere, and that you should not expect others to be good or be rewarded for good deeds. He also says it is absurd to escape other people's faults while never escaping your own.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "7.74",
+     "7.75"
+    ],
+    "note": "Marcus argues that doing good to others is useful and natural, so one should not tire of it. He then asks whether events follow from a rational principle or from chance, and says remembering the answer will bring calm.",
+    "flags": []
+   }
+  ],
+  "8": [
+   {
+    "refs": [
+     "8.1"
+    ],
+    "note": "Marcus sets aside the wish for a philosopher's reputation, since he has not lived like one. Happiness lies in doing what human nature requires, guided by principles that prize justice, temperance, manliness and freedom.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "8.2",
+     "8.3",
+     "8.4",
+     "8.5"
+    ],
+    "note": "Marcus urges asking, before each act, whether it is worth doing given how brief life is, and contrasts famous conquerors like Alexander with philosophers like Socrates. He points to Socrates and Heraclitus as men who understood things and lived by sound principles.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "8.6",
+     "8.7"
+    ],
+    "note": "Marcus argues that all things change yet nothing new should frighten us, and that a rational being flourishes by accepting its assigned place within the universal nature. He treats each person as a part of a whole that distributes things justly.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "8.8",
+     "8.9",
+     "8.10",
+     "8.11"
+    ],
+    "note": "Marcus tells himself that, whatever his busy schedule, he always has time to check arrogance, master pleasure and pain, and bear with difficult people. He then questions whether pleasure is truly useful, and ends by urging a close, plain examination of any thing.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "8.12",
+     "8.13",
+     "8.14"
+    ],
+    "note": "Marcus tells himself that rising reluctantly from sleep is against human nature, since sleep is shared with animals, and that each person's own nature is more fitting and agreeable. He then advises judging others by their beliefs about good and bad, so their behaviour seems expected.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "8.15",
+     "8.16",
+     "8.17"
+    ],
+    "note": "Marcus argues that surprise at what people or the world do is misplaced, comparing it to being surprised that a fig-tree bears figs. He also holds that changing your mind when corrected is as free as holding to your error, and that blame is pointless when you can neither fix the cause nor the thing itself.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "8.18",
+     "8.19",
+     "8.20"
+    ],
+    "note": "Death is treated as a change, not a loss: what dies dissolves back into the universe's elements. Everything has a purpose, so ending is no more harm than a thrown ball's fall.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "8.21",
+     "8.22",
+     "8.23"
+    ],
+    "note": "Marcus urges the reader to strip away the body's appearance and see it plainly, then says fame is brief and narrow: even praise and memory last only a moment in a small corner of the world. He ends by saying we should judge our acts by their benefit to mankind.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "8.24",
+     "8.25"
+    ],
+    "note": "Marcus lists people who watched others die and then died themselves, and famous thinkers now forgotten, to press that everyone passes away. He closes by saying the self will either dissolve or be removed.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "8.26",
+     "8.27",
+     "8.28"
+    ],
+    "note": "Marcus lists what a person's proper work is: kindness to others, mastery over the senses, sound judgment, and understanding the universe. He then argues that pain is harmful only if the mind judges it so, since judgment lies within the soul.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "8.29",
+     "8.30",
+     "8.31"
+    ],
+    "note": "Marcus tells himself to keep his mind free of disturbing impulses and to speak plainly. He then lists the dead of Augustus' court to show that even whole families end, so one's own death is no special tragedy.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "8.32",
+     "8.33",
+     "8.34"
+    ],
+    "note": "Obstacles cannot stop us acting justly, so we should turn effort to what remains open. Cutting oneself off from others is like a severed limb, yet one can always rejoin the whole.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "8.35",
+     "8.36"
+    ],
+    "note": "Marcus argues that a rational person can turn every obstacle into material for their own action, just as nature absorbs whatever opposes it. He then advises facing hardship one present moment at a time, not the whole of life at once.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "8.37",
+     "8.38",
+     "8.39",
+     "8.40"
+    ],
+    "note": "Marcus mocks the idea that mourners at dead emperors' tombs benefit the dead, calling all human life mortal decay. He then holds the self is reason, so dropping false opinions about pain leaves one secure.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "8.41"
+    ],
+    "note": "Marcus argues that whatever hinders a thing's own proper function is an evil for that kind of thing, and that only obstacles to reason truly harm the rational self. Outside force cannot touch the understanding itself.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "8.42",
+     "8.43",
+     "8.44",
+     "8.45"
+    ],
+    "note": "Marcus says he will not willingly harm himself or others, and that he keeps his inner reason calm and accepting of whatever happens. He also argues that concern for posthumous fame and others' opinions is pointless, since later people are as mortal and flawed as those now.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "8.46",
+     "8.47"
+    ],
+    "note": "Marcus argues that everything happening to a thing is natural to its kind, so complaint is pointless. Pain comes from our own judgment about events, which we can correct, and if we truly cannot act, we should accept that and even leave life calmly.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "8.48",
+     "8.49"
+    ],
+    "note": "Marcus argues that the mind, when it governs itself by reason and free of passions, is an unassailable refuge. He then advises sticking to what is actually perceived, adding no judgment of harm to the bare report, as with a slandered person or a sick child.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "8.50"
+    ],
+    "note": "Marcus says that when something is unpleasant, such as a bitter cucumber or thorns on a path, we should simply avoid it and not complain about why the world contains it. He compares complaining to a carpenter scolding a workshop for its shavings, since nature recycles all its waste.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "8.51",
+     "8.52"
+    ],
+    "note": "Marcus advises calm, orderly action and a mind that stays pure even when others attack or insult us, using the image of a spring that stays clean despite filth thrown in. He then argues that people who do not know what the world is or why they exist are poor judges worth seeking praise from.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "8.53",
+     "8.54",
+     "8.55"
+    ],
+    "note": "Marcus asks whether anyone worth pleasing would praise a man who is constantly discontented with himself. He then says the mind should join the universal reason as breathing joins the air, and that one man's wickedness harms only the wrongdoer himself.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "8.56",
+     "8.57"
+    ],
+    "note": "Aurelius argues that each person's free will is their own, so a neighbor's wickedness cannot harm them. He then uses sunlight through a window to illustrate how the mind should spread outward steadily, without crashing into obstacles or falling away.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "8.58",
+     "8.59",
+     "8.60",
+     "8.61"
+    ],
+    "note": "Marcus argues that fearing death is pointless: either you feel nothing, so no harm, or you live differently, so you still live. He then tells us to teach or tolerate others, since people exist for one another.",
+    "flags": []
+   }
+  ],
+  "9": [
+   {
+    "refs": [
+     "9.1"
+    ],
+    "note": "Marcus argues that acting unjustly and lying are both impious, because they go against universal nature, which he treats as the source of order and truth. He adds that fearing pain or chasing pleasure also counts as impiety, since these attitudes resist how nature distributes things.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "9.2"
+    ],
+    "note": "Marcus says the best life is to die without ever having been corrupted by lying, hypocrisy, luxury or pride, and the next best is to leave life once one has had enough of them. He calls the ruin of reason a worse plague than bodily sickness, since it harms people as human beings.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "9.3"
+    ],
+    "note": "Marcus tells the reader not to fear death but to accept it as a natural process, like birth or growing old. He adds that leaving behind people who share none of one's principles makes parting easier.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "9.4",
+     "9.5",
+     "9.6",
+     "9.7",
+     "9.8"
+    ],
+    "note": "Marcus argues that wrongdoing harms the wrongdoer first, since it makes him bad, and that failing to act rightly counts as injustice too. He then says that a clear mind, social purpose and contentment are enough, and that all reasoning beings share one soul.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "9.9"
+    ],
+    "note": "Marcus argues that everything naturally moves toward what is like itself, from earth and water up to animals and people, so humans are bound to one another by nature. He presents this as a fact to observe, not a moral rule.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "9.10",
+     "9.11",
+     "9.12"
+    ],
+    "note": "Marcus says reason, like nature, bears fruit for others and for itself, then urges patience with wrongdoers: correct them if you can, and remember that indulgence is given for that purpose. He closes by urging steady effort for the common good, without seeking pity or praise.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "9.13",
+     "9.14",
+     "9.15",
+     "9.16",
+     "9.17",
+     "9.18"
+    ],
+    "note": "Marcus says his trouble was never outside him but in his own judgments, and that things themselves pass no judgment. He locates good and evil in the mind's activity, not in external events.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "9.19",
+     "9.20",
+     "9.21"
+    ],
+    "note": "Marcus says everything is constantly changing, including ourselves, so ending or changing is nothing to fear. He asks us to recall our own past stages, each a kind of death, to show that ending one's whole life is no more frightening.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "9.22",
+     "9.23"
+    ],
+    "note": "Marcus urges us to examine our own reason, the universe's, and our neighbor's, and argues that every act should serve the common social good. Acting for oneself alone is compared to a mutiny that splits one's life apart.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "9.24",
+     "9.25",
+     "9.26",
+     "9.27"
+    ],
+    "note": "Marcus turns from social duty to a set of quick reflections: childish quarrels and funerals are compared to the petty things people fuss over, and he advises looking past the critics' harsh words to see their weak souls and treating them kindly.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "9.28"
+    ],
+    "note": "Marcus considers three explanations of the universe: a providential god, a single initial impulse, or random atoms. Whichever holds, he concludes that one should stay calm, and he stresses that all things, including the earth, keep changing endlessly.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "9.29"
+    ],
+    "note": "Marcus says the universe sweeps everything along, so political schemers are fools; a person should just do what nature requires and be content with small good results, not wait for an ideal state like Plato's Republic. He names Alexander, Philip and Demetrius of Phalerum, rulers whose conduct he thinks should be judged against that standard.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "9.30",
+     "9.31"
+    ],
+    "note": "Marcus tells himself to view human life from far above: countless people across all times and nations, and how quickly even praise and fame fade. From this he draws that inner calm and acting justly toward others are what matter.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "9.32",
+     "9.33",
+     "9.34"
+    ],
+    "note": "Marcus urges us to drop the many worries that exist only in our opinion, and to measure our brief life against the endless time before and after it. He then says everyone dies, so praise and blame from others matter little.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "9.35",
+     "9.36"
+    ],
+    "note": "Marcus argues that loss is just change, which nature constantly does, and that the world is not condemned to endless evil. He then names the material things everything is made of, which all decay into one another.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "9.37",
+     "9.38",
+     "9.39"
+    ],
+    "note": "Marcus scolds himself for being upset about change and loss, asking whether the form or the matter of things is new. He then offers two options: either all things come from one rational source, or there are only atoms mixing and separating; either way, he asks why he is disturbed.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "9.40"
+    ],
+    "note": "Marcus argues that if the gods have power, it is better to pray for inner freedom from fear and desire than for outward things. He uses a dilemma: if the gods lack power, prayer is pointless, and if they have it, they can help with what is in our control.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "9.41"
+    ],
+    "note": "Marcus recalls Epicurus, who in illness kept talking about the nature of things and his mind's freedom from disturbance rather than his pain. Marcus holds this up as a model for keeping to philosophy whatever happens.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "9.42"
+    ],
+    "note": "Marcus advises that when someone's shameless or wrongful conduct angers you, remember such people will always exist, so you should not expect otherwise. He then argues that harm comes only from your own mind and that blaming others for betrayal is really blaming your own expectations.",
+    "flags": []
+   }
+  ],
+  "10": [
+   {
+    "refs": [
+     "10.1"
+    ],
+    "note": "Marcus addresses his own soul with a series of questions, asking whether it can become simple, content, and free of longing. He imagines a state of acceptance in which one is satisfied with what the gods provide and at peace with gods and people.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "10.2",
+     "10.3"
+    ],
+    "note": "Marcus says we should follow what our nature requires as natural, living, and rational beings, and accept what happens to us. Things we are fit to bear we should bear without complaint; things beyond us will pass, and our judgment can make bearable what we are able to endure.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "10.4",
+     "10.5"
+    ],
+    "note": "Marcus advises patient correction of someone who is mistaken, and if that fails, self-blame or none at all. He then claims everything that happens was fixed from eternity by a chain of causes, a Stoic idea of fate that frames the advice.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "10.6"
+    ],
+    "note": "Marcus argues that a person is a part of a whole governed by nature, so he should accept what is assigned to him and act for the common good. He compares this to a citizen who serves the state and is content with its assignments.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "10.7"
+    ],
+    "note": "Marcus argues that everything in the universe must change and dissolve, so being upset by this is misplaced. Our bodies are renewed daily from food and air, so the matter we have is not permanent.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "10.8"
+    ],
+    "note": "Marcus lists virtues to hold onto: rational, equanimous, magnanimous. He defines each, and says that keeping them is worth more than living on at any cost. Equanimity means calm acceptance of what the common nature assigns.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "10.9",
+     "10.10"
+    ],
+    "note": "Marcus warns that daily distractions like war, slavery and fear will erode his principles, and asks when he will find time to study nature. He then mocks the pride of hunters, comparing a spider's boasts over its catches to robbers' claims.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "10.11"
+    ],
+    "note": "Marcus urges the reader to practise seeing everything change into everything else, since this makes a person magnanimous. The ideal person then acts justly, accepts what is assigned, and ignores others' opinions, aiming only to follow God.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "10.12",
+     "10.13"
+    ],
+    "note": "Marcus advises acting justly without anxiety, asking oneself each morning whether another's justice matters to us, and then turns to scorn for people who judge others while they themselves behave badly. The step gives the practical side of the Stoic ideal of reason and calm.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "10.14",
+     "10.15",
+     "10.16",
+     "10.17"
+    ],
+    "note": "Marcus accepts whatever nature gives and takes back, and urges living by nature even if others resent it. He also tells himself that any single life is a tiny span within all of time and substance.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "10.18",
+     "10.19",
+     "10.20",
+     "10.21"
+    ],
+    "note": "Marcus tells himself to see all things as already decaying and changing, and to picture how fleeting human power, pride and status are. He then describes nature's cycle as something to accept, even to love.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "10.22",
+     "10.23",
+     "10.24"
+    ],
+    "note": "Marcus says any place is as good as another, whether one stays, leaves or dies. He then asks whether his mind, the ruling faculty, stays sound, social and separate from the flesh.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "10.25",
+     "10.26"
+    ],
+    "note": "Marcus argues that anyone who fears, grieves, or is angry is a runaway from the universal law, which assigns each person what suits them. He then points to the hidden, unseen processes of conception and growth as evidence of a power at work in nature.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "10.27",
+     "10.28"
+    ],
+    "note": "Marcus urges the reader to see present events as repeats of past ones, citing earlier royal courts as the same drama with new actors. He also compares a discontented man to a sacrificed pig, and says only reason lets one accept what happens willingly.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "10.29",
+     "10.30"
+    ],
+    "note": "Marcus advises two checks: before each action, ask whether death would take away anything you value; when angered by someone's fault, look at your own similar errors and remember the wrongdoer acted under compulsion. The aim is to dissolve anger.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "10.31"
+    ],
+    "note": "Marcus tells himself to recall famous people he has seen and to remember that they are gone, so that human life looks brief and insubstantial. He urges steady practice until this view becomes his own.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "10.32"
+    ],
+    "note": "Marcus says no one can truthfully call you dishonest or bad, since being simple and good is up to you alone. He adds that living without these qualities is not something reason allows.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "10.33"
+    ],
+    "note": "Marcus argues that reason can move freely through every obstacle, unlike bodies or natural objects, so outside hindrances cannot harm a person unless he yields his judgment to them. Only what damages the state's law harms the citizen, so misfortunes are not real harms.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "10.34"
+    ],
+    "note": "Marcus uses the image of falling leaves to argue that people, including those who praise or blame us and those who remember us, pass away like leaves, so we should not fear or grieve over them. He closes by stressing how brief every life is.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "10.35"
+    ],
+    "note": "Marcus compares a healthy mind to healthy senses and digestion: each takes in what comes without demanding particular results. Wanting your children to live or everyone to praise you is, he says, a sign of a diseased mind, like an eye that wants only green things.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "10.36"
+    ],
+    "note": "Marcus says even a good man's death will be welcomed by some, and that one should leave life calmly and kindly, without resentment. He treats death as a natural separation, like parting from kinsmen.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "10.37",
+     "10.38"
+    ],
+    "note": "Marcus advises asking, of anyone's action, what they are aiming at, starting with oneself. He says the real person is the inner guiding power, not the body, which he likens to tools that are useless without the mind moving them.",
+    "flags": []
+   }
+  ],
+  "11": [
+   {
+    "refs": [
+     "11.1"
+    ],
+    "note": "Marcus describes the rational soul as self-complete: it can judge its own life as whole wherever it ends, and it grasps the universe and time, so that a forty-year-old has in effect seen all that recurs. He ends by tying this reason to justice and to love of neighbor.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "11.2",
+     "11.3"
+    ],
+    "note": "Marcus advises breaking enjoyable things like song, dance and wrestling (pancratium) into their parts to see how little they deserve admiration, and then applying that to life. He ends by describing a calm readiness to face death, contrasted with obstinacy like that of the Christians.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "11.4",
+     "11.5",
+     "11.6"
+    ],
+    "note": "Marcus says serving the common good is its own reward, then surveys drama: tragedy taught acceptance of what happens by nature, old comedy warned against insolence, and later comedy sank into mere mimicry.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "11.7",
+     "11.8"
+    ],
+    "note": "Marcus argues that a person who cuts himself off from others, through hatred or withdrawal, separates himself from the whole social community, as a branch cut from a tree. He adds that such a split is hard to repair if it happens often.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "11.9",
+     "11.10"
+    ],
+    "note": "Marcus says that resisting others must not turn us from right action, nor make us hostile toward them, since anger and fear are both failures of duty. He then argues that nature, like art, serves higher ends, and that justice grows from this.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "11.11",
+     "11.12",
+     "11.13"
+    ],
+    "note": "Marcus says that if outside things do not reach us, we need not chase or avoid them, and that inner judgment should stay calm. He then insists on staying gentle toward those who oppose or insult us, doing one's duty without resentment.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "11.14",
+     "11.15"
+    ],
+    "note": "Marcus turns to insincerity: people flatter and despise one another, and he says true goodness shows itself openly in conduct and the eyes rather than in announced intentions. He calls false friendship a wolfish friendship, which he says to avoid above all.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "11.16"
+    ],
+    "note": "Marcus argues that living well depends on the mind staying unmoved by things outside our control, since we ourselves form the judgments we attach to them. He adds that we may drop those judgments and should seek what fits our own nature.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "11.17"
+    ],
+    "note": "Marcus tells himself to trace where each thing comes from, what it is made of, and what it will turn into, reassuring himself that it cannot really be harmed by the change. This is a recurring Stoic exercise for keeping things in perspective.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "11.18"
+    ],
+    "note": "Marcus lists remedies for anger at wrongdoers: men act from ignorance and inner compulsion, we share a common nature, and our own judgments, not others' acts, cause our distress. Expecting bad men to behave well is called madness.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "11.19"
+    ],
+    "note": "Marcus lists four lapses of the governing mind to catch and correct: unnecessary thoughts, thoughts that break social bonds, speech not matching real thought, and self-reproach. The last shows the higher reason yielding to the body and its pleasures.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "11.20"
+    ],
+    "note": "Marcus argues that the elements in us, like earth and water, naturally obey the universe's order, so it is strange that our reason alone resists it. Reason, he says, should accept what happens, which is the root of justice and piety.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "11.21",
+     "11.22",
+     "11.23"
+    ],
+    "note": "Marcus argues that a person stays consistent only by aiming at one shared goal, one that serves the common good and society. He then gives two images: the town mouse's fear, and Socrates calling popular opinions 'Lamiae', bugbears used to frighten children.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "11.24",
+     "11.25",
+     "11.26",
+     "11.27",
+     "11.28"
+    ],
+    "note": "Marcus gathers short anecdotes about admired figures: Spartans giving strangers the best seats, Socrates refusing a favor he could not repay, and Socrates going out in a skin cloak. Each shows a modest or self-sufficient character worth imitating.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "11.29",
+     "11.30",
+     "11.31",
+     "11.32",
+     "11.33",
+     "11.34"
+    ],
+    "note": "Marcus says no one can set rules for others before following them himself, least of all in life. Quotations follow, including Epictetus' view that reminding yourself a child may die is not an ill omen.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "11.35",
+     "11.36",
+     "11.37",
+     "11.38",
+     "11.39"
+    ],
+    "note": "Quoting Epictetus, Marcus says no one can rob us of free will and that the real dispute is whether people are mad. Socrates then asks why people quarrel when they already have sound minds.",
+    "flags": []
+   }
+  ],
+  "12": [
+   {
+    "refs": [
+     "12.1"
+    ],
+    "note": "Marcus tells himself that the good life is available now: accept the present, trust what is beyond control, and act justly and piously. He ends by saying the real fear should be of never having lived according to nature, not of death.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "12.2"
+    ],
+    "note": "Marcus says God sees each person's inner ruling mind stripped of the body, and that a person who looks past the body in the same way will be freed from much worry about clothing, housing, fame and show.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "12.3"
+    ],
+    "note": "Marcus lists the three parts of a person: body, breath, and intelligence, and says only intelligence is truly one's own. He advises detaching the mind from bodily sensations, worries about past and future, and outside events, and living in the present. Empedocles' sphere is an image of such inner calm.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "12.4",
+     "12.5"
+    ],
+    "note": "Marcus wonders why people care more about others' opinions than their own, then asks why the gods would let good men be extinguished at death. He argues that a just, natural divine order would not allow such an outcome, so the doubt itself must be mistaken.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "12.6",
+     "12.7",
+     "12.8",
+     "12.9"
+    ],
+    "note": "Marcus urges practice in what seems hopeless, comparing the untrained left hand that still grips the reins well. He then lists things to contemplate, such as death, time, pain and opinion, and ends with the boxer-versus-gladiator image: keep your principles in hand at all times.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "12.10",
+     "12.11",
+     "12.12",
+     "12.13",
+     "12.14"
+    ],
+    "note": "Marcus lists three possibilities for the universe: fate, providence, or random chaos, and argues that in each case the sensible response is to keep one's own inner reason steady. Blaming gods or other people makes little sense, since wrongdoing is always involuntary.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "12.15",
+     "12.16",
+     "12.17"
+    ],
+    "note": "Marcus asks whether inner truth and justice can be extinguished before death, like a lamp. He then argues that wrongdoers are unavoidable, as figs bear juice and infants cry, so one should not blame them but correct one's own irritation.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "12.18",
+     "12.19",
+     "12.20",
+     "12.21"
+    ],
+    "note": "Marcus tells himself to analyze every appearance into its parts, to look inward for judgment rather than fear or desire, to act only with purpose toward the common good, and to recall that all things, including himself, pass away and make room for others.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "12.22",
+     "12.23"
+    ],
+    "note": "Marcus argues that our opinions are under our control, so calm comes when we drop wrong judgments. He then holds that death, as nature's proper ending of life, is not an evil, since it serves the whole universe.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "12.24"
+    ],
+    "note": "Aurelius gives three reminders: act justly, accept whatever happens as chance or providence, and see human life as brief and small when viewed from above. He asks whether such things are worth pride.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "12.25",
+     "12.26"
+    ],
+    "note": "Marcus says that letting go of opinion would save us, then lists principles we forget when troubled: that events follow universal nature, that others' wrongs don't harm us, and that all people share reason. Each is a reminder to counter distress.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "12.27"
+    ],
+    "note": "Marcus lists famous people of the past, such as Tiberius and Lupus, who were powerful or eager for fame, and asks where they are now: only smoke, ash, or a story. He concludes that striving for fame or things is worthless, and that true virtue is simple justice and self-control in one's daily duties.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "12.28",
+     "12.29",
+     "12.30"
+    ],
+    "note": "Marcus answers a skeptic who asks how the gods can be known: we perceive their power, as we know our own soul without seeing it. He then argues that one sun, one substance and one intelligent soul are each spread across many things yet remain unified.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "12.31",
+     "12.32"
+    ],
+    "note": "Marcus asks whether we really value life's ordinary functions, such as sensation, growth and speech, and says that following reason and God matters more. He then points to how small a human life is against eternity and the whole cosmos, so that death should not trouble us.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "12.33",
+     "12.34",
+     "12.35",
+     "12.36"
+    ],
+    "note": "Marcus argues that death should not frighten us, since what matters is acting rightly, not how long we live. He compares leaving life to a citizen dismissed by nature, or an actor whose play ends after three acts.",
+    "flags": []
+   }
+  ]
+ }
+}

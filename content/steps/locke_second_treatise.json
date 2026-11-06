@@ -1,0 +1,1560 @@
+{
+ "work_id": "locke_second_treatise",
+ "model": "claude-haiku-5-5",
+ "generated_on": "2026-11-05",
+ "parts": {
+  "1": [
+   {
+    "refs": [
+     "1"
+    ],
+    "note": "Locke sums up his earlier case that Adam held no inherited authority over his heirs, so later rulers cannot claim power from him. He concludes that government needs a different origin than Filmer's patriarchal account.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "2",
+     "3"
+    ],
+    "note": "Locke begins defining political power, distinguishing a magistrate's authority from a father's, master's, husband's, and lord's. He defines it as the right to make laws with penalties of death, for property and public good.",
+    "flags": []
+   }
+  ],
+  "2": [
+   {
+    "refs": [
+     "4"
+    ],
+    "note": "Locke begins by describing the natural condition of humans: free to act within the law of nature without anyone's permission, and equal, with no one naturally holding authority over another. This sets the baseline for deriving political power.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5"
+    ],
+    "note": "Locke cites the theologian Richard Hooker, who treats natural equality among men as self-evident and as the basis of the duty to love others as oneself. Hooker's argument runs that since each person wants good treatment, everyone must extend the same to others.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "6"
+    ],
+    "note": "Locke says that the freedom of the state of nature is not license: a law of nature, known through reason, forbids harming another's life, health, liberty or possessions, since all people belong to God as his creation.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "7"
+    ],
+    "note": "Locke now says that, since no one has authority over anyone else in the state of nature, each person must enforce the law of nature himself. Anyone may punish wrongdoers, but only as far as needed to stop the violation. This is the basis for his later argument about why government is needed.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "8"
+    ],
+    "note": "Locke argues that in the state of nature, punishment is allowed only in measured form, aimed at repairing harm and restraining offenders, not at anger. Because a wrongdoer threatens all of mankind, every person gains a right to punish and enforce the law of nature.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "9"
+    ],
+    "note": "Locke asks readers to justify how a state can punish a foreigner who breaks its laws. Since those laws do not bind an alien, he argues, the state's power over him must rest on what any person may do under natural law, which supports his claim that everyone may punish offenders.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "10"
+    ],
+    "note": "Locke distinguishes two things a wrongdoer owes: punishment for breaking the law of reason, which anyone may impose, and reparation owed to the injured person, who may also seek compensation, with others free to help. Both are needed to see his account of punishment.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "11"
+    ],
+    "note": "Locke separates two rights: any person may punish a crime to deter it, while only the injured party may demand compensation, which the magistrate cannot waive. He then explains why anyone may kill a murderer in the state of nature, citing Cain's fear of revenge.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "12"
+    ],
+    "note": "Locke argues that in the state of nature anyone may punish lesser breaches of the law of nature, with penalties severe enough to deter and make the offence costly, not only with death. He claims this law is as plain to reason as the positive laws of commonwealths.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "13"
+    ],
+    "note": "Locke answers the objection that people cannot be judges in their own cases, and that government is needed to prevent this. He argues that an absolute monarch is also a man judging his own cause, so absolute rule is no better than the state of nature.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "14"
+    ],
+    "note": "Locke answers the objection that no one has ever lived in a state of nature: he says rulers of independent states remain in it toward one another, and that only a specific agreement to form one community ends it. Ordinary promises between individuals bind without ending that state.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "15"
+    ],
+    "note": "Locke answers those who deny that men have ever lived in the state of nature by citing the theologian Richard Hooker, who says natural law binds people even before they form any society. Locke then states his own view: all men are in that state until they freely join a political community.",
+    "flags": []
+   }
+  ],
+  "3": [
+   {
+    "refs": [
+     "16"
+    ],
+    "note": "Locke says that someone who settles on killing another has put himself in a state of war with that person, so the threatened man may destroy him as one would a wolf or lion. Locke's point is that such a man has abandoned reason's rules and lives by force alone.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "17"
+    ],
+    "note": "Locke argues that anyone who tries to get another person under absolute power thereby declares war on them, since such a person would likely destroy them too. Freedom is treated as the basis of all other security, so an attack on it is an attack on life itself.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "18"
+    ],
+    "note": "Locke argues that even a thief who uses only force to take property has put himself in a state of war, so killing him is lawful. The reason is that such force shows he may take everything, since freedom protects all other rights.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "19"
+    ],
+    "note": "Locke separates the state of nature, where people live by reason without a common judge, from the state of war, where force is used against a person. Lacking a judge to appeal to is what gives someone the right to fight back, even against a fellow citizen.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "20"
+    ],
+    "note": "Locke says the state of war does not end when the force stops, but lasts in the state of nature until the aggressor seeks peace. Where courts exist yet pervert justice, he argues, the wronged are still at war and must appeal to heaven.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "21"
+    ],
+    "note": "Locke argues that people form society to escape the state of war, where no common judge exists and disputes can only be carried to heaven. He uses Jephtha's appeal to God against the Ammonites to show that the question of who judges cannot mean who decides such a conflict.",
+    "flags": []
+   }
+  ],
+  "4": [
+   {
+    "refs": [
+     "22"
+    ],
+    "note": "Locke separates natural liberty, subject only to the law of nature, from liberty in society, which means being bound only by laws the community's legislature makes. He rejects Robert Filmer's view that freedom means doing whatever one likes.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "23"
+    ],
+    "note": "Locke argues that people cannot sell themselves into absolute, arbitrary power, because no one has the right to give up his own life. The one exception he allows is a criminal who has forfeited his life by a deserving act.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "24"
+    ],
+    "note": "Locke argues that true slavery is a continued state of war between conqueror and captive, since no one can hand over a power over his own life. He then offers the Jewish case of self-sale as mere drudgery, because the master's power over the servant was limited.",
+    "flags": []
+   }
+  ],
+  "5": [
+   {
+    "refs": [
+     "25"
+    ],
+    "note": "Locke starts by granting that God gave the earth to mankind in common, which raises a puzzle: how can anyone own a private part of it? He promises to explain how property in parts of common goods could arise without everyone's express agreement.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "26"
+    ],
+    "note": "Locke argues that although the earth is given to all in common, something must make natural goods private before anyone can use them. His example is the wild Indian's fruit or venison, which becomes his own once he has taken it.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "27"
+    ],
+    "note": "Locke argues that a person owns his own body and labour, so when he mixes his labour with something taken from nature, that thing becomes his property. This is the basis for how private ownership arises from common resources.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "28"
+    ],
+    "note": "Locke argues that gathering acorns or apples makes them the gatherer's own, asking which moment makes them his and concluding it is the taking itself. Nobody's consent is needed, since people would otherwise have starved; the same holds for grass, turf and ore.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "29",
+     "30"
+    ],
+    "note": "Locke argues that labour, not explicit consent, makes shared things private: the water in a pitcher, a killed deer, a hunted hare. He says this natural principle still governs property under civil laws.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "31"
+    ],
+    "note": "Locke answers an objection: if gathering makes ownership, someone could hoard everything. He replies that the same natural law limits property to what a person can use before it spoils, so anything beyond that belongs to others.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "32"
+    ],
+    "note": "Locke now applies the same rule to land: working and improving a piece of earth makes it the worker's property, even though the earth was originally held in common by all mankind. He grounds this in God's command to labour and subdue the earth.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "33",
+     "34"
+    ],
+    "note": "Locke argues that enclosing land by labour does not wrong others, because enough good land remains for everyone else. He adds that God meant the earth for the industrious, so someone who wants land already improved by another has no right to it.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "35"
+    ],
+    "note": "Locke concedes that enclosing common land is forbidden in England, since law and consent govern it, and contrasts this with the original world, where taking land was free and God's command to labour gave title to it.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "36"
+    ],
+    "note": "Locke argues that nature limits how much land one person can appropriate: a person's labour and needs cap it, and enough land remains for others. He says this limit still holds, so claiming land this way harms no one; money later allowed larger holdings.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "37"
+    ],
+    "note": "Locke argues that before money and the desire for surplus, appropriation by labour was limited by use, and that cultivating land adds to what mankind has. Anything a man let spoil without use was, he says, a wrong against others.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "38"
+    ],
+    "note": "Locke extends the rule that goods must be used before spoiling to land: land is owned by tilling and using it, while unused ground stays open. He illustrates with Cain and Abel, Abraham and Lot, and Esau, showing that fixed property in land came only later, through settlement and agreement.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "39",
+     "40"
+    ],
+    "note": "Locke argues that labour, not a general private ownership granted to Adam, gives individuals separate claims to parts of the common world. He adds that labour creates most of the value in land and its products, so it can outweigh land held in common.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "41"
+    ],
+    "note": "Locke offers the American peoples as proof that land alone is not wealth: they have rich soil but lack comforts because they do not improve it by labour. Even their kings live worse than an English day-labourer.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "42"
+    ],
+    "note": "Locke argues that human labour, not raw nature, gives most of the value to goods like bread, wine and cloth, so unimproved land is worth little. He then ties this to the value of large populations and to good government, and returns to his main argument.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "43"
+    ],
+    "note": "Locke compares an English acre with an American one that yields the same wheat, and argues that labour, not the land itself, gives most of the value. He traces the many tools and materials that labour involves in producing a loaf of bread.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "44"
+    ],
+    "note": "Locke concludes that although nature's goods are held in common, each person owns his own labour and body, which is the basis of property, so the goods he makes from them are his alone. This grounds his theory of private property.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "45"
+    ],
+    "note": "Locke argues that labour creates property in what was held in common, and that later agreements between communities and states, plus money, fixed property in land. He notes some unused land still remains common among peoples who have not adopted money.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "46"
+    ],
+    "note": "Locke argues that goods which spoil quickly limit how much a person may rightly hold, while durable items like gold and diamonds, valued by agreement, can be accumulated without wronging others, so long as nothing is wasted.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "47",
+     "48"
+    ],
+    "note": "Locke explains that money arose as a durable good people would accept in exchange for perishable necessities, and that without it, people have little reason to accumulate land beyond their family's needs.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "49",
+     "50"
+    ],
+    "note": "Locke argues that money, which keeps its value and can be hoarded, lets people accumulate land beyond their own needs. He says that without money, no one would bother to claim more than they could use, and that this unequal possession rests on tacit agreement rather than formal contract.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "51"
+    ],
+    "note": "Locke argues that in the earliest state, labour alone gave a person property in natural goods, limited by what he could use. Because nobody wanted more than they could use, there was no quarrel over who owned what.",
+    "flags": []
+   }
+  ],
+  "6": [
+   {
+    "refs": [
+     "52"
+    ],
+    "note": "Locke argues that the term 'paternal power' misleads by suggesting fathers alone hold authority over children, when both parents share it. He supports this with scripture commanding obedience to both father and mother.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "53"
+    ],
+    "note": "Locke argues that if the so-called paternal power were called parental power, its shared nature would be obvious, undermining the claim that absolute authority belongs to the father alone and so supports a single-person monarchy. He then sets the naming point aside.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "54",
+     "55"
+    ],
+    "note": "Locke clarifies that his earlier claim that all men are equal means equal right to freedom, not equality in every respect, since age, merit and birth can still confer honour. Children are not born free in this sense, but their parents' authority over them is temporary and ends as they grow up.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "56"
+    ],
+    "note": "Locke argues that Adam began as a fully capable adult, while all later humans are born helpless infants. Because of this, parents have a natural duty to care for and educate their children, and are answerable to God for them.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "57"
+    ],
+    "note": "Locke argues that children, born without reason, are not yet bound by the law of reason and so are not yet free. He then defines law and freedom: law directs people toward their good, and freedom means ordering one's own life within law, not doing whatever one wishes.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "58"
+    ],
+    "note": "Locke argues that parents' authority over children comes from their duty to guide children until reason matures, after which the child becomes free like his father. The point is that parental power is temporary and rests on the child's lack of understanding.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "59"
+    ],
+    "note": "Locke argues that the same test of reason which makes a man free under natural and civil law also makes his son free once the son reaches that capacity, so a father keeps no authority over an adult son. Locke ties freedom to the ability to know the law.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "60"
+    ],
+    "note": "Locke extends his argument to people who never reach the reason needed to govern themselves, such as lunatics and idiots, who stay under others' care for life. He calls this a natural duty of parents, not a sign of royal authority over subjects.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "61"
+    ],
+    "note": "Locke argues that children are born free just as they are born rational, but their freedom is held in trust by parents until they can reason for themselves. He uses a hypothetical infant monarch to show that subjection to guardians does not cancel natural liberty.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "62",
+     "63"
+    ],
+    "note": "Locke argues that commonwealths themselves recognise an age when people become free and must swear allegiance, so freedom depends on reason. Parents hold authority over children because children lack the reason to guide themselves, and that authority is meant for their good.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "64"
+    ],
+    "note": "Locke asks what reason could justify turning parents' care for children into absolute, arbitrary power over them. He answers that parental authority reaches no further than training children to be healthy, capable, and useful, and the mother shares it.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "65"
+    ],
+    "note": "Locke argues that a father's authority over his children comes from his role as their caregiver, not from simply having fathered them. It ends with children, once grown, being free of paternal power, and the mother sharing it.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "66"
+    ],
+    "note": "Locke says that even after a child becomes free of his father's authority, he still owes his parents honour, which comes from God and nature. He stresses that this duty is respect and gratitude, not a right to command or make laws.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "67"
+    ],
+    "note": "Locke separates two parental rights: a temporary authority over a child that ends at adulthood, and a lifelong right to honour and respect. He argues that confusing these two has caused much error about paternal power.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "68"
+    ],
+    "note": "Locke separates the parent's lasting right to honour and support, which he says benefits the parents, from the temporary authority of raising children. He argues that the duty of honour continues into adulthood and does not require the same obedience a child owes.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "69"
+    ],
+    "note": "Locke argues that a father's authority over children is temporary: education ends when childhood does, and only the duties of honour and respect continue. Parents keep no power to make and enforce laws over an adult son, though the son still owes them gratitude and deference.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "70",
+     "71"
+    ],
+    "note": "Locke lists the honour, respect and gratitude children owe parents, and says none of it gives a parent law-making power. Subjects who are fathers keep that family authority, which shows paternal and political power are distinct and not the same thing.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "72"
+    ],
+    "note": "Locke notes a further power fathers usually have: they can leave their estates to whichever child pleases them most. Because this is common to all men and seen mostly within families, people wrongly count it as part of paternal authority.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "73"
+    ],
+    "note": "Locke argues that a father's power over children through inheritance is not a natural right of fatherhood. Children are born free, and an estate comes only with the conditions of the government where the land lies, so the tie is voluntary and given by whoever controls the reward.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "74"
+    ],
+    "note": "Locke concludes that a father has no governing power over adult children, yet he explains how early families could naturally become ruled by the father, with the children's consent. The footnote then suggests that all government arose from human agreement, not from natural paternal right.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "75"
+    ],
+    "note": "Locke argues that children, having grown up under their father's direction, would naturally and without formal agreement accept his authority as they reached adulthood. They saw his rule as protection rather than restraint, so they never sought independence from it.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "76"
+    ],
+    "note": "Locke suggests that family heads slowly became political rulers without anyone noticing, and that kingdoms grew from this. He then mocks the reasoning that fathers' authority proves princes' right: by the same logic, princes should also be priests.",
+    "flags": []
+   }
+  ],
+  "7": [
+   {
+    "refs": [
+     "77",
+     "78"
+    ],
+    "note": "Locke argues that human beings are naturally drawn into society, starting with marriage, which he treats as a voluntary agreement aimed at procreation and also involving mutual support and shared care for children. He is laying groundwork for showing that family life is not yet political society.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "79"
+    ],
+    "note": "Locke argues that marriage should last beyond procreation as long as the young need support, and points to animals to show this is a natural rule. He contrasts grass-eating animals, whose pairing ends quickly, with predators and birds, whose mates stay together to feed their young.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "80"
+    ],
+    "note": "Locke argues that humans stay in marriage longer than other animals because a mother can bear a new child before the earlier one can care for itself. He reads this as God's design, letting parents plan and provide for their children over time.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "81",
+     "82"
+    ],
+    "note": "Locke asks why the marriage contract could not be ended by consent or set terms, like other voluntary agreements, since its purposes do not require it to last for life. He then explains that the husband's rule over the household is limited to common matters, and the wife keeps her own rights.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "83"
+    ],
+    "note": "Locke argues that the magistrate's authority over marriage does not strip spouses of the rights they need, since the ends of marriage can be met without a husband's absolute power. Marriage's terms can be set by contract, because nothing is necessary to a society except what its purposes require.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "84",
+     "85"
+    ],
+    "note": "Locke sets aside family life, already covered, and distinguishes servants hired by contract from slaves, who are captives of a just war and so have no property or civil standing. Slaves are excluded from civil society because its chief purpose is protecting property.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "86"
+    ],
+    "note": "Locke argues that a household, even with wife, children, servants and slaves under one head, is not a political society, since the head's power is limited in kind, time and extent. He then promises to define political society itself.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "87"
+    ],
+    "note": "Locke argues that political society exists only where each person gives up his natural right to judge and punish offenses to a community with common laws and judges. Without such a shared authority, people remain in the state of nature, each judging for himself.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "88"
+    ],
+    "note": "Locke explains that when people join a commonwealth, the power to punish is handed to it: the legislative power sets penalties by standing laws, and the executive power applies them and answers outside threats. Each member's own judgment is thereby given up to the community.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "89"
+    ],
+    "note": "Locke defines political or civil society: people leave the state of nature when they give up their power to enforce the law of nature themselves and hand it to a common authority, a legislature or magistrates who can settle disputes. Where no such authority exists, people remain in the state of nature.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "90"
+    ],
+    "note": "Locke argues that absolute monarchy cannot count as civil government, since people under an absolute prince have no shared authority to appeal to and so remain in the state of nature. The note on the footnote's Hooker quotation is omitted here.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "91"
+    ],
+    "note": "Locke argues that an absolute prince, who holds all legislative and executive power, leaves his subjects with no impartial judge or appeal, so they remain in the state of nature. The subject is worse off than a free man there, since he cannot even defend his own rights.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "92"
+    ],
+    "note": "Locke argues that absolute power does not improve rulers; history shows that a monarch with unchecked power is no better than anyone else in a state of nature. He points to Ceylon as an example of absolute monarchy at its height.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "93"
+    ],
+    "note": "Locke grants that absolute monarchies still have law and judges to settle disputes between subjects, but he doubts such rulers care for their people, since they protect them only for their own gain. He argues the ruler himself is left unrestrained, which is the real danger.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "94"
+    ],
+    "note": "Locke argues that when people feel no legal appeal against a ruler's harm, they regard themselves as still in the state of nature toward him, and so they seek legal institutions. No one, including rulers, may stand outside the laws.",
+    "flags": []
+   }
+  ],
+  "8": [
+   {
+    "refs": [
+     "95"
+    ],
+    "note": "Locke argues that people are naturally free and equal, so no one can be placed under political power without consenting. He describes how such consent creates a community, with the majority then holding the right to decide for everyone.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "96"
+    ],
+    "note": "Locke argues that once people form one community, it can act as a single body only through the majority's will, since every member agreed to that arrangement. So the majority's decision binds everyone, even without a legal rule saying so.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "97"
+    ],
+    "note": "Locke argues that joining a political community binds each member to accept the majority's decisions. Without that, the agreement to join would create no real obligation and leave people as free as they were in the state of nature.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "98"
+    ],
+    "note": "Locke argues that unless the majority can bind everyone, a society could never act as one body, since unanimous consent is practically impossible. Cato and Leviathan are allusions: Cato walked into a theatre and straight out again, and Leviathan is Hobbes's name for the commonwealth.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "99",
+     "100"
+    ],
+    "note": "Locke argues that a community is formed when any majority of free people agrees to unite, and that this simple agreement is the only compact needed to create lawful government. He then introduces two objections he will answer.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "101"
+    ],
+    "note": "Locke answers the objection that history records no group of free equal men founding a government. He argues that early societies left few records, since writing comes only after civil life is well established, so the absence proves little.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "102"
+    ],
+    "note": "Locke argues that history shows political societies, such as Rome, Venice and some American peoples, began when free and equal men chose to unite and set up their own rulers. He denies that a father's authority over children made them subjects from birth.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "103"
+    ],
+    "note": "Locke adds the Spartan colonists under Palantus as another case of free, independent people who formed a government by consent. He argues that history offers no shortage of such examples, and that the advocates of paternal power would do better not to examine how governments actually began.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "104"
+    ],
+    "note": "Locke concludes that reason and history both show men are naturally free and that peacefully founded governments rested on the people's consent. This settles, in his view, both where the right lies and what people have generally believed and done about founding governments.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "105"
+    ],
+    "note": "Locke grants that early governments usually began under one man, most likely the father of a family, who was trusted by his household. When the father died or was unfit, the families chose the ablest ruler, as American peoples are said to do.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "106"
+    ],
+    "note": "Locke concedes that history usually shows early government in one man's hands, but says this does not undermine his claim that society begins by consent. He then argues that early monarchies were mostly elective, so fatherly authority was not the reason monarchy lasted.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "107"
+    ],
+    "note": "Locke argues that early peoples naturally chose rule by one man because they knew only family rule, lived simply, and needed defence against outside enemies more than complex laws. Their chosen leader was mainly a war commander.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "108"
+    ],
+    "note": "Locke points to American Indian kings as an example of early government: they lead in war with full command, but hold little authority at home in peacetime, where decisions rest with the people or a council. Locke uses this to show that early monarchy was limited in scope.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "109"
+    ],
+    "note": "Locke cites Old Testament stories to show that Israel's judges and early kings were chiefly military leaders, 'captains,' whose authority rested on leading armies in war. Judges and kings alike are described mainly by their battles, which supports his claim that early kingship was largely about command in war.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "110"
+    ],
+    "note": "Locke sketches two ways early commonwealths may have arisen: a family growing into a state, or families joining for defense under a general. In either case, the single ruler was entrusted with power only for the public good, and the text stresses this as necessary for young societies to survive.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "111"
+    ],
+    "note": "Locke says that the golden age had virtuous rulers and no conflict over power, but once ambition and luxury led rulers to pursue their own interests, people had to examine the origins of government and find ways to limit its abuses. A note in the margin, citing Hooker, adds that rule by one man's will led people to adopt laws.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "112"
+    ],
+    "note": "Locke argues that people who were free likely chose a single ruler by consent, and that history suggests peaceful governments began with the people's agreement, not divine right or paternal power. He sets aside conquest for later and then introduces a second objection.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "113"
+    ],
+    "note": "Locke takes up an objection: since everyone is born under some government, no one could ever be free to start a new one. He replies that if this held, only one lawful government could exist in the world.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "114",
+     "115"
+    ],
+    "note": "Locke answers the claim that no one is born free by pointing to history: people have repeatedly left the families and communities they were raised in and founded new governments. He argues this shows fatherly authority could not have been the original source of government.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "116"
+    ],
+    "note": "Locke argues that being born under an existing government does not make a person its subject, since a father cannot bind his children's freedom by his own agreements. A father can only attach conditions to inherited property, such as requiring the son to accept that community's authority to keep the land.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "117"
+    ],
+    "note": "Locke explains why people wrongly assume that being born under a government makes them subjects by nature. A son who inherits his father's land must accept the same terms, so his consent is given quietly, one person at a time, and goes unnoticed.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "118"
+    ],
+    "note": "Locke argues that governments themselves do not treat children as subjects of their parents' country, so a child is born subject to no government. He concludes that a child is free to choose his own commonwealth once he reaches the age of discretion.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "119"
+    ],
+    "note": "Locke asks what counts as consent that binds a person to a government when they never expressly agreed. His answer is that any possession or enjoyment of a country's territory, even briefly, counts as tacit consent and brings obligation to its laws.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "120"
+    ],
+    "note": "Locke argues that joining a commonwealth also places a person's land under its government, since a man cannot submit his property to laws while exempting it from them. So anyone who later holds that land is bound by the same government's laws.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "121"
+    ],
+    "note": "Locke separates two kinds of consent. Someone who merely owns land is bound to its government only while he holds and uses it, so he may leave by selling it. A person who has expressly joined a commonwealth stays bound unless the government dissolves or expels him.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "122"
+    ],
+    "note": "Locke argues that merely living under a government's laws and enjoying its protection does not make someone a member of that society. Only an express, positive agreement does, which completes his account of how consent makes one a member of a commonwealth.",
+    "flags": []
+   }
+  ],
+  "9": [
+   {
+    "refs": [
+     "123"
+    ],
+    "note": "Locke asks why free people in the state of nature would give up their freedom to join civil society. His answer is that natural liberty is insecure, since others may invade one's property, so people seek mutual protection of life, liberty and estate.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "124",
+     "125"
+    ],
+    "note": "Locke says the main purpose of forming commonwealths is protecting property, and names two defects of the state of nature: no settled, known law everyone accepts, and no impartial judge to apply it, since people are biased toward themselves.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "126",
+     "127"
+    ],
+    "note": "Locke gives a third lack of the state of nature: no reliable force to enforce a just verdict, so wrongdoers can resist and punish. This insecurity drives people into society, where they give up private punishment to established laws and officials.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "128"
+    ],
+    "note": "Locke says that in the state of nature a person has two powers: to act for self-preservation within the law of nature, and to punish crimes against that law. Joining a commonwealth means giving up both.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "129",
+     "130"
+    ],
+    "note": "Locke says that on joining a commonwealth a person gives up two powers: the freedom to act for self-preservation, now limited by society's laws, and the power to punish law-breakers, now handed to the society's executive. He presents this surrender as fair because everyone else gives up the same.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "131"
+    ],
+    "note": "Locke argues that the legislative power is limited to the common good, since people join society to protect their lives, liberty and property. He then lists the duties this places on any government: published standing laws, impartial judges, and force used only to enforce those laws or defend against outside threats.",
+    "flags": []
+   }
+  ],
+  "10": [
+   {
+    "refs": [
+     "132"
+    ],
+    "note": "Locke lists the possible forms of government, depending on where the community places the supreme legislative power: democracy, oligarchy, monarchy (hereditary or elective), or mixtures. Whoever holds that power determines the form, and a community can change it.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "133"
+    ],
+    "note": "Locke clarifies that by \"commonwealth\" he means any independent community, not a particular form of government like democracy. He chooses the word over \"city\" to avoid confusion, since a city can be a subordinate part of a larger government.",
+    "flags": []
+   }
+  ],
+  "11": [
+   {
+    "refs": [
+     "134"
+    ],
+    "note": "Locke argues that the legislature is the supreme power in a commonwealth, and that no other authority, such as an oath or a foreign or subordinate power, can override the laws it makes. A law binds only because the society has consented to it, through the legislature it chose.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "135"
+    ],
+    "note": "Locke says the legislature, though supreme, cannot be arbitrary over people's lives and property. It holds only the power individuals had under natural law, which is limited to preserving society, so it cannot rightly destroy, enslave or impoverish its subjects.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "136"
+    ],
+    "note": "Locke now argues that the legislature must rule by fixed, published laws and recognized judges, not by sudden arbitrary decrees. Without them, people in the state of nature would each judge their own cases, which is why they form societies.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "137"
+    ],
+    "note": "Locke argues that government must not rule by arbitrary, unannounced commands. Without settled, published laws, people would be worse off than in the state of nature, because they would hand a ruler force without any limit on its use.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "138"
+    ],
+    "note": "Locke argues that the supreme power cannot take any part of a person's property without that person's consent, since protecting property is the purpose of government. He warns that this danger is greatest where the legislature is a permanent body or a single ruler.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "139"
+    ],
+    "note": "Locke argues that even a government's absolute power may not take people's property, since its authority exists only for the ends that justify it. He illustrates this with an army: a commander may order a soldier to his death but cannot seize his money.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "140",
+     "141"
+    ],
+    "note": "Locke argues that taxes need the consent of the majority, given directly or through elected representatives, since taking a person's property without consent would leave him no property. He then says the legislature cannot hand its law-making power to anyone else, because it holds that power only from the people.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "142"
+    ],
+    "note": "Locke now sums up four limits on any legislature: it must rule by public, fixed laws applied equally to all; those laws must aim only at the people's good; it may not tax property without the people's consent; and it may not hand its law-making power to anyone else.",
+    "flags": []
+   }
+  ],
+  "12": [
+   {
+    "refs": [
+     "143"
+    ],
+    "note": "Locke argues that the legislature should not be in session all the time, and that the lawmakers should not also enforce the laws, because those who make and carry out laws could exempt themselves and serve private interests. Lawmakers thus remain bound by the laws they pass.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "144",
+     "145"
+    ],
+    "note": "Locke explains that because laws need ongoing enforcement, an executive power must always exist and is often separate from the legislature. He then introduces a third, 'federative' power that deals with other states, since the community as a whole stands in the state of nature toward outsiders.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "146",
+     "147"
+    ],
+    "note": "Locke names a third power, federative, covering war, peace, and dealings with outsiders. He explains it is hard to fix by set laws, so it must rest on the judgment of whoever holds it, unlike the executive power over members of the society.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "148"
+    ],
+    "note": "Locke argues that the executive and federative powers, though distinct, are hard to separate between different people, since both need the society's armed force. Placing that force under separate commands would risk disorder and ruin.",
+    "flags": []
+   }
+  ],
+  "13": [
+   {
+    "refs": [
+     "149"
+    ],
+    "note": "Locke argues that even though the legislature is the highest power in a government, the people keep a final power to remove or replace it if it betrays the trust given to it. The people can then take back power to protect their own safety.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "150"
+    ],
+    "note": "While a government exists, Locke holds that the legislature is the supreme power, because it makes laws for every member of society and so must rank above all other powers, which derive from it. This sets up the earlier point that the people's power returns only when the government is dissolved.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "151"
+    ],
+    "note": "Locke considers a commonwealth where a single executive shares in lawmaking and is not always in session with the legislature. Such a ruler counts as supreme only in a limited sense: he controls execution, but he is bound to act as the law's representative, not on his own will.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "152"
+    ],
+    "note": "Locke argues that an executive placed outside the legislature is subordinate to it and can be removed, whereas a monarch who also shares in lawmaking answers to no superior legislature and so is subordinate only as far as he chooses. Other subordinate officers hold only the authority granted to them and answer to someone else.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "153"
+    ],
+    "note": "Locke argues the legislature need not sit continuously, since laws need not always be made, but the executive must always be active to enforce them. He adds that a legislature of several persons may meet when its constitution or its own adjournment allows, and that a single-person legislature would always be in being.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "154"
+    ],
+    "note": "Locke now considers a legislature partly made of representatives who return to being ordinary subjects after their term. The people must choose them again, and either set schedules for elections or leave the executive to call new elections when public needs require it.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "155"
+    ],
+    "note": "If the executive uses its force to block the legislature from meeting when it should, Locke says this is a state of war against the people, who may restore the legislature by force. Force used without authority makes the user the aggressor.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "156"
+    ],
+    "note": "Locke argues that the executive's power to call and dismiss the legislature does not make it superior to the legislature. It is a trust held for the public good, because the founders could not fix meeting times that would suit every future emergency.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "157"
+    ],
+    "note": "Locke observes that over time populations and wealth shift, so representation can become badly unequal, with tiny decayed towns sending as many members as populous counties. He notes this seems hard to fix, since the legislature's structure rests on the people and no lesser power may change it.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "158"
+    ],
+    "note": "Locke argues that when the executive corrects outdated representation, so that seats match reason and fairness rather than old custom, it restores the true legislature instead of creating a new one. The principle is that the people's public good justifies such action.",
+    "flags": []
+   }
+  ],
+  "14": [
+   {
+    "refs": [
+     "159"
+    ],
+    "note": "Locke argues that when legislative and executive powers are separate, the executive must be allowed discretion where laws are silent or too rigid. He grounds this in preserving society, so the ruler may sometimes mitigate laws or pardon offenders.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "160",
+     "161"
+    ],
+    "note": "Locke defines prerogative as the executive's discretionary power to act for the public good without, or even against, legal rules, since laws cannot foresee everything. He adds that people rarely object while it serves the community, and that its effect on the people settles any dispute.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "162"
+    ],
+    "note": "Locke suggests that early governments, small like families, ruled mostly by prerogative, the ruler's discretion. When weak rulers misused that discretion for private ends, peoples began writing explicit laws to limit it.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "163"
+    ],
+    "note": "Locke argues that when the people write prerogative into fixed laws, they take nothing from the ruler that was rightly his, since power exists only for the common good. Those who call such limits encroachments, he says, treat the prince as having interests separate from the public.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "164"
+    ],
+    "note": "Locke argues that prerogative is not a fixed power a people gives up, but power rulers use freely for the public good where law is silent. A weak ruler who claims it for private interest gives the people reason to limit it.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "165"
+    ],
+    "note": "Locke argues from English history that the wisest, best kings had the widest prerogative, because the people accepted their acts when they plainly aimed at the public good. Their trust, not the letter of the law, justified the power.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "166"
+    ],
+    "note": "Locke argues that good rulers' unchecked prerogative can later be cited by weaker successors as a precedent for harming the people, since prerogative is only the power to act for public good without a fixed rule.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "167"
+    ],
+    "note": "Locke says the English king controls when and where Parliament meets, but only as a trust for the nation's good. Since no one can foresee the best time and place, that choice was left to the executive, to be used as the public good requires.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "168"
+    ],
+    "note": "Locke answers the question of who judges a ruler who misuses prerogative: no earthly judge exists, so the people may appeal to heaven, meaning they may resist when the abuse becomes severe enough. He adds that this right is a last resort that rulers would do well to avoid provoking.",
+    "flags": []
+   }
+  ],
+  "15": [
+   {
+    "refs": [
+     "169",
+     "170"
+    ],
+    "note": "Locke begins by separating paternal power from political power, which he says have been confused. He defines paternal power as parents' authority over children, meant to guide them until they can reason, and says it does not reach to life and death or to the child's property.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "171"
+    ],
+    "note": "Locke defines political power as the power each person gives up to society and its governors, held in trust for the members' good. Its purpose is preserving lives, liberties and property, so it cannot be absolute and arbitrary, and it rests on the consent of the community.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "172"
+    ],
+    "note": "Locke defines despotical power, an absolute power over another's life, and argues that it cannot come from nature or from agreement. He says it arises only when an aggressor forfeits his life by starting an unjust war, and that a captive's servitude ends once a compact is made.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "173",
+     "174"
+    ],
+    "note": "Locke sorts three kinds of power over others: paternal power from nature, political power from consent, and despotical power from forfeiture. He argues that each has a different source, purpose and scope, so none of them is the same as the others.",
+    "flags": []
+   }
+  ],
+  "16": [
+   {
+    "refs": [
+     "175"
+    ],
+    "note": "Locke argues that conquest, though often mistaken for a source of government, cannot create one. Only the people's consent founds a government, and force alone does not supply it. He compares conquest to tearing down a house, which may clear space but does not build anything.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "176"
+    ],
+    "note": "Locke argues that an unjust conqueror gains no right over the conquered, comparing conquest to a robber forcing a victim to sign over property. He adds that the conquered and their children may still appeal to heaven, as Jephtha did, to recover their rights.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "177"
+    ],
+    "note": "Locke now asks whether a conqueror in a just war gains power, and finds that he gains none over his own followers, who remain free. He also argues that the Norman conquest of England does not make later English subjects conquered people.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "178"
+    ],
+    "note": "Locke now considers a conqueror over the conquered who never merge with the victors. He says such a conqueror has absolute, despotic power only over those who unjustly started the war, and none over uninvolved people or even the property of those who fought.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "179"
+    ],
+    "note": "Locke argues that a conqueror's power over the conquered reaches only those who actually joined or backed the unjust war, since governors could never have given their people a right to wage unjust war. Conquerors often ignore this distinction, but Locke says it does not change the right.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "180"
+    ],
+    "note": "Locke argues that a conqueror in a just war gains absolute power over the lives of those who forfeited them, but not ownership of the conquered people's property. He notes this runs against common practice, where conquest is treated as conveying possession.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "181"
+    ],
+    "note": "Locke argues that war begins with unjust force, whether used openly or by fraud followed by refusal to repair the harm. Someone who uses such force against another, with no common judge to appeal to, forfeits his own life, like a dangerous beast.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "182"
+    ],
+    "note": "Locke argues that a conqueror may take the life of a defeated aggressor but not his property, since the children's goods remain theirs and the conqueror may only claim compensation for damages and war costs.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "183"
+    ],
+    "note": "Locke argues that a conqueror may take a defeated man's life but not his family's property. If the estate cannot cover both the conqueror's losses and the children's maintenance, the conqueror must give up part of his claim to the children.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "184"
+    ],
+    "note": "Locke argues that even if a conqueror's war costs were fully repaid, they could not justify taking the conquered land. War damage is small compared with the value of land, and money has only artificial worth, so conquest gives no real title beyond force.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "185"
+    ],
+    "note": "Locke argues that even a conqueror in a just war gains no right to rule people who fought alongside him, people who did not resist him, or their descendants. Those people are free, and may set up a new government if the old one has dissolved.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "186"
+    ],
+    "note": "Locke argues that a conqueror cannot gain rule over the conquered just by forcing them to submit. A promise extorted by force does not bind, because the victim keeps the right to take back what was forcibly taken, much as a robbed man may retake his horse.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "187",
+     "188",
+     "189"
+    ],
+    "note": "Locke argues that a conqueror gains no rightful government over people he subdued unjustly, and even if the defeated adults could be counted as having forfeited their lives, their children remain free. The conqueror's power ends with the defeated men themselves.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "190",
+     "191"
+    ],
+    "note": "Locke says every man is born with two rights: freedom over his own person, and a share in his father's goods. The first means he is not born subject to a government, but giving up his native government also means giving up the inheritance it guarantees.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "192"
+    ],
+    "note": "Locke argues that people descended from those conquered by force keep their ancestors' rights and may throw off a government imposed on them without their consent. He uses the Greek Christians under Turkish rule as his example.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "193"
+    ],
+    "note": "Locke grants, for argument's sake, that a conqueror might own the conquered land, yet argues that absolute power still doesn't follow. Once the conqueror grants estates to the descendants, those estates become their property, which cannot be taken without their consent.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "194"
+    ],
+    "note": "Locke argues that land and goods granted by a conqueror become the grantees' own property, not revocable at the conqueror's will. If conquest could cancel such grants, all free contracts and promises would be meaningless.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "195"
+    ],
+    "note": "Locke argues that rulers, though not necessarily exempt from their country's laws, remain bound by God's and nature's law, especially by promises and oaths. He stresses that even the powerful are small beside God, so their grants bind them.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "196"
+    ],
+    "note": "Locke argues that a conqueror gains rights only over those who actually fought against him, not over their children or non-combatants. He cites Hezekiah's revolt against Assyria to show that throwing off a rule imposed by force is not sinful, even when the subject had sworn to it.",
+    "flags": []
+   }
+  ],
+  "17": [
+   {
+    "refs": [
+     "197"
+    ],
+    "note": "Locke compares usurpation, seizing power unlawfully, to conquest from within. He argues it changes only who rules, not the government's forms and laws, unless the usurper goes beyond the lawful ruler's rights, which becomes tyranny.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "198"
+    ],
+    "note": "Locke argues that a lawful government needs rules for choosing its rulers, not just a form, so anyone who takes power outside those rules has no right to obedience. Only the people's free consent can later give such a usurper legitimacy.",
+    "flags": []
+   }
+  ],
+  "18": [
+   {
+    "refs": [
+     "199"
+    ],
+    "note": "Locke defines tyranny as using power beyond any right, for the ruler's own private advantage rather than the good of those governed. Usurpation, mentioned first, is holding power that another has a right to.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "200"
+    ],
+    "note": "Locke backs his claim that tyranny serves the ruler's private ends by quoting King James I's own speeches of 1603 and 1609. James says a rightful king rules for the people's good and keeps within their laws, while a tyrant treats the kingdom as serving his appetites.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "201"
+    ],
+    "note": "Locke argues that tyranny is not only a fault of monarchy: any government that uses its power to impoverish or subdue the people becomes tyrannical, whether ruled by one person or many. He gives the Thirty at Athens, a tyrant of Syracuse, and the Decemvirs at Rome as examples.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "202"
+    ],
+    "note": "Locke argues that a ruler who uses power beyond what the law grants stops acting as a magistrate and may be resisted like any other wrongdoer. He rejects the idea that high rank or great wealth excuses such overreach, and says it makes the offence worse.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "203",
+     "204"
+    ],
+    "note": "Locke considers the objection that resisting a prince would bring anarchy. He replies that force may be opposed only when it is unjust and unlawful, so resistance is not license for anyone who feels wronged.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "205"
+    ],
+    "note": "Locke says that in some countries the prince's person is sacred and beyond legal challenge, so resistance is aimed at illegal acts by his officers instead. He argues this protects the whole government, since the harm one ruler can do personally is limited.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "206"
+    ],
+    "note": "Locke now argues that the king's immunity does not protect officers who act beyond the law, even under a royal warrant. Authority comes from the law, so an order that exceeds it is void, and resisting such an officer leaves the king himself still protected.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "207"
+    ],
+    "note": "Locke argues resisting unlawful power is justified only when force blocks appeal to law. A robber threatening life may be killed, but a man keeping your money may not, since courts can recover it.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "208"
+    ],
+    "note": "Locke's fourth point: even when a magistrate blocks legal remedies and backs his tyranny with force, resistance by a few wronged individuals will not easily overturn government. Such individuals would perish, and the people as a whole would not join them.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "209"
+    ],
+    "note": "Locke now considers when the wrongs reach the whole people, or threaten everyone's laws, lives and religion, so that resistance becomes likely. He says a ruler who is generally distrusted by the people has put himself in grave danger, and that a well-meaning ruler can easily avoid this.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "210"
+    ],
+    "note": "Locke argues that when a ruler's words and deeds consistently point toward arbitrary power, people cannot help seeing where things are heading and must think about protecting themselves. He illustrates this with a ship's captain who keeps steering for Algiers despite storms.",
+    "flags": []
+   }
+  ],
+  "19": [
+   {
+    "refs": [
+     "211"
+    ],
+    "note": "Locke separates two things: the society itself, the union of people into one body, and the government that rules it. He argues that when conquest breaks up the society, its government cannot survive, since the union that held it together is gone.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "212"
+    ],
+    "note": "Locke now turns to dissolution from within, beginning with the legislature. He argues that the legislature unites the community into one body, so if it is altered or usurped, the government dissolves and the people may set up a new one.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "213",
+     "214"
+    ],
+    "note": "Locke asks who is to blame when a government is dissolved from within, and says this depends on its form, so he imagines a legislature of a hereditary monarch and two assemblies. He then argues that a monarch who rules by his own will rather than the laws has changed the legislature itself.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "215",
+     "216"
+    ],
+    "note": "Locke gives two more ways the legislature is altered: when the prince stops it meeting or acting freely, and when he changes who votes or how elections are held without the people's consent. In each case, he argues, the legislature in fact no longer exists as the people's lawmaking body.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "217",
+     "218"
+    ],
+    "note": "Locke's fourth case: if the prince or legislature hands the people over to a foreign power, the government is dissolved. Locke argues the prince is mainly to blame, since he alone holds the force and offices to pull this off, and the other parts of the legislature are guilty if they help.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "219"
+    ],
+    "note": "Locke names another way a government can be dissolved: the holder of executive power abandons the job, so the existing laws are no longer enforced. Without enforcement, laws no longer hold society together, and Locke concludes that no government is left.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "220"
+    ],
+    "note": "When a government collapses, Locke says the people may set up a new legislature, since a society cannot lose its right to preserve itself. He argues that telling enslaved people they may then reform their government is useless, so they must be able to act before they are fully under tyranny.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "221"
+    ],
+    "note": "Locke now gives a second way governments dissolve: when the legislature or the prince acts against the trust placed in them. The first case is the legislature trying to seize arbitrary power over people's lives, liberties, or property.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "222"
+    ],
+    "note": "Locke argues that a legislature which seeks absolute power over people's lives, liberties, or property breaks faith with those who created it, so the people may take back their power. He adds that a supreme executive who rigs elections or corrupts representatives commits the same breach.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "223"
+    ],
+    "note": "Locke answers an objection that letting people replace their legislature would make government unstable. He replies that people are slow to abandon their old forms, even flawed ones, and points to England's history of returning to its established king, lords and commons.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "224"
+    ],
+    "note": "Locke answers an objection that his view invites rebellion: he replies that any theory of government would face the same risk, since oppressed people will seek relief whatever their rulers are said to be. He adds that history offers many examples.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "225"
+    ],
+    "note": "Locke answers the objection that his theory invites frequent rebellion: revolution comes not from ordinary mistakes but only after a long, visible pattern of abuses that makes the government's aim plain. Such a pattern, he says, can justify replacing rulers, even under ancient names.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "226"
+    ],
+    "note": "Locke argues that recognising a people's right to replace a government that breaks its trust is the best protection against rebellion. Rebels, he says, are those who use force against the laws, and rulers are the most tempted to do so, so warning them of the danger is the best prevention.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "227"
+    ],
+    "note": "Locke argues that whoever uses force to remove the lawful legislature is a rebel, and legislators who use force against the people who entrusted them with power are rebels too. Both bring back the state of war, the lawless condition that civil society was meant to end.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "228"
+    ],
+    "note": "Locke answers critics who say resisting illegal rule invites civil war: he argues that defending your own rights is not the cause of disorder, and he illustrates with robbers and with Polyphemus, the Cyclops who devours Ulysses' men.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "229"
+    ],
+    "note": "Locke asks which arrangement serves mankind better: subjects always exposed to a ruler's unlimited will, or rulers who can sometimes be resisted when they abuse power and destroy rather than protect people's property. The question drives his case for resistance.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "230"
+    ],
+    "note": "Locke answers the objection that letting people resist rulers invites endless unrest: a few restless agitators would only ruin themselves, since people rise only when abuses become general and visible. He then argues that whoever starts the breakdown of government, ruler or subject, bears the greatest guilt.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "231"
+    ],
+    "note": "Locke argues that resisting force is justified against any attacker, and that magistrates are no exception. Those who deny this, he says, forget that officials' greater privileges come from the law and that breaking it is a betrayal of trust, making their offence worse.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "232"
+    ],
+    "note": "Locke argues that anyone who uses force without legal right puts himself in a state of war, so the victim may resist him. He cites the royalist Barclay, who admits that people may sometimes resist a king, which Locke takes as proof that not all resistance is rebellion.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "233"
+    ],
+    "note": "Locke, answering an imagined objection, argues that the people may defend themselves against a king who tyrannizes over the whole community, but may not take revenge on him. This is the core limit on resistance he is drawing from Barclay's own text.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "234"
+    ],
+    "note": "Locke notes that Filmer, a defender of royal power, grants that the people may resist a king, even though he supports absolute monarchy. The point is that Locke's case for resistance is conceded by his opponents as far as this.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "235"
+    ],
+    "note": "Locke mocks Barclay's two limits on resistance: that it must be respectful and cannot involve punishment. He argues that resisting force makes the parties equals, so the resister may punish. Barclay's two cases where a king forfeits his rule are then given, Nero and Caligula.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "236"
+    ],
+    "note": "Locke continues Barclay's second case, in which a king forfeits his crown by placing the kingdom under a foreign power's control, so that the people become free again. Barclay's Scottish example is cited, and the passage ends with the Latin being followed by an English translation.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "237"
+    ],
+    "note": "Locke argues that a king keeps his authority while he remains king, so citizens cannot rise against him; only two conduct-based cases end his kingship. The first is a king plotting to ruin the commonwealth, such as Nero or Caligula.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "238"
+    ],
+    "note": "Locke gives a second case in which a king loses his right to rule: when he makes himself dependent on a foreign power and hands his kingdom over to it. Even if he does not intend harm, he gives up his supreme authority and the people's liberty, so they become free again.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "239"
+    ],
+    "note": "Locke turns Barclay, a defender of absolute monarchy, against himself: Barclay admits a king who loses his authority can be resisted. Locke argues Barclay missed the real reason, which is the king's breach of trust in failing to protect the people's liberty and property.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "240",
+     "241"
+    ],
+    "note": "Locke answers the objection that someone must judge whether a ruler has broken trust: the people do, as a principal judges a deputy. He adds that when no earthly judge exists, each person judges for himself and may appeal to God.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "242"
+    ],
+    "note": "Locke argues that when a ruler and the people dispute a matter the law does not settle, the people should be the judge, since they granted the ruler his trust. If the ruler refuses that, only appeal to heaven remains, and each wronged party must decide for himself when to make it.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "243"
+    ],
+    "note": "Locke concludes that power given to society cannot return to individuals while society lasts, and legislative power given without time limit cannot be taken back by the people. It returns to the people only if a time limit expires or those in authority forfeit it.",
+    "flags": []
+   }
+  ]
+ }
+}

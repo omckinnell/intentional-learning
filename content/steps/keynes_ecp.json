@@ -1,0 +1,2187 @@
+{
+ "work_id": "keynes_ecp",
+ "model": "claude-haiku-5-5",
+ "generated_on": "2026-11-05",
+ "parts": {
+  "preface": [
+   {
+    "refs": [
+     "preface.1",
+     "preface.2",
+     "preface.3",
+     "preface.4",
+     "preface.5"
+    ],
+    "note": "Keynes explains that he served the British Treasury at the Paris Peace Conference and resigned once the draft peace terms could not be changed. He says his objections concern the economic policy of the conference, based on widely known facts.",
+    "flags": []
+   }
+  ],
+  "1": [
+   {
+    "refs": [
+     "1.1"
+    ],
+    "note": "Keynes argues that Europeans have taken their prewar economic arrangements for granted, when they were unusually fragile. He blames Germany for breaking them, but warns that the planned peace settlement could finish the damage.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "1.2",
+     "1.3"
+    ],
+    "note": "Keynes contrasts England, where people carry on as if prewar prosperity will return and even grow, with continental Europe, where the postwar collapse is felt as a threat to survival. The contrast sets up his argument that English complacency misreads the situation.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "1.4"
+    ],
+    "note": "This step is only a section break with no new content. It follows the contrast just drawn between England's apparent prosperity and the crisis facing continental Europe, which Keynes describes as a matter of life and death.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "1.5"
+    ],
+    "note": "Keynes, a British economist at the 1919 Paris peace talks, argues that Europe's nations are so economically and psychologically bound together that a punitive peace against Germany would harm the victors too. He describes Paris as tense and unreal.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "1.6",
+     "1.7",
+     "1.8",
+     "1.9",
+     "1.10",
+     "1.11",
+     "1.12"
+    ],
+    "note": "Keynes says the Paris proceedings seemed both enormously important and empty at once, as if the statesmen's decisions could not shape events. He backs this with lines from Hardy's The Dynasts, where blind, impersonal forces drive history regardless of human will.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "1.13"
+    ],
+    "note": "Keynes describes how the Paris negotiators, who were hearing reports of European misery, felt the peace talks as a nightmare, while London stayed indifferent. He explains that his own view of the Treaty comes from Paris, and he treats the peace as a turning point that could destroy old institutions or create a new world.",
+    "flags": []
+   }
+  ],
+  "2": [
+   {
+    "refs": [
+     "2.1"
+    ],
+    "note": "Keynes opens his account of pre-war Europe by describing it before 1870 as a largely self-sufficient continent, with its population sized to match. The point sets the baseline for the economic changes he goes on to describe.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "2.2"
+    ],
+    "note": "After 1870 Europe's food supply grew easier to get as its population rose, reversing the old pressure of people on food. Keynes calls this era an 'economic Eldorado' that he and his generation grew up in, while noting the trend may have begun turning around around 1900.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "2.3"
+    ],
+    "note": "Keynes says the comfortable pre-1914 generation forgot the gloomy view of the classical economists, especially Malthus, who argued population growth would outrun food supply. The \"Devil\" is Malthus's image for that threat, which Keynes suggests may be returning.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "2.4"
+    ],
+    "note": "Keynes describes the pre-1914 world as a golden age of cheap travel, trade and investment across borders, and says a wealthy Londoner took its security for granted. The point sets up the contrast with the war that ended it.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "2.5",
+     "2.6",
+     "2.7"
+    ],
+    "note": "Keynes begins his list of unstable features in prewar European economy with Germany's population growth, from about 40 million in 1870 to 68 million by 1914. Germany survived only by becoming a large industrial economy that depended on constant, full-speed production and on trade with other countries.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "2.8",
+     "2.9"
+    ],
+    "note": "Keynes now turns to Austria-Hungary, whose population also grew, and argues that the combined population of Germany and Austria-Hungary was a large military force that, if left without the means to live, would threaten European order.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "2.10",
+     "2.11"
+    ],
+    "note": "Keynes notes Russia's population grew even faster than Germany's and was rising by about two million a year before 1914. He argues that such slow demographic pressure may explain the Russian upheaval better than ideas or leaders like Lenin or Nicholas.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "2.12",
+     "2.13",
+     "2.14",
+     "2.15"
+    ],
+    "note": "Keynes describes how low tariffs, stable currencies and secure property let trade flourish across Russia, Germany and Austria-Hungary. German coal output rose from 30 million tons in 1871 to 190 million in 1913.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "2.16",
+     "2.17",
+     "2.18"
+    ],
+    "note": "Keynes argues that Germany was the hub of prewar European trade, so the prosperity of its neighbors depended largely on German growth. He backs this with trade figures showing Germany as a leading customer and supplier to many countries, including Britain.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "2.19",
+     "2.20",
+     "2.21"
+    ],
+    "note": "Keynes now says the economies of Russia, Austria-Hungary and the Balkan states depended heavily on German trade, investment and organization, so that Eastern Europe fell into Germany's industrial orbit. He then notes that this internal dependence alone did not sustain Europe's population, which also relied on shared outside conditions.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "2.22",
+     "2.23"
+    ],
+    "note": "Keynes argues that pre-war European society was arranged to send most new income to the wealthy, who saved and invested rather than spent it. He presents this concentration of wealth as the main justification of the capitalist system.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "2.24",
+     "2.25"
+    ],
+    "note": "Keynes argues that the pre-war buildup of capital depended on a double deception: workers accepted little of the output, while the capitalist class was free to consume its share but in practice saved it. Saving became a moral duty, though its purpose was left unclear.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "2.26"
+    ],
+    "note": "Keynes concedes that the pre-war saving system may have been understood by society as a sacrifice for future progress, not mere exploitation. He notes that the cake was small and the hope was that compound growth would one day allow everyone to share in abundance.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "2.27",
+     "2.28"
+    ],
+    "note": "Keynes warns of two dangers to the saving-and-growth hope: population outrunning savings, and war destroying the accumulated wealth. He argues the pre-war system of saving depended on inequality and fragile attitudes that the war has exposed, so it may not return.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "2.29",
+     "2.30",
+     "2.31"
+    ],
+    "note": "Europe's pre-war habit of saving made possible the large sums it invested overseas, which funded new food, material and transport sources in the Americas and elsewhere. Keynes says Europe reinvested much of the interest earned, as a reserve against future strain.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "2.32"
+    ],
+    "note": "Keynes says Europe's prosperity rested on two things: cheap American food and steady income from past overseas investment. Before the war, the first was already shaky, because population growth in America, especially the United States, was reducing its food surplus.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "2.33"
+    ],
+    "note": "By 1914 America's own wheat needs were nearly matching its harvest, so Europe faced a steady rise in the real cost of wheat. Russia and Romania were a main remaining source of supply that eased the strain.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "2.34",
+     "2.35",
+     "2.36",
+     "2.37",
+     "2.38"
+    ],
+    "note": "Keynes concludes that Europe's dependence on New World food was precarious, and that prewar Europe was already unstable. He then argues that the war had damaged the Continent badly, so the Peace Conference had to restore life as well as deliver justice.",
+    "flags": []
+   }
+  ],
+  "3": [
+   {
+    "refs": [
+     "3.1"
+    ],
+    "note": "Keynes explains that he will look at the personal motives of the men who shaped the peace treaty, to clarify why its economic terms took the form they did. He admits such judgments of motive are uncertain, and he cites the Big Four leaders of 1919.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "3.2"
+    ],
+    "note": "The French, Keynes says, opened the talks with the most extreme demands, a tactic meant to leave room for compromise. Clemenceau gained a reputation for moderation by dropping some of these demands, and Britain and America often let weaker points pass unchallenged.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "3.3",
+     "3.4"
+    ],
+    "note": "Keynes argues that beyond tactics, France had a firm policy, and that Clemenceau alone grasped its consequences, so the Treaty's main economic lines reflect his ideas. Clemenceau's clarity made him stand out among the Council of Four.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "3.5"
+    ],
+    "note": "Keynes describes Clemenceau's appearance and manner at the Council of Four: plain dress, few words, eyes often closed, yet sharp interventions when needed. The detail builds the portrait of the man Keynes sees as the Treaty's guiding mind.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "3.6"
+    ],
+    "note": "Keynes describes how, during interpreted speeches, Lloyd George and Wilson's private talks set off a chaotic crowd of advisers around them, while Clemenceau stayed aloof. The scene shows the Council's disorder and Clemenceau's indifference to side-deals.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "3.7"
+    ],
+    "note": "Keynes now sketches Clemenceau's political outlook: he prizes France above all, believes Germans respond only to intimidation, and sees international relations as a contest of power, with the League of Nations and self-determination treated as mere pretexts.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "3.8"
+    ],
+    "note": "Keynes now turns from Clemenceau's general outlook to the practical facts behind France's demands. Since 1870, Germany's population and industrial strength grew far beyond France's, which stagnated, and this shift is the background for the peace terms France wanted.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "3.9"
+    ],
+    "note": "Keynes describes Clemenceau's view that Europe is locked in recurring conflict, so France's victory is only temporary. On that view, a lenient peace would merely let Germany recover, so harsh guarantees and a 'Carthaginian' peace follow logically.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "3.10",
+     "3.11",
+     "3.12"
+    ],
+    "note": "France's policy aimed to reverse Germany's gains since 1870 by weakening her population and especially her iron, coal and transport economy, so as to restore France's rough balance of power. Keynes presents this as the outlook of an old man fixed on the past rather than a new European order.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "3.13",
+     "3.14"
+    ],
+    "note": "Keynes argues that the harsh French-favoured peace policy is impractical, since the economic forces of the future cannot be reversed. He then turns to ask how Wilson, whose Fourteen Points had raised great hopes, came to accept that policy.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "3.15"
+    ],
+    "note": "After the November 1918 armistice, Keynes describes the hope that Wilson's Fourteen Points would produce a just peace, since Germany had surrendered on the strength of that promise. This sets up his later complaint that the settlement broke it.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "3.16"
+    ],
+    "note": "Keynes describes how Wilson, arriving in Europe after the armies' victory, held unmatched moral prestige and real leverage through American military strength and economic power over a dependent Europe. The passage builds his image as a near-savior, which sets up the expectations the peace settlement would later disappoint.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "3.17",
+     "3.18"
+    ],
+    "note": "Keynes describes how disappointed Europeans, who had trusted Wilson, asked what had gone wrong with the peace. He answers that Wilson was an ordinary, well-meaning man, outmatched by skilled negotiators in face-to-face bargaining.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "3.19"
+    ],
+    "note": "Keynes admits he and others had misjudged Wilson, expecting a strong, learned, eloquent leader who would overcome the obstacles at Paris. The step sets up the contrast with the reality described before it.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "3.20"
+    ],
+    "note": "Keynes gives his first close impression of Wilson, finding his looks impressive but his manner poorly suited to the Peace Conference. He judges Wilson insensitive to people around him, and sets him against Lloyd George, whom he presents as the far more skilled negotiator.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "3.21",
+     "3.22"
+    ],
+    "note": "Keynes asks what kind of man Wilson really was, since he was not a philosopher-king or a businessman. He answers that Wilson's temperament was theological, like a Presbyterian or Nonconformist minister, rather than intellectual.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "3.23"
+    ],
+    "note": "Keynes now argues that Wilson's admired peace program was vague in practice: the President, he says, had no concrete plan for turning his Fourteen Points into a treaty, though his sympathizers assumed he did.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "3.24"
+    ],
+    "note": "Keynes argues Wilson was poorly informed about Europe and too slow in debate to match Lloyd George, so he could not make the small concessions that win negotiations. He could only resist by refusing outright, as over Fiume.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "3.25"
+    ],
+    "note": "Keynes says Wilson did not draw on his advisers, who were used only occasionally, and that Colonel House lost influence. Wilson was therefore left alone with sharper negotiators and tended to accept their plans and data.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "3.26",
+     "3.27"
+    ],
+    "note": "Keynes describes how Wilson, lacking his own prepared plans, was pushed into a stance of constant objection and compromise over drafts written by the French or British. Wilson's sensitivity to being called \"pro-German\" made it harder for him to hold firm.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "3.28"
+    ],
+    "note": "Wilson, facing French and British demands he cannot force through, weighs three options (drag on, walk out, or appeal to the public) and rejects each as risky. He prefers keeping his influence to protect the League of Nations, which Clemenceau has signaled he would accept at a price.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "3.29"
+    ],
+    "note": "Wilson, isolated in Paris and feeling his popular support fading at home and abroad, lacks the sympathy and encouragement he needs. Keynes presents this loss of morale as weakening Wilson's resolve during the Conference.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "3.30",
+     "3.31"
+    ],
+    "note": "Wilson drops his plan to sail home and gives way to compromise, but Keynes says his rigid, principled temperament then makes him treat the Fourteen Points as binding text to be reinterpreted, rather than bargaining openly for what he can get.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "3.32",
+     "3.33",
+     "3.34"
+    ],
+    "note": "Wilson now insists that any compromise must fit the words of his Fourteen Points, so the Allies must show it does. Keynes says this led to clever, deceptive wording that made the Treaty's language insincere. The quoted witches' couplet from Macbeth is his mocking image of the process.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "3.35",
+     "3.36"
+    ],
+    "note": "Keynes shows how the Treaty's wording hides its real effect: Austria's union with Germany is barred unless the League's Council, which needs unanimity, consents, and Danzig is called a \"Free\" City yet falls under Polish customs, railways and foreign affairs.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "3.37",
+     "3.38",
+     "3.39"
+    ],
+    "note": "Keynes lists more Treaty provisions that dress French aims in the language of self-determination and freedom, then claims Wilson's moral position collapsed when he accepted that pensions could count as German-caused civilian damage. Keynes calls the argument sophistry.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "3.40",
+     "3.41"
+    ],
+    "note": "Keynes suggests Wilson sincerely believed the Treaty matched his earlier promises, so he could not accept Germany's objection that it broke them. Keynes calls this a psychological defence against admitting the contradiction.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "3.42",
+     "3.43",
+     "3.44"
+    ],
+    "note": "Clemenceau got his way in keeping the Germans out of the talks. The President, unwilling to admit the Treaty broke his earlier pledges, refused Lloyd George's last-minute push for moderation.",
+    "flags": []
+   }
+  ],
+  "4": [
+   {
+    "refs": [
+     "4.1",
+     "4.2",
+     "4.3"
+    ],
+    "note": "Keynes says the Paris peace talks were driven by territory, power and revenge, not Europe's economic survival. He then argues that the Allies were bound by earlier promised terms, a point many English readers misunderstand.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "4.4"
+    ],
+    "note": "Keynes traces the exchange of notes between Germany and President Wilson in October 1918, in which Germany accepted the Fourteen Points as the basis for peace. This matters because it shows the Allies were bound to those terms before the Armistice, not free to write their own.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "4.5"
+    ],
+    "note": "On November 5, 1918, the Allied governments replied to Germany's acceptance of the Fourteen Points, agreeing to peace on those terms but with two qualifications. The second, on reparation, limits the promise by making Germany compensate the Allies for civilian and property damage, which is the key point here.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "4.6",
+     "4.7"
+    ],
+    "note": "Keynes argues that the exchange of notes between Germany and the Allies formed a binding contract, made more solemn because Germany disarmed on the strength of it. He admits some terms were vague, but says certain key issues were settled clearly.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "4.8",
+     "4.9"
+    ],
+    "note": "Keynes lists the parts of Wilson's Fourteen Points and later speeches that he treats as binding terms of the armistice contract. He picks out the promises on trade, armaments, colonies, invaded territory, Alsace-Lorraine, Poland and the League.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "4.10",
+     "4.11"
+    ],
+    "note": "Keynes now quotes two speeches by President Wilson, one to Congress in February 1918 and one in New York in September 1918, which set out principles he says bear on the German Treaty. The key points are no annexations or punitive damages, self-determination, and an impartial peace with no selfish economic blocs.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "4.12",
+     "4.13"
+    ],
+    "note": "Keynes says the Fourteen Points, which Germany accepted as the basis for its armistice on November 5, 1918, were lost at Paris, with their spirit dropped and their wording partly ignored or twisted. He then notes that the German reply to the draft treaty argued that the draft broke those terms, but the Allies paid it little attention.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "4.14",
+     "4.15",
+     "4.16"
+    ],
+    "note": "Keynes says national leaders can be vindictive, and that the German reply failed to expose the treaty's insincerity. He sets justice aside to examine the treaty's wisdom and economic consequences.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "4.17",
+     "4.18",
+     "4.19"
+    ],
+    "note": "Keynes sets out the three pillars of pre-war German economy: overseas trade, coal and iron, and transport and tariffs. He argues the Treaty aims to destroy them, mainly the first two, starting with the shipping losses under item I.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "4.20",
+     "4.21"
+    ],
+    "note": "Keynes argues the treaty strips Germany of its merchant fleet, so its trade must depend on foreign shipping and goodwill. It also hands over its overseas colonies and their government property without payment, while Germany still owes the debts that financed them.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "4.22",
+     "4.23"
+    ],
+    "note": "Keynes now shows that the colonial terms reach private German citizens, not just the state, which was unusual for such cessions. Their colonial property and contracts can be seized without compensation, with proceeds going first to Allied creditors and then to Reparation.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "4.24"
+    ],
+    "note": "Germany loses sovereignty and influence over its former overseas colonies, and German individuals living or owning property there lose their legal status and protection. Keynes is stressing that the harm reaches private citizens, not just the state.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "4.25"
+    ],
+    "note": "German private property in Alsace-Lorraine, worth far more than the colonies, goes to France without compensation unless France chooses exceptions. Public property passes to France, but Germany keeps the provinces' public debts.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "4.26"
+    ],
+    "note": "Keynes turns from colonies and Alsace-Lorraine to a broader seizure of German private property. He says the German delegates objected strongly, and that the treaty breaks with the older rule separating a state's property from its citizens' property.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "4.27",
+     "4.28",
+     "4.29"
+    ],
+    "note": "Keynes now sets out the treaty's main clauses on seizing German private property abroad, noting they overlap. The first clause lets Allied governments liquidate German assets in their territories, with proceeds going first to private debts and claims, and the balance optionally to Germany rather than reparations.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "4.30"
+    ],
+    "note": "Keynes explains that the expropriation rules grew out of a proposed wartime clearing-house scheme for enemy debts, which was meant to be mutual. He then shows how Allied victory let the Allies tilt the arrangement heavily in their own favor.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "4.31"
+    ],
+    "note": "Keynes now turns to Article 260, which lets the Reparation Commission seize German rights and interests in utilities and concessions across Russia, China, Turkey, Austria, Hungary, Bulgaria and newly created states. He argues this cuts Germany off from neighboring markets where it might otherwise rebuild its economy.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "4.32",
+     "4.33"
+    ],
+    "note": "Keynes argues the Reparation Commission would take on a huge, messy task in disordered lands, and that its office would attract greedy concession-hunters. He also notes that the forced list of German holdings is legally doubtful, though Allied pressure could enforce it.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "4.34"
+    ],
+    "note": "Keynes now describes a third clause letting the Reparation Commission demand up to $5 billion in specific German property, at home or abroad, until May 1921. He notes this is a new principle: the payer no longer chooses how to pay, so the Commission could seize key enterprises.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "4.35",
+     "4.36"
+    ],
+    "note": "Keynes sums up the three provisions: together they let the Allies strip Germany of all her property and business abroad, and of its connections, in the former allies' and neighbors' territories. He adds that a few further clauses are minor but show how thorough the plan was.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "4.37",
+     "4.38",
+     "4.39"
+    ],
+    "note": "This step lists the Treaty's catch-all clauses, which strip Germany of any rights or privileges outside its European borders, including in China, Egypt and Morocco. It also bars German participation in international financial bodies. These close off gaps the earlier clauses might have missed.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "4.40",
+     "4.41",
+     "4.42",
+     "4.43"
+    ],
+    "note": "Keynes moves from minor treaty clauses to the coal and iron provisions, which he argues matter more because Germany's industrial strength rests on the Ruhr, Upper Silesia and Saar coalfields. He suggests the Treaty's extreme demands may be impossible to carry out.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "4.44",
+     "4.45"
+    ],
+    "note": "Keynes begins listing four ways the Treaty weakens Germany's coal supply, starting with the Saar mines. They pass to France outright as reparation, though a League of Nations administration and a later vote on the territory's future sovereignty apply.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "4.46"
+    ],
+    "note": "Keynes notes that the world already sees the Saar transfer as unfair and dishonest, and that the coal compensation is handled elsewhere in the Treaty. He then gives the German representatives' argument that the Saar population is long-settled German and has resisted French rule before.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "4.47",
+     "4.48",
+     "4.49"
+    ],
+    "note": "Keynes argues that France's seizure of Saar coal is unjustified despite precedent and Allied promises. He then turns to Upper Silesia, a major German coalfield to be ceded to Poland, showing how these losses cut Germany's coal supply by about a third.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "4.50",
+     "4.51"
+    ],
+    "note": "Germany must hand France coal each year to replace output lost in northern French mines destroyed in the war, capped at 20 million tons a year for five years, then 8 million. Keynes calls this reasonable on its own, but only if Germany keeps enough other resources to pay.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "4.52",
+     "4.53",
+     "4.54",
+     "4.55",
+     "4.56",
+     "4.57"
+    ],
+    "note": "Germany must also deliver coal or coke as part of reparations, in kind rather than cash, to France, Belgium, Italy and Luxemburg. Keynes notes these deliveries are on top of the Saar cession and the Northern France compensation, totalling about 25 million tons a year.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "4.58",
+     "4.59",
+     "4.60",
+     "4.61",
+     "4.62",
+     "4.63"
+    ],
+    "note": "Keynes checks whether Germany can produce the promised coal. After losing territory, its 1913 output would leave about 78,000,000 tons for domestic use, against 139,000,000 tons consumed before the war, a shortfall he treats as decisive.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "4.64"
+    ],
+    "note": "Keynes argues the 1913 figures overstate what Germany can now produce. Output fell in 1918 and 1919 because of a shorter working day, worn-out mining equipment, malnourished miners and war losses, and German authorities expect the loss to be about 30 per cent.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "4.65",
+     "4.66"
+    ],
+    "note": "Keynes works through rough coal arithmetic: after lost territory and mine losses, Germany's output falls to about 100 million tons, while she needs about 110 million at home plus 40 million promised to the Allies. He concludes the export demand cannot be met.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "4.67"
+    ],
+    "note": "Keynes argues that the treaty's coal clauses are dangerous because France and Italy, facing a desperate European coal shortage, will insist on them even though the promised German deliveries look unrealistic. Unlike the inflated reparation figures, these clauses will not simply be dropped.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "4.68"
+    ],
+    "note": "Keynes concedes that France and Italy have a strong case for keeping German coal, since German industry losing it and their own industry suffering are both real. He warns that pursuing these Treaty rights beyond what wisdom recommends will spread harm across Central Europe.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "4.69"
+    ],
+    "note": "Keynes argues that if France and Italy take German coal, neighboring countries that relied on German coal, such as Austria and Germany's northern and neutral neighbors, will lose supplies. He notes these countries now trade by barter because money has lost its reliable value.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "4.70",
+     "4.71"
+    ],
+    "note": "Keynes argues that if Germany must supply coal to France and Italy under the treaty, its neighbors will go without, and that Europe's coal must be shared by need rather than by whichever claimant pushes hardest. He also notes the European Coal Commission as a useful step, though he defers his own proposals.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "4.72",
+     "4.73",
+     "4.74"
+    ],
+    "note": "Keynes argues that losing the Alsace-Lorraine iron-ore fields, which supplied about 75 per cent of Germany's ore in 1913, is effectively unavoidable. The open question is whether Germany may buy that ore back, and France's choice is shaped by mixed economic motives.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "4.75",
+     "4.76"
+    ],
+    "note": "France, now holding the Lorraine ore, may try to build its own iron industry rather than rely on German furnaces, which would take time and uncertain coal supplies. Keynes argues that political borders will override economic logic here, reducing Europe's iron output.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "4.77",
+     "4.78"
+    ],
+    "note": "Keynes now applies the same argument to Upper Silesia, where German coal supports blast furnaces that would lose their iron ore if the region passed to Poland. He argues the treaty would damage productive organization and waste labor moving coal and iron across political borders.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "4.79",
+     "4.80",
+     "4.81",
+     "4.82"
+    ],
+    "note": "Keynes now turns to transport and tariff clauses, which he calls minor irritations rather than major economic blows. The key point is that Germany must grant most-favored-nation treatment and Alsace-Lorraine free exports, while Germany gets no reciprocal rights.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "4.83",
+     "4.84"
+    ],
+    "note": "Keynes notes that Germany must, for set periods, keep its tariffs low on Allied goods, including luxuries like wine and silk, while Luxemburg loses its place in the German Customs Union. He argues this drains German foreign currency needed for necessities and reparations.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "4.85"
+    ],
+    "note": "The Treaty lets the Allies impose a separate customs regime on the German Rhineland under occupation, which would cut that region off economically from the rest of Germany. Keynes suggests this reflects French hopes of detaching the left bank of the Rhine from Germany.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "4.86",
+     "4.87"
+    ],
+    "note": "The Treaty limits Allied railway demands on Germany to freight and passenger rate fairness for Allied goods and travel, then turns to the surrender of rolling stock: locomotives and wagons, including those in ceded territories, which Keynes expects to disrupt Germany's transport badly.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "4.88",
+     "4.89"
+    ],
+    "note": "Keynes argues that the rolling-stock losses can eventually be replaced, but that Germany's railways were already badly run down, so the Treaty's further losses will worsen the coal and export problems for some time. He then turns to the Treaty's river clauses, which he calls unjustified interference.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "4.90",
+     "4.91"
+    ],
+    "note": "Keynes shows that most major German rivers begin or end outside Germany, and that only some of them really serve other states. He argues that international regulation suits such rivers, but the Treaty uses that principle to take Germany's whole river system out of its control.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "4.92",
+     "4.93"
+    ],
+    "note": "The Treaty hands control of the Elbe, Oder, Danube and Rhine to International Commissions, with broad powers over works, finances, charges and navigation. Keynes accepts the principle of free transit but objects that voting is weighted to leave Germany in a clear minority.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "4.94",
+     "4.95",
+     "4.96",
+     "4.97"
+    ],
+    "note": "Germany's great rivers pass to foreign-dominated commissions, and further clauses hand over ships and Rhine rights to France. Keynes sums up the economic terms as comprehensive, overlooking little that might impoverish Germany.",
+    "flags": []
+   }
+  ],
+  "5": [
+   {
+    "refs": [
+     "5.1",
+     "5.2"
+    ],
+    "note": "Keynes explains that the Allies' claims for reparations from Germany were limited by President Wilson's Fourteen Points and related statements. Only damage to civilians and their property from German aggression counts, and Wilson ruled out contributions and punitive damages.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.3"
+    ],
+    "note": "Keynes rejects the argument that the Armistice phrase preserving future Allied claims erased the earlier Fourteen Points terms, calling it a routine legal caveat. He notes the Allies themselves later accepted that the November 5 Note governs reparations.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.4"
+    ],
+    "note": "Keynes now turns to the phrase in the November 5 Note about damage to civilians and their property, which he calls simple yet open to dispute. Some argue it covers the whole war cost, since war taxes harm civilians; he notes the wording is clumsy but says drafting errors should not cancel victors' rights.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.5"
+    ],
+    "note": "Keynes argues the phrase should be read in light of the Fourteen Points, which covered only damage in invaded territory. The Allies' added wording was meant to extend that to sea and air losses, not to cover the whole cost of the war.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.6",
+     "5.7",
+     "5.8",
+     "5.9",
+     "5.10",
+     "5.11",
+     "5.12",
+     "5.13"
+    ],
+    "note": "Keynes now asks what Britain and France could actually claim from Germany under the wartime pledges, judged strictly. He lists the categories: civilian damage, mistreatment of interned civilians, and looting and fines in occupied territory. General war costs and lost trade are excluded.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.14",
+     "5.15",
+     "5.16",
+     "5.17"
+    ],
+    "note": "Keynes lists France's further claim for deportation and forced labor, then a more doubtful item: relief costs for feeding French civilians in occupied areas. He then turns to Belgium, whose claims for general war costs rest on the invasion's breach of international law.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.18"
+    ],
+    "note": "Keynes asks whether Germany can be held liable for damage caused by its wartime allies (Austria-Hungary, Bulgaria, Turkey), not only by German forces. The Fourteen Points do not settle this, and Keynes doubts a strict reading supports such claims.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.19",
+     "5.20",
+     "5.21"
+    ],
+    "note": "Keynes argues that the Allies must share whatever they recover from Germany in proportion to their claims, rather than letting the strongest take the most. Because Germany's capacity to pay will likely cover its own debts, the question of its liability for allied damage matters little.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.22"
+    ],
+    "note": "Keynes argues that the physical damage in the invaded areas, though vivid to a traveler in France in 1918-19, has been greatly exaggerated, and that some governments exploited the public's feelings about it. He is setting up his own estimate of what Germany can pay.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.23"
+    ],
+    "note": "Keynes argues that popular belief overstates Belgium's war damage: the fighting touched only a small area, most of the country and its cities survived, and the rebuilding cost is modest. He calls Belgium's large damage claims irresponsible.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.24",
+     "5.25",
+     "5.26",
+     "5.27"
+    ],
+    "note": "Keynes sets out an official 1913 Belgian wealth survey, which totals about $5.9 billion, and compares it with neighboring countries' wealth per head. He then argues that Belgium's real war losses are far below the claims made against Germany.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.28"
+    ],
+    "note": "Keynes argues that France suffered far more destruction than Belgium, and that Belgium is wrongly seen as the war's main victim. He ranks Serbia and France as the heaviest sufferers and says France has the strongest claim on generosity.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.29",
+     "5.30"
+    ],
+    "note": "Keynes argues Belgium's special place in public sympathy comes from 1914, while its relative losses fell behind by 1918, and that France's damage was also exaggerated. He says both claims should be stated truthfully, not inflated.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.31"
+    ],
+    "note": "Keynes argues that French estimates of war damage to house property are far too high, and checks them against official wealth figures. He concludes that physical damage in Northern France is likely about $2.5 billion, close to an independent French authority's figure.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.32",
+     "5.33"
+    ],
+    "note": "Keynes now turns to official French figures, which are far higher than his own estimate. He notes that Dubois and Loucheur were advocating French claims, so their numbers may be inflated. He then adds allowances for levies and shipping losses, raising the French claim to $4,000,000,000 in all.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.34"
+    ],
+    "note": "Keynes contrasts an earlier French estimate with a September 1919 speech by Finance Minister Klotz, which put French damage claims at about six times Keynes's own figure. He argues that such an inflated claim cannot be justified and warns that its eventual exposure could damage the French government.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.35",
+     "5.36"
+    ],
+    "note": "Keynes argues that British claims for war damage would mostly be for lost ships and their cargoes, since damage to civilian property is small by comparison. He estimates the shipping losses at about $2.7 billion, using replacement-cost assumptions he admits are rough.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.37",
+     "5.38"
+    ],
+    "note": "Keynes adds the air raid and civilian claims to Britain's shipping losses, reaching a total of $2.85 billion, and notes this is close to France's claim. He then estimates claims from Italy, Serbia, Roumania and other countries at about $1.25 billion total, admitting the data is weak.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.39",
+     "5.40",
+     "5.41",
+     "5.42"
+    ],
+    "note": "Keynes totals the claims of Belgium, France, Britain and the other Allies to about $10.6 billion. He says this is only a rough estimate, but it lies within a range he considers reliable, and he suggests Germany could be asked for a fixed sum of $10 billion.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.43",
+     "5.44",
+     "5.45"
+    ],
+    "note": "Keynes says the Allies' claim was settled by politics, not fairness: at the Armistice, leaders expected to recover only direct war damage, not a full indemnity. He notes the French disagreed, while Britain held this view.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.46",
+     "5.47"
+    ],
+    "note": "A month after the Armistice, Keynes argues the Allies now knew Germany was defeated, and that Lloyd George called a snap election to lock in his personal power before postwar problems weakened him. Keynes calls this a political immorality driven by private ambition.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.48"
+    ],
+    "note": "The campaign for the 1918 election stalls because the government has no clear platform, so Lloyd George's advisers push him toward a sharper, more aggressive appeal. Keynes presents this as a tactical panic rather than a real threat to the Coalition's hold on power.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.49"
+    ],
+    "note": "The Prime Minister, putting his return to power first, adopts the harsh indemnity demands of Australian leader Hughes and press baron Northcliffe. This silences critics and gives his party a campaign slogan.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.50"
+    ],
+    "note": "Keynes describes how Lloyd George, facing the 1918 election, publicly hinted at harsh German reparations while privately doubting them, avoiding firm commitments. Keynes presents this as a weakness: the Prime Minister followed the popular mood rather than his own judgment.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.51",
+     "5.52",
+     "5.53"
+    ],
+    "note": "In late 1918, politicians and the press pushed harder for punishing Germany. Barnes called for hanging the Kaiser, Lloyd George promised Germany would pay the war's costs, and the Times said public anger demanded tougher talk.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.54"
+    ],
+    "note": "On December 9, Sir Eric Geddes, a British minister, gives a crude election speech demanding Germany be stripped of its wealth. Keynes is showing how public rhetoric hardened as the vote approached, which he treats as a disgrace.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.55",
+     "5.56",
+     "5.57",
+     "5.58"
+    ],
+    "note": "Lloyd George's December 11 election manifesto is quoted in full, and Keynes calls it a far cruder version of the earlier pledges. He treats the shift as a sign that the Prime Minister gave way to popular demands for harsh terms on Germany.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.59",
+     "5.60"
+    ],
+    "note": "Keynes says the Prime Minister never claimed Germany could pay the whole war cost, yet his supporters campaigned as if it could, and voters came to believe it. The result was a Commons pledged far beyond his own promises.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.61"
+    ],
+    "note": "Keynes argues that Lloyd George went to Paris bound by election promises to demand from Germany more than the armistice terms allowed, breaking a solemn wartime agreement. He condemns this as a betrayal of the very principles the war was fought to defend.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.62"
+    ],
+    "note": "Keynes argues that the British campaign to make Germany pay the full costs of the war was a serious political mistake. He says the Conference's real dangers were economic, such as food, coal and transport, and that the indemnity dispute clouded any sensible discussion of them.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.63"
+    ],
+    "note": "Keynes argues that Europe cannot recover without generosity from America, and that Britain should have proposed a concrete package early at the Conference: cancelling inter-Allied debts, fixing Germany's payment at $10 billion, and guaranteeing credit. He presents these as practical, not utopian.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.64"
+    ],
+    "note": "Keynes now turns back to Paris, arguing that France and Italy faced far worse finances than Britain, since their budgets could not balance without German reparations. Once it became clear Germany could not pay, their finance ministers were left with no defensible position.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.65"
+    ],
+    "note": "Keynes argues that because politicians had promised large German payments, any honest calculation of what Germany could pay was ruled out from the start. Without a truthful basis, workable financial policy was impossible, so he calls for a generous approach instead.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.66"
+    ],
+    "note": "Keynes now contrasts Clemenceau's wish to cripple Germany with Klotz's urgent need for money, and says their clash produced incompatible Treaty provisions. Clemenceau is the French premier and Klotz the French finance minister; \"Carthaginian Peace\" means a harshly punitive peace.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.67",
+     "5.68"
+    ],
+    "note": "Keynes skips the Allied wrangling and turns to which costs Germany could fairly be made to pay. Lloyd George's pledge to make Germany cover the full war cost was untenable under the Armistice terms.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.69"
+    ],
+    "note": "Keynes quotes Articles 231 and 232 of the Treaty, showing how their wording was built to satisfy both Wilson, who wanted only moral responsibility, and Lloyd George, who wanted broad financial liability. The ambiguity is the point.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.70",
+     "5.71"
+    ],
+    "note": "Keynes now turns from the wording of Article 232 to its substance in Annex I. He finds that most of its paragraphs claim damage to civilians and property that the pre-Armistice terms arguably covered, and calls these claims just.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.72",
+     "5.73"
+    ],
+    "note": "Paragraph 4 claims for mistreated prisoners of war, a doubtful but small item. Paragraphs 5 to 7 claim Allied family allowances and pensions, adding about twice all other claims combined.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.74"
+    ],
+    "note": "Keynes argues that the case for counting pensions and separation allowances as war damage looks sympathetic, since widows and families lose income just as property owners lose homes. He notes the criterion was arbitrary and that a stricter test would have unfairly favored some Allies.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.75"
+    ],
+    "note": "Keynes argues that the sentimental case for counting pensions and separation allowances is empty, since state recovery of those costs helps taxpayers just as general war costs would. Under the pre-Armistice terms, he holds, such claims were not allowed, because the agreed categories covered only direct damage to civilians and property.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.76"
+    ],
+    "note": "Keynes says the British demand for war costs, including pensions, was a compromise between Lloyd George's election promise to make Germany pay the full cost of the war and the Armistice pledge the Allies had given Germany. Lloyd George is praised as a skilled tactician.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.77",
+     "5.78"
+    ],
+    "note": "The Treaty sets no fixed sum for Germany's debt, which Keynes calls very inconvenient for both sides. He explains that naming a figure was impossible: any number for Germany's ability to pay would disappoint public hopes, and any figure for war damage would be hard to defend.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.79",
+     "5.80"
+    ],
+    "note": "Keynes explains why the Treaty names no sum for Germany's payments: politicians feared any figure would disappoint or be disputed. He then offers his own estimate of the claim for pensions, which would be calculated using French rates.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.81",
+     "5.82"
+    ],
+    "note": "Keynes gives his estimate of pensions and separation allowances owed under Annex I: about $25 billion, split among Allied claimants. He says he is more confident in the total than in the division, and that adding it brings the claim against Germany to about $40 billion.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.83"
+    ],
+    "note": "Keynes examines the Treaty's requirement that Germany pay $5,000,000,000 before May 1, 1921, and argues that its discretionary exemption for food and raw materials does not make the demand harmless. He doubts the sum can be paid in time and warns that administering it would damage Central European trade.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.84",
+     "5.85"
+    ],
+    "note": "Keynes now sets out the bond terms behind the reparation demand: Germany owes $10 billion more in bearer bonds, with yearly charges rising to about $900 million, and possibly $1.4 billion if a further $10 billion is issued. Bearer bonds are unregistered securities payable to whoever holds them.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.86"
+    ],
+    "note": "Keynes now adds the final layer of Germany's liability: after the first $25 billion, further bonds must be issued until the full enemy debt is covered. Using his own estimate of $40 billion, the remaining $15 billion would push yearly payments to about $2.15 billion before any repayment of principal.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.87"
+    ],
+    "note": "Keynes argues the deferred interest makes the burden far worse: unpaid sums compound at 5 per cent, so the debt grows even while Germany pays. He works through the numbers to show that the debt would keep rising until Germany paid well above the earlier figures.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.88",
+     "5.89"
+    ],
+    "note": "Keynes argues that Germany cannot possibly pay the rising sum the Treaty demands, so unless the Treaty changes she is effectively bound to surrender her whole surplus output indefinitely. He adds that the Commission's discretionary powers do not remove this burden.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.90",
+     "5.91",
+     "5.92",
+     "5.93",
+     "5.94",
+     "5.95",
+     "5.96"
+    ],
+    "note": "Keynes moves to a new section on Germany's capacity to pay, listing three ways Germany could discharge the debt: transferable wealth, property in ceded territory, and annual payments. Goods physically taken from occupied lands are set aside as separate restitution.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.97",
+     "5.98"
+    ],
+    "note": "Keynes begins estimating what Germany could pay immediately, starting with gold. He reckons the Reichsbank's gold, after returning Russian gold, at about $577 million, and gold and silver together at roughly $625 million at the Armistice.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.99"
+    ],
+    "note": "After the Armistice the Allies fed Germany, and Germany paid for the food largely with its Reichsbank gold, over $250 million by mid-1919. Keynes presents this as the main source of ready money available, which cut into the gold once expected for reparations.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.100",
+     "5.101",
+     "5.102"
+    ],
+    "note": "Germany was allowed to export more gold to pay debts abroad, so the Reichsbank's gold reserve fell from $575 million to $275 million by September 1919. Keynes argues that seizing all of the remainder would wreck the mark's value.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.103",
+     "5.104",
+     "5.105"
+    ],
+    "note": "Keynes concludes little gold can meet the $5 billion initial payment due by 1921. He values German shipping at $600 million and pre-war foreign investments at $6.25 billion, which he thinks too high.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.106",
+     "5.107",
+     "5.108"
+    ],
+    "note": "Keynes now subtracts from the estimated $6.25 billion of German foreign investments. Assets seized in Allied countries and the US mostly go to private claims first, and investments in Russia, Austria-Hungary and the Balkans are now worth little.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.109"
+    ],
+    "note": "Keynes now turns to Germany's wartime sales of foreign investments, mainly in the United States and neutral Europe, which left little to hand over as reparation. He notes that the amounts claimed for these sales may be overstated, and that by mid-1919 Germany's holdings there were negligible.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.110",
+     "5.111"
+    ],
+    "note": "Keynes argues that after the Armistice German holders of foreign securities moved them abroad, since bearer bonds were easy to smuggle and hard to stop. He concludes that little foreign wealth is likely left to pay reparations.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.112",
+     "5.113",
+     "5.114"
+    ],
+    "note": "Keynes estimates how much German foreign investment could be counted toward reparations, admitting the figures are guesswork. He values the Austro-Hungarian, Russian, Romanian and Turkish holdings at about $2.5 billion in total, mostly from pre-war records.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.115",
+     "5.116",
+     "5.117"
+    ],
+    "note": "Keynes estimates how much German overseas wealth was lost through resales, collateral pledges, and hidden assets during the war. His rough total is about $5 billion, leaving about $1.25 billion theoretically still available to pay reparations.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.118"
+    ],
+    "note": "Keynes doubts Germany still holds the $1.25 billion of saleable securities counted earlier. Listing her remaining overseas holdings, he finds only small sums, so the Allied reparations body may need years before selling them.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.119",
+     "5.120",
+     "5.121",
+     "5.122",
+     "5.123",
+     "5.124",
+     "5.125",
+     "5.126",
+     "5.127"
+    ],
+    "note": "Keynes adds up what Germany could hand over quickly: gold and silver, ships, and foreign securities, giving a maximum of about $1.25 to $1.75 billion by May 1921. He also notes that property in ceded territory mostly goes to pay private German debts, not reparations.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.128",
+     "5.129"
+    ],
+    "note": "Keynes now sets aside state property in the lost territories that Germany gets no credit for, leaving a few smaller items he estimates at about $150 million in total. He thinks that is generous, since Poland is unlikely to pay anything in cash.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.130",
+     "5.131",
+     "5.132"
+    ],
+    "note": "Keynes now adds the value of material Germany surrendered under the Armistice, mainly rolling stock, which gives a book credit rather than cash. He then deducts the cost of Allied occupation, leaving roughly $500 million to $1 billion for reparations.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.133"
+    ],
+    "note": "Keynes argues that whatever Germany's surrendered goods are worth will have to be returned to Germany so it can buy essential food and raw materials before May 1921. The Allies may allow some of this, but how much is uncertain.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.134",
+     "5.135"
+    ],
+    "note": "Keynes concludes that the Reparation Commission can expect little beyond the hypothetical $500 million to $1 billion, since Belgium has a separate prior claim to the first $500 million. Other Allies are therefore unlikely to receive much before May 1921.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.136",
+     "5.137"
+    ],
+    "note": "Keynes argues that Germany's capacity to pay annual tribute is much reduced by the war: lost territory, colonies, coal and iron, dead men, ruined currency and more. He notes that many indemnity estimates nonetheless assume Germany will trade far more than before.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.138",
+     "5.139"
+    ],
+    "note": "Keynes argues that the form of payment matters little; Germany can only pay over time by exporting more than it imports. So a realistic estimate must start from her pre-war trade figures and her overall productive capacity.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.140"
+    ],
+    "note": "Keynes compares Germany's pre-war imports and exports and finds she imported more than she exported, so her trade balance could not have funded reparations. Her foreign income from investments and shipping, now largely lost, had covered that gap, so she must first cut consumption and raise output.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.141",
+     "5.142"
+    ],
+    "note": "Keynes now lists Germany's main export goods for 1913, such as iron, machinery, coal and textiles, which together make up about two-thirds of exports. Their share suggests which trades would have to recover for Germany to pay its way.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.143"
+    ],
+    "note": "This table lists the main German import goods of 1913 by value, grouped as raw materials and as food and tobacco. Raw materials and foodstuffs together make up about 63.6 percent of the total imports shown, a point that supports the earlier claim about trade dependence.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.144",
+     "5.145",
+     "5.146"
+    ],
+    "note": "This step gives the rest of the 1913 German import figures: manufactures, which are a small share, and a large unlisted category, then a list of Germany's chief exports. Keynes is showing which goods Germany bought and sold before the war.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.147"
+    ],
+    "note": "Keynes lists Germany's main exports and argues that competition with Britain in these goods would be serious if German sales grew. He then shows that cotton and wool depend on imported raw materials and that lost territory removed Germany's iron and coal capacity, so growth is limited.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.148"
+    ],
+    "note": "Keynes goes through the remaining German export goods and finds little hope of growth: cereals are a net import, and sugar, paper, leather, furs and silk each face limits from imports, competitors, or France. He also rejects paying the indemnity in potash, which is too small and which France would resist.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.149"
+    ],
+    "note": "Keynes examines Germany's imports and finds that most are raw materials and food, which cannot be cut much without hurting German exports or workers' efficiency. Only luxuries like coffee, tobacco and beer offer any real saving.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.150",
+     "5.151",
+     "5.152"
+    ],
+    "note": "Keynes breaks down Germany's 1913 trade by country, showing that over half its exports went to Entente nations. He concludes that a large rise in German exports would therefore mean flooding neutral markets, unless the Allies agree to take German goods.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.153",
+     "5.154"
+    ],
+    "note": "Keynes tests whether Germany could greatly raise its export surplus after the peace, given conditions the Allies would impose, and concludes that for most goods little is practicable. Coal, wool, and cotton are the main limits, since German output of iron, coal and raw materials is constrained.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.155",
+     "5.156",
+     "5.157"
+    ],
+    "note": "Keynes argues that Germany has few goods it could sell abroad in the quantities needed to pay large annual sums. He then makes a generous guess at how much her trade balance could improve, and doubts even that could be sustained for thirty years.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.158",
+     "5.159"
+    ],
+    "note": "Keynes turns the $500 million yearly tribute into a capital sum of about $8.5 billion, then concludes Germany's safe maximum total payment is $10 billion. He compares this with France's 1871 indemnity to show how heavy the figure would be.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.160"
+    ],
+    "note": "Keynes considers one extra source of payment: German labor sent to rebuild the devastated areas. He argues this could add only a limited amount, since it depends on how many workers Germany could keep there and how many Belgians and French would accept them.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.161",
+     "5.162",
+     "5.163"
+    ],
+    "note": "Keynes concludes that Germany cannot pay $25 to $40 billion, and that claims of hundreds of millions of pounds a year lack specifics. He adds that a much larger sum might be extracted only if the Allies first rebuilt German industry for years.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.164",
+     "5.165"
+    ],
+    "note": "Keynes sets aside two assumptions: that the value of money stays stable, so a gold payment keeps its real weight, and that technology does not transform productivity. He admits these could change the estimate, but treats them as remote possibilities.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.166"
+    ],
+    "note": "Keynes argues that because long-term forecasts of Germany's ability to pay are unreliable, policy should rest on evidence for the next five or ten years. Uncertainty about the distant future does not justify claiming Germany can pay $50 billion.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.167",
+     "5.168",
+     "5.169"
+    ],
+    "note": "Keynes asks why people so readily believed politicians' inflated claims about German payments. He first blames the war's wrecked sense of money, then sets out a plausible-looking argument based on Germany's total annual output and its unspent armaments budget.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.170"
+    ],
+    "note": "Keynes begins rebutting the argument that Germany can easily pay large annual sums. He says it overlooks two errors: Germany's future savings will be far smaller than before the war, because of territorial losses, lost overseas income, and pensions. Germany's lost income and the wartime depletion of its resources are the reasons given.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.171"
+    ],
+    "note": "Keynes argues that even a German surplus of savings does not show how much Germany can pay abroad, because turning domestic labor into export work would lose efficiency and need heavy capital. Earlier figures are thus challenged as a measure of tribute.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.172",
+     "5.173",
+     "5.174",
+     "5.175"
+    ],
+    "note": "Keynes now turns to the Reparation Commission, which he argues deserves close study because it has no precedent and may shape European life. It was given broad powers over Germany's economy, partly to collect a sum not yet fixed, and to settle issues the Treaty left open.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.176",
+     "5.177"
+    ],
+    "note": "This step sets out where the Reparation Commission's powers are written down, in the German Treaty and the parallel Austrian and Bulgarian treaties. It then describes which Allied delegates sit on it and when, showing how the body is composed.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.178",
+     "5.179"
+    ],
+    "note": "The Commission usually decides by majority vote, but certain key matters, such as cancelling German debt, need unanimity. It has full executive power, a large staff, and Paris headquarters, and Keynes stresses that it will control Central Europe's economic future.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.180",
+     "5.181"
+    ],
+    "note": "The Reparation Commission is given two jobs: fixing the exact sum Germany owes, and setting a thirty-year payment schedule. Keynes stresses that it acts as both party and judge, since Germany gets only a hearing and no vote.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.182",
+     "5.183",
+     "5.184"
+    ],
+    "note": "The Commission is given sweeping powers over German taxation, property and foreign utility interests. It can make Germany's taxes first pay reparations, seize German property wherever it lies, and take over German-owned utilities abroad. Keynes presents these powers as far-reaching.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.185",
+     "5.186",
+     "5.187",
+     "5.188",
+     "5.189"
+    ],
+    "note": "Keynes lists more powers given to the Reparation Commission, here covering how much property Germany keeps, valuing ceded property without appeal, setting yearly payments in kind, restitution, and handling all receipts and German bonds.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.190",
+     "5.191",
+     "5.192",
+     "5.193",
+     "5.194"
+    ],
+    "note": "The Commission's remaining duties include dividing public debts among the ceded and former Austro-Hungarian territories and winding up the Austro-Hungarian Bank. Its broad power over Germany's economy, including taxation and reparation deliveries, matters because the Treaty's demands exceed Germany's capacity.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.195",
+     "5.196"
+    ],
+    "note": "Germany agrees in the Treaty to accept the Reparation Commission's powers, to give it information, and to pass any laws needed to enforce them. Keynes then quotes the German Financial Commission's protest that this ends German self-government and leaves Germany under its creditors' control.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.197"
+    ],
+    "note": "The Allies reject the German complaint, insisting the Reparation Commission is a narrow body that only sets amounts, checks Germany's capacity to pay, and reports defaults, with no power to run German institutions or force particular methods of payment.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.198"
+    ],
+    "note": "Keynes argues the Allies' reply understates the Reparation Commission's power. Article 430 lets the Commission order immediate reoccupation by armed force if it finds Germany in default, and Keynes notes the Commission, not the League, makes that decision.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.199",
+     "5.200"
+    ],
+    "note": "Keynes reports that Viennese hope a visiting Reparation Commission will bring relief, since Austria has nothing to give. He suggests that the Commission, with its real powers, might yet become an economic body serving European recovery rather than only a tool of reparations.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.201",
+     "5.202"
+    ],
+    "note": "Germany's counter-proposal tried to appear to offer about $25 billion, a figure the public had come to expect, while really offering much less. Keynes says the trick was too transparent to fool the Allies and would have served Germany better if it had been candid.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.203"
+    ],
+    "note": "Germany's counter-offer of $25 billion comes with conditions: Germany keeps its territory, colonies, and ships, and the Treaty's restrictions are dropped. Its payment is also reduced by credits for military materials, ceded territories and Allied debts.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.204",
+     "5.205",
+     "5.206"
+    ],
+    "note": "Keynes works out what Germany's $25 billion offer is really worth under the Treaty's terms: about $7.5 billion after deducting disallowed credits and discounting the deferred payment. He also notes the offer was conditional and vaguely worded.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.207"
+    ],
+    "note": "The Allies reply to Germany's counter-proposal by offering a way to fix Germany's total reparations debt earlier than May 1921: Germany could submit a lump-sum offer within four months of signing the Treaty, and the Allies would answer within two months.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.208",
+     "5.209",
+     "5.210"
+    ],
+    "note": "Germany may offer a lump sum to settle its whole reparation debt, but only after consulting the Allies, and only on the Treaty's terms, which are not open to debate. Keynes doubts such talks will achieve much, though they could reopen the question.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "5.211",
+     "5.212",
+     "5.213",
+     "5.214",
+     "5.215",
+     "5.216"
+    ],
+    "note": "Keynes argues that reducing Germany to servitude is wrong on moral grounds alone, whatever its economic results or its claimed basis in justice. He adds that nations should not punish children for the wrongs of their parents or rulers. The passage ends with footnotes on the investment estimates.",
+    "flags": []
+   }
+  ],
+  "6": [
+   {
+    "refs": [
+     "6.1",
+     "6.2"
+    ],
+    "note": "Keynes argues the Treaty of Versailles offers no plan for economic recovery in Europe, from defeated Germany to the new states and Russia. He says the Council of Four, the Allied leaders, ignored these problems and treated reparations only as a political matter.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "6.3"
+    ],
+    "note": "Keynes now stops discussing the Paris conference and the Treaty. He will turn to Europe's present condition, and he will no longer separate the effects of the War from the effects of the Peace.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "6.4"
+    ],
+    "note": "Keynes sets out the basic situation of Europe after the war: a dense population dependent on imported food and raw materials, now partly cut off, with no quick escape by emigration. He argues the chief danger is mass starvation and the social breakdown that could follow.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "6.5"
+    ],
+    "note": "Keynes quotes the German Economic Commission's May 1919 report to the Peace Conference, which argues that the treaty's terms would cut German food imports and industry so sharply that millions would die. The report's warnings support Keynes's own argument about the danger of mass starvation in Europe.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "6.6",
+     "6.7"
+    ],
+    "note": "Keynes says the German report's warning is unanswerable and applies equally to Austria, and that the real problem is that population has grown beyond what the changed conditions can support. He then lists three causes: falling output, broken transport and trade, and Europe's inability to buy overseas supplies.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "6.8"
+    ],
+    "note": "Keynes argues Europe's productivity has fallen sharply after the war, citing causes such as political disorder, exhaustion, underfeeding, and unemployment. He stresses Hoover's warnings and notes that German workers and capital may have little reason to produce, given reparations.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "6.9"
+    ],
+    "note": "Keynes gives concrete figures for the fall in European output: coal down 30 per cent, German food productivity and livestock quality sharply lower, and food shortages in Russia, Hungary and Austria. He adds that the numbers are so grim they are hard to believe.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "6.10"
+    ],
+    "note": "Keynes argues that even where coal and grain exist, broken railways stop goods moving and broken currencies stop them selling. Russia, Poland, Romania and Hungary are singled out as especially badly off in transport, which he calls essential to modern industrial life.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "6.11",
+     "6.12"
+    ],
+    "note": "Keynes sums up the European crisis: farmers cannot sell surplus food to towns, factories lack materials, and so each population cannot pay for imports it needs. He cites Herbert Hoover's estimate that Europe supports 100 million more people than it can feed without imports.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "6.13"
+    ],
+    "note": "Keynes turns to currency. He opens with Lenin's supposed view that debasing money destroys capitalism, then explains how inflation arbitrarily transfers wealth, undermines trust, and turns business into gambling.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "6.14",
+     "6.15"
+    ],
+    "note": "Keynes agrees with Lenin that currency debasement undermines capitalism, and says European governments, weak and reckless, are doing this during and after the war. They blame \"profiteers,\" though profits are a result of rising prices, not their cause.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "6.16"
+    ],
+    "note": "Keynes says Europe's capitalists have lost their nerve and may fall by their own hand, with ministers like Klotz and Lloyd George helping, as a hidden historical force, the Immanent Will, drives events.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "6.17"
+    ],
+    "note": "Keynes describes how wartime governments printed money to cover costs they could not meet by loans or taxes, so currencies in Russia, Austria-Hungary and Germany became nearly worthless abroad, while Italy, France and Britain also lost value.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "6.18"
+    ],
+    "note": "Even where paper money has lost value abroad, it still buys goods at home, because people trust that state money will regain value and laws try to hold domestic prices. Keynes argues this trust and legal control keep worthless notes circulating, which he sees as a temporary, misleading support.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "6.19"
+    ],
+    "note": "Keynes argues that forcing sellers to accept worthless paper money at controlled prices discourages production and pushes trade back toward barter. Letting prices rise freely exposes the money's worthlessness, but at the cost of putting necessities out of reach of most people.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "6.20",
+     "6.21"
+    ],
+    "note": "Keynes argues that price controls against inflation do even more harm to foreign trade: imported goods cost more than local prices allow, so the government must import and resell them at a loss. He then contrasts Germany, cut off by the Blockade, with France and Italy, whose imports were paid by allies.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "6.22"
+    ],
+    "note": "Keynes shows that Germany's prices have not risen enough to match its falling currency, so German goods are cheap abroad and imports are too costly for most Germans. He adds that uncertainty over the mark's future value makes foreign credit risky for merchants, which blocks trade revival.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "6.23",
+     "6.24"
+    ],
+    "note": "Keynes sums up three separate obstacles to German trade revival: mismatched domestic and world prices, merchants lacking foreign credit, and an unstable currency. He then turns to France, whose apparently stronger currency rests on foreign loans that cannot last.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "6.25",
+     "6.26"
+    ],
+    "note": "Keynes says Italy faces a similar problem to France: its currency has fallen further, but it suffers from lost tourist and emigrant income, lost Austrian trade, and dependence on imports, leaving a serious excess of imports. He adds that government budgets worsen both countries' inflation and trade problems.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "6.27"
+    ],
+    "note": "France raised far less tax than Britain during the war, and its budget deficit is huge. Officials rely on German reparations they themselves doubt, and cover the gap by printing more Bank of France notes, which feeds the inflation.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "6.28"
+    ],
+    "note": "Italy's finances look somewhat better than France's, but Prime Minister Nitti's 1919 election letter lists alarming figures: state spending about triple revenue, state industries running at a loss, and a debt growing by a billion lire a month.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "6.29",
+     "6.30",
+     "6.31"
+    ],
+    "note": "Keynes argues that Germany, Russia, Poland, Hungary and Austria are in still worse financial shape than France and Italy, with Germany's spending far above its tax income. He then concludes that inflation and budget collapse will persist and hinder Europe's recovery.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "6.32"
+    ],
+    "note": "Keynes sets aside Russia, Hungary and Austria, whose collapse he treats as a warning. He argues that prolonged economic hardship can end in political upheaval, and that the rest of Europe may face the same fate.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "6.33",
+     "6.34",
+     "6.35",
+     "6.36",
+     "6.37",
+     "6.38",
+     "6.39"
+    ],
+    "note": "Keynes ends the chapter by asking how much suffering people can endure and where they might turn to escape it, a question he leaves unanswered. The rest is footnote tables of French and Italian trade figures, which he says show that the apparent prosperity is spurious.",
+    "flags": []
+   }
+  ],
+  "7": [
+   {
+    "refs": [
+     "7.1"
+    ],
+    "note": "Keynes admits his criticism of the Paris peace may be one-sided and warns that gloomy predictions can seem too bad to be true. He says he will turn to remedies, but first asks readers to weigh England and Russia as contrasts.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "7.2"
+    ],
+    "note": "Keynes sets Britain apart from the Continental Europe he has been describing: he sees no real chance of catastrophe there, though its problems are serious and rooted in the nineteenth-century economic order and rising food costs.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "7.3",
+     "7.4"
+    ],
+    "note": "Keynes sets Britain's lasting troubles against Central Europe's famine, disease and anarchy, urging readers to look at Russia, Hungary and Austria. With the Paris chance gone, the task is steering economic forces toward recovery.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "7.5",
+     "7.6",
+     "7.7",
+     "7.8",
+     "7.9",
+     "7.10",
+     "7.11"
+    ],
+    "note": "Keynes argues that the Paris Conference's methods and leaders must be replaced before Europe's problems can be fixed, since they cannot undo their course. He then previews a four-part program, starting with revising the Treaty of Versailles.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "7.12"
+    ],
+    "note": "Keynes asks whether the Treaty can be changed by lawful means. He cites Wilson and Smuts, who argue that the League of Nations, created by the Treaty, will allow gradual revision of its terms, including reparations and territorial settlements.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "7.13",
+     "7.14",
+     "7.15"
+    ],
+    "note": "Keynes asks whether the League's Article XIX can deliver the treaty revisions Wilson and Smuts promised. He points to Article V's unanimity rule, arguing that the League could only advise reconsideration, so it would achieve little.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "7.16"
+    ],
+    "note": "Keynes argues that even if public opinion gives the League influence, its unanimity rule and the Assembly's clumsiness let diplomats block change. He says Articles V and X tilt it toward keeping existing borders and arrangements, and that some former opponents now welcome it for that reason.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "7.17"
+    ],
+    "note": "Keynes concedes the League's real flaws but argues against dismissing it, and says revision of the treaty should be pursued through the League first, using public opinion and financial pressure, while hoping the new governments act wisely.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "7.18",
+     "7.19",
+     "7.20",
+     "7.21"
+    ],
+    "note": "Keynes sets aside the Treaty's detailed reparation claims and proposes a fixed total for Germany's payments, plus a lump sum for surrendered property. This is his first concrete revision, aimed at making the reparation burden manageable.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "7.22",
+     "7.23",
+     "7.24"
+    ],
+    "note": "Keynes proposes the remaining $7.5 billion be paid interest-free in thirty yearly instalments from 1923, and that the Reparation Commission be dissolved or moved under the League. Seizure of German private property abroad would largely end.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "7.25",
+     "7.26"
+    ],
+    "note": "Keynes's proposal now turns to Austria, which he says should not be asked for reparations, and then to coal. Germany would deliver coal to France to replace mines destroyed in the war, with annual limits and a lapse if Upper Silesia is lost.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "7.27",
+     "7.28"
+    ],
+    "note": "This step sets out terms for the Saar coalfield and Upper Silesia. Germany would regain the Saar mines and territory after ten years, in exchange for French access to iron-ore, while Upper Silesia would be decided by a plebiscite that favours keeping its coal districts with Germany.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "7.29",
+     "7.30"
+    ],
+    "note": "Keynes now turns to coal and tariffs: a League-linked Coal Commission would advise on coal distribution, and a Free Trade Union would bar protective tariffs among members, with Germany and others compelled to join for ten years.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "7.31",
+     "7.32",
+     "7.33",
+     "7.34"
+    ],
+    "note": "Keynes argues that a moderate reparations burden would let Germany keep its industry running, and that a Free Trade Union could offset the economic damage caused by the many new national borders created after the war.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "7.35"
+    ],
+    "note": "Keynes answers critics who fear the proposed Free Trade Union would revive Germany's old Mittel-Europa domination, arguing it is open to all and privileges none. He then argues that how we treat Germany depends on whether we see former enemies as permanently untrustworthy, a view he warns would bring ruin.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "7.36",
+     "7.37"
+    ],
+    "note": "Keynes says the earlier proposals are not enough alone, and that France, which would lose on paper, needs relief elsewhere. He then turns to two further remedies: settling debts among the Allies and providing credit so Europe can rebuild its working capital.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "7.38"
+    ],
+    "note": "Keynes argues that if Germany's reparations are cut, the remaining payments should go first to repair the areas invaded in the war, and Britain should give up its own cash claims. He ties this to Britain's broken wartime promises.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "7.39",
+     "7.40",
+     "7.41"
+    ],
+    "note": "Keynes argues that once reparations are settled, Britain and the United States should cancel the debts the Allies owe each other from the war. The table lists these loans, totalling about $19.9 billion, by lender and borrower.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "7.42",
+     "7.43"
+    ],
+    "note": "Keynes totals the war loans among the Allies, nearly $20 billion, and works out who would gain or lose if all were forgiven. Because much of the British lending went to Russia and is doubtful, he argues the real cost to Britain is small and the main burden falls on the United States.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "7.44"
+    ],
+    "note": "Keynes argues that the United States deserves credit for its wartime financial help and for Herbert Hoover's relief work in 1919, which he says prevented Europe's collapse. He hints that Europe owes gratitude for both.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "7.45"
+    ],
+    "note": "Keynes notes that praising American aid assumes it was a gift, not a loan. If Europe must repay the $10 billion with 5 percent compound interest, America's sacrifice looks much smaller.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "7.46"
+    ],
+    "note": "Keynes argues that arguments about who sacrificed more are pointless, then gives figures showing Britain's war burden was heavier than America's relative to its wealth. The point is that Britain's request for repayment or relief is made with its own sacrifice in view.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "7.47",
+     "7.48"
+    ],
+    "note": "Keynes sets aside the dispute over which country sacrificed more, and turns to the wider future. He warns that without the proposed settlement, the Allies would end up paying heavy sums to one another rather than receiving reparations from Germany.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "7.49"
+    ],
+    "note": "Keynes argues that the Allies' debts to one another are tied to anger over German reparations: Italy, Britain and France each feel burdened by what they owe their own partners, and so a settlement of inter-Allied debt must come first.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "7.50"
+    ],
+    "note": "Keynes argues that enforcing the Allies' war debts would crush them and breed resentment, making friction and attempts to evade payment likely for years. Forgiving the debts, he suggests, would foster goodwill among the former partners.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "7.51"
+    ],
+    "note": "Keynes argues that war debts threaten financial stability, since repudiating external debts can become a political issue. Creditor nations may then be tied to the debtors' governments and economic systems, which he calls a stronger entanglement than alliances.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "7.52"
+    ],
+    "note": "Keynes argues that the web of war debts, owed between governments and to citizens, is artificial and harmful, and that a sweeping cancellation or 'bonfire' of it is needed. He supports a capital levy to clear internal debt, but says debts between governments carry their own dangers.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "7.53"
+    ],
+    "note": "Keynes argues that cross-border lending before the mid-1800s was rare, and that today's private loans, such as those from Europe to Argentina, survive only because they are backed by real assets. Bankers wrongly assume that a far larger system of debt between governments would work the same way.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "7.54",
+     "7.55"
+    ],
+    "note": "Keynes doubts that the bankers' view of international debts as a natural, lasting order holds. He argues that peoples will not, for long, hand over part of their daily output to pay foreign debts they see as unjust, so such payments will not last.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "7.56",
+     "7.57",
+     "7.58"
+    ],
+    "note": "Keynes argues that if generosity and self-interest point the same way, a policy that builds friendship between nations also serves the lender's lasting interests. He then proposes a temporary international loan, since Europe needs immediate help to restart production, with the United States likely bearing most of the cost.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "7.59"
+    ],
+    "note": "Keynes now lists the main objections to an international loan: America's reluctance to get involved again and its lack of spare capital, and the fear that Europe would waste the money. He also says aid to Germany would only let the Allies strip it again.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "7.60"
+    ],
+    "note": "Keynes grants the objections to lending to Europe stand for now and would refuse current governments. He argues America should still aid Europe if its peoples turn to reconciliation, using conditions to back peace-minded parties.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "7.61",
+     "7.62",
+     "7.63"
+    ],
+    "note": "Keynes describes America's wish to step back from Europe's tangled, violent problems, then answers with a quoted line of despair and a question: should America turn away from Europe, given what Europe has meant to her and the world?",
+    "flags": []
+   },
+   {
+    "refs": [
+     "7.64",
+     "7.65"
+    ],
+    "note": "Keynes now asks what form American aid should take, sketching a proposed international loan of about $1,000,000,000 to European countries. The loan would be repaid in full and rank ahead of reparations and war debts, with borrowers pledging reparation and customs receipts as security.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "7.66",
+     "7.67",
+     "7.68"
+    ],
+    "note": "Keynes proposes that expenditure from the loan be supervised only in general terms, and that a matching guarantee fund, contributed by League of Nations members, could support a currency reorganization. He ends by saying such plans are not yet practical until public opinion changes.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "7.69",
+     "7.70",
+     "7.71"
+    ],
+    "note": "Keynes turns to Russia, saying little is known of it, and argues that fear of a Russia-Germany alliance and fear of Bolshevism pull against each other. Those who want to fight Bolshevism can only rely on reactionaries in Russia and the German establishment, which is why intervention policy is inconsistent.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "7.72"
+    ],
+    "note": "Keynes argues the Allies at Paris are caught between fearing a radical revolution in Germany and fearing a reactionary one, so they distrust the moderate German government they need. Spartacism is the Spartacist radical socialist movement; Brandenburg stands for Prussian militarism.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "7.73",
+     "7.74"
+    ],
+    "note": "Keynes turns to Poland, which France is cast to build up as a strong ally, and argues that Poland cannot survive economically unless Germany and Russia recover. He then dismisses the schemes of Allied diplomacy as fantasy and intrigue.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "7.75",
+     "7.76"
+    ],
+    "note": "Keynes sets aside power politics and turns to economics: Russia once supplied much of Western and Central Europe's grain, and he argues that blockading Russia would hurt Europe's own food supply, not just Russia.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "7.77"
+    ],
+    "note": "Keynes argues that Russian grain exports will recover only slowly, because peasants lack tools, have few manufactured goods to buy with their produce, and the transport system has decayed so surpluses cannot reach the cities.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "7.78"
+    ],
+    "note": "Keynes argues only German enterprise can quickly restore Russian farm output and transport, as Britain, France and America cannot. He expects revived trade to weaken violent extremism in Russia.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "7.79",
+     "7.80"
+    ],
+    "note": "Keynes argues Britain should drop its blockade of Russia and help Germany rebuild trade with Eastern Europe, since economic ties bind the markets together. He admits many readers will object on hatred or prejudice, and he argues that such feelings would hurt Britain's own economy.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "7.81",
+     "7.82"
+    ],
+    "note": "Keynes argues that revolution is unlikely to cure Central Europe's economic misery, since it offers the desperate no real improvement. He suggests the likelier outcome is a slow, quiet decline in living standards, which will harm everyone over time without a dramatic shock.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "7.83",
+     "7.84"
+    ],
+    "note": "Keynes argues that events are now beyond statesmen's control, so the only lever left is changing opinion through truth and education. He then says that in autumn 1919 people are too exhausted to feel concern beyond their own material lives.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "7.85",
+     "7.86",
+     "7.87"
+    ],
+    "note": "Keynes closes the chapter with lines quoted from Shelley's *Prometheus Unbound*, describing a despairing, paralysed humanity, then argues that opinion has not yet formed and says his book is meant to help form it. The step explains his purpose in writing.",
+    "flags": []
+   },
+   {
+    "refs": [
+     "7.88",
+     "7.89",
+     "7.90",
+     "7.91",
+     "7.92"
+    ],
+    "note": "The book ends here with its final line and then footnotes. The last footnote tables U.S.-related trade figures for 1913 to 1919 and argues the import surplus looks worse than it is, because British 'invisible' earnings such as shipping fees probably remain high.",
+    "flags": []
+   }
+  ]
+ }
+}

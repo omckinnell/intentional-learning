@@ -3,13 +3,16 @@ import { notFound } from "next/navigation";
 import { Suspense } from "react";
 
 import { BackLink } from "@/components/back-link";
+import { ChangeTopic } from "@/components/change-topic";
 import { GuideSheet } from "@/components/guide-sheet";
 import { PassageList } from "@/components/passage-list";
 import { RecordReading } from "@/components/record-reading";
+import { StepAnchor } from "@/components/step-anchor";
 import {
   getConnections,
   getOnboarding,
   getPart,
+  getStep,
   getSummaries,
   getWork,
   type PartPage,
@@ -37,9 +40,15 @@ export default function ReaderPage(props: Props) {
   );
 }
 
+/** Step by step is how a text opens (D-064); "Full text" reads the part straight through. */
 async function Reader({ params, searchParams }: Pick<Props, "params" | "searchParams">) {
   const { work: workId, part: partKey } = await params;
-  const from = Number((await searchParams).from ?? 0);
+  const query = await searchParams;
+  if (query.view !== "full") {
+    const step = Number(query.step ?? 0);
+    return <StepReader workId={workId} partKey={partKey} index={Number.isInteger(step) && step > 0 ? step : 0} />;
+  }
+  const from = Number(query.from ?? 0);
   const offset = Number.isInteger(from) && from > 0 ? from : 0;
 
   const page = await getPart(workId, partKey, offset);
@@ -52,7 +61,12 @@ async function Reader({ params, searchParams }: Pick<Props, "params" | "searchPa
 
   return (
     <>
-      <BackLink href={base}>{page.work_title}</BackLink>
+      <div className="flex items-center justify-between gap-3">
+        <BackLink href={base}>{page.work_title}</BackLink>
+        <Link href={`${base}/${page.part.key}`} className="flex min-h-11 items-center text-[14px] font-medium">
+          Step by step
+        </Link>
+      </div>
       <header className="flex flex-col gap-1">
         <h1
           className={`font-serif leading-snug font-semibold ${
@@ -84,14 +98,14 @@ async function Reader({ params, searchParams }: Pick<Props, "params" | "searchPa
       <nav aria-label="Keep reading" className="mt-4 flex flex-col gap-3 border-t border-rule pt-5">
         {morePassages ? (
           <Link
-            href={`${base}/${page.part.key}?from=${shownTo}`}
+            href={`${base}/${page.part.key}?view=full&from=${shownTo}`}
             className="flex min-h-12 items-center justify-center rounded-full bg-accent px-5 text-[15px] font-medium text-surface no-underline hover:text-surface"
           >
             Continue this section
           </Link>
         ) : page.next_part ? (
           <Link
-            href={`${base}/${page.next_part.key}`}
+            href={`${base}/${page.next_part.key}?view=full`}
             className="flex min-h-12 flex-col items-center justify-center rounded-full bg-accent px-5 text-center text-[15px] font-medium text-surface no-underline hover:text-surface"
           >
             Next: {page.next_part.label}
@@ -101,7 +115,7 @@ async function Reader({ params, searchParams }: Pick<Props, "params" | "searchPa
         )}
         {page.previous_part && page.offset === 0 && (
           <Link
-            href={`${base}/${page.previous_part.key}`}
+            href={`${base}/${page.previous_part.key}?view=full`}
             className="flex min-h-11 items-center justify-center text-[14px] text-ink-muted no-underline"
           >
             Previous: {page.previous_part.label}
@@ -124,7 +138,10 @@ async function accountLevel(token: string | null, workId: string) {
   return onboarding?.starting_points.find((c) => c.starting_point === work?.starting_point)?.level ?? null;
 }
 
-async function Guide({ page }: { page: PartPage }) {
+/** What the guide needs from a page of text: a full part, or one step of it. */
+type GuidePage = Pick<PartPage, "work_id" | "work_title" | "part" | "passages">;
+
+async function Guide({ page }: { page: GuidePage }) {
   const token = await readerAccessToken();
   const signedIn = signInConfigured ? Boolean(token) : null;
   const [summaries, connections, level] = await Promise.all([
@@ -147,6 +164,94 @@ async function Guide({ page }: { page: PartPage }) {
       signedIn={signedIn}
       accountLevel={level}
       />
+    </>
+  );
+}
+
+/**
+ * One step (D-064): a few passages, the guide's short note on them, and the reader's choice of
+ * what comes next: Continue, or Change topic. Nothing moves on by itself.
+ */
+async function StepReader({ workId, partKey, index }: { workId: string; partKey: string; index: number }) {
+  const step = await getStep(workId, partKey, index);
+  if (!step) notFound();
+  const base = `/read/${step.work_id}`;
+  const here = `${base}/${step.part.key}`;
+  const title = step.part.label ?? step.work_title;
+  const last = step.index === step.total - 1;
+  const connections = await getConnections(step.work_id, step.part.key);
+
+  return (
+    <>
+      <StepAnchor workId={step.work_id} partKey={step.part.key} refs={step.passages.map((p) => p.ref)} />
+      <div className="flex items-center justify-between gap-3">
+        <BackLink href={base}>{step.work_title}</BackLink>
+        <Link href={`${here}?view=full`} className="flex min-h-11 items-center text-[14px] font-medium">
+          Full text
+        </Link>
+      </div>
+      <header className="flex flex-col gap-1">
+        <h1
+          className={`font-serif leading-snug font-semibold ${
+            isMostlyUppercase(title) ? "text-[15px] tracking-[0.02em]" : "text-[19px]"
+          }`}
+        >
+          {title}
+        </h1>
+        {step.total > 1 && (
+          <p className="text-[13px] text-ink-muted">
+            Step {step.index + 1} of {step.total}
+          </p>
+        )}
+      </header>
+
+      <PassageList passages={step.passages} partLabel={step.part.label} modernAvailable={step.modern_spelling_available} />
+
+      {step.note && (
+        <aside aria-label="Guide's note" className="rounded-[14px] bg-accent-wash px-4 py-3">
+          <p className="text-[12px] font-semibold text-accent-deep">Guide&apos;s note</p>
+          <p className="text-[15px] leading-relaxed text-ink">{step.note}</p>
+          <p className="mt-1 text-[11px] text-ink-muted">Written by the guide (AI) from this step&apos;s passages.</p>
+        </aside>
+      )}
+
+      <Suspense fallback={null}>
+        <Guide page={step} />
+      </Suspense>
+
+      <nav aria-label="Next" className="mt-2 flex flex-col gap-3 border-t border-rule pt-5">
+        {!last ? (
+          <Link
+            href={`${here}?step=${step.index + 1}`}
+            className="flex min-h-12 items-center justify-center rounded-full bg-accent px-5 text-[15px] font-medium text-surface no-underline hover:text-surface"
+          >
+            Continue
+          </Link>
+        ) : step.next_part ? (
+          <Link
+            href={`${base}/${step.next_part.key}`}
+            className="flex min-h-12 flex-col items-center justify-center rounded-full bg-accent px-5 text-center text-[15px] font-medium text-surface no-underline hover:text-surface"
+          >
+            Next: {step.next_part.label}
+          </Link>
+        ) : (
+          <p className="text-center text-[14px] text-ink-muted">That&apos;s the end of the work.</p>
+        )}
+        <ChangeTopic
+          workId={step.work_id}
+          workTitle={step.work_title}
+          nextPart={last ? null : step.next_part}
+          connections={connections}
+        />
+        {step.index > 0 && (
+          <Link
+            href={`${here}?step=${step.index - 1}`}
+            className="flex min-h-11 items-center justify-center text-[14px] text-ink-muted no-underline"
+          >
+            Back a step
+          </Link>
+        )}
+      </nav>
     </>
   );
 }

@@ -1,0 +1,475 @@
+{
+ "work_id": "epictetus_enchiridion",
+ "model": "claude-haiku-5-5",
+ "generated_on": "2026-11-05",
+ "parts": {
+  "1": [
+   {
+    "refs": [
+     "1"
+    ],
+    "note": "Epictetus sorts things into those within our control (opinions, desires, aversions, our own acts) and those outside it (body, property, reputation, office), and says only the first are truly ours. He then advises that, faced with harsh appearances, we should test whether they concern what is in our power.",
+    "flags": []
+   }
+  ],
+  "2": [
+   {
+    "refs": [
+     "2"
+    ],
+    "note": "Epictetus argues that desire and aversion both rest on hopes we cannot control. He advises turning aversion only toward what is within our power, and setting desire aside for now.",
+    "flags": []
+   }
+  ],
+  "3": [
+   {
+    "refs": [
+     "3"
+    ],
+    "note": "Epictetus advises that when you love or value something, you should silently remind yourself what it really is, such as a mortal object or person. This way, losing it will disturb you less.",
+    "flags": []
+   }
+  ],
+  "4": [
+   {
+    "refs": [
+     "4"
+    ],
+    "note": "Epictetus advises rehearsing an everyday act, like bathing, in advance: picture the likely annoyances and resolve to keep your will in line with nature, so that setbacks don't upset you. Being vexed at what happens would break that resolve.",
+    "flags": []
+   }
+  ],
+  "5": [
+   {
+    "refs": [
+     "5"
+    ],
+    "note": "Epictetus argues that people are upset not by events themselves but by their judgments about events, using death as the example. He concludes that when we are troubled we should blame our own opinions rather than other people.",
+    "flags": []
+   }
+  ],
+  "6": [
+   {
+    "refs": [
+     "6"
+    ],
+    "note": "Epictetus says pride is misplaced when it rests on what belongs to someone else, like a horse's beauty. What is truly yours is how you handle appearances, so pride is fitting only when you use them in line with nature.",
+    "flags": []
+   }
+  ],
+  "7": [
+   {
+    "refs": [
+     "7"
+    ],
+    "note": "Epictetus compares life to a sea voyage: take small pleasures like a shell or bulb while ashore, but keep watch for the captain's call and be ready to leave them at once. The point is that worldly attachments, even family, should not hold you back from being ready to depart.",
+    "flags": []
+   }
+  ],
+  "8": [
+   {
+    "refs": [
+     "8"
+    ],
+    "note": "Epictetus advises that you should not want events to go the way you wish, but should want things to be as they actually happen. Doing so, he says, brings a calm, untroubled life.",
+    "flags": []
+   }
+  ],
+  "9": [
+   {
+    "refs": [
+     "9"
+    ],
+    "note": "Epictetus argues that bodily hindrances like disease or lameness impede the body but not the will, which stays free unless we choose to let it be hindered. He suggests applying this to every misfortune: it may block something else, but not the self.",
+    "flags": []
+   }
+  ],
+  "10": [
+   {
+    "refs": [
+     "10"
+    ],
+    "note": "Epictetus advises that when something happens to you, you should ask what inner capacity you have to meet it. He gives examples: temperance against desire, endurance against pain, patience against insults.",
+    "flags": []
+   }
+  ],
+  "11": [
+   {
+    "refs": [
+     "11"
+    ],
+    "note": "Epictetus advises treating loss as return: what we have is lent, so when it is taken back we should say we gave it back, not that we lost it. He uses the traveller at an inn to show how to hold possessions while they last.",
+    "flags": []
+   }
+  ],
+  "12": [
+   {
+    "refs": [
+     "12"
+    ],
+    "note": "Epictetus argues that anxious worries about money and household discipline should be dropped if you want to improve. He starts with small losses, such as spilled oil or stolen wine, and says peace of mind is worth their cost. Your calm, he says, should not depend on your slave.",
+    "flags": []
+   }
+  ],
+  "13": [
+   {
+    "refs": [
+     "13"
+    ],
+    "note": "Epictetus advises that to make moral progress you should accept looking foolish about outward matters and distrust any reputation for importance. He argues you cannot fully attend to both your inner will and external things, so caring for one means neglecting the other.",
+    "flags": []
+   }
+  ],
+  "14": [
+   {
+    "refs": [
+     "14"
+    ],
+    "note": "Epictetus argues that wanting things outside our control, such as children living forever or slaves being faultless, is foolish. Freedom instead comes from wanting only what depends on us, since whoever relies on others' power over our desires is a slave.",
+    "flags": []
+   }
+  ],
+  "15": [
+   {
+    "refs": [
+     "15"
+    ],
+    "note": "Epictetus compares life to a banquet: take what is offered with restraint, don't grasp for it or chase it, and don't cling to it when it passes. Those who refuse even what is offered become like the gods, and he cites Diogenes and Heraclitus as examples.",
+    "flags": []
+   }
+  ],
+  "16": [
+   {
+    "refs": [
+     "16"
+    ],
+    "note": "Epictetus advises that when you see someone grieving over a loss, you should not be swept up in their feeling. Instead, recognize that it is their judgment about the event, not the event itself, that causes the pain, while still showing sympathy outwardly.",
+    "flags": []
+   }
+  ],
+  "17": [
+   {
+    "refs": [
+     "17"
+    ],
+    "note": "Epictetus compares life to a play: a person's job is to act well whatever role is assigned, such as poor, lame, or a magistrate, because choosing the role belongs to someone else, not to us.",
+    "flags": []
+   }
+  ],
+  "18": [
+   {
+    "refs": [
+     "18"
+    ],
+    "note": "Epictetus says that when a raven's croak seems like a bad omen, you should not be carried off by the appearance. Instead, you should decide that the omen can only touch your external things, so you can choose to take any outcome as good.",
+    "flags": []
+   }
+  ],
+  "19": [
+   {
+    "refs": [
+     "19"
+    ],
+    "note": "Epictetus argues that you cannot be beaten if you only compete in contests where success depends on you. Public honor and power should not be taken as signs of happiness, since real good lies within your control; freedom comes from not caring about things outside it.",
+    "flags": []
+   }
+  ],
+  "20": [
+   {
+    "refs": [
+     "20"
+    ],
+    "note": "Epictetus argues that insults and blows do not themselves upset us; our judgment that they are insulting does. He advises pausing before reacting, since delay makes it easier to control oneself.",
+    "flags": []
+   }
+  ],
+  "21": [
+   {
+    "refs": [
+     "21"
+    ],
+    "note": "Epictetus advises keeping death and exile constantly in view, especially death. Doing so, he says, keeps you from thinking small or wanting things excessively.",
+    "flags": []
+   }
+  ],
+  "22": [
+   {
+    "refs": [
+     "22"
+    ],
+    "note": "Epictetus warns a would-be philosopher to expect mockery from others when they take up the life of philosophy. He advises holding firmly to what seems best, since those who first sneer may later admire steadfastness, while giving in brings double ridicule.",
+    "flags": []
+   }
+  ],
+  "23": [
+   {
+    "refs": [
+     "23"
+    ],
+    "note": "Epictetus warns that seeking to please others by chasing external approval means you have abandoned your purpose. He says being a philosopher should be enough, and that if you want others to see you as one, you should first be one in your own eyes.",
+    "flags": []
+   }
+  ],
+  "24": [
+   {
+    "refs": [
+     "24"
+    ],
+    "note": "Epictetus argues that losing honor, wealth, or usefulness to one's friends and country is no real harm, since only one's own moral character lies within one's power. He warns that giving up integrity to gain such things would be the true loss.",
+    "flags": []
+   }
+  ],
+  "25": [
+   {
+    "refs": [
+     "25"
+    ],
+    "note": "Epictetus argues that honors like dinner invitations and public praise are bought with flattery and attention, which are the price. Wanting the prize without paying it is unfair and greedy, though refusing the price keeps the person's own dignity.",
+    "flags": []
+   }
+  ],
+  "26": [
+   {
+    "refs": [
+     "26"
+    ],
+    "note": "Epictetus argues that we accept other people's broken cups or deaths calmly as ordinary events, and that we should apply the same judgment to our own losses. The point is that the same events feel unbearable only when they happen to us.",
+    "flags": []
+   }
+  ],
+  "27": [
+   {
+    "refs": [
+     "27"
+    ],
+    "note": "Epictetus compares evil to an archery target: just as no target is set up to be missed, nothing in the world is naturally designed to be evil. The point is that evil does not belong to the natural order of things.",
+    "flags": []
+   }
+  ],
+  "28": [
+   {
+    "refs": [
+     "28"
+    ],
+    "note": "Epictetus compares letting a passing stranger control your body with letting one disturb your mind by insult, asking whether that is not shameful. 'Understanding' means your reason or judgment.",
+    "flags": []
+   }
+  ],
+  "29": [
+   {
+    "refs": [
+     "29"
+    ],
+    "note": "Epictetus warns that you should weigh the costs of a chosen pursuit before starting it, using an Olympic athlete's training as the example. He then argues that drifting between roles, like a child playing one game after another, leaves a person unfocused.",
+    "flags": []
+   }
+  ],
+  "30": [
+   {
+    "refs": [
+     "30"
+    ],
+    "note": "Epictetus argues that duties come from our relationships, such as father, brother, or citizen, not from how others treat us. Even a bad father still makes you his child, so your obligation to him remains, and your own will decides whether you are harmed.",
+    "flags": []
+   }
+  ],
+  "31": [
+   {
+    "refs": [
+     "31"
+    ],
+    "note": "Epictetus argues that true piety means believing the gods are good and just and accepting what happens. People who count external things like wealth or power as good or bad will blame the gods or others when they lose them, so he says good and evil belong only to what is in our control.",
+    "flags": []
+   }
+  ],
+  "32": [
+   {
+    "refs": [
+     "32"
+    ],
+    "note": "Diviners suit only questions about outcomes we cannot know, approached without fear or desire. Whether to share a friend's danger is decided by reason, not omens. Apollo's oracle expelled a man who abandoned his friend.",
+    "flags": []
+   }
+  ],
+  "33": [
+   {
+    "refs": [
+     "33"
+    ],
+    "note": "Epictetus gives practical rules for conduct: keep quiet, avoid gossip, idle spectacle and crude talk, and resist the pull of the crowd. He ties these to a self-set character, with Socrates and Zeno as models to follow.",
+    "flags": []
+   }
+  ],
+  "34": [
+   {
+    "refs": [
+     "34"
+    ],
+    "note": "Epictetus advises pausing when a pleasure first tempts you, then weighing the later regret against the satisfaction of resisting it. The aim is to let reasoning, not the immediate appeal, decide whether to act.",
+    "flags": []
+   }
+  ],
+  "35": [
+   {
+    "refs": [
+     "35"
+    ],
+    "note": "Epictetus says that once you have judged an action right, you should not hide it, even if others will criticize it. If the act is wrong, avoid it; if right, fear of unfair blame is misplaced.",
+    "flags": []
+   }
+  ],
+  "36": [
+   {
+    "refs": [
+     "36"
+    ],
+    "note": "Epictetus compares logical propositions to dinner manners: a claim useful in an either-or argument may be useless in an and-argument, just as taking the biggest share helps the body but not social harmony. At a shared meal, he concludes, consider courtesy to the host as well as the food.",
+    "flags": []
+   }
+  ],
+  "37": [
+   {
+    "refs": [
+     "37"
+    ],
+    "note": "Epictetus warns that taking on a role beyond your abilities is a double failure: you act badly in it and neglect the duties you could actually have carried out. Stoic ethics here stresses fitting your undertakings to your own capacities.",
+    "flags": []
+   }
+  ],
+  "38": [
+   {
+    "refs": [
+     "38"
+    ],
+    "note": "Epictetus compares guarding one's mind to watching where you step: just as a walker avoids nails and sprains, a person should avoid harming their \"ruling faculty,\" the mind that directs choices. Careful attention in every act makes any undertaking safer.",
+    "flags": []
+   }
+  ],
+  "39": [
+   {
+    "refs": [
+     "39"
+    ],
+    "note": "Epictetus compares possessions to shoes: each person should own only what the body needs, as a shoe fits the foot. Once you go past that measure, as with a shoe that grows gilded and embroidered, the excess has no natural stopping point.",
+    "flags": []
+   }
+  ],
+  "40": [
+   {
+    "refs": [
+     "40"
+    ],
+    "note": "From age fourteen, women are called",
+    "flags": []
+   }
+  ],
+  "41": [
+   {
+    "refs": [
+     "41"
+    ],
+    "note": "Epictetus says that spending much time on bodily matters like exercise, eating, drinking and sex shows a small mind. Such things should be secondary, with your main attention on the mind.",
+    "flags": []
+   }
+  ],
+  "42": [
+   {
+    "refs": [
+     "42"
+    ],
+    "note": "When someone insults or mistreats you, Epictetus says they act on what they believe is right, so if they are mistaken, they are the one harmed by their error. Keeping this in mind lets you respond with calm rather than anger.",
+    "flags": []
+   }
+  ],
+  "43": [
+   {
+    "refs": [
+     "43"
+    ],
+    "note": "Epictetus uses the image of a handle to argue that every event can be grasped in a bearable way or an unbearable way. Here a brother's wrong should be viewed through the bond of kinship rather than through the wrong itself.",
+    "flags": []
+   }
+  ],
+  "44": [
+   {
+    "refs": [
+     "44"
+    ],
+    "note": "Epictetus argues that wealth and eloquence are external things, so being richer or more eloquent than someone does not make a person better than them. Those advantages belong to possessions and speech, not to the self.",
+    "flags": []
+   }
+  ],
+  "45": [
+   {
+    "refs": [
+     "45"
+    ],
+    "note": "Epictetus says we should describe what a person does (bathing quickly, drinking much) without judging it as bad, since we cannot know whether the act is wrong before forming a judgment. He warns that rushing to assent to appearances before understanding them leads to error.",
+    "flags": []
+   }
+  ],
+  "46": [
+   {
+    "refs": [
+     "46"
+    ],
+    "note": "Epictetus advises students of philosophy not to boast of their doctrines or argue them in company, but to show them through conduct, using Socrates and a sheep's digestion as examples. The point is that real understanding appears in action, not in talk.",
+    "flags": []
+   }
+  ],
+  "47": [
+   {
+    "refs": [
+     "47"
+    ],
+    "note": "Epictetus warns against showing off self-denial: don't boast about cheap food or water, remember how much harder the poor live, and practice hardship privately for your own training, not for public admiration.",
+    "flags": []
+   }
+  ],
+  "48": [
+   {
+    "refs": [
+     "48"
+    ],
+    "note": "The uninstructed person looks outside himself for gain or harm; the philosopher looks only within. A progressing student praises or blames no one, blames himself when hindered, and watches himself like a hidden enemy.",
+    "flags": []
+   }
+  ],
+  "49": [
+   {
+    "refs": [
+     "49"
+    ],
+    "note": "Epictetus mocks students who take pride in explaining Chrysippus, a Stoic philosopher known for dense writing. He argues that understanding a text is only a means, and that the real goal is living by its lessons, not just interpreting them.",
+    "flags": []
+   }
+  ],
+  "50": [
+   {
+    "refs": [
+     "50"
+    ],
+    "note": "Epictetus urges the reader, now an adult, to stop postponing self-improvement and to treat chosen rules as binding laws. He points to Socrates as the model: act as someone aiming to be Socrates, even before reaching that standard.",
+    "flags": []
+   }
+  ],
+  "51": [
+   {
+    "refs": [
+     "51"
+    ],
+    "note": "Epictetus ranks three parts of philosophy: first the basic precepts, such as not lying, then proofs of them, then the logic behind proofs. He says people reverse this, neglecting the precepts while fussing over logic, so they lie despite knowing why they shouldn't.",
+    "flags": []
+   }
+  ],
+  "52": [
+   {
+    "refs": [
+     "52"
+    ],
+    "note": "Epictetus offers three sayings to keep ready: a hymn accepting Zeus and Destiny's guidance, and Socrates' words to Crito that his accusers can kill him but not harm him. Each urges accepting necessity.",
+    "flags": []
+   }
+  ]
+ }
+}
