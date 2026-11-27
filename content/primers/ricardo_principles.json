@@ -1,0 +1,75 @@
+{
+  "id": "ricardo_principles",
+  "as_of": "2026-11-26",
+  "review_by": "2027-11-26",
+  "parts": [
+    {
+      "part": "what",
+      "claims": [
+        {
+          "text": "David Ricardo's On the Principles of Political Economy and Taxation, published in 1817.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "David Ricardo",
+              "publisher": "The Concise Encyclopedia of Economics, Library of Economics and Liberty",
+              "date": "n.d.",
+              "url": "https://www.econlib.org/library/Enc/bios/Ricardo.html",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "story",
+      "claims": [
+        {
+          "text": "Its theory of rent showed that as poorer land is farmed, landowners, not farmers, gain from the more productive land.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "David Ricardo",
+              "publisher": "The Concise Encyclopedia of Economics, Library of Economics and Liberty",
+              "date": "n.d.",
+              "url": "https://www.econlib.org/library/Enc/bios/Ricardo.html",
+              "category": "secondary"
+            }
+          ]
+        },
+        {
+          "text": "It set out comparative advantage: a country gains from trade by specialising in what it produces relatively best, even if another country is better at everything.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "David Ricardo",
+              "publisher": "The Concise Encyclopedia of Economics, Library of Economics and Liberty",
+              "date": "n.d.",
+              "url": "https://www.econlib.org/library/Enc/bios/Ricardo.html",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "mattered",
+      "claims": [
+        {
+          "text": "Comparative advantage is still the main basis for most economists' belief in free trade.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "David Ricardo",
+              "publisher": "The Concise Encyclopedia of Economics, Library of Economics and Liberty",
+              "date": "n.d.",
+              "url": "https://www.econlib.org/library/Enc/bios/Ricardo.html",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "library": []
+}

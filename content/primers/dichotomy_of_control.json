@@ -1,0 +1,73 @@
+{
+  "id": "dichotomy_of_control",
+  "as_of": "2026-11-26",
+  "review_by": "2027-11-26",
+  "parts": [
+    {
+      "part": "what",
+      "claims": [
+        {
+          "text": "The Stoic distinction between what is up to us and what isn't. Epictetus' Enchiridion opens with it: our opinions, desires and aversions are in our power; our body, property, reputation and offices are not.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "The Enchiridion, trans. George Long",
+              "publisher": "Epictetus (Project Gutenberg)",
+              "date": "c. 125 CE",
+              "url": "https://www.gutenberg.org/ebooks/10661",
+              "category": "primary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "story",
+      "claims": [
+        {
+          "text": "Epictetus, a former slave who taught until his death around 135 CE, made it the centre of his teaching. His student Arrian recorded it in the Discourses and the Enchiridion, or Handbook.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Epictetus",
+              "publisher": "Stanford Encyclopedia of Philosophy",
+              "date": "2008, revised 2025",
+              "url": "https://plato.stanford.edu/entries/epictetus/",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "mattered",
+      "claims": [
+        {
+          "text": "Epictetus taught that we're disturbed not by things but by our opinions about them, so peace of mind comes from attending only to what is up to us.",
+          "label": "interpretation",
+          "sources": [
+            {
+              "title": "The Enchiridion, trans. George Long",
+              "publisher": "Epictetus (Project Gutenberg)",
+              "date": "c. 125 CE",
+              "url": "https://www.gutenberg.org/ebooks/10661",
+              "category": "primary"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "library": [
+    {
+      "work_id": "epictetus_enchiridion",
+      "ref": "1",
+      "why": "The opening of the Enchiridion, where the distinction is made."
+    },
+    {
+      "work_id": "epictetus_enchiridion",
+      "ref": "5",
+      "why": "On being disturbed by opinions, not things."
+    }
+  ]
+}

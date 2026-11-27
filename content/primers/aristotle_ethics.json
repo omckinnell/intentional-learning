@@ -1,0 +1,75 @@
+{
+  "id": "aristotle_ethics",
+  "as_of": "2026-11-26",
+  "review_by": "2027-11-26",
+  "parts": [
+    {
+      "part": "what",
+      "claims": [
+        {
+          "text": "Aristotle's Nicomachean Ethics asks what the highest human good is, and answers eudaimonia, usually translated 'happiness' or 'flourishing'.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Aristotle's Ethics",
+              "publisher": "Stanford Encyclopedia of Philosophy",
+              "date": "2001, revised 2026",
+              "url": "https://plato.stanford.edu/entries/aristotle-ethics/",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "story",
+      "claims": [
+        {
+          "text": "He argues that it consists in activity of the rational part of the soul in accordance with virtue.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Aristotle's Ethics",
+              "publisher": "Stanford Encyclopedia of Philosophy",
+              "date": "2001, revised 2026",
+              "url": "https://plato.stanford.edu/entries/aristotle-ethics/",
+              "category": "secondary"
+            }
+          ]
+        },
+        {
+          "text": "Virtues of character, such as courage, work like skills: a virtuous person avoids excess and deficiency and finds the point between the two extremes.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Aristotle's Ethics",
+              "publisher": "Stanford Encyclopedia of Philosophy",
+              "date": "2001, revised 2026",
+              "url": "https://plato.stanford.edu/entries/aristotle-ethics/",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "mattered",
+      "claims": [
+        {
+          "text": "It is one of the founding works of ethics. Unlike Plato, Aristotle holds that living well doesn't need training in mathematics and philosophy, but virtues that are complex rational, emotional and social skills.",
+          "label": "interpretation",
+          "sources": [
+            {
+              "title": "Aristotle's Ethics",
+              "publisher": "Stanford Encyclopedia of Philosophy",
+              "date": "2001, revised 2026",
+              "url": "https://plato.stanford.edu/entries/aristotle-ethics/",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "library": []
+}

@@ -17,7 +17,7 @@ from api.deps import app_settings, db_session
 from api.primers import headings_for, load_primer
 from api.routes.connections import ConnectionCard, build_cards, review_of
 from api.routes.understand import LibraryLinkOut, library_link, work_titles
-from api.understand import Claim
+from api.understand import Claim, load_questions
 
 router = APIRouter(tags=["ideas"])
 
@@ -45,6 +45,8 @@ class IdeaDetail(BaseModel):
     starting_point: str
     readable: bool  # a work with text in the reader
     primer: PrimerOut | None = None  # only for ideas that have one written
+    # A standing question's node points at its Understand explainer instead of a primer.
+    explainer_id: str | None = None
 
 
 class Neighbourhood(BaseModel):
@@ -84,6 +86,14 @@ def neighbourhood(
             starting_point=node.starting_point,
             readable=readable is not None,
             primer=primer_of(session, settings, node),
+            explainer_id=next(
+                (
+                    q.id
+                    for q in load_questions(settings.content_dir / "understand")
+                    if q.node_id == node.id
+                ),
+                None,
+            ),
         ),
         connections=sorted(cards, key=rank),
     )

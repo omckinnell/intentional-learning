@@ -1,0 +1,80 @@
+{
+  "id": "marx_capital",
+  "as_of": "2026-11-26",
+  "review_by": "2027-11-26",
+  "parts": [
+    {
+      "part": "what",
+      "claims": [
+        {
+          "text": "Karl Marx's critique of capitalism, whose first volume was published in 1867.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Karl Marx",
+              "publisher": "The Concise Encyclopedia of Economics, Library of Economics and Liberty",
+              "date": "n.d.",
+              "url": "https://www.econlib.org/library/Enc/bios/Marx.html",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "story",
+      "claims": [
+        {
+          "text": "Marx argued that profit comes from 'surplus value': workers produce more value than they are paid in wages, and capitalists keep the difference.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Karl Marx",
+              "publisher": "Stanford Encyclopedia of Philosophy",
+              "date": "2003, revised 2025",
+              "url": "https://plato.stanford.edu/entries/marx/",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "mattered",
+      "claims": [
+        {
+          "text": "Its themes, the labour theory of value, falling rates of profit and growing concentration of wealth, are the core of Marx's economics. The later volumes were edited by Engels and published after Marx's death.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Karl Marx",
+              "publisher": "The Concise Encyclopedia of Economics, Library of Economics and Liberty",
+              "date": "n.d.",
+              "url": "https://www.econlib.org/library/Enc/bios/Marx.html",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "debate",
+      "claims": [
+        {
+          "text": "Whether its labour theory of value holds up, and whether its account of exploitation depends on it, is still disputed.",
+          "label": "disputed",
+          "sources": [
+            {
+              "title": "Karl Marx",
+              "publisher": "Stanford Encyclopedia of Philosophy",
+              "date": "2003, revised 2025",
+              "url": "https://plato.stanford.edu/entries/marx/",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "library": []
+}

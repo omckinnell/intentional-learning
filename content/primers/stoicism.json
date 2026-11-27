@@ -1,0 +1,86 @@
+{
+  "id": "stoicism",
+  "as_of": "2026-11-26",
+  "review_by": "2027-11-26",
+  "parts": [
+    {
+      "part": "what",
+      "claims": [
+        {
+          "text": "A school of philosophy founded in Athens around 300 BCE by Zeno of Citium, named after the painted porch (stoa poikilê) in the Athenian agora where its first teachers met.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Stoicism",
+              "publisher": "Stanford Encyclopedia of Philosophy",
+              "date": "2023",
+              "url": "https://plato.stanford.edu/entries/stoicism/",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "story",
+      "claims": [
+        {
+          "text": "Stoics held that virtue is the only good, and that things like health, wealth and reputation are 'indifferent': they don't make a life good or bad.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Stoicism",
+              "publisher": "Stanford Encyclopedia of Philosophy",
+              "date": "2023",
+              "url": "https://plato.stanford.edu/entries/stoicism/",
+              "category": "secondary"
+            }
+          ]
+        },
+        {
+          "text": "Its best-known teachers are Romans of the imperial age: Seneca, the former slave Epictetus, and the emperor Marcus Aurelius.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Stoicism",
+              "publisher": "Stanford Encyclopedia of Philosophy",
+              "date": "2023",
+              "url": "https://plato.stanford.edu/entries/stoicism/",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "mattered",
+      "claims": [
+        {
+          "text": "It shaped Christian writers, Renaissance and early modern philosophy, and is still argued over by philosophers today.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Stoicism",
+              "publisher": "Stanford Encyclopedia of Philosophy",
+              "date": "2023",
+              "url": "https://plato.stanford.edu/entries/stoicism/",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "library": [
+    {
+      "work_id": "epictetus_enchiridion",
+      "ref": "1",
+      "why": "Epictetus' handbook opens with what is and isn't up to us."
+    },
+    {
+      "work_id": "marcus_meditations",
+      "ref": null,
+      "why": "An emperor's private Stoic notebook."
+    }
+  ]
+}

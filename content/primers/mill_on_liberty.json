@@ -1,0 +1,80 @@
+{
+  "id": "mill_on_liberty",
+  "as_of": "2026-11-26",
+  "review_by": "2027-11-26",
+  "parts": [
+    {
+      "part": "what",
+      "claims": [
+        {
+          "text": "John Stuart Mill's essay of 1859 on the limits of society's power over the individual.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "John Stuart Mill",
+              "publisher": "Stanford Encyclopedia of Philosophy",
+              "date": "2016",
+              "url": "https://plato.stanford.edu/entries/mill/",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "story",
+      "claims": [
+        {
+          "text": "Its 'harm principle' holds that the only reason for which power can rightly be used over anyone against their will is to prevent harm to others.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "On Liberty",
+              "publisher": "John Stuart Mill (Project Gutenberg)",
+              "date": "1859",
+              "url": "https://www.gutenberg.org/ebooks/34901",
+              "category": "primary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "mattered",
+      "claims": [
+        {
+          "text": "It defends freedom of thought and discussion, and individuality, against the 'despotism of custom'.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "On Liberty",
+              "publisher": "John Stuart Mill (Project Gutenberg)",
+              "date": "1859",
+              "url": "https://www.gutenberg.org/ebooks/34901",
+              "category": "primary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "debate",
+      "claims": [
+        {
+          "text": "Where 'harm' begins, and whether the principle can be applied without smuggling in other values, is still argued.",
+          "label": "disputed",
+          "sources": [
+            {
+              "title": "John Stuart Mill",
+              "publisher": "Stanford Encyclopedia of Philosophy",
+              "date": "2016",
+              "url": "https://plato.stanford.edu/entries/mill/",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "library": []
+}

@@ -1,0 +1,93 @@
+{
+  "id": "political_realism",
+  "as_of": "2026-11-26",
+  "review_by": "2027-11-26",
+  "parts": [
+    {
+      "part": "what",
+      "claims": [
+        {
+          "text": "The view that politics, especially between states, is driven by power and national interest rather than by morality or law.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Political Realism in International Relations",
+              "publisher": "Stanford Encyclopedia of Philosophy",
+              "date": "2010, revised 2026",
+              "url": "https://plato.stanford.edu/entries/realism-intl-relations/",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "story",
+      "claims": [
+        {
+          "text": "Realists trace their tradition back through Hobbes and Machiavelli to Thucydides.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Political Realism in International Relations",
+              "publisher": "Stanford Encyclopedia of Philosophy",
+              "date": "2010, revised 2026",
+              "url": "https://plato.stanford.edu/entries/realism-intl-relations/",
+              "category": "secondary"
+            }
+          ]
+        },
+        {
+          "text": "In the twentieth century E. H. Carr challenged what he called utopian idealism after the First World War, and Hans Morgenthau set out realist principles; later 'neorealists' such as Kenneth Waltz explained conflict by the structure of the international system.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Political Realism in International Relations",
+              "publisher": "Stanford Encyclopedia of Philosophy",
+              "date": "2010, revised 2026",
+              "url": "https://plato.stanford.edu/entries/realism-intl-relations/",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "mattered",
+      "claims": [
+        {
+          "text": "It remains one of the main ways of thinking about war and foreign policy.",
+          "label": "interpretation",
+          "sources": [
+            {
+              "title": "Political Realism in International Relations",
+              "publisher": "Stanford Encyclopedia of Philosophy",
+              "date": "2010, revised 2026",
+              "url": "https://plato.stanford.edu/entries/realism-intl-relations/",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "debate",
+      "claims": [
+        {
+          "text": "Critics argue that it underrates morality, law and cooperation between states, and realists disagree among themselves about how far ethics applies to politics at all.",
+          "label": "disputed",
+          "sources": [
+            {
+              "title": "Political Realism in International Relations",
+              "publisher": "Stanford Encyclopedia of Philosophy",
+              "date": "2010, revised 2026",
+              "url": "https://plato.stanford.edu/entries/realism-intl-relations/",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "library": []
+}

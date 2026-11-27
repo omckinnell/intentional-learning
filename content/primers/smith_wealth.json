@@ -1,0 +1,82 @@
+{
+  "id": "smith_wealth",
+  "as_of": "2026-11-26",
+  "review_by": "2027-11-26",
+  "parts": [
+    {
+      "part": "what",
+      "claims": [
+        {
+          "text": "Adam Smith's An Inquiry into the Nature and Causes of the Wealth of Nations, published in 1776 and considered the foundation of modern economic theory.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Adam Smith",
+              "publisher": "The Concise Encyclopedia of Economics, Library of Economics and Liberty",
+              "date": "n.d.",
+              "url": "https://www.econlib.org/library/Enc/bios/Smith.html",
+              "category": "secondary"
+            },
+            {
+              "title": "Mercantilism",
+              "publisher": "The Concise Encyclopedia of Economics, Library of Economics and Liberty",
+              "date": "n.d.",
+              "url": "https://www.econlib.org/library/Enc/Mercantilism.html",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "story",
+      "claims": [
+        {
+          "text": "It opens with the division of labour: in Smith's pin factory, ten workers splitting the job into eighteen tasks could make 48,000 pins a day.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Adam Smith",
+              "publisher": "The Concise Encyclopedia of Economics, Library of Economics and Liberty",
+              "date": "n.d.",
+              "url": "https://www.econlib.org/library/Enc/bios/Smith.html",
+              "category": "secondary"
+            }
+          ]
+        },
+        {
+          "text": "It argues that the wealth of a nation lies in what it produces, not in the gold in its treasury, and attacks the mercantile system of trade restrictions.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Mercantilism",
+              "publisher": "The Concise Encyclopedia of Economics, Library of Economics and Liberty",
+              "date": "n.d.",
+              "url": "https://www.econlib.org/library/Enc/Mercantilism.html",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "mattered",
+      "claims": [
+        {
+          "text": "It contains Smith's most famous phrase, the 'invisible hand'.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Adam Smith",
+              "publisher": "The Concise Encyclopedia of Economics, Library of Economics and Liberty",
+              "date": "n.d.",
+              "url": "https://www.econlib.org/library/Enc/bios/Smith.html",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "library": []
+}

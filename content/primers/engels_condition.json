@@ -1,0 +1,62 @@
+{
+  "id": "engels_condition",
+  "as_of": "2026-11-26",
+  "review_by": "2027-11-26",
+  "parts": [
+    {
+      "part": "what",
+      "claims": [
+        {
+          "text": "Friedrich Engels's account of working-class life in England's industrial towns, published in 1845.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Friedrich Engels",
+              "publisher": "Stanford Encyclopedia of Philosophy",
+              "date": "2026",
+              "url": "https://plato.stanford.edu/entries/engels/",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "story",
+      "claims": [
+        {
+          "text": "Engels wrote it after two years in England, much of it in Manchester. His father was a partner in a manufacturing firm with a business there.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Friedrich Engels",
+              "publisher": "Stanford Encyclopedia of Philosophy",
+              "date": "2026",
+              "url": "https://plato.stanford.edu/entries/engels/",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "mattered",
+      "claims": [
+        {
+          "text": "It gave a vivid and systematic account of how destructive industrialization was for society, and is still widely regarded as Engels's masterpiece.",
+          "label": "interpretation",
+          "sources": [
+            {
+              "title": "Friedrich Engels",
+              "publisher": "Stanford Encyclopedia of Philosophy",
+              "date": "2026",
+              "url": "https://plato.stanford.edu/entries/engels/",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "library": []
+}

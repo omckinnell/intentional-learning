@@ -1,0 +1,82 @@
+{
+  "id": "federalist_papers",
+  "as_of": "2026-11-26",
+  "review_by": "2027-11-26",
+  "parts": [
+    {
+      "part": "what",
+      "claims": [
+        {
+          "text": "Eighty-five essays urging New Yorkers to ratify the new US Constitution, published anonymously in New York newspapers in 1787 and 1788 under the name 'Publius'.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Federalist Papers: Primary Documents in American History",
+              "publisher": "Library of Congress",
+              "date": "2026",
+              "url": "https://guides.loc.gov/federalist-papers",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "story",
+      "claims": [
+        {
+          "text": "They were written by Alexander Hamilton, James Madison and John Jay.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Federalist Papers: Primary Documents in American History",
+              "publisher": "Library of Congress",
+              "date": "2026",
+              "url": "https://guides.loc.gov/federalist-papers",
+              "category": "secondary"
+            }
+          ]
+        },
+        {
+          "text": "No. 10 asks how to guard against a faction that includes a majority, and No. 51 argues for checks between the branches: 'Ambition must be made to counteract ambition.'",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "The Federalist No. 10",
+              "publisher": "The Avalon Project, Yale Law School",
+              "date": "1787-11-23",
+              "url": "https://avalon.law.yale.edu/18th_century/fed10.asp",
+              "category": "primary"
+            },
+            {
+              "title": "The Federalist No. 51",
+              "publisher": "The Avalon Project, Yale Law School",
+              "date": "1788-02-08",
+              "url": "https://avalon.law.yale.edu/18th_century/fed51.asp",
+              "category": "primary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "mattered",
+      "claims": [
+        {
+          "text": "They are among the most important sources for interpreting the original intent of the Constitution.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Federalist Papers: Primary Documents in American History",
+              "publisher": "Library of Congress",
+              "date": "2026",
+              "url": "https://guides.loc.gov/federalist-papers",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "library": []
+}

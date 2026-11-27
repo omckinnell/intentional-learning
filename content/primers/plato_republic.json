@@ -1,0 +1,88 @@
+{
+  "id": "plato_republic",
+  "as_of": "2026-11-26",
+  "review_by": "2027-11-26",
+  "parts": [
+    {
+      "part": "what",
+      "claims": [
+        {
+          "text": "A dialogue by Plato in which Socrates asks what justice is, and whether the just life is better than the unjust one.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Plato's Ethics and Politics in The Republic",
+              "publisher": "Stanford Encyclopedia of Philosophy",
+              "date": "2003, revised 2017",
+              "url": "https://plato.stanford.edu/entries/plato-ethics-politics/",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "story",
+      "claims": [
+        {
+          "text": "To answer, Socrates builds an ideal city, Kallipolis, with three classes, from its guardians to its producers. He then finds three matching parts in the soul: reason, spirit and appetite.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Plato's Ethics and Politics in The Republic",
+              "publisher": "Stanford Encyclopedia of Philosophy",
+              "date": "2003, revised 2017",
+              "url": "https://plato.stanford.edu/entries/plato-ethics-politics/",
+              "category": "secondary"
+            }
+          ]
+        },
+        {
+          "text": "It argues that philosophers should rule, and contains the allegory of the cave.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Plato's Ethics and Politics in The Republic",
+              "publisher": "Stanford Encyclopedia of Philosophy",
+              "date": "2003, revised 2017",
+              "url": "https://plato.stanford.edu/entries/plato-ethics-politics/",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "mattered",
+      "claims": [
+        {
+          "text": "It opens with Thrasymachus' challenge that justice is only the interest of the stronger, and the rest of the book is Plato's answer.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "The Republic, trans. Benjamin Jowett",
+              "publisher": "Plato (Project Gutenberg)",
+              "date": "c. 375 BCE",
+              "url": "https://www.gutenberg.org/ebooks/1497",
+              "category": "primary"
+            },
+            {
+              "title": "Plato's Ethics and Politics in The Republic",
+              "publisher": "Stanford Encyclopedia of Philosophy",
+              "date": "2003, revised 2017",
+              "url": "https://plato.stanford.edu/entries/plato-ethics-politics/",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "library": [
+    {
+      "work_id": "plato_republic",
+      "ref": "1.1",
+      "why": "Book I, where the argument about justice begins."
+    }
+  ]
+}

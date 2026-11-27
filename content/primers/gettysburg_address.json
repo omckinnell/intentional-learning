@@ -1,0 +1,68 @@
+{
+  "id": "gettysburg_address",
+  "as_of": "2026-11-26",
+  "review_by": "2027-11-26",
+  "parts": [
+    {
+      "part": "what",
+      "claims": [
+        {
+          "text": "Abraham Lincoln's speech of 19 November 1863 at the dedication of the Soldiers' National Cemetery at Gettysburg, Pennsylvania.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Gettysburg Address",
+              "publisher": "Library of Congress",
+              "date": "n.d.",
+              "url": "https://www.loc.gov/exhibits/gettysburg-address/",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "story",
+      "claims": [
+        {
+          "text": "He spoke after the orator Edward Everett, who talked for two hours. Lincoln's address took about two minutes.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Gettysburg Address",
+              "publisher": "Library of Congress",
+              "date": "n.d.",
+              "url": "https://www.loc.gov/exhibits/gettysburg-address/",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "mattered",
+      "claims": [
+        {
+          "text": "In a few sentences it recast the war as a test of whether a nation 'dedicated to the proposition that all men are created equal' could endure, and called for 'a new birth of freedom'.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "The Gettysburg Address",
+              "publisher": "Lincoln Home, U.S. National Park Service",
+              "date": "1863",
+              "url": "https://home.nps.gov/linc/learn/historyculture/gettysburgaddress.htm",
+              "category": "primary"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "library": [
+    {
+      "work_id": "gettysburg_address",
+      "ref": null,
+      "why": "The address in full."
+    }
+  ]
+}

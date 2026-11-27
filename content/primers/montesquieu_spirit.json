@@ -1,0 +1,75 @@
+{
+  "id": "montesquieu_spirit",
+  "as_of": "2026-11-26",
+  "review_by": "2027-11-26",
+  "parts": [
+    {
+      "part": "what",
+      "claims": [
+        {
+          "text": "Montesquieu's comparative study of laws and governments, published in 1748.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Baron de Montesquieu, Charles-Louis de Secondat",
+              "publisher": "Stanford Encyclopedia of Philosophy",
+              "date": "2003, revised 2014",
+              "url": "https://plato.stanford.edu/entries/montesquieu/",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "story",
+      "claims": [
+        {
+          "text": "He sorts governments into republics, monarchies and despotisms, each driven by its own principle, and argues that laws should suit each government's nature and principle and each country's climate and way of life.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Baron de Montesquieu, Charles-Louis de Secondat",
+              "publisher": "Stanford Encyclopedia of Philosophy",
+              "date": "2003, revised 2014",
+              "url": "https://plato.stanford.edu/entries/montesquieu/",
+              "category": "secondary"
+            }
+          ]
+        },
+        {
+          "text": "He argues that political liberty needs the legislative, executive and judicial powers kept apart, taking England's constitution as his model.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Baron de Montesquieu, Charles-Louis de Secondat",
+              "publisher": "Stanford Encyclopedia of Philosophy",
+              "date": "2003, revised 2014",
+              "url": "https://plato.stanford.edu/entries/montesquieu/",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "mattered",
+      "claims": [
+        {
+          "text": "Its theory of the separation of powers had an enormous impact on liberal political thought and on the framers of the US Constitution.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Baron de Montesquieu, Charles-Louis de Secondat",
+              "publisher": "Stanford Encyclopedia of Philosophy",
+              "date": "2003, revised 2014",
+              "url": "https://plato.stanford.edu/entries/montesquieu/",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "library": []
+}

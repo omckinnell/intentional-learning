@@ -9,11 +9,6 @@ Unresolved questions that affect the design. When one is answered, record the an
 **Affects:** citations in the reader, the paper graph's evidence links, student trust.
 **Answer:** _pending_
 
-### Q22 — Should works we can read also get primers?
-Primers (D-069) start with ideas a reader can't open in the library. A work like *Leviathan* has its text and AI step notes, but no short "who wrote it, when, and why it mattered" before the reader starts. Write primers for readable works too, or let the text speak first?
-**Affects:** how a first-time reader meets a hard primary source; the writing and checking time for the next batch of primers.
-**Answer:** _pending_
-
 ## Secondary — can wait
 
 - **Q6 — Product name.** "Commonplace" is a candidate tied to D-007; not decided.
@@ -27,6 +22,11 @@ Primers (D-069) start with ideas a reader can't open in the library. A work like
 - **Q18 — Sixth starting point.** Add Mind & Human Nature (Hume, William James) after the MVP?
 
 ## Resolved
+
+### Q22 — Should works we can read also get primers? · Resolved 2026-11-26
+Primers (D-069) start with ideas a reader can't open in the library. A work like *Leviathan* has its text and AI step notes, but no short "who wrote it, when, and why it mattered" before the reader starts. Write primers for readable works too, or let the text speak first?
+**Affects:** how a first-time reader meets a hard primary source; the writing and checking time for the next batch of primers.
+**Answer:** Yes. The founder asked for every primer to be finished, so works we hold get one too (D-070).
 
 ### Q9 — Understand topics · Resolved 2026-11-04
 **Answer:** Four. Interest rates (Money), great-power war and the "Thucydides Trap" (War), US legislative gridlock (Politics), and AI and work (Revolutions & Industry).

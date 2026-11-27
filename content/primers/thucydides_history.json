@@ -1,0 +1,86 @@
+{
+  "id": "thucydides_history",
+  "as_of": "2026-11-26",
+  "review_by": "2027-11-26",
+  "parts": [
+    {
+      "part": "what",
+      "claims": [
+        {
+          "text": "Thucydides' history of the war between the Peloponnesians and the Athenians, begun, he says, the moment it broke out. He served in it himself as an Athenian commander in Thrace.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "History of the Peloponnesian War, trans. Richard Crawley",
+              "publisher": "Thucydides (Project Gutenberg)",
+              "date": "c. 400 BCE",
+              "url": "https://www.gutenberg.org/ebooks/7142",
+              "category": "primary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "story",
+      "claims": [
+        {
+          "text": "He calls his work 'a possession for all time', and finds the war's real cause in the growth of Athenian power and the alarm it caused in Sparta.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "History of the Peloponnesian War, trans. Richard Crawley",
+              "publisher": "Thucydides (Project Gutenberg)",
+              "date": "c. 400 BCE",
+              "url": "https://www.gutenberg.org/ebooks/7142",
+              "category": "primary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "mattered",
+      "claims": [
+        {
+          "text": "Its speeches and debates, such as the Melian Dialogue, made it a founding text for students of power between states. Realists in international relations often claim him as an ancestor.",
+          "label": "interpretation",
+          "sources": [
+            {
+              "title": "Political Realism in International Relations",
+              "publisher": "Stanford Encyclopedia of Philosophy",
+              "date": "2010, revised 2026",
+              "url": "https://plato.stanford.edu/entries/realism-intl-relations/",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "debate",
+      "claims": [
+        {
+          "text": "How far Thucydides himself endorsed the Athenians' hard view is disputed: his own position can't be read off selected speeches, but only from the work as a whole.",
+          "label": "disputed",
+          "sources": [
+            {
+              "title": "Political Realism in International Relations",
+              "publisher": "Stanford Encyclopedia of Philosophy",
+              "date": "2010, revised 2026",
+              "url": "https://plato.stanford.edu/entries/realism-intl-relations/",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "library": [
+    {
+      "work_id": "thucydides_history",
+      "ref": "1.1",
+      "why": "The opening, where Thucydides says why this war deserved its history."
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "id": "rousseau_social_contract",
+  "as_of": "2026-11-26",
+  "review_by": "2027-11-26",
+  "parts": [
+    {
+      "part": "what",
+      "claims": [
+        {
+          "text": "Jean-Jacques Rousseau's argument, published in 1762, that legitimate political authority can only come from the people themselves, through the general will.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Jean Jacques Rousseau",
+              "publisher": "Stanford Encyclopedia of Philosophy",
+              "date": "2010, revised 2023",
+              "url": "https://plato.stanford.edu/entries/rousseau/",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "story",
+      "claims": [
+        {
+          "text": "It opens with the famous line 'Man is born free, but is everywhere in chains', and then, paradoxically, sets out to show how that subjection can be made legitimate.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Jean Jacques Rousseau",
+              "publisher": "Stanford Encyclopedia of Philosophy",
+              "date": "2010, revised 2023",
+              "url": "https://plato.stanford.edu/entries/rousseau/",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "mattered",
+      "claims": [
+        {
+          "text": "Its ideas of popular sovereignty and the general will influenced the French revolutionaries.",
+          "label": "interpretation",
+          "sources": [
+            {
+              "title": "Jean Jacques Rousseau",
+              "publisher": "Stanford Encyclopedia of Philosophy",
+              "date": "2010, revised 2023",
+              "url": "https://plato.stanford.edu/entries/rousseau/",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "debate",
+      "claims": [
+        {
+          "text": "Readers disagree about what the general will is, and whether Rousseau's idea of being 'forced to be free' protects freedom or threatens it.",
+          "label": "disputed",
+          "sources": [
+            {
+              "title": "Jean Jacques Rousseau",
+              "publisher": "Stanford Encyclopedia of Philosophy",
+              "date": "2010, revised 2023",
+              "url": "https://plato.stanford.edu/entries/rousseau/",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "library": []
+}

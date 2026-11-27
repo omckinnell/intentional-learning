@@ -1,0 +1,76 @@
+{
+  "id": "tyranny_of_majority",
+  "as_of": "2026-11-26",
+  "review_by": "2027-11-26",
+  "parts": [
+    {
+      "part": "what",
+      "claims": [
+        {
+          "text": "The danger that a democratic majority will oppress minorities or dissenters, through law or through the pressure of opinion.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "On Liberty",
+              "publisher": "John Stuart Mill (Project Gutenberg)",
+              "date": "1859",
+              "url": "https://www.gutenberg.org/ebooks/34901",
+              "category": "primary"
+            },
+            {
+              "title": "John Stuart Mill",
+              "publisher": "Stanford Encyclopedia of Philosophy",
+              "date": "2016",
+              "url": "https://plato.stanford.edu/entries/mill/",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "story",
+      "claims": [
+        {
+          "text": "The American founders worried about it. In Federalist No. 10, James Madison asks how to guard against a faction that includes a majority.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "The Federalist No. 10",
+              "publisher": "The Avalon Project, Yale Law School",
+              "date": "1787-11-23",
+              "url": "https://avalon.law.yale.edu/18th_century/fed10.asp",
+              "category": "primary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "mattered",
+      "claims": [
+        {
+          "text": "By 1859 Mill could write in On Liberty that 'the tyranny of the majority' was generally counted among the evils society must guard against, and he warned that the pressure of opinion could enslave 'the soul itself'.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "On Liberty",
+              "publisher": "John Stuart Mill (Project Gutenberg)",
+              "date": "1859",
+              "url": "https://www.gutenberg.org/ebooks/34901",
+              "category": "primary"
+            },
+            {
+              "title": "John Stuart Mill",
+              "publisher": "Stanford Encyclopedia of Philosophy",
+              "date": "2016",
+              "url": "https://plato.stanford.edu/entries/mill/",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "library": []
+}

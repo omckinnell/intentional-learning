@@ -1,0 +1,86 @@
+{
+  "id": "machiavelli_prince",
+  "as_of": "2026-11-26",
+  "review_by": "2027-11-26",
+  "parts": [
+    {
+      "part": "what",
+      "claims": [
+        {
+          "text": "A short book on how a new ruler can win and keep power, written by Niccolò Machiavelli in 1513 and published in 1532, after his death.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Niccolò Machiavelli",
+              "publisher": "Stanford Encyclopedia of Philosophy",
+              "date": "2005, revised 2023",
+              "url": "https://plato.stanford.edu/entries/machiavelli/",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "story",
+      "claims": [
+        {
+          "text": "Machiavelli had served the Florentine republic for fourteen years before the Medici returned to power and he was dismissed. He wrote The Prince out of office, and its dedication went to Lorenzo de' Medici.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Niccolò Machiavelli",
+              "publisher": "Stanford Encyclopedia of Philosophy",
+              "date": "2005, revised 2023",
+              "url": "https://plato.stanford.edu/entries/machiavelli/",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "mattered",
+      "claims": [
+        {
+          "text": "It describes how rulers actually behave rather than how they ought to, arguing that a prince must be ready to act against conventional virtue to keep the state.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "The Prince, trans. W. K. Marriott",
+              "publisher": "Niccolò Machiavelli (Project Gutenberg)",
+              "date": "1532",
+              "url": "https://www.gutenberg.org/ebooks/1232",
+              "category": "primary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "debate",
+      "claims": [
+        {
+          "text": "Readers still disagree about it, not least because Machiavelli also wrote the Discourses on Livy, a defence of republics, and some scholars read him above all as a republican thinker.",
+          "label": "disputed",
+          "sources": [
+            {
+              "title": "Niccolò Machiavelli",
+              "publisher": "Stanford Encyclopedia of Philosophy",
+              "date": "2005, revised 2023",
+              "url": "https://plato.stanford.edu/entries/machiavelli/",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "library": [
+    {
+      "work_id": "machiavelli_prince",
+      "ref": "ded.1",
+      "why": "The dedication, to a Medici prince."
+    }
+  ]
+}

@@ -11,6 +11,7 @@ import { PrimerSection } from "@/components/primer";
 import { ThreadCard } from "@/components/thread-card";
 import { getCommonplace, getExplored, getIdea, getThreads } from "@/lib/api";
 import { readerAccessToken } from "@/lib/supabase/token";
+import { typeLabel } from "@/lib/guide";
 
 type Props = PageProps<"/idea/[id]">;
 
@@ -48,7 +49,7 @@ async function Idea({ params }: Pick<Props, "params">) {
       <MarkExplored nodeId={idea.id} how="seen" label={idea.label} />
       <header className="flex flex-col gap-1.5">
         <p className="text-[11px] font-semibold tracking-[0.06em] text-ink-muted uppercase">
-          {idea.type}
+          {typeLabel(idea.type)}
           {idea.date_label ? ` · ${idea.date_label}` : ""}
         </p>
         <h1 className="font-serif text-[26px] leading-tight font-semibold">{idea.label}</h1>
@@ -60,6 +61,14 @@ async function Idea({ params }: Pick<Props, "params">) {
               className="flex min-h-11 items-center rounded-full bg-accent px-5 text-[15px] font-medium text-surface no-underline hover:text-surface"
             >
               Read it
+            </Link>
+          )}
+          {idea.explainer_id && (
+            <Link
+              href={`/understand/${idea.explainer_id}`}
+              className="flex min-h-11 items-center rounded-full bg-accent px-5 text-[15px] font-medium text-surface no-underline hover:text-surface"
+            >
+              Read the explainer
             </Link>
           )}
           {idea.primer && !idea.readable && (

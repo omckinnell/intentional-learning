@@ -1,0 +1,80 @@
+{
+  "id": "labour_theory_of_value",
+  "as_of": "2026-11-26",
+  "review_by": "2027-11-26",
+  "parts": [
+    {
+      "part": "what",
+      "claims": [
+        {
+          "text": "The idea that the value of goods depends on the labour needed to produce them.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Karl Marx",
+              "publisher": "Stanford Encyclopedia of Philosophy",
+              "date": "2003, revised 2025",
+              "url": "https://plato.stanford.edu/entries/marx/",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "story",
+      "claims": [
+        {
+          "text": "Adam Smith and David Ricardo developed versions of it, and Karl Marx, drawing heavily on both, made it a key part of his economics.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Karl Marx",
+              "publisher": "The Concise Encyclopedia of Economics, Library of Economics and Liberty",
+              "date": "n.d.",
+              "url": "https://www.econlib.org/library/Enc/bios/Marx.html",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "mattered",
+      "claims": [
+        {
+          "text": "Marx used it to argue that profit comes from surplus value extracted from exploited workers.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Karl Marx",
+              "publisher": "Stanford Encyclopedia of Philosophy",
+              "date": "2003, revised 2025",
+              "url": "https://plato.stanford.edu/entries/marx/",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "debate",
+      "claims": [
+        {
+          "text": "Whether Marx's version can be rescued, and whether his other ideas depend on it, is still argued.",
+          "label": "disputed",
+          "sources": [
+            {
+              "title": "Karl Marx",
+              "publisher": "Stanford Encyclopedia of Philosophy",
+              "date": "2003, revised 2025",
+              "url": "https://plato.stanford.edu/entries/marx/",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "library": []
+}

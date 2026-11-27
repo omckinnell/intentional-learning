@@ -1,0 +1,62 @@
+{
+  "id": "wollstonecraft_rights_of_men",
+  "as_of": "2026-11-26",
+  "review_by": "2027-11-26",
+  "parts": [
+    {
+      "part": "what",
+      "claims": [
+        {
+          "text": "Mary Wollstonecraft's A Vindication of the Rights of Men (1790), her reply to Burke's Reflections, written in defence of her friend Richard Price.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Mary Wollstonecraft",
+              "publisher": "Stanford Encyclopedia of Philosophy",
+              "date": "2008, revised 2025",
+              "url": "https://plato.stanford.edu/entries/wollstonecraft/",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "story",
+      "claims": [
+        {
+          "text": "She accused Burke of being blind to man-made poverty and injustice through his infatuation with rank, Queen Marie-Antoinette and the English constitution.",
+          "label": "interpretation",
+          "sources": [
+            {
+              "title": "Mary Wollstonecraft",
+              "publisher": "Stanford Encyclopedia of Philosophy",
+              "date": "2008, revised 2025",
+              "url": "https://plato.stanford.edu/entries/wollstonecraft/",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "mattered",
+      "claims": [
+        {
+          "text": "It led directly to her better-known book, A Vindication of the Rights of Woman (1792).",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Mary Wollstonecraft",
+              "publisher": "Stanford Encyclopedia of Philosophy",
+              "date": "2008, revised 2025",
+              "url": "https://plato.stanford.edu/entries/wollstonecraft/",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "library": []
+}

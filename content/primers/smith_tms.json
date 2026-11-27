@@ -1,0 +1,75 @@
+{
+  "id": "smith_tms",
+  "as_of": "2026-11-26",
+  "review_by": "2027-11-26",
+  "parts": [
+    {
+      "part": "what",
+      "claims": [
+        {
+          "text": "Adam Smith's first book, The Theory of Moral Sentiments, published in 1759.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Adam Smith",
+              "publisher": "The Concise Encyclopedia of Economics, Library of Economics and Liberty",
+              "date": "n.d.",
+              "url": "https://www.econlib.org/library/Enc/bios/Smith.html",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "story",
+      "claims": [
+        {
+          "text": "Smith grounds morality in sympathy: we imagine how we would feel in another's circumstances.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Adam Smith's Moral and Political Philosophy",
+              "publisher": "Stanford Encyclopedia of Philosophy",
+              "date": "2013, revised 2025",
+              "url": "https://plato.stanford.edu/entries/smith-moral-political/",
+              "category": "secondary"
+            }
+          ]
+        },
+        {
+          "text": "We judge our own conduct by imagining an impartial spectator, a well-informed and fair observer, and how they would see it.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Adam Smith's Moral and Political Philosophy",
+              "publisher": "Stanford Encyclopedia of Philosophy",
+              "date": "2013, revised 2025",
+              "url": "https://plato.stanford.edu/entries/smith-moral-political/",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "mattered",
+      "claims": [
+        {
+          "text": "It shows that the author of The Wealth of Nations did not think people are moved only by self-interest: it opens by saying some principles in human nature interest us in the fortune of others.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Adam Smith",
+              "publisher": "The Concise Encyclopedia of Economics, Library of Economics and Liberty",
+              "date": "n.d.",
+              "url": "https://www.econlib.org/library/Enc/bios/Smith.html",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "library": []
+}

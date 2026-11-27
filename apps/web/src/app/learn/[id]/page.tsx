@@ -11,6 +11,7 @@ import { StepFrame } from "@/components/step-frame";
 import { TopicSheet } from "@/components/topic-sheet";
 import { getIdea, getThreads } from "@/lib/api";
 import { STARTING_POINT_NAMES, type StartingPointId } from "@/lib/starting-points";
+import { typeLabel } from "@/lib/guide";
 
 type Props = PageProps<"/learn/[id]">;
 
@@ -60,7 +61,7 @@ async function Journey({ params, searchParams }: Pick<Props, "params" | "searchP
       <MarkExplored nodeId={idea.id} how="seen" label={idea.label} />
       <header className="flex flex-col gap-1">
         <p className="text-[11px] font-semibold tracking-[0.06em] text-ink-muted uppercase">
-          {idea.type} · {STARTING_POINT_NAMES[idea.starting_point as StartingPointId] ?? idea.starting_point}
+          {typeLabel(idea.type)} · {STARTING_POINT_NAMES[idea.starting_point as StartingPointId] ?? idea.starting_point}
         </p>
         <h1 className="font-serif text-[26px] leading-tight font-semibold">{idea.label}</h1>
         <p className="text-[13px] text-ink-muted">
@@ -98,6 +99,11 @@ async function Journey({ params, searchParams }: Pick<Props, "params" | "searchP
                   : "It has no published connections yet."}
               </p>
             </>
+          )}
+          {index === 0 && idea.explainer_id && (
+            <Link href={`/understand/${idea.explainer_id}`} className="flex min-h-11 items-center self-start text-[15px] font-medium">
+              Read the full explainer
+            </Link>
           )}
           {index === 0 && idea.readable && (
             <Link href={`/read/${idea.id}`} className="flex min-h-11 items-center self-start text-[15px] font-medium">

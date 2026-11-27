@@ -1,0 +1,73 @@
+{
+  "id": "keynes_ecp",
+  "as_of": "2026-11-26",
+  "review_by": "2027-11-26",
+  "parts": [
+    {
+      "part": "what",
+      "claims": [
+        {
+          "text": "John Maynard Keynes's attack on the economic terms of the Treaty of Versailles, published in 1919.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "John Maynard Keynes",
+              "publisher": "The Concise Encyclopedia of Economics, Library of Economics and Liberty",
+              "date": "n.d.",
+              "url": "https://www.econlib.org/library/Enc/bios/Keynes.html",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "story",
+      "claims": [
+        {
+          "text": "Keynes had been the British Treasury's official representative at the Paris Peace Conference, and resigned when he saw the draft terms wouldn't change.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "The Economic Consequences of the Peace",
+              "publisher": "John Maynard Keynes (Project Gutenberg)",
+              "date": "1919",
+              "url": "https://www.gutenberg.org/ebooks/15776",
+              "category": "primary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "mattered",
+      "claims": [
+        {
+          "text": "He argued the reparations demanded of Germany were so large that trying to pay them would keep it poor and politically unstable. The book made him famous.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "John Maynard Keynes",
+              "publisher": "The Concise Encyclopedia of Economics, Library of Economics and Liberty",
+              "date": "n.d.",
+              "url": "https://www.econlib.org/library/Enc/bios/Keynes.html",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "library": [
+    {
+      "work_id": "keynes_ecp",
+      "ref": "preface.1",
+      "why": "Keynes's preface: why he resigned."
+    },
+    {
+      "work_id": "keynes_ecp",
+      "ref": "5.1",
+      "why": "Chapter V: the case against the reparations."
+    }
+  ]
+}

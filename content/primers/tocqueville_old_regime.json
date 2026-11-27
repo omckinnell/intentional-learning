@@ -1,0 +1,62 @@
+{
+  "id": "tocqueville_old_regime",
+  "as_of": "2026-11-26",
+  "review_by": "2027-11-26",
+  "parts": [
+    {
+      "part": "what",
+      "claims": [
+        {
+          "text": "Alexis de Tocqueville's study of the French Revolution's origins, published in 1856, nearly seventy years after 1789.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Democracy's False Dawn",
+              "publisher": "Law & Liberty",
+              "date": "n.d.",
+              "url": "https://lawliberty.org/book-review/democracys-false-dawn/",
+              "category": "commentary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "story",
+      "claims": [
+        {
+          "text": "He looked for the Revolution's causes in the social and political system it overturned, rather than in its famous events.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Democracy's False Dawn",
+              "publisher": "Law & Liberty",
+              "date": "n.d.",
+              "url": "https://lawliberty.org/book-review/democracys-false-dawn/",
+              "category": "commentary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "mattered",
+      "claims": [
+        {
+          "text": "His argument was that the Revolution was no clean break: the old regime's laws, customs and habits vanished briefly in 1789 and resurfaced a few years later.",
+          "label": "interpretation",
+          "sources": [
+            {
+              "title": "Democracy's False Dawn",
+              "publisher": "Law & Liberty",
+              "date": "n.d.",
+              "url": "https://lawliberty.org/book-review/democracys-false-dawn/",
+              "category": "commentary"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "library": []
+}
