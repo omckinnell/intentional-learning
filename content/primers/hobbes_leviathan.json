@@ -1,0 +1,88 @@
+{
+  "id": "hobbes_leviathan",
+  "as_of": "2026-11-26",
+  "review_by": "2027-11-26",
+  "parts": [
+    {
+      "part": "what",
+      "claims": [
+        {
+          "text": "Thomas Hobbes's argument, published in 1651, that people need an absolute sovereign to keep the peace.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Hobbes's Moral and Political Philosophy",
+              "publisher": "Stanford Encyclopedia of Philosophy",
+              "date": "2002, revised 2022",
+              "url": "https://plato.stanford.edu/entries/hobbes-moral/",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "story",
+      "claims": [
+        {
+          "text": "Without government, in the 'state of nature', Hobbes says there would be a war of every man against every man, and life would be 'solitary, poore, nasty, brutish, and short.'",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Leviathan",
+              "publisher": "Thomas Hobbes (Project Gutenberg)",
+              "date": "1651",
+              "url": "https://www.gutenberg.org/ebooks/3207",
+              "category": "primary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "mattered",
+      "claims": [
+        {
+          "text": "To escape it, people agree to give up their right to govern themselves to a sovereign. That makes it one of the founding works of social contract theory.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Leviathan",
+              "publisher": "Thomas Hobbes (Project Gutenberg)",
+              "date": "1651",
+              "url": "https://www.gutenberg.org/ebooks/3207",
+              "category": "primary"
+            },
+            {
+              "title": "Hobbes's Moral and Political Philosophy",
+              "publisher": "Stanford Encyclopedia of Philosophy",
+              "date": "2002, revised 2022",
+              "url": "https://plato.stanford.edu/entries/hobbes-moral/",
+              "category": "secondary"
+            }
+          ]
+        },
+        {
+          "text": "Hobbes ends it by saying it was 'occasioned by the disorders of the present time': the English civil wars.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Leviathan",
+              "publisher": "Thomas Hobbes (Project Gutenberg)",
+              "date": "1651",
+              "url": "https://www.gutenberg.org/ebooks/3207",
+              "category": "primary"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "library": [
+    {
+      "work_id": "hobbes_leviathan",
+      "ref": "13.1",
+      "why": "Chapter XIII: the state of nature."
+    }
+  ]
+}

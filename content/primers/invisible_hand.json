@@ -1,0 +1,80 @@
+{
+  "id": "invisible_hand",
+  "as_of": "2026-11-26",
+  "review_by": "2027-11-26",
+  "parts": [
+    {
+      "part": "what",
+      "claims": [
+        {
+          "text": "Adam Smith's metaphor for how people pursuing their own gain can promote the public good without meaning to.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Adam Smith",
+              "publisher": "The Concise Encyclopedia of Economics, Library of Economics and Liberty",
+              "date": "n.d.",
+              "url": "https://www.econlib.org/library/Enc/bios/Smith.html",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "story",
+      "claims": [
+        {
+          "text": "In The Wealth of Nations (1776) Smith says a person who directs industry for his own gain is 'led by an invisible hand to promote an end which was no part of his intention.'",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Adam Smith",
+              "publisher": "The Concise Encyclopedia of Economics, Library of Economics and Liberty",
+              "date": "n.d.",
+              "url": "https://www.econlib.org/library/Enc/bios/Smith.html",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "mattered",
+      "claims": [
+        {
+          "text": "It became the best-known image for how markets can coordinate people's efforts without anyone planning the result.",
+          "label": "interpretation",
+          "sources": [
+            {
+              "title": "Adam Smith",
+              "publisher": "The Concise Encyclopedia of Economics, Library of Economics and Liberty",
+              "date": "n.d.",
+              "url": "https://www.econlib.org/library/Enc/bios/Smith.html",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "debate",
+      "claims": [
+        {
+          "text": "How much weight Smith meant it to bear is argued: he also wrote, in The Theory of Moral Sentiments, that people are moved by sympathy, not only self-interest.",
+          "label": "interpretation",
+          "sources": [
+            {
+              "title": "Adam Smith",
+              "publisher": "The Concise Encyclopedia of Economics, Library of Economics and Liberty",
+              "date": "n.d.",
+              "url": "https://www.econlib.org/library/Enc/bios/Smith.html",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "library": []
+}

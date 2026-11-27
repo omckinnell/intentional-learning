@@ -1,0 +1,81 @@
+{
+  "id": "epictetus_enchiridion",
+  "as_of": "2026-11-26",
+  "review_by": "2027-11-26",
+  "parts": [
+    {
+      "part": "what",
+      "claims": [
+        {
+          "text": "A short handbook of the Stoic teaching of Epictetus, compiled by his student Arrian. It distils the longer Discourses into brief rules for living.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Epictetus",
+              "publisher": "Stanford Encyclopedia of Philosophy",
+              "date": "2008, revised 2025",
+              "url": "https://plato.stanford.edu/entries/epictetus/",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "story",
+      "claims": [
+        {
+          "text": "Epictetus began life in Rome as a slave. He taught there until an edict of the emperor Domitian banned philosophers from Italy, then set up his own school at Nicopolis in north-west Greece.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Epictetus",
+              "publisher": "Stanford Encyclopedia of Philosophy",
+              "date": "2008, revised 2025",
+              "url": "https://plato.stanford.edu/entries/epictetus/",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "mattered",
+      "claims": [
+        {
+          "text": "It begins with what is and isn't in our power, and returns throughout to the idea that our judgements, not events, disturb us.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "The Enchiridion, trans. George Long",
+              "publisher": "Epictetus (Project Gutenberg)",
+              "date": "c. 125 CE",
+              "url": "https://www.gutenberg.org/ebooks/10661",
+              "category": "primary"
+            }
+          ]
+        },
+        {
+          "text": "Marcus Aurelius read Epictetus closely: in the Meditations he thanks a teacher for lending him the discourses of Epictetus.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Meditations, trans. George Long",
+              "publisher": "Marcus Aurelius (Project Gutenberg)",
+              "date": "c. 170s CE",
+              "url": "https://www.gutenberg.org/ebooks/6920",
+              "category": "primary"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "library": [
+    {
+      "work_id": "epictetus_enchiridion",
+      "ref": "1",
+      "why": "Start at the beginning: what is up to us."
+    }
+  ]
+}

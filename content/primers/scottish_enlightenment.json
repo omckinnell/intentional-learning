@@ -1,0 +1,62 @@
+{
+  "id": "scottish_enlightenment",
+  "as_of": "2026-11-26",
+  "review_by": "2027-11-26",
+  "parts": [
+    {
+      "part": "what",
+      "claims": [
+        {
+          "text": "The eighteenth-century movement in Scotland with philosophy at its core.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Scottish Philosophy in the 18th Century",
+              "publisher": "Stanford Encyclopedia of Philosophy",
+              "date": "2001, revised 2026",
+              "url": "https://plato.stanford.edu/entries/scottish-18th/",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "story",
+      "claims": [
+        {
+          "text": "Francis Hutcheson, David Hume, Thomas Reid and Adam Smith were among its leading figures.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Scottish Philosophy in the 18th Century",
+              "publisher": "Stanford Encyclopedia of Philosophy",
+              "date": "2001, revised 2026",
+              "url": "https://plato.stanford.edu/entries/scottish-18th/",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "mattered",
+      "claims": [
+        {
+          "text": "It rebuilt moral philosophy and the study of society on the observation of human nature.",
+          "label": "interpretation",
+          "sources": [
+            {
+              "title": "Scottish Philosophy in the 18th Century",
+              "publisher": "Stanford Encyclopedia of Philosophy",
+              "date": "2001, revised 2026",
+              "url": "https://plato.stanford.edu/entries/scottish-18th/",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "library": []
+}

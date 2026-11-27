@@ -1,0 +1,62 @@
+{
+  "id": "division_of_labour",
+  "as_of": "2026-11-26",
+  "review_by": "2027-11-26",
+  "parts": [
+    {
+      "part": "what",
+      "claims": [
+        {
+          "text": "Splitting work into specialised tasks, so that each worker does one part.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Adam Smith",
+              "publisher": "The Concise Encyclopedia of Economics, Library of Economics and Liberty",
+              "date": "n.d.",
+              "url": "https://www.econlib.org/library/Enc/bios/Smith.html",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "story",
+      "claims": [
+        {
+          "text": "Plato's Republic builds its first city on it: more is produced, and better, when each person does the one thing suited to their nature.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "The Republic, trans. Benjamin Jowett",
+              "publisher": "Plato (Project Gutenberg)",
+              "date": "c. 375 BCE",
+              "url": "https://www.gutenberg.org/ebooks/1497",
+              "category": "primary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "mattered",
+      "claims": [
+        {
+          "text": "Adam Smith made it the main cause of prosperity. In his pin factory, ten workers dividing eighteen tasks could make 48,000 pins a day.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Adam Smith",
+              "publisher": "The Concise Encyclopedia of Economics, Library of Economics and Liberty",
+              "date": "n.d.",
+              "url": "https://www.econlib.org/library/Enc/bios/Smith.html",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "library": []
+}

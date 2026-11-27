@@ -1,0 +1,75 @@
+{
+  "id": "aristotle_politics",
+  "as_of": "2026-11-26",
+  "review_by": "2027-11-26",
+  "parts": [
+    {
+      "part": "what",
+      "claims": [
+        {
+          "text": "Aristotle's study of the city-state, its constitutions and its citizens.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Aristotle's Political Theory",
+              "publisher": "Stanford Encyclopedia of Philosophy",
+              "date": "1998, revised 2022",
+              "url": "https://plato.stanford.edu/entries/aristotle-politics/",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "story",
+      "claims": [
+        {
+          "text": "It argues that humans are by nature political animals.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Aristotle's Political Theory",
+              "publisher": "Stanford Encyclopedia of Philosophy",
+              "date": "1998, revised 2022",
+              "url": "https://plato.stanford.edu/entries/aristotle-politics/",
+              "category": "secondary"
+            }
+          ]
+        },
+        {
+          "text": "Aristotle compared many constitutions, calling those that aim at the common advantage correct, and those that serve only the rulers deviant.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Aristotle's Political Theory",
+              "publisher": "Stanford Encyclopedia of Philosophy",
+              "date": "1998, revised 2022",
+              "url": "https://plato.stanford.edu/entries/aristotle-politics/",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "mattered",
+      "claims": [
+        {
+          "text": "Along with Plato, Aristotle is generally regarded as one of the most influential ancient thinkers in political theory.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Aristotle's Political Theory",
+              "publisher": "Stanford Encyclopedia of Philosophy",
+              "date": "1998, revised 2022",
+              "url": "https://plato.stanford.edu/entries/aristotle-politics/",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "library": []
+}

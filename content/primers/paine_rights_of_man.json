@@ -1,0 +1,62 @@
+{
+  "id": "paine_rights_of_man",
+  "as_of": "2026-11-26",
+  "review_by": "2027-11-26",
+  "parts": [
+    {
+      "part": "what",
+      "claims": [
+        {
+          "text": "Thomas Paine's reply to Burke, published in two parts in 1791 and 1792, defending the French Revolution and natural rights.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Thomas Paine",
+              "publisher": "Stanford Encyclopedia of Philosophy",
+              "date": "2013, revised 2025",
+              "url": "https://plato.stanford.edu/entries/paine/",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "story",
+      "claims": [
+        {
+          "text": "Paine, already famous for Common Sense in the American Revolution, attacked Burke's claim that the 1688 settlement bound later generations: each generation, he argued, governs itself.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Thomas Paine",
+              "publisher": "Stanford Encyclopedia of Philosophy",
+              "date": "2013, revised 2025",
+              "url": "https://plato.stanford.edu/entries/paine/",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "mattered",
+      "claims": [
+        {
+          "text": "Cheap editions sold in unprecedented numbers. In 1792 Paine was prosecuted for sedition in Britain and outlawed, by which time he had gone to France and been elected to the National Convention.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Thomas Paine",
+              "publisher": "Stanford Encyclopedia of Philosophy",
+              "date": "2013, revised 2025",
+              "url": "https://plato.stanford.edu/entries/paine/",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "library": []
+}

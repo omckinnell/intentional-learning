@@ -1,0 +1,62 @@
+{
+  "id": "tocqueville_democracy",
+  "as_of": "2026-11-26",
+  "review_by": "2027-11-26",
+  "parts": [
+    {
+      "part": "what",
+      "claims": [
+        {
+          "text": "Alexis de Tocqueville's study of American democracy, published in two volumes in 1835 and 1840, after his visit to the United States in 1831.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Tocqueville's Hope",
+              "publisher": "Econlib",
+              "date": "2020-12-01",
+              "url": "https://www.econlib.org/tocquevilles-hope/",
+              "category": "commentary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "story",
+      "claims": [
+        {
+          "text": "Its theme is the spread of equality of conditions, which Tocqueville saw as the great trend of the modern world. John Stuart Mill, who reviewed it, took up that view.",
+          "label": "interpretation",
+          "sources": [
+            {
+              "title": "John Stuart Mill",
+              "publisher": "Stanford Encyclopedia of Philosophy",
+              "date": "2016",
+              "url": "https://plato.stanford.edu/entries/mill/",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "mattered",
+      "claims": [
+        {
+          "text": "It is full of warnings, especially toward the end of the second volume, about the dangers democracy carries within it.",
+          "label": "interpretation",
+          "sources": [
+            {
+              "title": "Tocqueville's Hope",
+              "publisher": "Econlib",
+              "date": "2020-12-01",
+              "url": "https://www.econlib.org/tocquevilles-hope/",
+              "category": "commentary"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "library": []
+}

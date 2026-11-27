@@ -1,0 +1,80 @@
+{
+  "id": "clausewitz_on_war",
+  "as_of": "2026-11-26",
+  "review_by": "2027-11-26",
+  "parts": [
+    {
+      "part": "what",
+      "claims": [
+        {
+          "text": "Carl von Clausewitz's unfinished theory of war, published after his death by his widow, Marie, from 1832.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Clausewitz: Frequently Asked Questions",
+              "publisher": "The Clausewitz Homepage",
+              "date": "n.d.",
+              "url": "https://clausewitz.com/mobile/faqs.htm",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "story",
+      "claims": [
+        {
+          "text": "Clausewitz was a Prussian officer with long combat experience against Napoleonic France. He argued that war is a continuation of policy by other means, so it can only be understood through the political purpose it serves.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Clausewitz: Frequently Asked Questions",
+              "publisher": "The Clausewitz Homepage",
+              "date": "n.d.",
+              "url": "https://clausewitz.com/mobile/faqs.htm",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "mattered",
+      "claims": [
+        {
+          "text": "It analyses war as a 'trinity' of enmity, chance and intelligence, and is still discussed by strategists, including at the US Army War College.",
+          "label": "interpretation",
+          "sources": [
+            {
+              "title": "The Grand Strategy of Carl von Clausewitz",
+              "publisher": "War Room, U.S. Army War College",
+              "date": "n.d.",
+              "url": "https://warroom.armywarcollege.edu/articles/grand-strategy-clausewitz/",
+              "category": "commentary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "debate",
+      "claims": [
+        {
+          "text": "Translations and readings of its famous line differ: whether he meant 'policy' or 'politics' matters for what it claims.",
+          "label": "disputed",
+          "sources": [
+            {
+              "title": "Clausewitz: Frequently Asked Questions",
+              "publisher": "The Clausewitz Homepage",
+              "date": "n.d.",
+              "url": "https://clausewitz.com/mobile/faqs.htm",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "library": []
+}

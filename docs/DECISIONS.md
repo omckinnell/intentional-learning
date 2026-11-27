@@ -1411,6 +1411,39 @@ No candidate was dropped for a non-verbatim quote or a missing passage.
 - **Fewer, verifiable sources.** Some good sources (Britannica, the 1914-1918-online encyclopedia, hansard.parliament.uk) block automated checking, so primers use sources a check can read. Examples are national archives, museums, the State Department's Office of the Historian, Federal Reserve History, university texts and the historic Hansard.
 - **Primers need rechecking.** Each has a `review_by` date a year out, mainly so links that move get caught.
 
+## D-070 — Primers for every idea, and how they're checked
+**Status:** Proposed · **Date:** 2026-11-26 · **Related:** D-060, D-069 · **Answers:** Q22
+
+**Decision:**
+- **Every idea on the map now has a primer, works we hold included.**
+  - All 59 ideas that aren't standing questions have one.
+  - A first-time reader meets *Leviathan* or the *Republic* with a short note on who wrote it, when and why it mattered, above "Read it".
+  - The text still follows, unchanged.
+- **The one standing question on the map (interest rates) has no primer.** Its idea page and Start learning link to its Understand explainer instead (`explainer_id` on the idea), so nothing is written twice.
+- **A test enforces coverage.** Every idea needs a primer, or for a standing question an explainer, and a new idea added without one fails CI.
+- **How claims are checked:** each claim is drafted with the exact phrases its source must contain (names, dates, figures, quoted words). A script then confirms each phrase is in the downloaded source text. Anything it can't find is reworded to what the source says, or dropped. Phrases are chosen to cover every fact in the claim, not just one.
+- **Sources for this batch:**
+  - the Stanford and Internet Encyclopedias of Philosophy
+  - Econlib's Concise Encyclopedia of Economics
+  - the Federal Reserve
+  - the National Archives and the Library of Congress
+  - the NHS and the National Institute of Mental Health
+  - the Clausewitz Homepage and the US Army War College
+  - primary texts: the library's own works, *On Liberty*, and Federalist Nos. 10 and 51 from Yale's Avalon Project
+
+**Why:**
+- **The founder asked for them all.** "Finish the primers" settled Q22.
+- **A reader new to a hard primary source benefits from the same orientation** as a reader new to an event.
+- **The phrase check catches what a quick read misses.** On this batch it turned up four claims the sources didn't support, and about 30 details no phrase had covered. Among them:
+  - Tocqueville "coining" "tyranny of the majority"
+  - a Stoicism–CBT link stated as fact
+  - Paine's charge given as "seditious libel"; he was prosecuted for sedition and outlawed
+  - Burke "in November 1790", where the source gives only the year
+
+**Tradeoff:**
+- **The check proves the phrases are in the source, not that the sentence is a fair reading of it.** The founder's read is still the last check.
+- **Sources a script can't read are left out:** Britannica, the Liberty Fund pages and some Library of Congress pages. Project Gutenberg was down for maintenance during this batch, so *On Liberty* was checked against a Gutenberg mirror's copy of the same text.
+
 ---
 
 ## Template

@@ -1,0 +1,62 @@
+{
+  "id": "wollstonecraft_rights_of_woman",
+  "as_of": "2026-11-26",
+  "review_by": "2027-11-26",
+  "parts": [
+    {
+      "part": "what",
+      "claims": [
+        {
+          "text": "Mary Wollstonecraft's argument, published in 1792, that women are rational beings who deserve the same education and rights as men.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Mary Wollstonecraft",
+              "publisher": "Stanford Encyclopedia of Philosophy",
+              "date": "2008, revised 2025",
+              "url": "https://plato.stanford.edu/entries/wollstonecraft/",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "story",
+      "claims": [
+        {
+          "text": "It took up concerns from her earlier writing on education, such as her view that boys and girls should be educated together in schools.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Mary Wollstonecraft",
+              "publisher": "Stanford Encyclopedia of Philosophy",
+              "date": "2008, revised 2025",
+              "url": "https://plato.stanford.edu/entries/wollstonecraft/",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "mattered",
+      "claims": [
+        {
+          "text": "It is the book she is best known for, and the heart of the contribution to feminism for which she is mostly remembered.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Mary Wollstonecraft",
+              "publisher": "Stanford Encyclopedia of Philosophy",
+              "date": "2008, revised 2025",
+              "url": "https://plato.stanford.edu/entries/wollstonecraft/",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "library": []
+}

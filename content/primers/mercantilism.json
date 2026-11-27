@@ -1,0 +1,62 @@
+{
+  "id": "mercantilism",
+  "as_of": "2026-11-26",
+  "review_by": "2027-11-26",
+  "parts": [
+    {
+      "part": "what",
+      "claims": [
+        {
+          "text": "The economic nationalism of the sixteenth to eighteenth centuries, which sought a 'favourable' balance of trade to bring gold and silver into the country.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Mercantilism",
+              "publisher": "The Concise Encyclopedia of Economics, Library of Economics and Liberty",
+              "date": "n.d.",
+              "url": "https://www.econlib.org/library/Enc/Mercantilism.html",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "story",
+      "claims": [
+        {
+          "text": "Governments restrained imports, encouraged exports and built up merchant fleets. In France, Jean-Baptiste Colbert, Louis XIV's finance minister, raised duties on foreign ships and paid bounties to French shipbuilders.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Mercantilism",
+              "publisher": "The Concise Encyclopedia of Economics, Library of Economics and Liberty",
+              "date": "n.d.",
+              "url": "https://www.econlib.org/library/Enc/Mercantilism.html",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "mattered",
+      "claims": [
+        {
+          "text": "Adam Smith coined the term 'mercantile system' to describe it, and The Wealth of Nations attacked the idea that a nation's wealth is the size of its treasury.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Mercantilism",
+              "publisher": "The Concise Encyclopedia of Economics, Library of Economics and Liberty",
+              "date": "n.d.",
+              "url": "https://www.econlib.org/library/Enc/Mercantilism.html",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "library": []
+}

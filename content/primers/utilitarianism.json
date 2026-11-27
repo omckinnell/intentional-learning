@@ -1,0 +1,80 @@
+{
+  "id": "utilitarianism",
+  "as_of": "2026-11-26",
+  "review_by": "2027-11-26",
+  "parts": [
+    {
+      "part": "what",
+      "claims": [
+        {
+          "text": "The view that the right action is the one that produces the most good, understood by its founders as the greatest happiness.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "The History of Utilitarianism",
+              "publisher": "Stanford Encyclopedia of Philosophy",
+              "date": "2009, revised 2025",
+              "url": "https://plato.stanford.edu/entries/utilitarianism-history/",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "story",
+      "claims": [
+        {
+          "text": "Jeremy Bentham gave it its classic form in the late eighteenth century, and John Stuart Mill refined it in Utilitarianism (1861), arguing that some pleasures, such as intellectual ones, are of a higher sort than others.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "The History of Utilitarianism",
+              "publisher": "Stanford Encyclopedia of Philosophy",
+              "date": "2009, revised 2025",
+              "url": "https://plato.stanford.edu/entries/utilitarianism-history/",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "mattered",
+      "claims": [
+        {
+          "text": "Its founders were reformers: Godwin, Bentham and Mill were all concerned with legal and social reform.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "The History of Utilitarianism",
+              "publisher": "Stanford Encyclopedia of Philosophy",
+              "date": "2009, revised 2025",
+              "url": "https://plato.stanford.edu/entries/utilitarianism-history/",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "debate",
+      "claims": [
+        {
+          "text": "It had critics from the start, among them Bishop Joseph Butler and Richard Price, and it is still argued over.",
+          "label": "disputed",
+          "sources": [
+            {
+              "title": "The History of Utilitarianism",
+              "publisher": "Stanford Encyclopedia of Philosophy",
+              "date": "2009, revised 2025",
+              "url": "https://plato.stanford.edu/entries/utilitarianism-history/",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "library": []
+}

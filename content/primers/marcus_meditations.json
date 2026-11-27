@@ -1,0 +1,82 @@
+{
+  "id": "marcus_meditations",
+  "as_of": "2026-11-26",
+  "review_by": "2027-11-26",
+  "parts": [
+    {
+      "part": "what",
+      "claims": [
+        {
+          "text": "Private notes written in Greek by Marcus Aurelius, Roman emperor from 161 to 180 CE, in which he works through Stoic ideas about duty, death and self-command.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Aurelius, Marcus",
+              "publisher": "Internet Encyclopedia of Philosophy",
+              "date": "n.d.",
+              "url": "https://iep.utm.edu/marcus/",
+              "category": "secondary"
+            },
+            {
+              "title": "Marcus Aurelius",
+              "publisher": "Stanford Encyclopedia of Philosophy",
+              "date": "2010, revised 2025",
+              "url": "https://plato.stanford.edu/entries/marcus-aurelius/",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "story",
+      "claims": [
+        {
+          "text": "Much of it was written in the last years of his military campaigns: Book I ends with the note 'Among the Quadi at the Granua.'",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Marcus Aurelius",
+              "publisher": "Stanford Encyclopedia of Philosophy",
+              "date": "2010, revised 2025",
+              "url": "https://plato.stanford.edu/entries/marcus-aurelius/",
+              "category": "secondary"
+            },
+            {
+              "title": "Meditations, trans. George Long",
+              "publisher": "Marcus Aurelius (Project Gutenberg)",
+              "date": "c. 170s CE",
+              "url": "https://www.gutenberg.org/ebooks/6920",
+              "category": "primary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "mattered",
+      "claims": [
+        {
+          "text": "It was written to and for himself, which gives readers a rare view of how an ancient person, an emperor no less, tried to live by Stoic ideas.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Marcus Aurelius",
+              "publisher": "Stanford Encyclopedia of Philosophy",
+              "date": "2010, revised 2025",
+              "url": "https://plato.stanford.edu/entries/marcus-aurelius/",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "library": [
+    {
+      "work_id": "marcus_meditations",
+      "ref": "2.1",
+      "why": "Book II opens with how to meet a difficult day."
+    }
+  ]
+}

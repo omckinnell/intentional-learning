@@ -1,0 +1,81 @@
+{
+  "id": "declaration_independence",
+  "as_of": "2026-11-26",
+  "review_by": "2027-11-26",
+  "parts": [
+    {
+      "part": "what",
+      "claims": [
+        {
+          "text": "The statement, adopted by the Continental Congress on 4 July 1776, in which the thirteen American colonies declared themselves independent of Britain.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "The Declaration of Independence: A History",
+              "publisher": "U.S. National Archives",
+              "date": "n.d.",
+              "url": "https://www.archives.gov/founding-docs/declaration-history",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "story",
+      "claims": [
+        {
+          "text": "A Committee of Five was appointed to draft it; Thomas Jefferson wrote the draft, which Congress then revised.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "The Declaration of Independence: A History",
+              "publisher": "U.S. National Archives",
+              "date": "n.d.",
+              "url": "https://www.archives.gov/founding-docs/declaration-history",
+              "category": "secondary"
+            }
+          ]
+        },
+        {
+          "text": "It grounds the break in natural rights: all men are created equal and endowed with rights to life, liberty and the pursuit of happiness, and governments derive their just powers from the consent of the governed.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "The Declaration of Independence: A Transcription",
+              "publisher": "U.S. National Archives",
+              "date": "1776",
+              "url": "https://www.archives.gov/founding-docs/declaration-transcript",
+              "category": "primary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "mattered",
+      "claims": [
+        {
+          "text": "Its claim that all men are created equal became a standard later Americans held the country to, as Lincoln did at Gettysburg.",
+          "label": "interpretation",
+          "sources": [
+            {
+              "title": "The Gettysburg Address",
+              "publisher": "Lincoln Home, U.S. National Park Service",
+              "date": "1863",
+              "url": "https://home.nps.gov/linc/learn/historyculture/gettysburgaddress.htm",
+              "category": "primary"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "library": [
+    {
+      "work_id": "declaration_independence",
+      "ref": null,
+      "why": "Read the Declaration itself."
+    }
+  ]
+}

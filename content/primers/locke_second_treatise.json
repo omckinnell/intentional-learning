@@ -1,0 +1,82 @@
+{
+  "id": "locke_second_treatise",
+  "as_of": "2026-11-26",
+  "review_by": "2027-11-26",
+  "parts": [
+    {
+      "part": "what",
+      "claims": [
+        {
+          "text": "John Locke's argument that government exists to protect people's natural rights to life, liberty and property.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Locke's Political Philosophy",
+              "publisher": "Stanford Encyclopedia of Philosophy",
+              "date": "2005, revised 2020",
+              "url": "https://plato.stanford.edu/entries/locke-political/",
+              "category": "secondary"
+            },
+            {
+              "title": "Second Treatise of Government",
+              "publisher": "John Locke (Project Gutenberg)",
+              "date": "1689",
+              "url": "https://www.gutenberg.org/ebooks/7370",
+              "category": "primary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "story",
+      "claims": [
+        {
+          "text": "Against the claim that God made people naturally subject to a monarch, Locke argued that men are by nature free and equal, and that legitimate government rests on their consent.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Locke's Political Philosophy",
+              "publisher": "Stanford Encyclopedia of Philosophy",
+              "date": "2005, revised 2020",
+              "url": "https://plato.stanford.edu/entries/locke-political/",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "mattered",
+      "claims": [
+        {
+          "text": "It ends with when a government may be dissolved, and it made Locke one of the most influential political philosophers of the modern period.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Second Treatise of Government",
+              "publisher": "John Locke (Project Gutenberg)",
+              "date": "1689",
+              "url": "https://www.gutenberg.org/ebooks/7370",
+              "category": "primary"
+            },
+            {
+              "title": "Locke's Political Philosophy",
+              "publisher": "Stanford Encyclopedia of Philosophy",
+              "date": "2005, revised 2020",
+              "url": "https://plato.stanford.edu/entries/locke-political/",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "library": [
+    {
+      "work_id": "locke_second_treatise",
+      "ref": null,
+      "why": "Locke's own argument, from the state of nature on."
+    }
+  ]
+}

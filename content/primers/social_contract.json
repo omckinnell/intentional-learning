@@ -1,0 +1,80 @@
+{
+  "id": "social_contract",
+  "as_of": "2026-11-26",
+  "review_by": "2027-11-26",
+  "parts": [
+    {
+      "part": "what",
+      "claims": [
+        {
+          "text": "The idea that political authority rests on an agreement, real or hypothetical, among the people it governs.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Social Contract Theory",
+              "publisher": "Internet Encyclopedia of Philosophy",
+              "date": "n.d.",
+              "url": "https://iep.utm.edu/soc-cont/",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "story",
+      "claims": [
+        {
+          "text": "Hobbes, Locke and Rousseau each tell the story differently. For Hobbes, people escape a war of all against all by submitting to a sovereign; for Locke, they consent to government to protect their rights; for Rousseau, they unite under the general will.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Social Contract Theory",
+              "publisher": "Internet Encyclopedia of Philosophy",
+              "date": "n.d.",
+              "url": "https://iep.utm.edu/soc-cont/",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "mattered",
+      "claims": [
+        {
+          "text": "In the twentieth century John Rawls revived it, asking what principles of justice people would choose behind a 'veil of ignorance' about their own place in society.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Social Contract Theory",
+              "publisher": "Internet Encyclopedia of Philosophy",
+              "date": "n.d.",
+              "url": "https://iep.utm.edu/soc-cont/",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "debate",
+      "claims": [
+        {
+          "text": "Critics ask why a merely hypothetical agreement should bind anyone, and feminist and race-conscious critics, such as Carole Pateman and Charles Mills, argue the classic contracts left many people out.",
+          "label": "disputed",
+          "sources": [
+            {
+              "title": "Social Contract Theory",
+              "publisher": "Internet Encyclopedia of Philosophy",
+              "date": "n.d.",
+              "url": "https://iep.utm.edu/soc-cont/",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "library": []
+}

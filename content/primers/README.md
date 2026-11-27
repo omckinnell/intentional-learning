@@ -18,4 +18,11 @@ Each file is what one idea on the map *is*, shown before what it connects to (D-
 - **Copyright:** sources are linked, never copied. Quotes are a few words, and from public-domain texts where possible.
 - **Dates:** `as_of` is when the facts were last checked, and `review_by` is when to recheck them, mainly for links that have moved.
 
-**Status:** the first 14 were written by Claude on 2026-11-06 and await the founder's read: the 12 events, the Industrial Revolution and Keynes. Concepts, schools and works without text in the library come next.
+**Checking:** each claim's key phrases (names, dates, figures, quoted words) must appear in the source's own text. For the batch of 2026-11-26 a script checked them against downloaded copies of every source (D-070); reword or drop anything a source doesn't say.
+
+**Coverage:** every idea on the map needs a primer, except standing questions, which link to their Understand explainer. `test_primers.py` fails when one is missing.
+
+**Status:**
+- **First 14:** written by Claude on 2026-11-06: the 12 events, the Industrial Revolution and Keynes.
+- **Other 45:** concepts, schools, people and works, written on 2026-11-26.
+- Both batches await the founder's read.

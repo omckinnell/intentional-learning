@@ -1,0 +1,80 @@
+{
+  "id": "keynes_general_theory",
+  "as_of": "2026-11-26",
+  "review_by": "2027-11-26",
+  "parts": [
+    {
+      "part": "what",
+      "claims": [
+        {
+          "text": "John Maynard Keynes's The General Theory of Employment, Interest and Money, published in 1936.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "John Maynard Keynes",
+              "publisher": "The Concise Encyclopedia of Economics, Library of Economics and Liberty",
+              "date": "n.d.",
+              "url": "https://www.econlib.org/library/Enc/bios/Keynes.html",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "story",
+      "claims": [
+        {
+          "text": "Keynes argued that an economy can stay stuck with mass unemployment, because total spending (aggregate demand) can fall short. He introduced aggregate demand as the sum of consumption, investment and government spending.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "John Maynard Keynes",
+              "publisher": "The Concise Encyclopedia of Economics, Library of Economics and Liberty",
+              "date": "n.d.",
+              "url": "https://www.econlib.org/library/Enc/bios/Keynes.html",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "mattered",
+      "claims": [
+        {
+          "text": "It advocated deficit spending in downturns to keep people in work. Balanced budgets were standard practice then, but the idea soon took hold.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "John Maynard Keynes",
+              "publisher": "The Concise Encyclopedia of Economics, Library of Economics and Liberty",
+              "date": "n.d.",
+              "url": "https://www.econlib.org/library/Enc/bios/Keynes.html",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "debate",
+      "claims": [
+        {
+          "text": "Economists still argue about what Keynes thought caused unemployment, and much of today's 'Keynesian' economics comes from later economists.",
+          "label": "disputed",
+          "sources": [
+            {
+              "title": "John Maynard Keynes",
+              "publisher": "The Concise Encyclopedia of Economics, Library of Economics and Liberty",
+              "date": "n.d.",
+              "url": "https://www.econlib.org/library/Enc/bios/Keynes.html",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "library": []
+}

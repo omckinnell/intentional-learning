@@ -1,0 +1,86 @@
+{
+  "id": "melian_dialogue",
+  "as_of": "2026-11-26",
+  "review_by": "2027-11-26",
+  "parts": [
+    {
+      "part": "what",
+      "claims": [
+        {
+          "text": "A debate in Thucydides' history, set in 416 BCE. Athenian envoys tell the neutral island of Melos to submit to their empire or be destroyed.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Ancient Political Philosophy",
+              "publisher": "Stanford Encyclopedia of Philosophy",
+              "date": "2010, revised 2023",
+              "url": "https://plato.stanford.edu/entries/ancient-political/",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "story",
+      "claims": [
+        {
+          "text": "The Athenians refuse to argue about justice: in their words, the strong do what they can and the weak suffer what they must. The Melians appeal to justice, the gods and hope of Spartan help, and refuse.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "History of the Peloponnesian War, trans. Richard Crawley",
+              "publisher": "Thucydides (Project Gutenberg)",
+              "date": "c. 400 BCE",
+              "url": "https://www.gutenberg.org/ebooks/7142",
+              "category": "primary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "mattered",
+      "claims": [
+        {
+          "text": "Athens besieged Melos, put the grown men to death and sold the women and children as slaves.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "History of the Peloponnesian War, trans. Richard Crawley",
+              "publisher": "Thucydides (Project Gutenberg)",
+              "date": "c. 400 BCE",
+              "url": "https://www.gutenberg.org/ebooks/7142",
+              "category": "primary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "debate",
+      "claims": [
+        {
+          "text": "It is read as the first debate between realist and idealist views of international politics, though what Thucydides himself thought remains argued.",
+          "label": "interpretation",
+          "sources": [
+            {
+              "title": "Political Realism in International Relations",
+              "publisher": "Stanford Encyclopedia of Philosophy",
+              "date": "2010, revised 2026",
+              "url": "https://plato.stanford.edu/entries/realism-intl-relations/",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "library": [
+    {
+      "work_id": "thucydides_history",
+      "ref": null,
+      "why": "Read the dialogue itself in Book V."
+    }
+  ]
+}

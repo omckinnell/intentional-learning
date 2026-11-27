@@ -1,0 +1,81 @@
+{
+  "id": "cbt",
+  "as_of": "2026-11-26",
+  "review_by": "2027-11-26",
+  "parts": [
+    {
+      "part": "what",
+      "claims": [
+        {
+          "text": "Cognitive behavioural therapy (CBT) is a talking therapy in which a therapist helps a person change how they think and act.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Cognitive behavioural therapy (CBT)",
+              "publisher": "NHS",
+              "date": "n.d.",
+              "url": "https://www.nhs.uk/mental-health/talking-therapies-medicine-treatments/talking-therapies-and-counselling/cognitive-behavioural-therapy-cbt/overview/",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "story",
+      "claims": [
+        {
+          "text": "It is a recommended treatment for many mental health problems, including depression, anxiety and post-traumatic stress disorder.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Cognitive behavioural therapy (CBT)",
+              "publisher": "NHS",
+              "date": "n.d.",
+              "url": "https://www.nhs.uk/mental-health/talking-therapies-medicine-treatments/talking-therapies-and-counselling/cognitive-behavioural-therapy-cbt/overview/",
+              "category": "secondary"
+            }
+          ]
+        },
+        {
+          "text": "It helps people see how their thoughts affect their emotions and behaviour, and change self-defeating patterns.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Psychotherapies",
+              "publisher": "National Institute of Mental Health",
+              "date": "n.d.",
+              "url": "https://www.nimh.nih.gov/health/topics/psychotherapies",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "mattered",
+      "claims": [
+        {
+          "text": "Its central idea has an ancient echo. Epictetus wrote that people are disturbed not by things but by their opinions about them.",
+          "label": "interpretation",
+          "sources": [
+            {
+              "title": "The Enchiridion, trans. George Long",
+              "publisher": "Epictetus (Project Gutenberg)",
+              "date": "c. 125 CE",
+              "url": "https://www.gutenberg.org/ebooks/10661",
+              "category": "primary"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "library": [
+    {
+      "work_id": "epictetus_enchiridion",
+      "ref": "5",
+      "why": "The Stoic line CBT's central idea echoes."
+    }
+  ]
+}

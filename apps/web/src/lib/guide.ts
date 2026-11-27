@@ -50,6 +50,7 @@ export type IdeaDetail = {
   starting_point: string;
   readable: boolean;
   primer: Primer | null; // what the idea is, before what it connects to (D-069)
+  explainer_id: string | null; // a standing question's Understand explainer, in place of a primer
 };
 
 /** Understand (D-060) and idea primers (D-069): every claim labelled and cited. */
@@ -60,6 +61,11 @@ export type Claim = {
   label: ClaimLabel;
   sources: { title: string; publisher: string; date: string; url: string; category: string }[];
 };
+
+/** A node type as a reader sees it: "StandingQuestion" becomes "Standing question". */
+export function typeLabel(type: string): string {
+  return type.replace(/(?<=[a-z])([A-Z])/g, (letter) => ` ${letter.toLowerCase()}`);
+}
 
 /** An idea's primer (D-069): four short parts in the guide's words, every claim labelled and cited. */
 export type Primer = {

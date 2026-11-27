@@ -1,0 +1,75 @@
+{
+  "id": "federal_reserve",
+  "as_of": "2026-11-26",
+  "review_by": "2027-11-26",
+  "parts": [
+    {
+      "part": "what",
+      "claims": [
+        {
+          "text": "The central bank of the United States, created when President Woodrow Wilson signed the Federal Reserve Act on 23 December 1913.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Federal Reserve Act Signed into Law",
+              "publisher": "Federal Reserve History",
+              "date": "n.d.",
+              "url": "https://www.federalreservehistory.org/essays/federal-reserve-act-signed",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "story",
+      "claims": [
+        {
+          "text": "It followed the crisis of 1907, when the United States, alone among the major financial powers without a central bank, had to rely on J.P. Morgan to steady the banks.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "Federal Reserve Act Signed into Law",
+              "publisher": "Federal Reserve History",
+              "date": "n.d.",
+              "url": "https://www.federalreservehistory.org/essays/federal-reserve-act-signed",
+              "category": "secondary"
+            }
+          ]
+        },
+        {
+          "text": "It is made up of a Board of Governors in Washington and twelve regional Federal Reserve Banks.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "The Fed Explained",
+              "publisher": "Board of Governors of the Federal Reserve System",
+              "date": "n.d.",
+              "url": "https://www.federalreserve.gov/aboutthefed/structure-federal-reserve-system.htm",
+              "category": "primary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "mattered",
+      "claims": [
+        {
+          "text": "Its mistakes deepened the Great Depression, which a later Fed chairman, Ben Bernanke, acknowledged publicly in 2002.",
+          "label": "fact",
+          "sources": [
+            {
+              "title": "The Great Depression",
+              "publisher": "Federal Reserve History",
+              "date": "2013-11-22",
+              "url": "https://www.federalreservehistory.org/essays/great-depression",
+              "category": "secondary"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "library": []
+}
