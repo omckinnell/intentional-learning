@@ -1,17 +1,42 @@
 # Intentional Learning Platform _(working name)_
 
-A calm, intentional learning platform: read real sources with an AI companion, discover how ideas connect across disciplines, and keep what matters in a personal commonplace book.
+A reading app for curious college students. Read real sources with an AI guide, see how ideas connect across history, politics, philosophy and economics, and keep what matters in a personal notebook.
 
-**Status:** Phase 2 — technical foundation. See [docs/ROADMAP.md](docs/ROADMAP.md).
+**Status:** in development. The core features are built, and the next step is a private beta with students. See the [roadmap](docs/ROADMAP.md).
 
-## Code
+![Home screen with three ways in: Explore, Understand and Reflect](docs/images/home.png)
 
-| Folder | What it is |
+## What it does
+
+**Read the real thing, with help.** The library has 11 works, from Plato's *Republic* to Keynes. Each one is broken into short steps with a guide's note under the text. The author's words and the AI's explanation are always kept visibly separate.
+
+![Hobbes's Leviathan, with a guide's note under the passage](docs/images/reader.png)
+
+**See how ideas connect.** A map links 60 ideas through 87 connections, such as how the French Revolution ties into politics, war and money.
+
+![Map of 60 ideas and their connections](docs/images/map.png)
+
+**Know what to trust.** Idea pages label each claim and cite the source under it.
+
+![Idea page on social contract theory with labelled, cited claims](docs/images/idea.png)
+
+**Stop when you're done.** Reading sessions have an end. There's no endless feed and no leaderboard.
+
+## How it's built
+
+| Part | Tools |
 |---|---|
-| [apps/api](apps/api/README.md) | FastAPI backend (Python 3.12+) |
-| [apps/web](apps/web/README.md) | Next.js web app (TypeScript, Tailwind) |
-| [content/paper-graph](content/paper-graph/README.md) | Hand-built knowledge graph seed data |
-| `scripts/` | Content tooling (paper-graph validator) |
+| [Backend](apps/api/README.md) | Python, FastAPI, SQLAlchemy, PostgreSQL |
+| [Web app](apps/web/README.md) | Next.js, TypeScript, Tailwind CSS |
+| AI guide | Claude API, with quotes checked against the source text |
+| Sign-in | Supabase |
+| [Idea map data](content/paper-graph/README.md) | Hand-built CSV files, checked by a script |
+
+**Testing.** The backend has 389 automated test cases, which run on every pull request along with checks on the web app and the content.
+
+**Measuring the AI.** [Test sets](content/evals/README.md) score the guide on things like whether its quotes are real and whether it admits when a text doesn't answer the question. The results were used to choose between models on quality and cost.
+
+**How it's made.** I set the direction, make the product decisions and review the work, and Claude Code writes the code in small pull requests. The [decision log](docs/DECISIONS.md) records what was decided and why.
 
 ## Local setup (macOS)
 
